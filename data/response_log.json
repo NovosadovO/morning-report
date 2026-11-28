@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T05:21:29.819690+00:00",
-      "category": "day_energy",
-      "question": "Як ти сьогодні",
-      "answer": "Сила",
-      "extra": {
-        "shift": "early"
-      }
-    },
-    {
       "ts": "2026-09-16T05:21:37.192618+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14670,6 +14661,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "pm_skip_51157d7f84"
+    },
+    {
+      "ts": "2026-11-28T19:36:09.475780+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
