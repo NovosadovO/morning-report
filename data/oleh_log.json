@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_yes_cardio_np",
-      "label": "✅ 🏋️ Кардіо без телефону",
-      "ts": "2026-10-24T21:25:19"
-    },
-    {
-      "t": "btn",
       "data": "rx_watch_141b4d4b1c",
       "label": "👀 Спостерігаю",
       "ts": "2026-10-25T06:33:16"
@@ -7197,6 +7191,12 @@
     {
       "t": "btn",
       "data": "habit_no_invest",
+      "label": "❌ Ні",
+      "ts": "2026-11-28T21:14:33"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_tea",
       "label": "❌ Ні",
       "ts": "2026-11-28T21:14:33"
     }
