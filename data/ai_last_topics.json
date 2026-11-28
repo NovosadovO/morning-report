@@ -1,4 +1,9 @@
 {
+  "healthai|2026-11-28t22_06_23_585870": {
+    "topic": "healthai",
+    "gist": "☀️ Вечір, Олег. Після ранкової зміни у тебе поки що +0.6 до ваги за сьогодні, і до цілі 75 кг ще +10.3 кг, але завтра вихідний — це гарна можливість вирівняти п",
+    "ts": "2026-11-28T22:06:23.585870"
+  },
   "selfact|2026-11-28t22_02_21_542596": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 на TonerDepot.sk була у",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-11-28T18:02:27.146441"
-  },
-  "action_detect|2026-11-28t18_02_16_153181": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію ",
-    "ts": "2026-11-28T18:02:16.153181"
   }
 }
