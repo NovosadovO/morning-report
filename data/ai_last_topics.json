@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-28t23_51_17_000641": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 в TonerDepot.sk була п",
+    "ts": "2026-11-28T23:51:17.000641"
+  },
   "selfact|2026-11-28t23_35_36_453091": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від Kooperativa\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страху",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення про вечерю та пораду щодо інт",
     "ts": "2026-11-28T19:00:19.353578"
-  },
-  "selfact|2026-11-28t18_54_39_344536": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олег, пам'ятай, що завтра, 01.12, у тебе нічна зміна з 17:00.\",     \"date\": \"2026",
-    "ts": "2026-11-28T18:54:39.344536"
   }
 }
