@@ -1,4 +1,49 @@
 {
+  "healthai|2026-11-28t21_05_50_072359": {
+    "topic": "healthai",
+    "gist": "☀️ Тренд ваги зростає (+0.6), але завтра вихідний, чудова нагода скоригувати показники. *   Поточна вага 85.3 кг, що на 10.3 кг вище цілі 75 кг. *   Середній со",
+    "ts": "2026-11-28T21:05:50.072359"
+  },
+  "action_detect|2026-11-28t21_02_13_390263": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Планування тижня\",   \"action_date\": \"2026-11-29\",   \"action_time\": null,   \"action_summary\": \"Запланув",
+    "ts": "2026-11-28T21:02:13.390263"
+  },
+  "action_detect|2026-11-28t21_02_02_354883": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збережених даних, бе",
+    "ts": "2026-11-28T21:02:02.354883"
+  },
+  "action_detect|2026-11-28t21_01_51_388311": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-28T21:01:51.388311"
+  },
+  "action_detect|2026-11-28t21_01_40_281236": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-11-28T21:01:40.281236"
+  },
+  "briefing_truthfix|2026-11-28t21_01_32_864929": {
+    "topic": "briefing/truthfix",
+    "gist": "🧭 Зараз 21:01, Олег, ти вдома після ранкової зміни. Garmin сигналізує про низький показник Body Battery — 22/100. Дані про сон за сьогодні, 28 листопада, поки щ",
+    "ts": "2026-11-28T21:01:32.864929"
+  },
+  "briefing|2026-11-28t21_01_29_846130": {
+    "topic": "briefing",
+    "gist": "🧭 Зараз 21:01, Олег, ти вдома після ранньої зміни. Основна новина дня — низький показник Body Battery (22/100), що може сигналізувати про потребу у відновленні.",
+    "ts": "2026-11-28T21:01:29.846130"
+  },
+  "themes_ai|2026-11-28t21_01_19_246852": {
+    "topic": "themes_ai",
+    "gist": "21:01, субота, 28 листопада 2026, Кошице. Рання зміна на Minebea Mitsumi закінчилась.  💰 ФІНАНСИ Витрати за листопад становлять 16.95€, це мало. Для руху до фін",
+    "ts": "2026-11-28T21:01:19.246852"
+  },
+  "action_detect|2026-11-28t21_00_18_410079": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-28T21:00:18.410079"
+  },
   "selfact|2026-11-28t20_59_19_709973": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Завершення плати за замовлення\",     \"text\": \"Олеже, твоя плата за замовлення № 261123443 від TonerDepot.sk бу",
@@ -253,50 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Оплату за замовлення № 261123443 від TonerDepot.sk прийнято. Деталі в листі.\",     \"mail_uid\": \"uid=84029\"   },",
     "ts": "2026-11-28T16:48:15.328562"
-  },
-  "astro_ai_truthfix|2026-11-28t16_47_11_220959": {
-    "topic": "astro_ai/truthfix",
-    "gist": "Твоя ранкова зміна на Minebea Mitsumi триває, і саме зараз, о 16:47 за словацьким часом, ти ще на роботі.  Body Battery становить 36/100, а рівень стресу за сьо",
-    "ts": "2026-11-28T16:47:11.220959"
-  },
-  "astro_ai|2026-11-28t16_47_01_967799": {
-    "topic": "astro_ai",
-    "gist": "Ти на ранковій зміні, яка триватиме ще два з половиною години. Хоча твоє тіло поки що не виглядає виснаженим (Body Battery 36/100), рівень стресу за сьогодні по",
-    "ts": "2026-11-28T16:47:01.967799"
-  },
-  "action_detect|2026-11-28t16_37_09_583606": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-28T16:37:09.583606"
-  },
-  "msg_event_soon_truthfix|2026-11-28t16_36_56_830602": {
-    "topic": "MSG_EVENT_SOON/truthfix",
-    "gist": "⏰ 16:36. Твоя рання зміна на Minebea Mitsumi триває до 18:00.  З врахуванням того, що ти фізично на роботі, в тебе є кілька пунктів, на які варто звернути увагу",
-    "ts": "2026-11-28T16:36:56.830602"
-  },
-  "msg_event_soon|2026-11-28t16_36_44_777930": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "✅ Ранкова зміна на Minebea Mitsumi триває. **06:00–18:00** — це час, на якому ти зараз.  **Що взяти:** *   **Вода:** для підтримки сил протягом дня. *   **Заряд",
-    "ts": "2026-11-28T16:36:44.777930"
-  },
-  "money|2026-11-28t16_34_32_759523": {
-    "topic": "money",
-    "gist": "```json [   {     \"uid\": \"84029\",     \"vendor\": \"TonerDepot.sk\",     \"amount\": \"\",     \"currency\": \"\",     \"date\": \"\",     \"kind\": \"shop\",     \"note\": \"Підтверд",
-    "ts": "2026-11-28T16:34:32.759523"
-  },
-  "selfact|2026-11-28t16_33_15_427409": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо замовлення\",     \"text\": \"Отримано підтвердження оплати замовлення № 261123443 від TonerDepot.",
-    "ts": "2026-11-28T16:33:15.427409"
-  },
-  "openloop_promises|2026-11-28t16_20_59_417367": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати графік трен\",     \"to\": \"AI\",     \"date\": null   } ] ```",
-    "ts": "2026-11-28T16:20:59.417367"
-  },
-  "selfact|2026-11-28t16_17_06_382747": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Перевірити лист від TonerDepot.sk\",     \"text\": \"Отримано лист від TonerDepot.sk про успішну оплату замовлен",
-    "ts": "2026-11-28T16:17:06.382747"
   }
 }
