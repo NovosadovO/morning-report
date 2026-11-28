@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T05:21:37.466891+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_high_1f73a50f7b"
-    },
-    {
       "ts": "2026-09-16T05:24:04.680707+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14667,6 +14661,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-11-28T19:36:25.291265+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
