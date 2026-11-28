@@ -1,4 +1,19 @@
 {
+  "msg_crypto_move|2026-11-28t21_34_49_376991": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "💹 Monero (XMR) показав значне зростання на +6.3% за останні 24 години, виділяючись на тлі загального ринку, де більшість топових криптовалют демонструють спад. ",
+    "ts": "2026-11-28T21:34:49.376991"
+  },
+  "action_detect|2026-11-28t21_30_30_854798": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-28T21:30:30.854798"
+  },
+  "selfact|2026-11-28t21_30_29_235970": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Підтвердження оплати замовлення\",     \"text\": \"Олеже, твоя оплата за замовлення № 261123443 від TonerDepot.sk ",
+    "ts": "2026-11-28T21:30:29.235970"
+  },
   "bills|2026-11-28t21_29_36_397116": {
     "topic": "bills",
     "gist": "[{\"uid\":\"80711\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Сповіщення ",
@@ -283,20 +298,5 @@
     "topic": "openloop_promises",
     "gist": "```json [   {     \"what\": \"надіслати графік тренувань\",     \"to\": null,     \"date\": null   } ] ```",
     "ts": "2026-11-28T17:51:06.815653"
-  },
-  "people|2026-11-28t17_43_38_804889": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"obchod@soft-tech.sk\",     \"name\": \"TonerDepot.sk\",     \"relation\": \"сервіс\",     \"topics\": [       \"інформація про замовлення\",     ",
-    "ts": "2026-11-28T17:43:38.804889"
-  },
-  "selfact|2026-11-28t17_35_08_779419": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Схоже, що тобі прийшло сповіщення про оплату страхування автомобіля (EČV LE066BI). Перевір, будь ласка, чи все ",
-    "ts": "2026-11-28T17:35:08.779419"
-  },
-  "bills|2026-11-28t17_29_25_131682": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-28T17:29:25.131682"
   }
 }
