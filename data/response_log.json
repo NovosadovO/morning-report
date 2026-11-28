@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T06:00:32.796964+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Оплатити рахунки",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-16"
-      }
-    },
-    {
       "ts": "2026-09-16T07:06:52.364323+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14668,6 +14658,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-11-28T19:36:57.528198+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_sauna"
     }
   ]
 }
