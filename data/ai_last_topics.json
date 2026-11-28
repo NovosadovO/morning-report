@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-11-28t20_03_39_968104": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від AI NOW & BEYOND з LinkedIn містить новини про досягнення штучного інтелекту. Зокрема, згадується, що модель Claude, можливо, розв'язал",
+    "ts": "2026-11-28T20:03:39.968104"
+  },
+  "assistant|2026-11-28t20_01_02_510009": {
+    "topic": "assistant",
+    "gist": "Щоб завтрашня пробіжка була вдалою, добре виспись сьогодні — оскільки тренд сну останнім часом падає, варто лягти трохи раніше. Також не забудь про воду, адже т",
+    "ts": "2026-11-28T20:01:02.510009"
+  },
   "selfact|2026-11-28t19_57_11_842455": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сповіщення про вакансію\",     \"text\": \"Знайдено нову вакансію, яка може тобі підійти: Specialista / Specialist",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-11-28T15:02:04.684536"
-  },
-  "action_detect|2026-11-28t15_01_53_731546": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-28T15:01:53.731546"
-  },
-  "briefing_truthfix|2026-11-28t15_01_46_882002": {
-    "topic": "briefing/truthfix",
-    "gist": "🧭 Олег, ранкова зміна триває. Garmin зафіксував **7 год 7 хв сну** за ніч з 27 на 28 листопада.  Вага становить **85.3 кг**.  **Body Battery** наразі 36/100, хо",
-    "ts": "2026-11-28T15:01:46.882002"
   }
 }
