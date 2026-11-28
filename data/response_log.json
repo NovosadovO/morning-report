@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T05:24:04.680707+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_note_3d7ba09ed8"
-    },
-    {
       "ts": "2026-09-16T05:37:01.067513+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14667,6 +14661,17 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-11-28T19:36:53.792428+00:00",
+      "category": "calendar_button",
+      "question": "tomorrow",
+      "answer": "accepted",
+      "extra": {
+        "stage": "tomorrow",
+        "when": "",
+        "note": null
+      }
     }
   ]
 }
