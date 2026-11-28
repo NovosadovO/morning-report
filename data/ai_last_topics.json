@@ -1,4 +1,29 @@
 {
+  "astro_ai|2026-11-28t16_47_01_967799": {
+    "topic": "astro_ai",
+    "gist": "Ти на ранковій зміні, яка триватиме ще два з половиною години. Хоча твоє тіло поки що не виглядає виснаженим (Body Battery 36/100), рівень стресу за сьогодні по",
+    "ts": "2026-11-28T16:47:01.967799"
+  },
+  "action_detect|2026-11-28t16_37_09_583606": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-11-28T16:37:09.583606"
+  },
+  "msg_event_soon_truthfix|2026-11-28t16_36_56_830602": {
+    "topic": "MSG_EVENT_SOON/truthfix",
+    "gist": "⏰ 16:36. Твоя рання зміна на Minebea Mitsumi триває до 18:00.  З врахуванням того, що ти фізично на роботі, в тебе є кілька пунктів, на які варто звернути увагу",
+    "ts": "2026-11-28T16:36:56.830602"
+  },
+  "msg_event_soon|2026-11-28t16_36_44_777930": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "✅ Ранкова зміна на Minebea Mitsumi триває. **06:00–18:00** — це час, на якому ти зараз.  **Що взяти:** *   **Вода:** для підтримки сил протягом дня. *   **Заряд",
+    "ts": "2026-11-28T16:36:44.777930"
+  },
+  "money|2026-11-28t16_34_32_759523": {
+    "topic": "money",
+    "gist": "```json [   {     \"uid\": \"84029\",     \"vendor\": \"TonerDepot.sk\",     \"amount\": \"\",     \"currency\": \"\",     \"date\": \"\",     \"kind\": \"shop\",     \"note\": \"Підтверд",
+    "ts": "2026-11-28T16:34:32.759523"
+  },
   "selfact|2026-11-28t16_33_15_427409": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо замовлення\",     \"text\": \"Отримано підтвердження оплати замовлення № 261123443 від TonerDepot.",
@@ -273,30 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-11-28T12:01:28.968772"
-  },
-  "action_detect|2026-11-28t12_01_17_855510": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-28T12:01:17.855510"
-  },
-  "action_detect|2026-11-28t12_01_06_946748": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-28T12:01:06.946748"
-  },
-  "action_detect|2026-11-28t12_00_55_917270": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-28T12:00:55.917270"
-  },
-  "selfact|2026-11-28t11_49_56_249613": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав лист від TonerDepot.sk про прийняття оплати за замовлення № 261123443. Замовлення буде надіслано",
-    "ts": "2026-11-28T11:49:56.249613"
-  },
-  "openloop_promises|2026-11-28t11_49_21_250462": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати графік тренувань\",     \"to\": null,     \"date\": null   } ] ```",
-    "ts": "2026-11-28T11:49:21.250462"
   }
 }
