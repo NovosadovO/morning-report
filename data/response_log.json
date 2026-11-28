@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T07:10:08.286966+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_6fcc66f898"
-    },
-    {
       "ts": "2026-09-16T08:53:23.608390+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Запланувати покращення фізичного стану та переглянути дедлай",
@@ -14664,6 +14658,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-11-28T21:15:59.572535+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
