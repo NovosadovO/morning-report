@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T08:53:34.808061+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_2b2602e3d7"
-    },
-    {
       "ts": "2026-09-16T08:55:13.311245+00:00",
       "category": "confirm",
       "question": "calrem_skip: Переглянути листи та зарплату",
@@ -14664,6 +14658,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Відповісти на лист про оплату TonerDepot.sk",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "ts": "2026-11-29T00:00:30.147983+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути лист від Maroš Sivák",
       "extra": {
         "kind": "reply",
         "date": "2026-11-29"
