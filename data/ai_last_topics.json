@@ -1,4 +1,29 @@
 {
+  "healthai|2026-11-28t18_05_47_572990": {
+    "topic": "healthai",
+    "gist": "☀️ Зараз 18:05, ти вдома після ранкової зміни, і середня вага за 7 днів становить 84.8 кг, з трендом до зростання (+0.6 кг). Хоча наразі зафіксовано 7.1 год сну",
+    "ts": "2026-11-28T18:05:47.572990"
+  },
+  "action_detect|2026-11-28t18_02_27_146441": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-11-28T18:02:27.146441"
+  },
+  "action_detect|2026-11-28t18_02_16_153181": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію ",
+    "ts": "2026-11-28T18:02:16.153181"
+  },
+  "action_detect|2026-11-28t18_02_05_071006": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-28T18:02:05.071006"
+  },
+  "action_detect|2026-11-28t18_01_54_198339": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-28T18:01:54.198339"
+  },
   "astro_ai|2026-11-28t18_01_41_105948": {
     "topic": "astro_ai",
     "gist": "Олег, сьогодні, 28 листопада 2026 року, ввечері, твоя увага зосереджена на сфері ресурсів та самооцінки. Транзитний Юпітер у твоєму 2-му домі (Лев) розширює тво",
@@ -273,30 +298,5 @@
     "topic": "MSG_EVENT_SOON",
     "gist": "⏰ 13:34. Олег, ти зараз на ранковій зміні на Minebea Mitsumi, яка триває до 18:00.  **Підготовка до наступних годин:** *   **Фокус:** Залишилось 4.5 години робо",
     "ts": "2026-11-28T13:34:25.805956"
-  },
-  "run_insight|2026-11-28t13_31_46_291972": {
-    "topic": "run_insight",
-    "gist": "```json {   \"text\": \"Так, бігти сьогодні варто. Готовність 🟢 зелена, жодних тривожних показників. Рекомендовано рівний аеробний біг, ~<b>10 км</b>, з пульсом до",
-    "ts": "2026-11-28T13:31:46.291972"
-  },
-  "bills|2026-11-28t13_28_56_824846": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-28T13:28:56.824846"
-  },
-  "selfact|2026-11-28t13_24_46_875506": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримана інформація про успішну оплату замовлення № 261123443 від TonerDepot.sk. Ваша посилка буде відправлена ",
-    "ts": "2026-11-28T13:24:46.875506"
-  },
-  "openloop_promises|2026-11-28t13_19_48_784126": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати графік тренувань\",     \"to\": null,     \"date\": null   } ] ```",
-    "ts": "2026-11-28T13:19:48.784126"
-  },
-  "selfact|2026-11-28t13_09_04_800621": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація від Maroš Sivák\",     \"text\": \"Отримано аналізи від Maroš Sivák для Olexiho. Варто ознайоми",
-    "ts": "2026-11-28T13:09:04.800621"
   }
 }
