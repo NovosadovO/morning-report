@@ -1,4 +1,29 @@
 {
+  "selfact|2026-11-28t22_02_21_542596": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 на TonerDepot.sk була у",
+    "ts": "2026-11-28T22:02:21.542596"
+  },
+  "selfact|2026-11-28t21_46_15_231195": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від TonerDepot.sk щодо замовлення № 261123443. Плату прийнято.\",     \"mail_uid\": \"uid=84029\"   },",
+    "ts": "2026-11-28T21:46:15.231195"
+  },
+  "money|2026-11-28t21_36_36_765432": {
+    "topic": "money",
+    "gist": "[{\"uid\":\"84029\",\"vendor\":\"TonerDepot.sk\",\"amount\":\"\",\"currency\":\"\",\"date\":\"\",\"kind\":\"shop\",\"note\":\"Підтвердження отримання оплати за замовлення № 261123443.\"}]",
+    "ts": "2026-11-28T21:36:36.765432"
+  },
+  "action_detect|2026-11-28t21_35_12_862066": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Monero (XMR) показав значне зростання на +6.3% за ост",
+    "ts": "2026-11-28T21:35:12.862066"
+  },
+  "msg_crypto_move_truthfix|2026-11-28t21_35_02_405717": {
+    "topic": "MSG_CRYPTO_MOVE/truthfix",
+    "gist": "Monero (XMR) показав зростання на +4.8% за останні 24 години. Загальний ринок криптовалют за цей період продемонстрував спад на 0.79%.  За тиждень Monero (XMR) ",
+    "ts": "2026-11-28T21:35:02.405717"
+  },
   "msg_crypto_move|2026-11-28t21_34_49_376991": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "💹 Monero (XMR) показав значне зростання на +6.3% за останні 24 години, виділяючись на тлі загального ринку, де більшість топових криптовалют демонструють спад. ",
@@ -273,50 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію ",
     "ts": "2026-11-28T18:02:16.153181"
-  },
-  "action_detect|2026-11-28t18_02_05_071006": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-28T18:02:05.071006"
-  },
-  "action_detect|2026-11-28t18_01_54_198339": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-28T18:01:54.198339"
-  },
-  "astro_ai|2026-11-28t18_01_41_105948": {
-    "topic": "astro_ai",
-    "gist": "Олег, сьогодні, 28 листопада 2026 року, ввечері, твоя увага зосереджена на сфері ресурсів та самооцінки. Транзитний Юпітер у твоєму 2-му домі (Лев) розширює тво",
-    "ts": "2026-11-28T18:01:41.105948"
-  },
-  "selfact|2026-11-28t17_51_29_179889": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Оплата підписки Runable\",     \"text\": \"Платіж до Runable на $10.00 був невдалим. Потрібно оновити платіжну інф",
-    "ts": "2026-11-28T17:51:29.179889"
-  },
-  "openloop_promises|2026-11-28t17_51_06_815653": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати графік тренувань\",     \"to\": null,     \"date\": null   } ] ```",
-    "ts": "2026-11-28T17:51:06.815653"
-  },
-  "selfact|2026-11-28t21_46_15_231195": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від TonerDepot.sk щодо замовлення № 261123443. Плату прийнято.\",     \"mail_uid\": \"uid=84029\"   },",
-    "ts": "2026-11-28T21:46:15.231195"
-  },
-  "money|2026-11-28t21_36_36_765432": {
-    "topic": "money",
-    "gist": "[{\"uid\":\"84029\",\"vendor\":\"TonerDepot.sk\",\"amount\":\"\",\"currency\":\"\",\"date\":\"\",\"kind\":\"shop\",\"note\":\"Підтвердження отримання оплати за замовлення № 261123443.\"}]",
-    "ts": "2026-11-28T21:36:36.765432"
-  },
-  "action_detect|2026-11-28t21_35_12_862066": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Monero (XMR) показав значне зростання на +6.3% за ост",
-    "ts": "2026-11-28T21:35:12.862066"
-  },
-  "msg_crypto_move_truthfix|2026-11-28t21_35_02_405717": {
-    "topic": "MSG_CRYPTO_MOVE/truthfix",
-    "gist": "Monero (XMR) показав зростання на +4.8% за останні 24 години. Загальний ринок криптовалют за цей період продемонстрував спад на 0.79%.  За тиждень Monero (XMR) ",
-    "ts": "2026-11-28T21:35:02.405717"
   }
 }
