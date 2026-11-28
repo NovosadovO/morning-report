@@ -298,5 +298,15 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення про вечерю та пораду щодо інт",
     "ts": "2026-11-28T19:00:19.353578"
+  },
+  "proactive_actions|2026-11-29t00_00_13_484608": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про оплату TonerDepot.sk\",     \"date\": \"2026-11-29\",     \"time\": \"\",     \"message\": \"Олеже, ",
+    "ts": "2026-11-29T00:00:13.484608"
+  },
+  "openloop_promises|2026-11-28t23_52_39_086590": {
+    "topic": "openloop_promises",
+    "gist": "```json [   {     \"what\": \"надіслати документи Янці\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   } ] ```",
+    "ts": "2026-11-28T23:52:39.086590"
   }
 }
