@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T07:09:36.871927+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Темповий біг",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-16T07:09:46.843735+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14664,6 +14658,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_tea"
+    },
+    {
+      "ts": "2026-11-28T21:15:11.822399+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
