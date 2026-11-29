@@ -1,4 +1,14 @@
 {
+  "openloop_promises|2026-11-29t02_53_34_594680": {
+    "topic": "openloop_promises",
+    "gist": "```json [] ```",
+    "ts": "2026-11-29T02:53:34.594680"
+  },
+  "selfact|2026-11-29t02_40_28_780516": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від TonerDepot.sk\",     \"text\": \"Прийшла інформація від TonerDepot.sk щодо замовлення №261123443",
+    "ts": "2026-11-29T02:40:28.780516"
+  },
   "money|2026-11-29t02_37_35_318292": {
     "topic": "money",
     "gist": "[{\"uid\":\"84029\",\"vendor\":\"TonerDepot.sk\",\"amount\":\"\",\"currency\":\"\",\"date\":\"\",\"kind\":\"shop\",\"note\":\"Підтвердження отримання оплати за замовлення № 261123443.\"}]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збережених даних, бе",
     "ts": "2026-11-28T21:02:02.354883"
-  },
-  "action_detect|2026-11-28t21_01_51_388311": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-28T21:01:51.388311"
-  },
-  "action_detect|2026-11-28t21_01_40_281236": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-28T21:01:40.281236"
   }
 }
