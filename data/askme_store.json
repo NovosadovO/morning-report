@@ -25362,5 +25362,30 @@
       "tag": "report"
     },
     "ts": "2026-11-29T15:01:54.866110+00:00"
+  },
+  "577dfc26f2": {
+    "key": "q| what if you paid 0 in interest",
+    "q": "▫️ What if you paid $0 in interest?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ What if you paid $0 in interest? — PLUNGE\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Zásielka bola pr",
+      "tag": "report"
+    },
+    "ts": "2026-11-29T18:01:27.559056+00:00"
   }
 }
