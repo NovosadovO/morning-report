@@ -3,13 +3,6 @@
     {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-25",
-      "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-11-25T14:15:05"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-11-25T14:45:50"
@@ -2799,6 +2792,13 @@
       "detail": "Календар на 7 днів показує, що сьогодні (29.11) були заплановані пробіжка (18:10), сауна (18:10) та вода (2л+), але вони позначені як ❌.",
       "module": "selfact",
       "ts": "2026-11-29T21:53:05"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-29",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-29T22:04:36"
     }
   ]
 }
