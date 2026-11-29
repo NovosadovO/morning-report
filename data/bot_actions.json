@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олеже, твоя рання зміна на заводі розпочнеться 28 листопада",
-      "detail": "Свіжі дані календаря на 7 днів показують ранню зміну 28.11 о 05:00.",
-      "module": "selfact",
-      "ts": "2026-11-25T07:36:49"
-    },
-    {
-      "kind": "notify",
       "what": "Олеже, твоя рання зміна на заводі розпочнеться 29 листопада",
       "detail": "Свіжі дані календаря на 7 днів показують ранню зміну 29.11 о 05:00.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-11-29T17:49:31"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-11-29T18:05:23"
     }
   ]
 }
