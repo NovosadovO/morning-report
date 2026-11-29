@@ -1,4 +1,64 @@
 {
+  "healthai|2026-11-29t09_05_54_104190": {
+    "topic": "healthai",
+    "gist": "💪 Твій сон сьогодні, поки що зафіксовано 10.6 год, а пульс спокою – 46 уд/хв. З огляду на те, що вага 85.3 кг (за 28.11) зростає, а HRV падає, варто звернути ув",
+    "ts": "2026-11-29T09:05:54.104190"
+  },
+  "action_detect|2026-11-29t09_02_34_794185": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-11-29T09:02:34.794185"
+  },
+  "action_detect|2026-11-29t09_02_23_884823": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-21\",   \"action_time\": \"09:00\",   \"action_summary\":",
+    "ts": "2026-11-29T09:02:23.884823"
+  },
+  "action_detect|2026-11-29t09_02_13_003971": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": \"З",
+    "ts": "2026-11-29T09:02:13.003971"
+  },
+  "action_detect|2026-11-29t09_02_01_635941": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-29T09:02:01.635941"
+  },
+  "action_detect|2026-11-29t09_01_50_580196": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-11-29T09:01:50.580196"
+  },
+  "briefing|2026-11-29t09_01_40_748370": {
+    "topic": "briefing",
+    "gist": "🧭 **Сьогодні день почався з несподівано високих показників сну: 10 годин 34 хвилини, що значно перевищує середні значення за тиждень (6.5 години).** Це може бут",
+    "ts": "2026-11-29T09:01:40.748370"
+  },
+  "themes_ai_truthfix|2026-11-29t09_01_34_126422": {
+    "topic": "themes_ai/truthfix",
+    "gist": "За листопад витрачено 16.95€. Це вписується в ціль контролю витрат, але для фінальної оцінки варто врахувати, що на оплату очікує 475.10€, а щомісячні підписки ",
+    "ts": "2026-11-29T09:01:34.126422"
+  },
+  "themes_ai|2026-11-29t09_01_30_905686": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Витрати за листопад становлять лише 16.95€. Це низький показник, проте слід враховувати, що чекає на оплату 475.10€ та щомісячні підписки на 138.82€. ",
+    "ts": "2026-11-29T09:01:30.905686"
+  },
+  "astro_ai|2026-11-29t09_01_16_279549": {
+    "topic": "astro_ai",
+    "gist": "Сьогодні, 29 листопада 2026 року, вранці, коли в Кошице 09:00, твої емоції виходять на перший план. Зокрема, Місяць у твоєму першому домі (сфера \"Я\") загострює ",
+    "ts": "2026-11-29T09:01:16.279549"
+  },
+  "action_detect|2026-11-29t09_01_03_268788": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Починаємо день правильно з повноцінного сніда",
+    "ts": "2026-11-29T09:01:03.268788"
+  },
+  "assistant|2026-11-29t09_01_02_553518": {
+    "topic": "assistant",
+    "gist": "Ось кілька пропозицій, чим можна зайнятися сьогодні, враховуючи, що це вільний день:  * Присвятіть 30-40 хвилин біговій тренування, оскільки вчора Олег погодивс",
+    "ts": "2026-11-29T09:01:02.553518"
+  },
   "action_detect|2026-11-29t09_00_52_322762": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це інформація про складний відсоток.\"}",
@@ -238,65 +298,5 @@
     "topic": "healthai",
     "gist": "❤️ Пульс спокою: 52 уд/хв (сьогодні) — вище за твою норму за 14 днів (50 уд/хв). Це може свідчити про потребу у відновленні. Плануй легке кардіо до 18:00.",
     "ts": "2026-11-29T03:47:16.363937"
-  },
-  "selfact|2026-11-29t03_42_08_116243": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка\",     \"text\": \"Олеже, нагадую, що сьогодні, 29 листопада, о 07:00 у тебе запланована пробіжка.\",     \"date\"",
-    "ts": "2026-11-29T03:42:08.116243"
-  },
-  "bills|2026-11-29t03_29_47_178985": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-29T03:29:47.178985"
-  },
-  "selfact|2026-11-29t03_26_40_694440": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інформація про оплату замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk була у",
-    "ts": "2026-11-29T03:26:40.694440"
-  },
-  "email_ai_item|2026-11-29t03_13_56_877088": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансію \\\"Junior Sales Specialist with Slovak\\\" від компанії WhitePress® Polska у місті Кошице. Надан",
-    "ts": "2026-11-29T03:13:56.877088"
-  },
-  "selfact|2026-11-29t03_11_25_897738": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Статус замовлення TonerDepot.sk\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk прийнят",
-    "ts": "2026-11-29T03:11:25.897738"
-  },
-  "action_detect|2026-11-29t03_01_14_889480": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-11-29T03:01:14.889480"
-  },
-  "action_detect|2026-11-29t03_01_03_623141": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-29T03:01:03.623141"
-  },
-  "action_detect|2026-11-29t03_00_52_711658": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-29T03:00:52.711658"
-  },
-  "proactive_actions|2026-11-29t03_00_13_192851": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити інформацію про замовлення TonerDepot.sk\",     \"date\": \"2026-11-29\",     \"time\": \"\",     \"message\": \"Олеже, п",
-    "ts": "2026-11-29T03:00:13.192851"
-  },
-  "selfact|2026-11-29t02_56_11_332354": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, нагадую, що сьогодні в тебе нічна зміна, початок о 17:00.\",     \"date\": \"2026-12-0",
-    "ts": "2026-11-29T02:56:11.332354"
-  },
-  "openloop_promises|2026-11-29t02_53_34_594680": {
-    "topic": "openloop_promises",
-    "gist": "```json [] ```",
-    "ts": "2026-11-29T02:53:34.594680"
-  },
-  "selfact|2026-11-29t02_40_28_780516": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від TonerDepot.sk\",     \"text\": \"Прийшла інформація від TonerDepot.sk щодо замовлення №261123443",
-    "ts": "2026-11-29T02:40:28.780516"
   }
 }
