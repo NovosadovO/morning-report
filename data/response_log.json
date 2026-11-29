@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T10:30:20.544407+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити виплатні листи за серпень",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-16"
-      }
-    },
-    {
       "ts": "2026-09-16T11:29:28.128899+00:00",
       "category": "confirm",
       "question": "gate_cal_add: Лікар",
@@ -14679,6 +14669,16 @@
       "extra": {
         "kind": "reply",
         "date": "2026-11-29"
+      }
+    },
+    {
+      "ts": "2026-11-29T01:30:28.445402+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Сплатити страхування KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-11-30"
       }
     }
   ]
