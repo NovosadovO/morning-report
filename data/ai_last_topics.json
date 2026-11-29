@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-11-29t03_00_13_192851": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити інформацію про замовлення TonerDepot.sk\",     \"date\": \"2026-11-29\",     \"time\": \"\",     \"message\": \"Олеже, п",
+    "ts": "2026-11-29T03:00:13.192851"
+  },
+  "selfact|2026-11-29t02_56_11_332354": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, нагадую, що сьогодні в тебе нічна зміна, початок о 17:00.\",     \"date\": \"2026-12-0",
+    "ts": "2026-11-29T02:56:11.332354"
+  },
   "openloop_promises|2026-11-29t02_53_34_594680": {
     "topic": "openloop_promises",
     "gist": "```json [] ```",
@@ -288,15 +298,5 @@
     "topic": "healthai",
     "gist": "☀️ Тренд ваги зростає (+0.6), але завтра вихідний, чудова нагода скоригувати показники. *   Поточна вага 85.3 кг, що на 10.3 кг вище цілі 75 кг. *   Середній со",
     "ts": "2026-11-28T21:05:50.072359"
-  },
-  "action_detect|2026-11-28t21_02_13_390263": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Планування тижня\",   \"action_date\": \"2026-11-29\",   \"action_time\": null,   \"action_summary\": \"Запланув",
-    "ts": "2026-11-28T21:02:13.390263"
-  },
-  "action_detect|2026-11-28t21_02_02_354883": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збережених даних, бе",
-    "ts": "2026-11-28T21:02:02.354883"
   }
 }
