@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-29t17_11_01_231360": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшла інформація про оплату замовлення № 261123443 від TonerDepot.sk. Плату отримано успішно.\",     \"mail_ui",
+    "ts": "2026-11-29T17:11:01.231360"
+  },
   "healthai|2026-11-29t17_05_35_681699": {
     "topic": "healthai",
     "gist": "💪 Сон падає (-0.7 год за 7 днів), що може пояснювати зниження Body Battery до 57, але сьогодні поки що зафіксовано 10.6 годин, а стрес значно нижчий (21 проти с",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-11-29T12:01:10.880743"
-  },
-  "action_detect|2026-11-29t12_01_00_126848": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Подія 'Доваленка під монітором'\",   \"action_date\": \"2026-11-21\",   \"action_time\": \"09:00\",   \"action_s",
-    "ts": "2026-11-29T12:01:00.126848"
   }
 }
