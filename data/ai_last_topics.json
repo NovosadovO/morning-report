@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-29t01_54_16_559597": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, сьогодні о 17:00 починається нічна зміна.\",     \"date\": \"2026-12-01\",     \"time\": ",
+    "ts": "2026-11-29T01:54:16.559597"
+  },
   "people|2026-11-29t01_43_37_390114": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"obchod@soft-tech.sk\",     \"name\": \"TonerDepot.sk\",     \"relation\": \"сервіс\",     \"topics\": [       \"Інформація про замовлення\",     ",
@@ -293,10 +298,5 @@
     "topic": "themes_ai",
     "gist": "21:01, субота, 28 листопада 2026, Кошице. Рання зміна на Minebea Mitsumi закінчилась.  💰 ФІНАНСИ Витрати за листопад становлять 16.95€, це мало. Для руху до фін",
     "ts": "2026-11-28T21:01:19.246852"
-  },
-  "action_detect|2026-11-28t21_00_18_410079": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-28T21:00:18.410079"
   }
 }
