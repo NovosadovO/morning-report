@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Ти сьогодні на нічній зміні, яка починається о 17:00.",
-      "detail": "Календар на 7 днів вказує на нічну зміну сьогодні о 17:00.",
-      "module": "selfact",
-      "ts": "2026-11-24T18:35:54"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-24",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-11-29T05:30:20"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-29",
+      "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-29T06:00:17"
     }
   ]
 }
