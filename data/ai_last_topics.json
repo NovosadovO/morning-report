@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-29t14_02_51_541775": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інформація про оплату замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 успішно отримана від Ton",
+    "ts": "2026-11-29T14:02:51.541775"
+  },
   "selfact|2026-11-29t13_47_04_459228": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інформація про замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk була успішно ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-11-29T09:02:01.635941"
-  },
-  "action_detect|2026-11-29t09_01_50_580196": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-29T09:01:50.580196"
   }
 }
