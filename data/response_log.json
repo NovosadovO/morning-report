@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T19:42:59.565011+00:00",
-      "category": "event_done",
-      "question": "📅 🧖 Сауна ❌\nПланувалась до 20:40 — виконано?",
-      "answer": "no"
-    },
-    {
       "ts": "2026-09-16T19:43:02.392215+00:00",
       "category": "event_done",
       "question": "📅 🏃 Біг ❌\nПланувалась до 20:40 — виконано?",
@@ -14683,6 +14677,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-11-30T00:00:15.533219+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити лист від TonerDepot.sk",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-11-30"
+      }
     }
   ]
 }
