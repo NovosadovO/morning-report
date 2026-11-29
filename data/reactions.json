@@ -10119,5 +10119,16 @@
     "about": "🔥 Сьогодні показник енергії (body battery) становить 99.0, що дуже добре, але тренд за останні 14 днів показує зростання.",
     "state": "closed",
     "ts": "2026-11-29T13:37:09"
+  },
+  "report|t|пошта 7 непрочитаних": {
+    "kind": "report",
+    "key": "",
+    "tkey": "пошта 7 непрочитаних",
+    "title": "📬 ПОШТА  🔴 7 непрочитаних",
+    "action": "read",
+    "label": "👍 Прочитав",
+    "about": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Business Development Manager в Planet — Сповіщення про вакансії Link\n▫️ Anthropic just raised a record $",
+    "state": "open",
+    "ts": "2026-11-29T13:37:21"
   }
 }
