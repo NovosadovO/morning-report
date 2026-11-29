@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_yes_vitamins",
-      "label": "✅ Так",
-      "ts": "2026-10-25T12:22:56"
-    },
-    {
-      "t": "btn",
       "data": "rx_later_acb2a73b0a",
       "label": "⏰ Пізніше",
       "ts": "2026-10-25T12:23:11"
@@ -7199,6 +7193,12 @@
       "data": "habit_yes_shower",
       "label": "✅ Зробив",
       "ts": "2026-11-29T13:38:23"
+    },
+    {
+      "t": "btn",
+      "data": "habit_yes_shower",
+      "label": "✅ Так",
+      "ts": "2026-11-29T13:38:45"
     }
   ]
 }
