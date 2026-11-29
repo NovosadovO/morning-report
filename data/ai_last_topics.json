@@ -1,4 +1,24 @@
 {
+  "selfact|2026-11-29t03_42_08_116243": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка\",     \"text\": \"Олеже, нагадую, що сьогодні, 29 листопада, о 07:00 у тебе запланована пробіжка.\",     \"date\"",
+    "ts": "2026-11-29T03:42:08.116243"
+  },
+  "bills|2026-11-29t03_29_47_178985": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-11-29T03:29:47.178985"
+  },
+  "selfact|2026-11-29t03_26_40_694440": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інформація про оплату замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk була у",
+    "ts": "2026-11-29T03:26:40.694440"
+  },
+  "email_ai_item|2026-11-29t03_13_56_877088": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансію \\\"Junior Sales Specialist with Slovak\\\" від компанії WhitePress® Polska у місті Кошице. Надан",
+    "ts": "2026-11-29T03:13:56.877088"
+  },
   "selfact|2026-11-29t03_11_25_897738": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Статус замовлення TonerDepot.sk\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk прийнят",
@@ -278,35 +298,5 @@
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "💹 Monero (XMR) показав значне зростання на +6.3% за останні 24 години, виділяючись на тлі загального ринку, де більшість топових криптовалют демонструють спад. ",
     "ts": "2026-11-28T21:34:49.376991"
-  },
-  "action_detect|2026-11-28t21_30_30_854798": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-28T21:30:30.854798"
-  },
-  "selfact|2026-11-28t21_30_29_235970": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Підтвердження оплати замовлення\",     \"text\": \"Олеже, твоя оплата за замовлення № 261123443 від TonerDepot.sk ",
-    "ts": "2026-11-28T21:30:29.235970"
-  },
-  "bills|2026-11-28t21_29_36_397116": {
-    "topic": "bills",
-    "gist": "[{\"uid\":\"80711\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Сповіщення ",
-    "ts": "2026-11-28T21:29:36.397116"
-  },
-  "selfact|2026-11-28t21_15_28_982944": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про замовлення\",     \"text\": \"Плату за замовлення № 261123443 від TonerDepot.sk прийнято. В",
-    "ts": "2026-11-28T21:15:28.982944"
-  },
-  "selfact|2026-11-29t03_26_40_694440": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інформація про оплату замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk була у",
-    "ts": "2026-11-29T03:26:40.694440"
-  },
-  "email_ai_item|2026-11-29t03_13_56_877088": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансію \\\"Junior Sales Specialist with Slovak\\\" від компанії WhitePress® Polska у місті Кошице. Надан",
-    "ts": "2026-11-29T03:13:56.877088"
   }
 }
