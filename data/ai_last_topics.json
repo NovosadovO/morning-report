@@ -1,4 +1,9 @@
 {
+  "people|2026-11-29t01_43_37_390114": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"obchod@soft-tech.sk\",     \"name\": \"TonerDepot.sk\",     \"relation\": \"сервіс\",     \"topics\": [       \"Інформація про замовлення\",     ",
+    "ts": "2026-11-29T01:43:37.390114"
+  },
   "selfact|2026-11-29t01_39_09_939761": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна на заводі\",     \"text\": \"Олеже, нагадую, що сьогодні, 1 грудня, у тебе нічна зміна на заводі. По",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-11-28T21:00:18.410079"
-  },
-  "selfact|2026-11-28t20_59_19_709973": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Завершення плати за замовлення\",     \"text\": \"Олеже, твоя плата за замовлення № 261123443 від TonerDepot.sk бу",
-    "ts": "2026-11-28T20:59:19.709973"
   }
 }
