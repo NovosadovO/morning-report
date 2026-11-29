@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-29t09_40_22_492074": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, нагадую, що сьогодні о 17:00 починається твоя нічна зміна.\",     \"date\": \"",
+    "ts": "2026-11-29T09:40:22.492074"
+  },
   "bills|2026-11-29t09_30_00_352392": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олег, тобі надійшов лист від TonerDepot.sk щодо твоєї замовлення № 261123443. Плату за нього вже отримано.\",     \"mail_",
     "ts": "2026-11-29T04:44:18.010321"
-  },
-  "action_detect|2026-11-29t04_35_49_211648": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют, де FIGR_HELOC демонструє зн",
-    "ts": "2026-11-29T04:35:49.211648"
   }
 }
