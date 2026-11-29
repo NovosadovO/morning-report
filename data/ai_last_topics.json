@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-29t21_52_57_984258": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, схоже, ти забув про вечірню пробіжку та сауну сьогодні. Також не випив достатньо води.\",     \"why\": \"Календар на",
+    "ts": "2026-11-29T21:52:57.984258"
+  },
   "selfact|2026-11-29t21_37_35_132936": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Неоплачений рахунок\",     \"text\": \"Маєш неоплачений рахунок від GASTROMILA, spol. s r.o. на суму 4680.00 EUR.\"",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Перевірка фінансової стратегії\",   \"action_date\": \"2026-11-29\",   \"action_time\": \"17:00\",   \"action_su",
     "ts": "2026-11-29T18:01:56.493866"
-  },
-  "action_detect|2026-11-29t18_01_45_562561": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Подія 'Доваленка під монітором'\",   \"action_date\": \"2026-11-14\",   \"action_time\": \"09:00\",   \"action_s",
-    "ts": "2026-11-29T18:01:45.562561"
   }
 }
