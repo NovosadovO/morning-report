@@ -1,9 +1,4 @@
 {
-  "2026-11-25": {
-    "morning_greet": true,
-    "anomaly_weight_rising": true,
-    "evening_checkin": true
-  },
   "2026-11-26": {
     "ai_observations": true,
     "evening_checkin": true
@@ -14,5 +9,8 @@
   "2026-11-28": {
     "anomaly_no_run": true,
     "post_shift_checkin": true
+  },
+  "2026-11-29": {
+    "morning_greet": true
   }
 }
