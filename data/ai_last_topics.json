@@ -1,4 +1,24 @@
 {
+  "selfact|2026-11-29t03_11_25_897738": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Статус замовлення TonerDepot.sk\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk прийнят",
+    "ts": "2026-11-29T03:11:25.897738"
+  },
+  "action_detect|2026-11-29t03_01_14_889480": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-11-29T03:01:14.889480"
+  },
+  "action_detect|2026-11-29t03_01_03_623141": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-11-29T03:01:03.623141"
+  },
+  "action_detect|2026-11-29t03_00_52_711658": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-11-29T03:00:52.711658"
+  },
   "proactive_actions|2026-11-29t03_00_13_192851": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити інформацію про замовлення TonerDepot.sk\",     \"date\": \"2026-11-29\",     \"time\": \"\",     \"message\": \"Олеже, п",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про замовлення\",     \"text\": \"Плату за замовлення № 261123443 від TonerDepot.sk прийнято. В",
     "ts": "2026-11-28T21:15:28.982944"
-  },
-  "email_ai_item|2026-11-28t21_15_16_654300": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії у Відні: \\\"(Junior) Business Operations Manager Austria (m/w/d)\\\" в Scalable Capital та \\",
-    "ts": "2026-11-28T21:15:16.654300"
-  },
-  "planner|2026-11-28t21_15_05_336559": {
-    "topic": "planner",
-    "gist": "```json [   {     \"title\": \"Сауна\",     \"date\": \"2026-11-27\",     \"time\": null,     \"allday\": true   } ] ```",
-    "ts": "2026-11-28T21:15:05.336559"
-  },
-  "planner|2026-11-28t21_14_54_255703": {
-    "topic": "planner",
-    "gist": "```json [   {     \"title\": \"Сауна\",     \"date\": \"2026-11-27\",     \"time\": null,     \"allday\": true   } ] ```",
-    "ts": "2026-11-28T21:14:54.255703"
-  },
-  "healthai|2026-11-28t21_05_50_072359": {
-    "topic": "healthai",
-    "gist": "☀️ Тренд ваги зростає (+0.6), але завтра вихідний, чудова нагода скоригувати показники. *   Поточна вага 85.3 кг, що на 10.3 кг вище цілі 75 кг. *   Середній со",
-    "ts": "2026-11-28T21:05:50.072359"
   }
 }
