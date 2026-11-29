@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "fu_skip_d17e31f0d2",
-      "label": "",
-      "ts": "2026-10-25T13:51:35"
-    },
-    {
-      "t": "btn",
       "data": "rx_mute_70f217974b",
       "label": "🙈 Не нагадуй",
       "ts": "2026-10-25T15:58:17"
@@ -7199,6 +7193,12 @@
       "data": "habit_no_water",
       "label": "❌ Ні",
       "ts": "2026-11-29T19:55:57"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_cardio_np",
+      "label": "❌ Ні",
+      "ts": "2026-11-29T19:56:04"
     }
   ]
 }
