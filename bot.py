@@ -2499,6 +2499,9 @@ HELP_TEXT = """
 /здоров'я — повний AI health-звіт (включає Garmin-блок)
 /здоров'я тиждень — тижневий health звіт
 /здоров'я місяць — місячний health звіт
+/звіт_здоровя — Garmin-звіти з трендами, змінами, плюсами/мінусами і рекомендаціями (кнопки День/Місяць/Рік)
+/здоров_день, /здоров_місяць, /здоров_рік — той самий звіт одразу за обраний період
+/здоров_авто — вмикати/вимикати щоденний авто-звіт (місячний і річний приходять самі)
 Напиши просто число (напр. 82.5) — записати вагу вручну (Garmin має пріоритет, якщо є його дані за день)
 
 <b>💰 Крипто-портфель</b>
@@ -4253,6 +4256,35 @@ def handle_command(chat_id, text):
     # ─── РЕЖИМ ТИШІ (ТІЛЬКИ ВРУЧНУ, авто-вихід о 04:00) ──────────────────────
     # Олег: «тиша працює тільки коли я введу /тиша, а о 04:00 бот сам
     # відновлюється». Ніякої автоматики за графіком змін.
+    elif text.lower().strip() in ["/здоров_день", "/здоров_місяць", "/здоров_рік", "/здоров_міс",
+                                  "/звіт_здоровя", "/звіт_здоров'я", "/garmin_report", "/здоров_авто"]:
+        # Звіти Garmin за день/місяць/рік: тренди, зміни, рекомендації (healthreport.py)
+        _t_hr = text.lower().strip()
+
+        def _run_hrep():
+            try:
+                import healthreport as _hr
+                if _t_hr == "/здоров_авто":
+                    on = not _hr.auto_daily_on()
+                    _hr.set_daily_auto(on)
+                    send(chat_id, ("✅ Щоденний Garmin-звіт УВІМКНЕНО (раз на день, коли з'являються сон/HRV)."
+                                   if on else "🔇 Щоденний Garmin-звіт вимкнено. Місячний (1–3 числа) і річний (1–3 січня) лишаються."))
+                    return
+                if _t_hr in ("/звіт_здоровя", "/звіт_здоров'я", "/garmin_report"):
+                    send(chat_id, "📊 <b>Garmin-звіти</b> — обери період:")
+                    api("sendMessage", {"chat_id": chat_id, "text": "Тренди, зміни, позитивне/негативне і рекомендації "
+                        "тільки з даних Garmin Connect.", "reply_markup": {"inline_keyboard": _hr.keyboard("")}})
+                    return
+                per = {"/здоров_день": "day", "/здоров_місяць": "month", "/здоров_міс": "month",
+                       "/здоров_рік": "year"}[_t_hr]
+                send(chat_id, "⏳ Збираю Garmin-звіт за " + _hr.PERIOD_NAME[per] + "…")
+                if not _hr.send_report(per, chart_btn=(per == "day")):
+                    send(chat_id, "⚠️ Не вдалось надіслати звіт (див. логи healthreport).")
+            except Exception as _e_hr:
+                send(chat_id, f"⚠️ Помилка Garmin-звіту: {str(_e_hr)[:300]}")
+        import threading as _th_hr
+        _th_hr.Thread(target=_run_hrep, daemon=True, name="healthreport").start()
+
     elif text.lower() in ["/голос", "/голос_так", "/голос_ні", "/voice"]:
         try:
             import voice as _vv
@@ -6280,6 +6312,21 @@ def _route_callback(cb, confirmed: bool = False):
             send(chat_id, f"⚠️ garmin_insight: {str(_e_gicb)[:200]}")
         return
     # ── astro_view / garmin_weekly: кнопки під картою транзитів і тижневим Garmin ─
+    if data.startswith("hrp_"):
+        try:
+            import healthreport as _hr_cb
+            import threading as _th_hrcb
+            def _run_hrcb():
+                try:
+                    _r = _hr_cb.handle(data)
+                    if not _r.get("ok"):
+                        send(chat_id, "⚠️ " + str(_r.get("text", ""))[:200])
+                except Exception as _e:
+                    send(chat_id, f"⚠️ Garmin-звіт: {str(_e)[:200]}")
+            _th_hrcb.Thread(target=_run_hrcb, daemon=True, name="healthreport-cb").start()
+        except Exception as _e_hrcb:
+            send(chat_id, f"⚠️ Garmin-звіт: {str(_e_hrcb)[:200]}")
+        return
     if data.startswith("av_") or data.startswith("gw_"):
         try:
             if data.startswith("av_"):

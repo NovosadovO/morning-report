@@ -1358,6 +1358,13 @@ def run_assistant_watcher():
                 _wh.track("garmin_weekly", _gw_w.run)
             except Exception as _e_gw:
                 print(f"[garmin_weekly] watcher error: {_e_gw}", flush=True)
+            # Звіти Garmin день/місяць/рік (тренди, зміни, рекомендації): мало й по одному разу.
+            try:
+                import healthreport as _hrp_w
+                import watch_health as _wh
+                _wh.track("healthreport", _hrp_w.run)
+            except Exception as _e_hrp:
+                print(f"[healthreport] watcher error: {_e_hrp}", flush=True)
             try:
                 import market_insight as _mi_w
                 import watch_health as _wh
