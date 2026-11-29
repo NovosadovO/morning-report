@@ -1,9 +1,9 @@
 {
-  "label": "👍 Прочитав",
-  "action": "read",
-  "kind": "report",
-  "title": "📬 ПОШТА  🔴 7 непрочитаних",
-  "about": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Business Development Manager в Planet — Сповіщення про вакансії Link\n▫️ Anthropic just raised a record $107 billion at a $1.5 t — Linas Beliūnas через LinkedI\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ [Task Update] Ранковий звіт ",
-  "means": "прочитав",
-  "ts": "2026-11-29T13:37:23"
+  "label": "✅ Зробив",
+  "action": "done",
+  "kind": "health",
+  "title": "Тренд сну за останні 7 днів падає на 0.7 години, хоча сьогодні поки що зафіксовано 10.6 годин.",
+  "about": "Тренд сну за останні 7 днів падає на 0.7 години, хоча сьогодні поки що зафіксовано 10.6 годин.\n\nВага зростає на 0.6 кг за 7 днів і становить 85.3 кг. Це на 10.3 кг більше за ціль у 75 кг.\n\nКроки також падають (-1393.1 за 7 днів).",
+  "means": "зробив",
+  "ts": "2026-11-29T16:43:36"
 }
