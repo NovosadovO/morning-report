@@ -1,4 +1,14 @@
 {
+  "openloop_promises|2026-11-29t10_26_45_959717": {
+    "topic": "openloop_promises",
+    "gist": "```json [   {     \"what\": \"надіслати 4 штуки наповнень\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   },   {     \"what\": \"доповнити решту ",
+    "ts": "2026-11-29T10:26:45.959717"
+  },
+  "healthideas|2026-11-29t10_20_29_405325": {
+    "topic": "healthideas",
+    "gist": "Твоя вага 85.3 кг становить на 10.3 кг більше за цільові 75 кг, при цьому середнє значення за 7 днів становить 85.1 кг, а за 14 днів — 84.8 кг, демонструючи тре",
+    "ts": "2026-11-29T10:20:29.405325"
+  },
   "market_insight|2026-11-29t10_17_35_361503": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"XLM демонструє зниження, досягаючи нового мінімуму вікна на рівні <b>$0.120517</b>. Це падіння (-2.00% за 24 год) дещо гірше за BTC (-1.44%",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію про непр",
     "ts": "2026-11-29T06:01:18.854582"
-  },
-  "action_detect|2026-11-29t06_01_07_723260": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-29T06:01:07.723260"
-  },
-  "action_detect|2026-11-29t06_00_56_690965": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-29T06:00:56.690965"
   }
 }
