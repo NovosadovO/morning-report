@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "1 грудня о 17:00 у тебе нічна зміна. Потрібно підготуватися.",
-      "detail": "Наявність нічної зміни у календарі на 01.12.",
-      "module": "selfact",
-      "ts": "2026-11-25T01:38:47"
-    },
-    {
-      "kind": "notify",
       "what": "сповіщення про здоров'я: energy_low",
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 25.1 — нижче за 30, організм виснажений",
       "module": "healthai",
@@ -2799,6 +2792,13 @@
       "detail": "Заплановане нагадування від 04.11.2026 про перевірку страховки авто.",
       "module": "selfact",
       "ts": "2026-11-29T12:14:15"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-29",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-29T12:18:59"
     }
   ]
 }
