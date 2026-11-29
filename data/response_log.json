@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T08:55:18.166587+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_daad4a39fe"
-    },
-    {
       "ts": "2026-09-16T10:30:16.002386+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14674,6 +14668,16 @@
       "answer": "Перевірити сповіщення про страхування",
       "extra": {
         "kind": "reminder",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "ts": "2026-11-29T01:30:18.691461+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити статус замовлення TonerDepot.sk",
+      "extra": {
+        "kind": "reply",
         "date": "2026-11-29"
       }
     }
