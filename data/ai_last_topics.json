@@ -1,4 +1,9 @@
 {
+  "market_insight|2026-11-29t10_17_35_361503": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"XLM демонструє зниження, досягаючи нового мінімуму вікна на рівні <b>$0.120517</b>. Це падіння (-2.00% за 24 год) дещо гірше за BTC (-1.44%",
+    "ts": "2026-11-29T10:17:35.361503"
+  },
   "selfact|2026-11-29t10_11_00_485784": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 від TonerDepot.sk прийн",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-11-29T06:00:56.690965"
-  },
-  "openloop_promises|2026-11-29t05_54_30_930636": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати мені ті 4 штуки наповнювачів, які є на складі\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   },   {  ",
-    "ts": "2026-11-29T05:54:30.930636"
   }
 }
