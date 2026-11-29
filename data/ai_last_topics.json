@@ -1,4 +1,9 @@
 {
+  "money|2026-11-29t02_37_35_318292": {
+    "topic": "money",
+    "gist": "[{\"uid\":\"84029\",\"vendor\":\"TonerDepot.sk\",\"amount\":\"\",\"currency\":\"\",\"date\":\"\",\"kind\":\"shop\",\"note\":\"Підтвердження отримання оплати за замовлення № 261123443.\"}]",
+    "ts": "2026-11-29T02:37:35.318292"
+  },
   "selfact|2026-11-29t02_24_52_400684": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, зверни увагу на лист від KOOPERATIVA щодо страховки. Є ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-11-28T21:01:40.281236"
-  },
-  "briefing_truthfix|2026-11-28t21_01_32_864929": {
-    "topic": "briefing/truthfix",
-    "gist": "🧭 Зараз 21:01, Олег, ти вдома після ранкової зміни. Garmin сигналізує про низький показник Body Battery — 22/100. Дані про сон за сьогодні, 28 листопада, поки щ",
-    "ts": "2026-11-28T21:01:32.864929"
   }
 }
