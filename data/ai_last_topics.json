@@ -1,4 +1,14 @@
 {
+  "selfact|2026-11-29t23_12_34_955868": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, платіж за підписку Runable на $10.00 був невдалим. Потрібно оновити платіжну інформацію, щоб уникнути пе",
+    "ts": "2026-11-29T23:12:34.955868"
+  },
+  "healthai_truthfix|2026-11-29t23_05_58_350465": {
+    "topic": "healthai/truthfix",
+    "gist": "Тренд сну за останні 7 днів падає на 0.7 години. Показник енергії (body battery) становить 28/100.",
+    "ts": "2026-11-29T23:05:58.350465"
+  },
   "healthai|2026-11-29t23_05_46_832901": {
     "topic": "healthai",
     "gist": "🤔 Середня тривалість сну за 7 днів падає до 6.5 год, а тренд за 14 днів показує зниження на 0.7 год, що може впливати на показник енергії (body battery), який н",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Подія 'Доваленка під монітором'\",   \"action_date\": \"2026-11-23\",   \"action_time\": \"09:00\",   \"action_s",
     "ts": "2026-11-29T18:46:10.134558"
-  },
-  "action_detect|2026-11-29t18_45_58_925503": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-30\",   \"action_time\": \"09:00\",   \"action_summary\":",
-    "ts": "2026-11-29T18:45:58.925503"
-  },
-  "action_detect|2026-11-29t18_45_48_042733": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Надано інформацію про вагу Олега за останні дні, сере",
-    "ts": "2026-11-29T18:45:48.042733"
   }
 }
