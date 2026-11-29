@@ -1,4 +1,24 @@
 {
+  "selfact|2026-11-29t06_17_03_490546": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка\",     \"text\": \"Олеже, час на пробіжку!\",     \"date\": \"2026-11-29\",     \"time\": \"07:00\",     \"why\": ",
+    "ts": "2026-11-29T06:17:03.490546"
+  },
+  "selfact|2026-11-29t06_01_41_454192": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Початок робочого дня\",     \"text\": \"Олеже, зараз 06:01. Початок робочого дня на заводі вже близько. Не забудь про пр",
+    "ts": "2026-11-29T06:01:41.454192"
+  },
+  "action_detect|2026-11-29t06_01_18_854582": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію про непр",
+    "ts": "2026-11-29T06:01:18.854582"
+  },
+  "action_detect|2026-11-29t06_01_07_723260": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-11-29T06:01:07.723260"
+  },
   "action_detect|2026-11-29t06_00_56_690965": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "📬 від TonerDepot.sk → підтвердження оплати замовлення № 261123443, жодних дій не потрібно. 📬 від Notifikácie KOOPERATIVA → нагадування про сплату обов'язкового ",
     "ts": "2026-11-29T00:01:59.717711"
-  },
-  "action_detect|2026-11-29t00_01_10_974729": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Планування бігу\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Занотувати планування біг",
-    "ts": "2026-11-29T00:01:10.974729"
-  },
-  "action_detect|2026-11-29t00_00_59_806791": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-29T00:00:59.806791"
-  },
-  "action_detect|2026-11-29t00_00_48_872141": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-29T00:00:48.872141"
-  },
-  "proactive_actions|2026-11-29t00_00_13_484608": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про оплату TonerDepot.sk\",     \"date\": \"2026-11-29\",     \"time\": \"\",     \"message\": \"Олеже, ",
-    "ts": "2026-11-29T00:00:13.484608"
   }
 }
