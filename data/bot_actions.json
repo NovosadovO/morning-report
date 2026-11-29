@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Олеже, твоя нічна зміна на заводі розпочнеться 1 грудня о 17",
-      "detail": "Свіжі дані календаря на 7 днів показують нічну зміну 01.12 о 17:00.",
-      "module": "selfact",
-      "ts": "2026-11-25T07:36:58"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-25",
       "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-11-29T18:19:42"
+    },
+    {
+      "kind": "notify",
+      "what": "Пам'ятай, що 1 грудня о 17:00 у тебе починається нічна зміна",
+      "detail": "Календар на 7 днів містить інформацію про нічну зміну 01.12.",
+      "module": "selfact",
+      "ts": "2026-11-29T18:29:36"
     }
   ]
 }
