@@ -1,4 +1,19 @@
 {
+  "selfact|2026-11-29t14_18_05_582183": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про замовлення\",     \"text\": \"Отримано підтвердження про оплату замовлення № 261123443 від TonerDep",
+    "ts": "2026-11-29T14:18:05.582183"
+  },
+  "healthai_truthfix|2026-11-29t14_05_47_301662": {
+    "topic": "healthai/truthfix",
+    "gist": "Тренд сну падає (-0.7 год за 7 днів), хоча сьогодні поки що зафіксовано 10.6 години.  *   HRV залишається високим — 57 мс. *   Стрес знизився до 18. *   Енергія",
+    "ts": "2026-11-29T14:05:47.301662"
+  },
+  "healthai|2026-11-29t14_05_36_448530": {
+    "topic": "healthai",
+    "gist": "💪 Тренд сну падає (-0.7 год за 7 днів), хоча сьогодні поки що зафіксовано 10.6 години.  *   HRV залишається високим — 57 мс. *   Стрес знизився до 18. *   Енерг",
+    "ts": "2026-11-29T14:05:36.448530"
+  },
   "selfact|2026-11-29t14_02_51_541775": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інформація про оплату замовлення\",     \"text\": \"Ваша оплата за замовлення № 261123443 успішно отримана від Ton",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-11-29T09:02:34.794185"
-  },
-  "action_detect|2026-11-29t09_02_23_884823": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-21\",   \"action_time\": \"09:00\",   \"action_summary\":",
-    "ts": "2026-11-29T09:02:23.884823"
-  },
-  "action_detect|2026-11-29t09_02_13_003971": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": \"З",
-    "ts": "2026-11-29T09:02:13.003971"
-  },
-  "action_detect|2026-11-29t09_02_01_635941": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-11-29T09:02:01.635941"
   }
 }
