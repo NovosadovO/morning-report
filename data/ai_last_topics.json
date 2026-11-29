@@ -1,4 +1,9 @@
 {
+  "hcoach|2026-11-29t21_20_35_545255": {
+    "topic": "hcoach",
+    "gist": "Олеже, твій сьогоднішній день оцінений на 68/100, що є нижчим показником, ніж у попередні дні. Такий результат значною мірою зумовлений значним падінням кількос",
+    "ts": "2026-11-29T21:20:35.545255"
+  },
   "email_ai_item|2026-11-29t21_15_04_084681": {
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про вакансії 'GenAI Engineer' в компанії Capco у місті Košice та 'ZAMESTNANEC/ ZAMESTNANKYŇA PRÍJMU A VÝD",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це рекомендації щодо вечері для ти",
     "ts": "2026-11-29T18:00:37.670185"
-  },
-  "action_detect|2026-11-29t18_00_26_515356": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Нічна зміна\", \"action_date\": \"2023-12-01\", \"action_time\": \"18:00\", \"action_summary\": \"Занотувати нічну зміну на 01.",
-    "ts": "2026-11-29T18:00:26.515356"
   }
 }
