@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T12:50:31.174835+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_skip_ceb5593b93"
-    },
-    {
       "ts": "2026-09-16T12:50:31.175128+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14687,6 +14681,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-11-29T19:52:24.167980+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "rp_one_8756552962"
     }
   ]
 }
