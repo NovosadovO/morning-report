@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: post_night",
-      "detail": "Нічна зміна щойно закінчилась",
-      "module": "healthai",
-      "ts": "2026-11-25T07:31:24"
-    },
-    {
       "kind": "notify",
       "what": "Олеже, твоя рання зміна на заводі розпочнеться 27 листопада",
       "detail": "Свіжі дані календаря на 7 днів показують ранню зміну 27.11 о 05:00.",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-11-29T17:05:42"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-29",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-29T17:19:11"
     }
   ]
 }
