@@ -25337,5 +25337,30 @@
       "kind": "note"
     },
     "ts": "2026-11-29T14:18:11.234260+00:00"
+  },
+  "5abc515378": {
+    "key": "q| well informed is too much exercise bad for you",
+    "q": "▫️ Well Informed: Is too much exercise bad for you?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Prev",
+      "tag": "report"
+    },
+    "ts": "2026-11-29T15:01:54.866110+00:00"
   }
 }
