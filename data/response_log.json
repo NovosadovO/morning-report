@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T16:07:01.685613+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "XLM впав на 11.0% за 24 години (зараз $0.17388)"
-    },
-    {
       "ts": "2026-09-16T19:16:46.880132+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14683,6 +14677,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_water"
+    },
+    {
+      "ts": "2026-11-29T19:56:05.279436+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
