@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T10:30:16.002386+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові оголошення про квартири",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-16"
-      }
-    },
-    {
       "ts": "2026-09-16T10:30:20.544407+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14676,6 +14666,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити статус замовлення TonerDepot.sk",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "ts": "2026-11-29T01:30:23.664264+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути аналізи від Maroš Sivák",
       "extra": {
         "kind": "reply",
         "date": "2026-11-29"
