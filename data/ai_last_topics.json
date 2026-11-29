@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-11-29t06_00_56_690965": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-29T06:00:56.690965"
+  },
   "openloop_promises|2026-11-29t05_54_30_930636": {
     "topic": "openloop_promises",
     "gist": "```json [   {     \"what\": \"надіслати мені ті 4 штуки наповнювачів, які є на складі\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   },   {  ",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про оплату TonerDepot.sk\",     \"date\": \"2026-11-29\",     \"time\": \"\",     \"message\": \"Олеже, ",
     "ts": "2026-11-29T00:00:13.484608"
-  },
-  "openloop_promises|2026-11-28t23_52_39_086590": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати документи Янці\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   } ] ```",
-    "ts": "2026-11-28T23:52:39.086590"
   }
 }
