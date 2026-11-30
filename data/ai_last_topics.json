@@ -1,4 +1,34 @@
 {
+  "selfact|2026-12-01t00_07_09_572342": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страхування PZ 6641172176 (EČV LE066BI). Це може вимагати твоєї уваги.\",    ",
+    "ts": "2026-12-01T00:07:09.572342"
+  },
+  "foresight_truthfix|2026-12-01t00_02_31_385327": {
+    "topic": "foresight/truthfix",
+    "gist": "📬 від \"TonerDepot.sk\" — підтвердження оплати замовлення № 261123443. Жодних дій не потрібно.  Зверніть увагу, що дані щодо страховки ОСЦПВ від KOOPERATIVA є зас",
+    "ts": "2026-12-01T00:02:31.385327"
+  },
+  "foresight|2026-12-01t00_02_20_724052": {
+    "topic": "foresight",
+    "gist": "📬 від Notifikácie KOOPERATIVA → сповіщення про сплату страховки ОСЦПВ, номер авто LE066BI. <b>Потрібно перевірити, чи було сплачено.</b> 📬 від \"TonerDepot.sk\" →",
+    "ts": "2026-12-01T00:02:20.724052"
+  },
+  "action_detect|2026-12-01t00_01_28_622761": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-01T00:01:28.622761"
+  },
+  "action_detect|2026-12-01t00_01_17_711592": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-01T00:01:17.711592"
+  },
+  "action_detect|2026-12-01t00_01_06_755960": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-01\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є подія '",
+    "ts": "2026-12-01T00:01:06.755960"
+  },
   "proactive_actions|2026-12-01t00_00_12_350445": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від KOOPERATIVA\",     \"date\": \"2026-12-01\",     \"time\": \"\",     \"message\": \"Олеже, є два непочитані",
@@ -268,35 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо страховки\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до її перевір",
     "ts": "2026-11-30T19:44:23.702144"
-  },
-  "openloop_promises|2026-11-30t19_40_45_072277": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"пошліть мені ті 4 штуки наповнювачів, які у вас є на складі\",     \"to\": \"Jana Vasilková\",     \"date\": null   },   {     \"what\": \"допо",
-    "ts": "2026-11-30T19:40:45.072277"
-  },
-  "bills|2026-11-30t19_35_16_914893": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-30T19:35:16.914893"
-  },
-  "selfact|2026-11-30t19_28_47_566651": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе є два неоплачені рахунки від GASTROMILA, spol. s r.o. на суму 4680.00 EUR кожен (рахунок № B2026046). Хоча в дан",
-    "ts": "2026-11-30T19:28:47.566651"
-  },
-  "email_ai_item|2026-11-30t19_15_23_039013": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від LinkedIn містить сповіщення про вакансії \\\"Head of Agents\\\" в CoinPoker та \\\"Head of Operations\\\" в Oliver James. Надаються",
-    "ts": "2026-11-30T19:15:23.039013"
-  },
-  "selfact|2026-11-30t19_13_36_027114": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У Вас є два листи від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Один сповіщає про оплату, інший - дякує за",
-    "ts": "2026-11-30T19:13:36.027114"
-  },
-  "proactive_ai|2026-11-30t19_10_07_926694": {
-    "topic": "proactive_ai",
-    "gist": "Як пройшов вечір, Олеже? Сьогодні вдалось виконати запланований біг, це чудово. Чи встиг відмітити сьогоднішню вагу і звички?",
-    "ts": "2026-11-30T19:10:07.926694"
   }
 }
