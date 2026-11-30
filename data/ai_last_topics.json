@@ -1,4 +1,14 @@
 {
+  "bills|2026-11-30t09_34_27_978508": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-11-30T09:34:27.978508"
+  },
+  "action_detect|2026-11-30t09_30_07_142943": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"День бігу\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Виконати план тренуванн",
+    "ts": "2026-11-30T09:30:07.142943"
+  },
   "email_ai_item|2026-11-30t09_28_24_108095": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Це лист від TREND.sk через LinkedIn з темою \\\"Капіталізм без капіталістів: рахунок за 35 років підприємництва\\\". У листі міститься п",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є",
     "ts": "2026-11-30T06:01:03.947616"
-  },
-  "action_detect|2026-11-30t06_00_52_855735": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-11-30T06:00:52.855735"
-  },
-  "action_detect|2026-11-30t06_00_41_938621": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": \"Завтра о ",
-    "ts": "2026-11-30T06:00:41.938621"
   }
 }
