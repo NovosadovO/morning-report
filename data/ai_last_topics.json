@@ -1,4 +1,19 @@
 {
+  "selfact|2026-11-30t13_27_49_201712": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо страховки\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кі",
+    "ts": "2026-11-30T13:27:49.201712"
+  },
+  "action_detect|2026-11-30t13_20_30_800285": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз інформації про Олега, яка включає й",
+    "ts": "2026-11-30T13:20:30.800285"
+  },
+  "planner|2026-11-30t13_20_18_509564": {
+    "topic": "planner",
+    "gist": "[{\"title\":\"Здача аналізів\",\"date\":\"2026-12-01\",\"time\":\"07:30\",\"allday\":false}]",
+    "ts": "2026-11-30T13:20:18.509564"
+  },
   "voice|2026-11-30t13_20_08_582475": {
     "topic": "voice",
     "gist": "Остання нагадування на завтра на сім тридцять я маю бути в поліклініці на здачу аналізів",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, оплата за замовлення № 261123443 від TonerDepot.sk була успішно отримана. Вашу посилку буде відправлено н",
     "ts": "2026-11-30T09:04:14.583777"
-  },
-  "action_detect|2026-11-30t09_02_28_834191": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Планування дій для збільшення ресурсів\",   \"action_date\": \"2026-11-30\",   \"action_time\": null,   \"acti",
-    "ts": "2026-11-30T09:02:28.834191"
-  },
-  "action_detect|2026-11-30t09_02_17_738679": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-30T09:02:17.738679"
-  },
-  "action_detect|2026-11-30t09_02_06_734457": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"З",
-    "ts": "2026-11-30T09:02:06.734457"
   }
 }
