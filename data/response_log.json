@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T19:49:59.057365+00:00",
-      "category": "confirm",
-      "question": "calrem_skip: Це ви щойно увійшли неподалік Kosice з нового пристрою?",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-16T19:50:16.859957+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14695,6 +14689,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити оплату замовлення TonerDepot.sk",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "ts": "2026-11-30T01:30:23.608266+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити інформацію про страхування KOOPERATIVA",
       "extra": {
         "kind": "reply",
         "date": "2026-11-30"
