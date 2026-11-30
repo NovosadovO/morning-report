@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T19:43:16.761230+00:00",
-      "category": "event_done",
-      "question": "📅 🍵 Трав'яний чай ✅\nПланувалась до 20:40 — виконано?",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-16T19:49:59.057365+00:00",
       "category": "confirm",
       "question": "calrem_skip: Це ви щойно увійшли неподалік Kosice з нового пристрою?",
@@ -14691,6 +14685,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Переглянути аналізи від Maroš Sivák",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "ts": "2026-11-30T01:30:18.832279+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити оплату замовлення TonerDepot.sk",
       "extra": {
         "kind": "reply",
         "date": "2026-11-30"
