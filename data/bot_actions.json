@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Нові тенденції на 2027 рік",
-      "detail": "Отримано лист від The Economist через LinkedIn з анонсом статті про тенденції на 2027 рік.",
-      "module": "selfact",
-      "ts": "2026-11-25T16:24:17"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Олеже, твоя нічна зміна на заводі розпочнеться завтра, 1 грудня, о 17:00.",
       "module": "selfact",
       "ts": "2026-11-30T01:32:22"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-30",
+      "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-30T02:04:44"
     }
   ]
 }
