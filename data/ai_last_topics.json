@@ -1,4 +1,14 @@
 {
+  "money|2026-11-30t03_42_29_579718": {
+    "topic": "money",
+    "gist": "[{\"uid\":\"84029\",\"vendor\":\"TonerDepot.sk\",\"amount\":\"\",\"currency\":\"\",\"date\":\"\",\"kind\":\"shop\",\"note\":\"Підтвердження отримання оплати за замовлення № 261123443.\"}]",
+    "ts": "2026-11-30T03:42:29.579718"
+  },
+  "selfact|2026-11-30t03_37_47_369553": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, твоя нічна зміна на заводі розпочнеться завтра, 1 грудня, о 17:00. Не забудь підготуватися.\",     \"mail_",
+    "ts": "2026-11-30T03:37:47.369553"
+  },
   "bills|2026-11-30t03_33_48_018252": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Неоплачений рахунок\",     \"text\": \"Маєш неоплачений рахунок від GASTROMILA, spol. s r.o. на суму 4680.00 EUR.\"",
     "ts": "2026-11-29T21:37:35.132936"
-  },
-  "bills|2026-11-29t21_32_14_293410": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-29T21:32:14.293410"
-  },
-  "action_detect|2026-11-29t21_31_09_895247": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-11-29T21:31:09.895247"
   }
 }
