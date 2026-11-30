@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T04:51:06.670101+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_0095bbd20f"
-    },
-    {
       "ts": "2026-09-17T04:52:26.196427+00:00",
       "category": "calendar_button",
       "question": "Дерматолог",
@@ -14702,6 +14696,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T00:00:31.021930+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту від TonerDepot.sk",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-01"
