@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T20:16:09.444621+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-09-16T20:28:43.214672+00:00",
       "category": "event_done",
       "question": "📅 💧 Вода (2л+) ✅\nПланувалась до 20:40 — виконано?",
@@ -14703,6 +14697,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити інформацію про замовлення TonerDepot.sk",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "ts": "2026-11-30T03:00:31.659570+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити сповіщення від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
         "date": "2026-11-30"
