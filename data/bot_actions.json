@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-25",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-11-25T20:10:54"
-    },
-    {
       "kind": "notify",
       "what": "Наближається твоя рання зміна на заводі 27 листопада о 05:00",
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 27.11: 05:00 Рання зміна",
@@ -2799,6 +2792,13 @@
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 01.12: 17:00 Нічна зміна",
       "module": "selfact",
       "ts": "2026-11-30T07:14:53"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-30",
+      "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-30T07:36:53"
     }
   ]
 }
