@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-30t01_17_16_110780": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, твоя нічна зміна на заводі починається 1 грудня о 17:00. Потрібно врахувати час на дорогу.\",     \"why\": ",
+    "ts": "2026-11-30T01:17:16.110780"
+  },
   "money|2026-11-30t01_11_26_764906": {
     "topic": "money",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-30\", \"action_time\": \"09:00\", \"action_summary\": \"З",
     "ts": "2026-11-29T20:02:05.332792"
-  },
-  "action_detect|2026-11-29t20_00_24_292712": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
-    "ts": "2026-11-29T20:00:24.292712"
   }
 }
