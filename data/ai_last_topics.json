@@ -298,5 +298,10 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"З",
     "ts": "2026-11-30T08:04:21.822799"
+  },
+  "action_detect|2026-11-30t12_01_04_959110": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-30T12:01:04.959110"
   }
 }
