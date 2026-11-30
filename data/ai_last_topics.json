@@ -1,4 +1,9 @@
 {
+  "voice|2026-11-30t13_20_08_582475": {
+    "topic": "voice",
+    "gist": "Остання нагадування на завтра на сім тридцять я маю бути в поліклініці на здачу аналізів",
+    "ts": "2026-11-30T13:20:08.582475"
+  },
   "selfact|2026-11-30t13_13_39_631051": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від TonerDepot.sk щодо твоєї замовлення №261123443. Плату успішно прийнято, очікуй на відп",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"З",
     "ts": "2026-11-30T09:02:06.734457"
-  },
-  "action_detect|2026-11-30t09_01_55_591901": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-11-30T09:01:55.591901"
   }
 }
