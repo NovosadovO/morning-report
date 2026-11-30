@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T04:51:06.662803+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_skip_7728e3c5bc"
-    },
-    {
       "ts": "2026-09-17T04:51:06.670101+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14702,6 +14696,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_invest"
+    },
+    {
+      "ts": "2026-12-01T00:00:22.559483+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту від KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
     }
   ]
 }
