@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-11-26",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-11-26T10:15:56"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-26",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-11-26T10:45:43"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "Нагадування про наступну нічну зміну 1 грудня.",
       "module": "selfact",
       "ts": "2026-11-30T15:01:38"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-11-30",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-11-30T15:06:17"
     }
   ]
 }
