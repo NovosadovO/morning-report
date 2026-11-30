@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-11-30t09_00_34_961414": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-11-30T09:00:34.961414"
+  },
   "selfact|2026-11-30t08_48_17_059632": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшла інформація про оплату замовлення № 261123443 від TonerDepot.sk. Плату було успішно отримано.\",     \"ma",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Твоя нічна зміна на заводі розпочнеться завтра, 1 грудня, о 17:00. Наступна зміна — 2 грудня, також о 17:00.\", ",
     "ts": "2026-11-30T03:06:22.960626"
-  },
-  "openloop_promises|2026-11-30t03_02_20_573958": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"пошліть мені ті 4 штуки наповнень, які маєте на складі\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   },   {   ",
-    "ts": "2026-11-30T03:02:20.573958"
   }
 }
