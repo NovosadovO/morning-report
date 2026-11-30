@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-16T19:50:16.859957+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_99b41ab70a"
-    },
-    {
       "ts": "2026-09-16T20:16:09.444621+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14701,6 +14695,16 @@
       "answer": "Перевірити інформацію про страхування KOOPERATIVA",
       "extra": {
         "kind": "reply",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "ts": "2026-11-30T03:00:22.906830+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити інформацію про замовлення TonerDepot.sk",
+      "extra": {
+        "kind": "reminder",
         "date": "2026-11-30"
       }
     }
