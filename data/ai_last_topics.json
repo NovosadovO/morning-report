@@ -298,5 +298,10 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Планування бігу\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Олег планує біг н",
     "ts": "2026-11-30T09:01:09.391307"
+  },
+  "selfact|2026-11-30t12_57_19_359855": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав лист від TonerDepot.sk про успішну оплату замовлення № 261123443. Здається, все гаразд.\",     \"m",
+    "ts": "2026-11-30T12:57:19.359855"
   }
 }
