@@ -1,4 +1,19 @@
 {
+  "selfact|2026-11-30t14_46_12_038257": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе оплачений рахунок від TonerDepot.sk за замовлення № 261123443. Плату прийнято, очікуй на відправк",
+    "ts": "2026-11-30T14:46:12.038257"
+  },
+  "action_detect|2026-11-30t14_34_19_886852": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-11-30T14:34:19.886852"
+  },
+  "msg_crypto_move|2026-11-30t14_34_08_596178": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "📈 ZEC показав значне зростання на +7.3% за останні 24 години, досягнувши $767.42, тоді як Monero (XMR) зазнав суттєвого падіння на -10.1%, опустившись до $378.2",
+    "ts": "2026-11-30T14:34:08.596178"
+  },
   "selfact|2026-11-30t14_30_22_957933": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від TonerDepot.sk щодо твоєї замовлення № 261123443. Плату успішно прийнято.\",     \"mail_uid\": \"84",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, у тебе є неоплачений рахунок від GASTROMILA, spol. s r.o. на суму 4680 EUR. Хоча він позначений як оплаче",
     "ts": "2026-11-30T09:34:42.802277"
-  },
-  "bills|2026-11-30t09_34_27_978508": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-30T09:34:27.978508"
-  },
-  "action_detect|2026-11-30t09_30_07_142943": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"День бігу\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Виконати план тренуванн",
-    "ts": "2026-11-30T09:30:07.142943"
-  },
-  "email_ai_item|2026-11-30t09_28_24_108095": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Це лист від TREND.sk через LinkedIn з темою \\\"Капіталізм без капіталістів: рахунок за 35 років підприємництва\\\". У листі міститься п",
-    "ts": "2026-11-30T09:28:24.108095"
   }
 }
