@@ -1,4 +1,14 @@
 {
+  "selfact|2026-11-30t09_19_28_098670": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, твоя наступна зміна — нічна, 1 грудня, о 17:00. Не забудь про це.\",     \"why\": \"Календар на 7 днів вказу",
+    "ts": "2026-11-30T09:19:28.098670"
+  },
+  "email_ai_item|2026-11-30t09_14_02_257069": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: Project Engineer в Hitachi Energy та Senior System Administrator в Deutsche T",
+    "ts": "2026-11-30T09:14:02.257069"
+  },
   "action_detect|2026-11-30t09_11_00_936506": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Потрібно звернути увагу на підписку Runable\",     \"text\": \"Зверни увагу, платіж за підписку Runable на $10.00 ",
     "ts": "2026-11-30T05:57:10.119125"
-  },
-  "selfact|2026-11-30t05_42_02_489200": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо замовлення\",     \"text\": \"Прийшло підтвердження оплати замовлення № 261123443 від Tone",
-    "ts": "2026-11-30T05:42:02.489200"
-  },
-  "bills|2026-11-30t05_34_08_858401": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"80711\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-11-30T05:34:08.858401"
   }
 }
