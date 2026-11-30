@@ -2466,12 +2466,13 @@
     "weight_kg": 85.3
   },
   "2026-11-30": {
-    "hr_avg": 52,
+    "hr_avg": 48,
     "spo2": 97,
-    "body_battery": 36,
-    "stress": 21,
+    "body_battery": 86,
+    "stress": 15,
     "date": "2026-11-30",
     "source": "qwatch_auto",
-    "saved_at": "2026-11-30 06:36"
+    "saved_at": "2026-11-30 07:06",
+    "steps": 24
   }
 }
