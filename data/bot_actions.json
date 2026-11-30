@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "сповіщення про здоров'я: steps_good",
-      "detail": "🚶 Кроки за тиждень у середньому 13717 — ціль 8000 досягнута",
-      "module": "healthai",
-      "ts": "2026-11-26T04:01:28"
-    },
-    {
-      "kind": "notify",
       "what": "сповіщення про здоров'я: sleep_good",
       "detail": "😴 Сон за тиждень у середньому 7.1 год — стабільно добре",
       "module": "healthai",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-11-30T10:36:27"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, твоя наступна зміна — нічна, 1 грудня, о 17:00. Насту",
+      "detail": "Календар на 7 днів містить інформацію про зміни на заводі.",
+      "module": "selfact",
+      "ts": "2026-11-30T10:52:20"
     }
   ]
 }
