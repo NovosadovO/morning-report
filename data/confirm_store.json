@@ -21273,7 +21273,43 @@
     "pid": "email_star_85062",
     "subject": "📌 Avízo na zaplatenie poistného PZ 6641172176 – povinného zm",
     "extra": {
-      "msg": "📩 🔴 НОВЕ\n📌 Avízo na zaplatenie poistného PZ 6641172176 – povinného zmlu\n👤 Notifikácie KOOPERATIVA <notifikacie@ekooperativa."
+      "msg": "📩 🔴 НОВЕ\n📌 Avízo na zaplatenie poistného PZ 6641172176 – povinného zmlu\n👤 Notifikácie KOOPERATIVA <notifikacie@ekooperativa.",
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 128824,
+        "kb": [
+          [
+            {
+              "text": "🤖✍️ AI-Draft відповіді",
+              "callback_data": "email_reply_85062"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85062"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85062"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85062"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85062"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85062"
+            }
+          ]
+        ]
+      }
     },
     "ts": "2026-11-30T12:29:47.875356+00:00"
   }
