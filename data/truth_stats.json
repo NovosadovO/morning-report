@@ -219,7 +219,7 @@
     "foresight": {
       "checked": 908,
       "issues": 625,
-      "fixed": 276,
+      "fixed": 277,
       "cut": 14
     },
     "ai_weekly_accuracy": {
@@ -838,6 +838,7 @@
   },
   "2026-12-01": {
     "checked": 1,
-    "issues": 1
+    "issues": 1,
+    "fixed": 1
   }
 }
