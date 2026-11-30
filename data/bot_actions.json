@@ -3,13 +3,6 @@
     {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-25",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-11-25T17:16:49"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-11-25T17:40:41"
@@ -2799,6 +2792,13 @@
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 01.12: 17:00 Нічна зміна",
       "module": "selfact",
       "ts": "2026-11-30T02:35:35"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, твоя наступна зміна — нічна, завтра, 1 грудня, о 17:0",
+      "detail": "КАЛЕНДАР НА 7 ДНІВ: 01.12: 17:00 Нічна зміна",
+      "module": "selfact",
+      "ts": "2026-11-30T02:35:39"
     }
   ]
 }
