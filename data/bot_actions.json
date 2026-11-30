@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-25",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-11-25T18:10:16"
-    },
-    {
       "kind": "idea",
       "what": "ідея здоров'я: weight_move",
       "detail": "Вага 86.2 кг (-0.4 кг за період), до цілі 75 кг — 11.2 кг",
@@ -2799,6 +2792,13 @@
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 06.12: 05:00 Рання зміна",
       "module": "selfact",
       "ts": "2026-11-30T03:53:28"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, твоя наступна зміна — нічна, 2 грудня, о 17:00. Не за",
+      "detail": "Календар на 7 днів показує нічну зміну 02.12 о 17:00.",
+      "module": "selfact",
+      "ts": "2026-11-30T04:25:25"
     }
   ]
 }
