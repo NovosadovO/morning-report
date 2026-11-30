@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-11-30t21_48_09_115998": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це інформаційний лист від GenAI Works через LinkedIn, який містить оновлення про останні розробки в галузі штучного інтелекту. Зокрема, згадуєт",
+    "ts": "2026-11-30T21:48:09.115998"
+  },
+  "email_ai_item|2026-11-30t21_37_48_629915": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Це рекламний лист від Reserved, який інформує про знижки -40% на товари з пропозиції Black Friday, а також додаткову знижку -20% за ",
+    "ts": "2026-11-30T21:37:48.629915"
+  },
   "bills|2026-11-30t21_35_21_059230": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кількість кр",
     "ts": "2026-11-30T18:00:57.739978"
-  },
-  "action_detect|2026-11-30t18_00_14_600638": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендації щодо вечері для тих, хто практикує ін",
-    "ts": "2026-11-30T18:00:14.600638"
-  },
-  "run_planner|2026-11-30t18_00_06_085298": {
-    "topic": "run_planner",
-    "gist": "[{\"date\":\"2026-11-30\",\"time\":\"09:30\",\"type\":\"довгий\",\"dist_km\":7.0,    \"why\":\"Сьогодні вільний день, тому це чудова нагода для тривалого бігу, щоб поступово нар",
-    "ts": "2026-11-30T18:00:06.085298"
   }
 }
