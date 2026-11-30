@@ -10801,5 +10801,12 @@
     "title": "📭 ЧЕКАЄШ ВІДПОВІДЬ 3 дн.",
     "note": "confirm",
     "ts": "2026-11-30T20:33:42.902421+00:00"
+  },
+  "k:fu_skip|imap:objednavky@soft-tech.sk:": {
+    "kind": "fu_skip",
+    "key": "imap:objednavky@soft-tech.sk:",
+    "title": "Re:",
+    "note": "followup",
+    "ts": "2026-11-30T20:33:50.659897+00:00"
   }
 }
