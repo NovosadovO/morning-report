@@ -1,4 +1,9 @@
 {
+  "selfact|2026-11-30t19_28_47_566651": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе є два неоплачені рахунки від GASTROMILA, spol. s r.o. на суму 4680.00 EUR кожен (рахунок № B2026046). Хоча в дан",
+    "ts": "2026-11-30T19:28:47.566651"
+  },
   "email_ai_item|2026-11-30t19_15_23_039013": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист від LinkedIn містить сповіщення про вакансії \\\"Head of Agents\\\" в CoinPoker та \\\"Head of Operations\\\" в Oliver James. Надаються",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, нагадую, що сьогодні, 30 листопада, у тебе запланований холодний душ о 08:00. Вже 15:16, тому цей пункт календар",
     "ts": "2026-11-30T15:16:37.132646"
-  },
-  "openloop_promises|2026-11-30t15_09_10_897735": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати 4 штуки наповнень, які є на складі\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   },   {     \"what\": ",
-    "ts": "2026-11-30T15:09:10.897735"
   }
 }
