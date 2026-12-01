@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_no_run",
-      "label": "❌ Ні",
-      "ts": "2026-10-26T21:37:42"
-    },
-    {
-      "t": "btn",
       "data": "habit_yes_water",
       "label": "✅ Так",
       "ts": "2026-10-26T21:37:43"
@@ -7199,6 +7193,12 @@
       "data": "rx_going_c3c87ba581",
       "label": "👌 Буду",
       "ts": "2026-12-01T19:42:43"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_sauna",
+      "label": "❌ Ні",
+      "ts": "2026-12-01T19:42:47"
     }
   ]
 }
