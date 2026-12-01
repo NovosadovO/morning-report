@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-01t06_22_48_819886": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кінця термі",
+    "ts": "2026-12-01T06:22:48.819886"
+  },
   "openloop_promises|2026-12-01t06_14_35_831588": {
     "topic": "openloop_promises",
     "gist": "[   {\"what\": \"пошліть мені, будь ласка, ті 4 штуки наповнень, які маєте на складі\", \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\", \"date\": null} ]",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "📬 від Notifikácie KOOPERATIVA → сповіщення про сплату страховки ОСЦПВ, номер авто LE066BI. <b>Потрібно перевірити, чи було сплачено.</b> 📬 від \"TonerDepot.sk\" →",
     "ts": "2026-12-01T00:02:20.724052"
-  },
-  "action_detect|2026-12-01t00_01_28_622761": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-01T00:01:28.622761"
   }
 }
