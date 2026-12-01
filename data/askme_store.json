@@ -23,5 +23,30 @@
       "tag": "report"
     },
     "ts": "2026-12-01T21:01:48.780459+00:00"
+  },
+  "fa7f6c91b2": {
+    "key": "q| oleg novosadov máte chvíľlku",
+    "q": "▫️ Oleg Novosadov, máte chvíľlku?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Prev",
+      "tag": "report"
+    },
+    "ts": "2026-12-01T21:01:56.856296+00:00"
   }
 }
