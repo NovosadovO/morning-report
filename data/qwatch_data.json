@@ -2485,12 +2485,20 @@
     "vo2max": 43.6
   },
   "2026-12-01": {
-    "hr_avg": 53,
-    "spo2": 97,
-    "body_battery": 35,
-    "stress": 27,
+    "hr_avg": 52,
+    "spo2": 98,
+    "body_battery": 55,
+    "stress": 23,
     "date": "2026-12-01",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-01 06:39"
+    "saved_at": "2026-12-01 07:09",
+    "steps": 32,
+    "sleep_total_min": 504,
+    "sleep_deep_min": 69,
+    "sleep_rem_min": 146,
+    "sleep_light_min": 289,
+    "sleep_awake_min": 0,
+    "hrv": 40,
+    "sleep_hours": 8.4
   }
 }
