@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-01t08_57_58_903524": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від Kooperativa\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо страхування вашого авто (EČ",
+    "ts": "2026-12-01T08:57:58.903524"
+  },
   "selfact|2026-12-01t08_42_47_797710": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про зміну\",     \"text\": \"Олеже, сьогодні ввечері о 17:00 починається нічна зміна.\",     \"why\": \"Ка",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-01T03:01:18.101802"
-  },
-  "proactive_actions|2026-12-01t03_00_11_598439": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити сповіщення від KOOPERATIVA\",     \"date\": \"2026-12-01\",     \"time\": \"\",     \"message\": \"Олеже, прийшло спо",
-    "ts": "2026-12-01T03:00:11.598439"
   }
 }
