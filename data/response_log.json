@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T04:52:26.559198+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_9027998907"
-    },
-    {
       "ts": "2026-09-17T05:38:33.912849+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14705,6 +14699,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити сповіщення від KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T01:30:22.565434+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити інформацію про замовлення TonerDepot.sk",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-01"
