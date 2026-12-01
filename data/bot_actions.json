@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олеже, твоє обов'язкове страхування автомобіля (PZ 664117217",
-      "detail": "Наявність запису про страхування автомобіля та сповіщення про необхідність сплати.",
-      "module": "selfact",
-      "ts": "2026-11-27T01:29:48"
-    },
-    {
-      "kind": "notify",
       "what": "Терміновий дедлайн: Оновити платіжну інформацію для підписки",
       "detail": "У розділі 'ДЕДЛАЙНИ' вказано, що термін оновлення платіжної інформації для підписки Strava був 4 серпня 2026 року. Незважаючи на те, що дата минула, це може бути критично для збереження підписки.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-01T07:09:06"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-01",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-01T07:39:15"
     }
   ]
 }
