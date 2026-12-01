@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hourly",
-      "what": "щогодинний чек-ін здоров'я",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-11-27T08:05:43"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-27",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 30.0 — нижче за 30, організм виснажений",
       "module": "healthai",
       "ts": "2026-12-01T15:43:28"
+    },
+    {
+      "kind": "notify",
+      "what": "сповіщення про здоров'я: sleep_unstable",
+      "detail": "😴 Сон дуже нерівний останні дні (розкид ±2.33 год) — тіло не встигає підлаштуватись під ритм",
+      "module": "healthai",
+      "ts": "2026-12-01T15:43:37"
     }
   ]
 }
