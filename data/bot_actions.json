@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "сповіщення про здоров'я: sleep_unstable",
-      "detail": "😴 Сон дуже нерівний останні дні (розкид ±2.13 год) — тіло не встигає підлаштуватись під ритм",
-      "module": "healthai",
-      "ts": "2026-11-27T03:21:32"
-    },
-    {
-      "kind": "notify",
       "what": "Олеже, сьогодні 27.11, а твоя сауна була запланована на 18:1",
       "detail": "Сауна була запланована на 27.11 о 18:10 і відзначена як скасована.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-01T08:37:53"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: sleep_good",
+      "detail": "Сон за ніч за Garmin — 8.4 год",
+      "module": "healthai",
+      "ts": "2026-12-01T09:02:13"
     }
   ]
 }
