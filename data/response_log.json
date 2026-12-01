@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T21:10:58.815181+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_sauna"
-    },
-    {
       "ts": "2026-09-17T21:11:30.724761+00:00",
       "category": "event_done",
       "question": "📅 💧 Вода (2л+) ✅\nПланувалась до 20:40 — виконано?",
@@ -14712,6 +14706,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_invest"
+    },
+    {
+      "ts": "2026-12-01T23:51:51.173535+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
