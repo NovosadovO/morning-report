@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T05:38:33.912849+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "🚨 АНОМАЛІЯ: токенізований фонд FIGR_HELOC (Figure Heloc) зробив +2.64% за 24 години — такі інструменти мають стояти на м"
-    },
-    {
       "ts": "2026-09-17T06:00:47.647363+00:00",
       "category": "proactive_offer",
       "question": "Пропоную додати в календар",
@@ -14709,6 +14703,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити інформацію про замовлення TonerDepot.sk",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T01:30:27.557240+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Прочитати аналізи від Maroš Sivák",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-01"
