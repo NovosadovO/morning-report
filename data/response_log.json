@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T08:42:36.642774+00:00",
-      "category": "day_energy",
-      "question": "Як ти сьогодні",
-      "answer": "Норма",
-      "extra": {
-        "shift": "early"
-      }
-    },
-    {
       "ts": "2026-09-17T08:42:40.245257+00:00",
       "category": "day_energy",
       "question": "Як ти сьогодні",
@@ -14719,6 +14710,16 @@
       "answer": "Перевірити замовлення TonerDepot",
       "extra": {
         "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T04:30:30.955908+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на аналізи від Maroš Sivák",
+      "extra": {
+        "kind": "reply",
         "date": "2026-12-01"
       }
     }
