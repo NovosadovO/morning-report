@@ -137,6 +137,45 @@
       "kind": "MSG_FORESIGHT_CRYPTO",
       "text": "🟢▲ ONDO +5.0% за 24г\n\nЗараз: 0.2892 $\n24г тому: 0.2753 $\n\n📊 Джерело: DefiLlama (coins.llama.fi)",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-01T13:51:06.182471",
+      "kind": "offer",
+      "text": "📩 Лист від <b>LinkedIn</b>\n📋 Тема: «Bitcoin Suisse наймає на посаду Блокчейн»\n\n<i>«Розгорнути пошук\r\n\r\nРекомендації на основі вашої діяльності.\r\n  \r\n\r\n            \r\nБлокчейн для пошуку вакансій\r\nhttps://www.linkedin.com/comm/jobs/search-results/?keywords=Cryptocurrency&amp;distance=25%2E0&amp;f_TPR=r2592000&amp;f_SAL=f_SA_id_230001%3A272006&amp;geoId=103119917&amp;refId=oRZo7v84laT85FIWzkAyuA%3D%3D&amp;o...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85272"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85272"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85272"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85272"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85272"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85272"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
