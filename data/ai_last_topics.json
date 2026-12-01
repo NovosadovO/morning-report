@@ -298,5 +298,10 @@
     "topic": "money",
     "gist": "```json [   {     \"uid\": \"84029\",     \"vendor\": \"TonerDepot.sk\",     \"amount\": \"\",     \"currency\": \"\",     \"date\": \"\",     \"kind\": \"shop\",     \"note\": \"Підтверд",
     "ts": "2026-11-30T23:48:18.104379"
+  },
+  "action_detect|2026-12-01t06_01_22_580802": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-01\", \"action_time\": \"09:00\", \"action_summary\": \"Завтра о ",
+    "ts": "2026-12-01T06:01:22.580802"
   }
 }
