@@ -1,4 +1,24 @@
 {
+  "action_detect|2026-12-01t15_42_01_032325": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Подія 'Доваленка під монітором'\",   \"action_date\": \"2026-11-14\",   \"action_time\": \"09:00\",   \"action_s",
+    "ts": "2026-12-01T15:42:01.032325"
+  },
+  "action_detect|2026-12-01t09_02_28_316088": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз стану Олега на основі даних HRV та рекомендаці",
+    "ts": "2026-12-01T09:02:28.316088"
+  },
+  "action_detect|2026-12-01t09_02_17_035442": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-01T09:02:17.035442"
+  },
+  "healthideas_truthfix|2026-12-01t09_02_09_582963": {
+    "topic": "healthideas/truthfix",
+    "gist": "Твоя вага становить 84.5 кг, що на 9.5 кг більше за цільові 75 кг. Тренд ваги зростає. Сон за сьогодні поки що зафіксовано 8.4 години.",
+    "ts": "2026-12-01T09:02:09.582963"
+  },
   "action_detect|2026-12-01t09_02_06_353548": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень та збереженої інформації про Олега",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що тобі надійшов лист про оплату страховки PZ від KOOPERATIVA. Можливо, варто перевірити терміни ",
     "ts": "2026-12-01T05:04:38.162025"
-  },
-  "money|2026-12-01t04_50_22_313310": {
-    "topic": "money",
-    "gist": "[{\"uid\":\"84029\",\"vendor\":\"TonerDepot.sk\",\"amount\":\"\",\"currency\":\"\",\"date\":\"\",\"kind\":\"shop\",\"note\":\"Підтвердження отримання оплати за замовлення № 261123443.\"}]",
-    "ts": "2026-12-01T04:50:22.313310"
-  },
-  "selfact|2026-12-01t04_48_59_526585": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Kozmetika.sk з інформацією про Ваше замовлення № 20261129001. Будь ласка, ознайомтеся з детал",
-    "ts": "2026-12-01T04:48:59.526585"
-  },
-  "openloop_promises|2026-12-01t04_44_09_393016": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати 4 штуки наповнювачів, які є на складі\",     \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\",     \"date\": null   },   {     \"what",
-    "ts": "2026-12-01T04:44:09.393016"
-  },
-  "selfact|2026-12-01t04_33_36_782328": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до зав",
-    "ts": "2026-12-01T04:33:36.782328"
   }
 }
