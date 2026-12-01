@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-01t19_24_30_338289": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexi. Важливо переглянути їх.\",     \"why\": \"Отримано лист від Ma",
+    "ts": "2026-12-01T19:24:30.338289"
+  },
   "email_ai_item|2026-12-01t19_14_25_310926": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії у Відні: \\\"Teamlead Delivery Management (w/m/d)\\\" в Österreichische Post AG та \\\"JUNIOR C",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-01T09:02:17.035442"
-  },
-  "healthideas_truthfix|2026-12-01t09_02_09_582963": {
-    "topic": "healthideas/truthfix",
-    "gist": "Твоя вага становить 84.5 кг, що на 9.5 кг більше за цільові 75 кг. Тренд ваги зростає. Сон за сьогодні поки що зафіксовано 8.4 години.",
-    "ts": "2026-12-01T09:02:09.582963"
   }
 }
