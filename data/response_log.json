@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T21:11:30.724761+00:00",
-      "category": "event_done",
-      "question": "📅 💧 Вода (2л+) ✅\nПланувалась до 20:40 — виконано?",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-17T21:11:40.370899+00:00",
       "category": "event_done",
       "question": "📅 🏃 Біг ❌\nПланувалась до 20:40 — виконано?",
@@ -14712,6 +14706,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-02T00:00:25.039812+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплатити страховку PZ 6641172176",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-02"
+      }
     }
   ]
 }
