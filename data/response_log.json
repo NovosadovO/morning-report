@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T08:44:00.301823+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Поснідати перед ранньою зміною",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-17T08:44:44.372725+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14722,6 +14716,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "dm_skip_ba0c3233ba"
+    },
+    {
+      "ts": "2026-12-01T15:53:23.247445+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_76310e6611"
     }
   ]
 }
