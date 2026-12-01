@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T06:00:47.647363+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную додати в календар",
-      "answer": "Візит до лікаря",
-      "extra": {
-        "kind": "calendar",
-        "date": "2026-09-18"
-      }
-    },
-    {
       "ts": "2026-09-17T06:00:54.078235+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14713,6 +14703,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Прочитати аналізи від Maroš Sivák",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T03:00:16.256514+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити інформацію про замовлення TonerDepot",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-01"
