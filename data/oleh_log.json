@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "evdone_yes_done_icmr9mip152gpggpo97tue9vh8_2026-10-26",
-      "label": "✅ Виконано",
-      "ts": "2026-10-27T07:36:53"
-    },
-    {
-      "t": "btn",
       "data": "rx_ok_a5d5ae4832",
       "label": "👌 Прийняв",
       "ts": "2026-10-27T13:13:17"
@@ -7199,6 +7193,12 @@
       "data": "habit_no_run",
       "label": "❌ Ні",
       "ts": "2026-12-01T19:43:32"
+    },
+    {
+      "t": "btn",
+      "data": "calrem_add_event_soon_1796160924",
+      "label": "✅ Поставити",
+      "ts": "2026-12-01T23:20:22"
     }
   ]
 }
