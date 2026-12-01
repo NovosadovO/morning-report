@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T08:42:47.169218+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_ok_2d7b656fa4"
-    },
-    {
       "ts": "2026-09-17T08:42:49.675381+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14722,6 +14716,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "dm_ok_4144f4a3c0"
+    },
+    {
+      "ts": "2026-12-01T15:53:10.818738+00:00",
+      "category": "confirm",
+      "question": "gate_dm_skip: Норма",
+      "answer": "yes"
     }
   ]
 }
