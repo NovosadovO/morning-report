@@ -245,6 +245,45 @@
       "kind": "day_mode",
       "text": "⚡ ЯК ТИ СЬОГОДНІ?\n━━━━━━━━━━━━━━━━━━━━\n🌙 Сьогодні нічна зміна (17:30–06:00)\n\nСкажи одним дотиком — і я перебудую план дня під твій реальний стан, а не під ідеальний.",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-01T15:04:27.362461",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Blockworks</b>\n📋 Тема: «Find Your Place at DAS NYC»\n\n<i>«View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ef4dfb23-4873-4140-a2a5-90192a47cf16/NY27-Banner_LinkedIn-Personal__1_.jpg?t=1795542423)\r\nCaption: \r\n\r\n### Make Your Mark at DAS NYC\r\n\r\nDigital Asset Summit NYC returns Marc...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85282"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85282"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85282"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85282"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85282"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85282"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
