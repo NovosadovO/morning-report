@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-01t20_27_29_726356": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе повідомлення від KOOPERATIVA\",     \"text\": \"Ви отримали повідомлення від KOOPERATIVA щодо оплати страх",
+    "ts": "2026-12-01T20:27:29.726356"
+  },
   "selfact|2026-12-01t20_11_51_614503": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Бачу, що сьогодні в тебе нічна зміна на заводі, яка розпочалася о 17:00. Нагадую, що завтра, 2 г",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-01T15:46:35.235162"
-  },
-  "action_detect|2026-12-01t15_46_24_260275": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Легка ходьба\", \"action_date\": \"2023-12-01\", \"action_time\": \"17:00\", \"action_summary\": \"Заплануй легку ходьбу сьогод",
-    "ts": "2026-12-01T15:46:24.260275"
   }
 }
