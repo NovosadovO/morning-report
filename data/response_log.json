@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T06:00:54.078235+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Прийняти Armolopid Plus",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-17"
-      }
-    },
-    {
       "ts": "2026-09-17T07:08:02.944466+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14713,6 +14703,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити інформацію про замовлення TonerDepot",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T04:30:19.837456+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплатити страховку PZ",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-01"
