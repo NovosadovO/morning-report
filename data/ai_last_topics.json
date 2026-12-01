@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-01t06_07_23_923326": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страхування\",     \"text\": \"Привіт, Олеже. Надійшов лист від KOOPERATIVA щодо обов'язков",
+    "ts": "2026-12-01T06:07:23.923326"
+  },
+  "action_detect|2026-12-01t06_01_51_080775": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про непрочитані листи та",
+    "ts": "2026-12-01T06:01:51.080775"
+  },
+  "action_detect|2026-12-01t06_01_33_253894": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-01T06:01:33.253894"
+  },
+  "action_detect|2026-12-01t06_01_22_580802": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-01\", \"action_time\": \"09:00\", \"action_summary\": \"Завтра о ",
+    "ts": "2026-12-01T06:01:22.580802"
+  },
   "selfact|2026-12-01t05_51_19_917724": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від Kozmetika.sk\",     \"text\": \"Надійшов лист від Kozmetika.sk з інформацією про Ваше замов",
@@ -278,30 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-01T00:01:17.711592"
-  },
-  "action_detect|2026-12-01t00_01_06_755960": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-01\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є подія '",
-    "ts": "2026-12-01T00:01:06.755960"
-  },
-  "proactive_actions|2026-12-01t00_00_12_350445": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від KOOPERATIVA\",     \"date\": \"2026-12-01\",     \"time\": \"\",     \"message\": \"Олеже, є два непочитані",
-    "ts": "2026-12-01T00:00:12.350445"
-  },
-  "selfact|2026-11-30t23_52_03_331390": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, твоя наступна зміна — нічна, 1 грудня, о 17:00. Перевір, чи все готово.\",     \"why\": \"Календар на 7 днів показує",
-    "ts": "2026-11-30T23:52:03.331390"
-  },
-  "money|2026-11-30t23_48_18_104379": {
-    "topic": "money",
-    "gist": "```json [   {     \"uid\": \"84029\",     \"vendor\": \"TonerDepot.sk\",     \"amount\": \"\",     \"currency\": \"\",     \"date\": \"\",     \"kind\": \"shop\",     \"note\": \"Підтверд",
-    "ts": "2026-11-30T23:48:18.104379"
-  },
-  "action_detect|2026-12-01t06_01_22_580802": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-01\", \"action_time\": \"09:00\", \"action_summary\": \"Завтра о ",
-    "ts": "2026-12-01T06:01:22.580802"
   }
 }
