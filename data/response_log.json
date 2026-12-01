@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T11:52:03.655886+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_moved_3c158c3db5"
-    },
-    {
       "ts": "2026-09-17T11:52:09.764547+00:00",
       "category": "event_done",
       "question": "🏥 Лікар\nПланувалась до 12:00 — виконано?",
@@ -14712,6 +14706,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-01T23:24:07.706989+00:00",
+      "category": "confirm",
+      "question": "calrem_skip: Нічна зміна на Minebea Mitsumi",
+      "answer": "yes"
     }
   ]
 }
