@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Шановний Олеже, нагадую, що сьогодні, 27 листопада, ти працю",
-      "detail": "Поточний час 14:31, Олег на ранковій зміні, яка закінчилася о 13:00. Це сповіщення надає актуальну інформацію про завершення зміни.",
-      "module": "selfact",
-      "ts": "2026-11-27T14:31:49"
-    },
-    {
-      "kind": "notify",
       "what": "Олеже, твоя сауна на сьогодні, 27 листопада, скасована (позн",
       "detail": "У календарі на 27.11 вказано '🧖 Сауна ❌'.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-01T22:38:15"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-01T23:06:22"
     }
   ]
 }
