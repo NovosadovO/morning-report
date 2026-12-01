@@ -62,6 +62,45 @@
       "kind": "MSG_FORESIGHT_CRYPTO",
       "text": "🟢▲ ONDO +5.0% за 24г\n\nЗараз: 0.2868 $\n24г тому: 0.2731 $\n\n📊 Джерело: DefiLlama (coins.llama.fi)",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-01T11:14:32.143740",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Executive Associate Junior в Siemens Healthineers»\n\n<i>«Сповіщення про вакансії в Košice            \r\nExecutive Associate Junior\r\nSiemens Healthineers\r\nKošice\r\n\r\nЦя компанія активно наймає персонал\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4491947294/?trackingId=B7TLC%2Bc4ZS1CwGKEK8sr%2BQ%3D%3D&amp;refId=WzWYNtVfbeCvSVYezm8Tsw%3D%3D&amp;lipi...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85254"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85254"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85254"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85254"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85254"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85254"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
