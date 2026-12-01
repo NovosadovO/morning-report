@@ -1,4 +1,29 @@
 {
+  "openloop_promises|2026-12-01t03_13_59_583727": {
+    "topic": "openloop_promises",
+    "gist": "```json [   {     \"what\": \"надіслати 4 штуки наповнень, які є на складі\",     \"to\": \"Jana Vasilková\",     \"date\": null   },   {     \"what\": \"доповнити решту зам",
+    "ts": "2026-12-01T03:13:59.583727"
+  },
+  "action_detect|2026-12-01t03_01_40_066068": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформації про Ол",
+    "ts": "2026-12-01T03:01:40.066068"
+  },
+  "action_detect|2026-12-01t03_01_29_088319": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-01T03:01:29.088319"
+  },
+  "action_detect|2026-12-01t03_01_18_101802": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-01T03:01:18.101802"
+  },
+  "proactive_actions|2026-12-01t03_00_11_598439": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити сповіщення від KOOPERATIVA\",     \"date\": \"2026-12-01\",     \"time\": \"\",     \"message\": \"Олеже, прийшло спо",
+    "ts": "2026-12-01T03:00:11.598439"
+  },
   "selfact|2026-12-01t02_59_27_960160": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку авто\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні д",
@@ -273,30 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від TonerDepot.sk щодо замовлення № 261123443. Плату за нього успішно прийнято.\",     \"mail_uid\":",
     "ts": "2026-11-30T21:17:55.890197"
-  },
-  "money|2026-11-30t21_17_40_327930": {
-    "topic": "money",
-    "gist": "```json [   {     \"uid\": \"84029\",     \"vendor\": \"TonerDepot.sk\",     \"amount\": \"\",     \"currency\": \"\",     \"date\": \"\",     \"kind\": \"shop\",     \"note\": \"Підтверд",
-    "ts": "2026-11-30T21:17:40.327930"
-  },
-  "email_ai_item|2026-11-30t21_15_24_403836": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn сповіщає про вакансію \\\"Finančný sprostredkovateľ / obchodný manažér / tímový líder\\\" в компанії Beplan Slovensko. Вакансія з",
-    "ts": "2026-11-30T21:15:24.403836"
-  },
-  "openloop_promises|2026-11-30t21_11_22_767635": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"послати 4 штуки наповнень, що є на складі, і доповнити решту замовлення якісним перманентним маркером (ідеально в чорному кольорі)\", ",
-    "ts": "2026-11-30T21:11:22.767635"
-  },
-  "healthai|2026-11-30t21_05_04_562596": {
-    "topic": "healthai",
-    "gist": "🗓️ Сьогоднішня вага 84.5 кг — це +9.5 кг до твоєї цілі 75 кг, а тренд поки що зростає. 😴 Сон за сьогодні поки що зафіксовано 11.6 год, це суттєво більше за сере",
-    "ts": "2026-11-30T21:05:04.562596"
-  },
-  "action_detect|2026-11-30t21_02_39_686969": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
-    "ts": "2026-11-30T21:02:39.686969"
   }
 }
