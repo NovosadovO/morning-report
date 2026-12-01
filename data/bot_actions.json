@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олег, сьогодні 27.11, а твоя сауна була запланована на 18:10",
-      "detail": "Календар показує, що сауна на 27.11 була скасована.",
-      "module": "selfact",
-      "ts": "2026-11-27T05:07:03"
-    },
-    {
-      "kind": "notify",
       "what": "Олег, сьогодні заплановано відвідування сауни о 18:10, але в",
       "detail": "В календарі зазначено, що сауна запланована на 18:10, але в останніх діях бота зазначено, що вона не виконана. Це може бути пропущене заплановане заняття.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-01T10:07:12"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-01",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-01T10:37:07"
     }
   ]
 }
