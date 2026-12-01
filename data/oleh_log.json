@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "t": "btn",
-      "data": "habit_yes_tea",
-      "label": "✅ Так",
-      "ts": "2026-10-26T21:37:45"
-    },
-    {
-      "t": "btn",
-      "data": "habit_no_sauna",
-      "label": "❌ Ні",
-      "ts": "2026-10-26T21:37:45"
-    },
-    {
       "t": "msg",
       "kind": "cmd",
       "text": "/спати",
@@ -7199,6 +7187,18 @@
       "data": "habit_no_run",
       "label": "❌ Ні",
       "ts": "2026-12-01T19:42:48"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_run",
+      "label": "❌ Ні",
+      "ts": "2026-12-01T19:42:57"
+    },
+    {
+      "t": "btn",
+      "data": "email_delete_85320",
+      "label": "🗑 Видалити",
+      "ts": "2026-12-01T19:43:00"
     }
   ]
 }
