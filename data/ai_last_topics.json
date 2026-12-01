@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-01t22_47_41_312668": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-01T22:47:41.312668"
+  },
+  "action_detect|2026-12-01t22_35_25_614149": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Нічна зміна на Minebea Mitsumi\", \"action_date\": null, \"action_time\": \"18:00\", \"action_summary\": \"Початок нічної змі",
+    "ts": "2026-12-01T22:35:25.614149"
+  },
+  "msg_event_soon|2026-12-01t22_35_14_882745": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "⏰ **18:00 — Нічна зміна на Minebea Mitsumi.** Ти вже на роботі.  **Що взяти з собою:** *   **Вода та перекуси:** Підтримуй рівень енергії протягом ночі.  **На ч",
+    "ts": "2026-12-01T22:35:14.882745"
+  },
   "selfact|2026-12-01t22_32_26_661092": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо обов'язкового страхування",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-01T18:02:25.529219"
-  },
-  "action_detect|2026-12-01t18_02_14_462643": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-01T18:02:14.462643"
-  },
-  "astro_ai_truthfix|2026-12-01t18_01_55_867442": {
-    "topic": "astro_ai/truthfix",
-    "gist": "Зараз 1 грудня 2026 року, 18:01. Нічна зміна триває.  Garmin не надав нових даних про стан здоров'я. Останні показники HRV (40 мс) та пульсу спокою (52 уд/хв) н",
-    "ts": "2026-12-01T18:01:55.867442"
-  },
-  "astro_ai|2026-12-01t18_01_48_455895": {
-    "topic": "astro_ai",
-    "gist": "Зміна триває, а космічні впливи вже дають про себе знати. Транзитний Нептун створює опозицію до твого натального Марса, що може призводити до розпилення сил. На",
-    "ts": "2026-12-01T18:01:48.455895"
   }
 }
