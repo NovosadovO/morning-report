@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T11:52:03.272952+00:00",
-      "category": "calendar_button",
-      "question": "Лікар",
-      "answer": "moved",
-      "extra": {
-        "stage": "after",
-        "when": "10:00–11:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-17T11:52:03.655886+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14717,6 +14706,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_spray"
+    },
+    {
+      "ts": "2026-12-01T19:43:35.436353+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
