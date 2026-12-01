@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-01t23_03_31_449448": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано лист від KOOPERATIVA щодо страхування автомобіля (E",
+    "ts": "2026-12-01T23:03:31.449448"
+  },
   "selfact|2026-12-01t22_47_41_312668": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-01T18:02:36.728172"
-  },
-  "action_detect|2026-12-01t18_02_25_529219": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-01T18:02:25.529219"
   }
 }
