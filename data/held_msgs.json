@@ -176,6 +176,45 @@
           ]
         ]
       }
+    },
+    {
+      "ts": "2026-12-01T13:51:08.662499",
+      "kind": "offer",
+      "text": "📩 Лист від <b>LinkedIn</b>\n📋 Тема: «Oleh, Ваші дописи отримали 6 показів минулого тижня»\n\n<i>«https://www.linkedin.com/comm/feed/?lipi=urn%3Ali%3Apage%3Aemail_email_weekly_analytics_recap_v2%3B92mm3yeiTEizeQybRfWFbA%3D%3D&amp;midToken=AQFTjFOONAfT2w&amp;midSig=3jOyypf0i1NYw1&amp;trk=eml-email_weekly_analytics_recap_v2-main~module~text-0-visit~linkedin~text&amp;trkEmail=eml-email_weekly_analytics_recap_v2-ma...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85273"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85273"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85273"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85273"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85273"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85273"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
