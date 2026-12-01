@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-02t00_51_41_531850": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримує сповіщення від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Листи від 02.12 (uid=85062, ui",
+    "ts": "2026-12-02T00:51:41.531850"
+  },
   "selfact|2026-12-02t00_35_58_605858": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок нічної зміни\",     \"text\": \"Олег, твоя нічна зміна на заводі починається о 17:00.\",     \"date\": \"202",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від AI NOW & BEYOND через LinkedIn інформує про інтеграцію штучного інтелекту Meta в Instagram Direct Messages. ШІ Muse може підсумовувати",
     "ts": "2026-12-01T19:37:15.997059"
-  },
-  "bills|2026-12-01t19_36_08_455623": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-01T19:36:08.455623"
   }
 }
