@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T04:52:26.196427+00:00",
-      "category": "calendar_button",
-      "question": "Дерматолог",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t3d",
-        "when": "10:00–11:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-17T04:52:26.559198+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14706,6 +14695,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від TonerDepot.sk",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "ts": "2026-12-01T01:30:18.348253+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити сповіщення від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-01"
