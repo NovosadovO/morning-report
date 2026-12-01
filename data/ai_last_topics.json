@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-01t06_14_35_831588": {
+    "topic": "openloop_promises",
+    "gist": "[   {\"what\": \"пошліть мені, будь ласка, ті 4 штуки наповнень, які маєте на складі\", \"to\": \"Jana Vasilková / Soft-Tech, s.r.o.\", \"date\": null} ]",
+    "ts": "2026-12-01T06:14:35.831588"
+  },
   "selfact|2026-12-01t06_07_23_923326": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страхування\",     \"text\": \"Привіт, Олеже. Надійшов лист від KOOPERATIVA щодо обов'язков",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-01T00:01:28.622761"
-  },
-  "action_detect|2026-12-01t00_01_17_711592": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-01T00:01:17.711592"
   }
 }
