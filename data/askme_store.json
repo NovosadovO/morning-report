@@ -124,5 +124,30 @@
       "tag": "report"
     },
     "ts": "2026-12-02T00:01:12.345651+00:00"
+  },
+  "f624700e98": {
+    "key": "q| did the first quantumready chains pick the wrong math",
+    "q": "▫️ Did the First Quantum-Ready Chains Pick the Wrong Math?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Did the First Quantum-Ready Chains Pick the Wrong Math? — The",
+      "tag": "report"
+    },
+    "ts": "2026-12-02T00:01:19.967805+00:00"
   }
 }
