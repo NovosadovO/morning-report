@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-02t00_35_58_605858": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок нічної зміни\",     \"text\": \"Олег, твоя нічна зміна на заводі починається о 17:00.\",     \"date\": \"202",
+    "ts": "2026-12-02T00:35:58.605858"
+  },
   "selfact|2026-12-02t00_20_56_378385": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страхування ав",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
     "ts": "2026-12-01T19:36:08.455623"
-  },
-  "action_detect|2026-12-01t19_33_31_463115": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Переглянути лист від Vercel\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Перег",
-    "ts": "2026-12-01T19:33:31.463115"
   }
 }
