@@ -2483,5 +2483,14 @@
     "sleep_hours": 11.55,
     "weight_kg": 84.5,
     "vo2max": 43.6
+  },
+  "2026-12-01": {
+    "hr_avg": 53,
+    "spo2": 97,
+    "body_battery": 35,
+    "stress": 27,
+    "date": "2026-12-01",
+    "source": "qwatch_auto",
+    "saved_at": "2026-12-01 05:01"
   }
 }
