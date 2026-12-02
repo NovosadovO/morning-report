@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-02t06_35_04_275818": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про нічну зміну\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе нічна зміна на заводі. Не забудь про",
+    "ts": "2026-12-02T06:35:04.275818"
+  },
   "morning_ai|2026-12-02t06_30_50_764845": {
     "topic": "MORNING_AI",
     "gist": "Після нічної зміни твоє тіло потребує відновлення. Сон тривав 8 годин 24 хвилини, що добре, але Body Battery на 15/100 свідчить про потребу в відпочинку. Зверни",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": null, \"action_time\": \"09:00\", \"action_summary\": \"Занотувати подію ",
     "ts": "2026-12-02T00:01:33.357294"
-  },
-  "action_detect|2026-12-02t00_01_22_271780": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-02T00:01:22.271780"
   }
 }
