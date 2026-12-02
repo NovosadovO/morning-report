@@ -4,12 +4,6 @@
       "t": "btn",
       "data": "habit_yes_water",
       "label": "✅ Так",
-      "ts": "2026-10-28T23:55:55"
-    },
-    {
-      "t": "btn",
-      "data": "habit_yes_water",
-      "label": "✅ Так",
       "ts": "2026-10-28T23:56:00"
     },
     {
@@ -7199,6 +7193,12 @@
       "data": "rx_done_ced5407b3b",
       "label": "✅ Зробив",
       "ts": "2026-12-02T17:06:14"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_run",
+      "label": "❌ Ні",
+      "ts": "2026-12-02T21:23:57"
     }
   ]
 }
