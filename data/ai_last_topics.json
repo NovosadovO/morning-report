@@ -1,4 +1,9 @@
 {
+  "people|2026-12-02t20_02_53_472209": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Аналізи для Olexiho\",   ",
+    "ts": "2026-12-02T20:02:53.472209"
+  },
   "email_ai_item|2026-12-02t19_57_42_429381": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: \\\"Project Engineer\\\" в Hitachi Energy та \\\"FDE Agentic AI (NVIDIA NeMo)\\\" в GlobalLogic, обидві в міс",
@@ -293,10 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-02T07:04:32.431024"
-  },
-  "assistant_truthfix|2026-12-02t07_01_37_037738": {
-    "topic": "assistant/truthfix",
-    "gist": "Завершилася нічна зміна, тож сьогодні пріоритет — відновлення. Дані Garmin свідчать, що HRV за ніч склав 40 мс. Такий показник є гарним фундаментом.  Наразі пок",
-    "ts": "2026-12-02T07:01:37.037738"
   }
 }
