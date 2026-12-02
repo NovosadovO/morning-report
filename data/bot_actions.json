@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Олеже, твоя наступна зміна — нічна, 03.12, о 17:00.",
-      "detail": "Наявність нічної зміни.",
-      "module": "selfact",
-      "ts": "2026-11-28T00:42:42"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-28",
       "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-02T19:39:26"
+    },
+    {
+      "kind": "hcoach",
+      "what": "full_report",
+      "detail": "повна аналітика здоров'я",
+      "module": "selfact",
+      "ts": "2026-12-02T20:03:53"
     }
   ]
 }
