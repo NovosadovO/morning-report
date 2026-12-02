@@ -1,4 +1,14 @@
 {
+  "morning_ai|2026-12-02t06_30_50_764845": {
+    "topic": "MORNING_AI",
+    "gist": "Після нічної зміни твоє тіло потребує відновлення. Сон тривав 8 годин 24 хвилини, що добре, але Body Battery на 15/100 свідчить про потребу в відпочинку. Зверни",
+    "ts": "2026-12-02T06:30:50.764845"
+  },
+  "selfact|2026-12-02t06_19_35_158703": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе сьогодні нічна зміна на заводі о 17:00. Не забудь про неї.\",     \"why\": \"Наявність запланованої нічної зміни на ",
+    "ts": "2026-12-02T06:19:35.158703"
+  },
   "action_detect|2026-12-02t06_15_35_183148": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити хату\",   \"action_date\": \"2023-12-15\",   \"action_time\": null,   \"action_summary\": \"15-го числа",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-02T00:01:22.271780"
-  },
-  "action_detect|2026-12-02t00_01_11_370774": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Нічна зміна\", \"action_date\": \"2023-12-02\", \"action_time\": \"00:00\", \"action_summary\": \"Переглянути графіки, скласти ",
-    "ts": "2026-12-02T00:01:11.370774"
-  },
-  "proactive_actions|2026-12-02t00_00_17_845559": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-02\",     \"time\": \"\",     \"message\": \"Олеже, ти отрим",
-    "ts": "2026-12-02T00:00:17.845559"
   }
 }
