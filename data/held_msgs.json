@@ -161,6 +161,45 @@
       "kind": "chunk",
       "text": "🧠🤖 <b>AI-АНАЛІЗ ДНЯ — ВСІ СФЕРИ</b>\n\n💡 <b>КОРОТКИЙ ОГЛЯД</b> (AI тимчасово перевантажена, дані без аналізу)\n🏃 Біг: Остання пробіжка — 2 ДН. ТОМУ (30.11 17:03): 10.01 км за 62.0 хв, темп 6:13 хв/км. ВАЖЛИВО: довіряй лише слову '2 дн. тому' — це актуальний розрахунок, не вигадуй іншу дату.\n⚖️ Здоров'я: Вага: 84.1 кг, ціль 75 кг (тренд -1.5 кг за останні 5 замірів). Кроки: 9359 (ціль 10000).\n✅ Звички: Виконано сьогодні: жодної (0/6). Ще не виконано: shower, run, water, tea, sauna, spray.\n📬 Пошта: 📬 <b>ПОШТА</b>  🔴 7 непрочитаних\n📅 Календар: 18:00 Нічна зміна",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-02T10:41:01.911988",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Startitup через LinkedIn</b>\n📋 Тема: «Najlepší zamestnanci často dostávajú za odmenu len viac práce»\n\n<i>«Správy, na ktorých záleží\r\n\r\nАвтор: Startitup\r\n\r\n\r\nАвтор: Startitup\r\n\r\n    \r\n    \r\n    Прочитайте цю статтю на LinkedIn, щоб приєднатися до обговорення\r\nПрочитати на LinkedIn\r\nhttps://www.linkedin.com/comm/pulse/najlep%C5%A1%C3%AD-zamestnanci-%C4%8Dasto-dost%C3%A1vaj%C3%BA-za-odmenu-len-viac-pr%C3%A...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85410"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85410"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85410"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85410"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85410"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85410"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
