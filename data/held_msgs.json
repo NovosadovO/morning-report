@@ -53,6 +53,45 @@
       "kind": "chunk",
       "text": "💹 <b>КРИПТО ДАШБОРД</b> · 12-02\n\n🔴 <b>BTC</b>  <b>$60,368.69</b>\n   24г: -1.15%  7д: +2.5%\n   <code>[🔴🔴🔴⬜⬜⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>ETH</b>  <b>$1,687.77</b>\n   24г: -1.94%  7д: +2.7%\n   <code>[🔴🔴🔴⬜⬜⬜⬜⬜⬜⬜]</code>\n\n🟢 <b>BNB</b>  <b>$570.73</b>\n   24г: +0.80%  7д: +5.7%\n   <code>[🟢🟢🟢🟢🟢⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>XRP</b>  <b>$0.95</b>\n   24г: -0.79%  7д: +4.0%\n   <code>[🔴🔴🔴🔴⬜⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>SOL</b>  <b>$73.29</b>\n   24г: -0.81%  7д: +8.0%\n   <code>[🔴🔴🔴🔴⬜⬜⬜⬜⬜⬜]</code>\n\n🟢 <b>FIGR_HELOC</b>  <b>$1.06</b>\n   24г: +1.11%  7д: +1.4%\n   <code>[🟢🟢🟢🟢🟢🟢⬜⬜⬜⬜]</code>\n\n🟢 <b>TRX</b>  <b>$0.29</b>\n   24г: +0.35%  7д: -5.7%\n   <code>[🟢🟢🟢🟢🟢⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>HYPE</b>  <b>$67.41</b>\n   24г: -2.90%  7д: +15.4%\n   <code>[🔴🔴⬜⬜⬜⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>ZEC</b>  <b>$808.34</b>\n   24г: -4.71%  7д: +11.1%\n   <code>[⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜]</code>\n\n🟢 <b>DOGE</b>  <b>$0.06</b>\n   24г: +0.17%  7д: +10.1%\n   <code>[🟢🟢🟢🟢🟢⬜⬜⬜⬜⬜]</code>\n\n🟢 <b>LEO</b>  <b>$9.35</b>\n   24г: +0.31%  7д: +2.9%\n   <code>[🟢🟢🟢🟢🟢⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>WBT</b>  <b>$60.78</b>\n   24г: -1.20%  7д: +8.8%\n   <code>[🔴🔴🔴⬜⬜⬜⬜⬜⬜⬜]</code>\n\n🟢 <b>XMR</b>  <b>$392.83</b>\n   24г: +0.82%  7д: -22.7%\n   <code>[🟢🟢🟢🟢🟢⬜⬜⬜⬜⬜]</code>\n\n🔴 <b>LINK</b>  <b>$8.98</b>\n   24г: -4.84%  7д: +2.9%\n   ",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-02T09:15:05.163543",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Meta Account Operations Specialist в Orange Trail»\n\n<i>«Сповіщення про вакансії в Slovakia            \r\nMeta Account Operations Specialist\r\nOrange Trail\r\nSlovakia\r\n\r\nЦя компанія активно наймає персонал\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4494884452/?trackingId=CiHsd8CpZPSh7LeCHjvQbg%3D%3D&amp;refId=8hL0uxdoS7VX4cO4ImAJVg%3D%3D&amp;lipi...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85399"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85399"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85399"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85399"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85399"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85399"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
