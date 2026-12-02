@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_no_sauna",
-      "label": "❌ Ні",
-      "ts": "2026-10-30T20:48:00"
-    },
-    {
-      "t": "btn",
       "data": "habit_no_tea",
       "label": "❌ Ні",
       "ts": "2026-10-30T20:48:05"
@@ -7199,6 +7193,12 @@
       "kind": "cmd",
       "text": "/звички",
       "ts": "2026-12-02T21:32:36"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_cardio_np",
+      "label": "❌",
+      "ts": "2026-12-02T21:32:39"
     }
   ]
 }
