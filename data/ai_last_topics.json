@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-02t03_12_46_525721": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страхування вашого авто (EČV LE066BI). Є два листи: одне сповіщення про оплату та од",
+    "ts": "2026-12-02T03:12:46.525721"
+  },
+  "action_detect|2026-12-02t03_01_37_651938": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-29\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є подія '",
+    "ts": "2026-12-02T03:01:37.651938"
+  },
+  "action_detect|2026-12-02t03_01_26_628092": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-02T03:01:26.628092"
+  },
   "action_detect|2026-12-02t03_01_15_686916": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Google AI Plus subscription payment\", \"action_date\": \"2023-12-04\", \"action_time\": null, \"action_summary\": \"Списання",
@@ -283,20 +298,5 @@
     "topic": "briefing",
     "gist": "🌙 Нічна зміна триває, Олеже.  🧭 Твоя вага на сьогодні становить 84.1 кг, що на 9.1 кг вище за ціль у 75 кг. При цьому, останні дані Garmin показують, що середні",
     "ts": "2026-12-01T21:01:40.191658"
-  },
-  "themes_ai_truthfix|2026-12-01t21_01_35_176655": {
-    "topic": "themes_ai/truthfix",
-    "gist": "Надвечір, вівторок, 1 грудня 2026, 21:01.  Крипторинок демонструє зростання: BTC додав 1.2% за тиждень, ETH — 0.4%. Портфель зріс на $156 за 24 години, загальни",
-    "ts": "2026-12-01T21:01:35.176655"
-  },
-  "themes_ai|2026-12-01t21_01_30_734195": {
-    "topic": "themes_ai",
-    "gist": "💰 ФІНАНСИ  Крипторинок показує зростання, BTC та ETH додали за тиждень. Однак, загальні витрати за листопад, за винятком обов'язкових платежів, не були виявлені",
-    "ts": "2026-12-01T21:01:30.734195"
-  },
-  "action_detect|2026-12-01t21_00_46_718136": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-01T21:00:46.718136"
   }
 }
