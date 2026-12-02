@@ -1,4 +1,19 @@
 {
+  "healthai|2026-12-02t17_09_31_672379": {
+    "topic": "healthai",
+    "gist": "🌙 Body Battery: <b>62</b>/100. Покажчик відновлення вищий за мінімальне значення (15), що свідчить про позитивну динаміку. Перевірити рівень після нічної зміни.",
+    "ts": "2026-12-02T17:09:31.672379"
+  },
+  "healthai_truthfix|2026-12-02t17_05_52_171467": {
+    "topic": "healthai/truthfix",
+    "gist": "🌙 Нічна зміна розпочнеться о 18:00. Згідно з даними за 2026-12-01, твоя вага становить 84.1 кг, що на 9.1 кг перевищує цільовий показник у 75 кг.",
+    "ts": "2026-12-02T17:05:52.171467"
+  },
+  "healthai|2026-12-02t17_05_40_370010": {
+    "topic": "healthai",
+    "gist": "🌙 сьогодні ти плануєш нічну зміну з 18:00, а завтра вихідний, але наразі вага 84.1 кг (за 2026-12-01) зростає, до цілі ще +9.1 кг.",
+    "ts": "2026-12-02T17:05:40.370010"
+  },
   "action_detect|2026-12-02t17_05_29_182357": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-02T03:01:26.628092"
-  },
-  "action_detect|2026-12-02t03_01_15_686916": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Google AI Plus subscription payment\", \"action_date\": \"2023-12-04\", \"action_time\": null, \"action_summary\": \"Списання",
-    "ts": "2026-12-02T03:01:15.686916"
-  },
-  "proactive_actions|2026-12-02t03_00_20_991438": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-02\",     \"time\": \"\",     \"message\": \"Олеже, тобі при",
-    "ts": "2026-12-02T03:00:20.991438"
-  },
-  "selfact|2026-12-02t02_56_38_626084": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, нагадую, що сьогодні о 17:00 починається нічна зміна.\",     \"date\": \"2026-",
-    "ts": "2026-12-02T02:56:38.626084"
   }
 }
