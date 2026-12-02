@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-18T16:30:59.427771+00:00",
-      "category": "calendar_button",
-      "question": "🔔 Спробувати: спробувати новий підхід до інвест-аналізу (напр. подивитись on-chain дані)",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t30",
-        "when": "17:00–17:30",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-18T16:30:59.782763+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14737,6 +14726,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_fcd982e119"
+    },
+    {
+      "ts": "2026-12-02T07:31:37.956838+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_1129d39308"
     }
   ]
 }
