@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-02t05_37_05_737191": {
+    "topic": "bills",
+    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"EUR\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, ",
+    "ts": "2026-12-02T05:37:05.737191"
+  },
   "selfact|2026-12-02t05_33_00_862339": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе нічна зміна сьогодні о 17:00. Не забудь про неї.\",     \"why\": \"Календар на 7 днів вказує на нічну зміну ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це підсумок дня, який містить інформацію про звички, ",
     "ts": "2026-12-01T23:30:56.013714"
-  },
-  "selfact|2026-12-01t23_18_50_579532": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нове повідомлення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо оплати страхування автомобіля",
-    "ts": "2026-12-01T23:18:50.579532"
   }
 }
