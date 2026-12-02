@@ -1,9 +1,4 @@
 {
-  "82009": {
-    "sender": "onboarding@resend.dev",
-    "sender_raw": "Morning Report <onboarding@resend.dev>",
-    "seen_ts": "2026-11-05T15:06:22.024014+00:00"
-  },
   "82033": {
     "sender": "crew@hey.emergent.sh",
     "sender_raw": "Emergent <crew@hey.emergent.sh>",
@@ -1498,5 +1493,10 @@
     "sender": "jobalerts-noreply@linkedin.com",
     "sender_raw": "Сповіщення про вакансії LinkedIn<jobalerts-noreply@linkedin.com>",
     "seen_ts": "2026-12-02T14:14:54.070846+00:00"
+  },
+  "85451": {
+    "sender": "newsletters-noreply@linkedin.com",
+    "sender_raw": "Oleh Bezuhlyi через LinkedIn<newsletters-noreply@linkedin.com>",
+    "seen_ts": "2026-12-02T15:08:04.982990+00:00"
   }
 }
