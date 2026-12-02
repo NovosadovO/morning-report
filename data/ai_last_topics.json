@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-02t06_04_27_344449": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Наступна зміна\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе нічна зміна на заводі. Не забудь про неї.\",     \"",
+    "ts": "2026-12-02T06:04:27.344449"
+  },
+  "action_detect|2026-12-02t06_01_41_130158": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про 7 непрочитаних листів та ост",
+    "ts": "2026-12-02T06:01:41.130158"
+  },
+  "action_detect|2026-12-02t06_01_29_975794": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-02T06:01:29.975794"
+  },
+  "action_detect|2026-12-02t06_01_19_047042": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-03\", \"action_time\": \"09:00\", \"action_summary\": \"Має відбутися под",
+    "ts": "2026-12-02T06:01:19.047042"
+  },
   "proactive_actions|2026-12-02t06_00_19_948635": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-02\",     \"time\": \"\",     \"message\": \"Олеже, є непогашені стр",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страхування ва",
     "ts": "2026-12-01T23:49:42.823919"
-  },
-  "bills|2026-12-01t23_36_55_085069": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-01T23:36:55.085069"
-  },
-  "action_detect|2026-12-01t23_36_37_593694": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить аналіз ринку криптовалют, зокрема з",
-    "ts": "2026-12-01T23:36:37.593694"
-  },
-  "msg_crypto_move_truthfix|2026-12-01t23_36_26_152427": {
-    "topic": "MSG_CRYPTO_MOVE/truthfix",
-    "gist": "- NEAR демонструє зростання на 7.4% за останні 24 години, досягнувши ціни $3.23. Це зростання відбувається на тлі загальної стабільності або невеликих коливань ",
-    "ts": "2026-12-01T23:36:26.152427"
-  },
-  "msg_crypto_move|2026-12-01t23_36_08_579840": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "📈 NEAR демонструє помітне зростання на 5.5% за останні 24 години, досягнувши ціни $3.22, що робить його одним із позитивних винятків на ринку. Це зростання відб",
-    "ts": "2026-12-01T23:36:08.579840"
   }
 }
