@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-17T21:11:54.939267+00:00",
-      "category": "event_done",
-      "question": "📅 💈 Спрей для волосся ❌\nПланувалась до 20:40 — виконано?",
-      "answer": "no"
-    },
-    {
       "ts": "2026-09-17T22:08:47.287836+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14728,6 +14722,16 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "pm_skip_0212f646d1"
+    },
+    {
+      "ts": "2026-12-02T04:30:27.487451+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплатити страховку PZ",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-02"
+      }
     }
   ]
 }
