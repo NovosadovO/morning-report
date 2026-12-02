@@ -298,5 +298,10 @@
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: Meta Account Operations Specialist від Orange Trail та JR-233037 Product Owner від Cust",
     "ts": "2026-12-02T19:14:35.577251"
+  },
+  "action_detect|2026-12-03t00_16_12_906629": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-03T00:16:12.906629"
   }
 }
