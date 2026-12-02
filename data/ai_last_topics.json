@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-02t17_15_33_339708": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надаються посилання на дві вакансії: \\\"Operational Excellence Specialist\\\" від GN",
+    "ts": "2026-12-02T17:15:33.339708"
+  },
+  "selfact|2026-12-02t17_10_54_441249": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Надійшов лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066BI). Це нагадування про опл",
+    "ts": "2026-12-02T17:10:54.441249"
+  },
   "healthai|2026-12-02t17_09_31_672379": {
     "topic": "healthai",
     "gist": "🌙 Body Battery: <b>62</b>/100. Покажчик відновлення вищий за мінімальне значення (15), що свідчить про позитивну динаміку. Перевірити рівень після нічної зміни.",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страхування вашого авто (EČV LE066BI). Є два листи: одне сповіщення про оплату та од",
     "ts": "2026-12-02T03:12:46.525721"
-  },
-  "action_detect|2026-12-02t03_01_37_651938": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-29\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є подія '",
-    "ts": "2026-12-02T03:01:37.651938"
-  },
-  "action_detect|2026-12-02t03_01_26_628092": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-02T03:01:26.628092"
   }
 }
