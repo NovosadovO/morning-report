@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-02t03_37_05_139789": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-02T03:37:05.139789"
+  },
   "selfact|2026-12-02t03_28_32_506935": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про платіж за страховку\",     \"text\": \"Привіт, Олеже! Нагадую, що 4 листопада тобі потрібно перевірити ста",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-01T21:02:01.463276"
-  },
-  "action_detect|2026-12-01t21_01_50_473408": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-01T21:01:50.473408"
   }
 }
