@@ -1,4 +1,14 @@
 {
+  "deadlines|2026-12-02t04_04_29_810088": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-02T04:04:29.810088"
+  },
+  "people|2026-12-02t04_02_48_139465": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Аналізи для Olexiho\",   ",
+    "ts": "2026-12-02T04:02:48.139465"
+  },
   "selfact|2026-12-02t03_59_31_979206": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок нічної зміни\",     \"text\": \"Олеже, твоя нічна зміна на заводі починається о 17:00.\",     \"date\": \"20",
@@ -288,15 +298,5 @@
     "topic": "bills",
     "gist": "[]",
     "ts": "2026-12-01T21:36:11.700649"
-  },
-  "selfact|2026-12-01t21_29_56_420636": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: Потрібно сплатити страховку\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страховки PZ 6641172176",
-    "ts": "2026-12-01T21:29:56.420636"
-  },
-  "selfact|2026-12-01t21_14_09_330918": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"LinkedIn надіслав сповіщення про вакансію Senior Developer - Digital Wealth & Brokerage в Bitcoin Suisse. Можли",
-    "ts": "2026-12-01T21:14:09.330918"
   }
 }
