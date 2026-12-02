@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-03t00_25_06_907299": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Повідомлення від KOOPERATIVA\",     \"text\": \"Олеже, ти отримав повідомлення від KOOPERATIVA щодо страховки PZ 6",
+    "ts": "2026-12-03T00:25:06.907299"
+  },
+  "action_detect|2026-12-03t00_16_35_021851": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-28\", \"action_time\": \"00:00\", \"action_summary\": \"Занотувати подію ",
+    "ts": "2026-12-03T00:16:35.021851"
+  },
+  "action_detect|2026-12-03t00_16_23_974401": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про здоров'я та біговий трекер, що включає да",
+    "ts": "2026-12-03T00:16:23.974401"
+  },
+  "action_detect|2026-12-03t00_16_12_906629": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-03T00:16:12.906629"
+  },
   "selfact|2026-12-03t00_09_21_920074": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -278,30 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Початок нічної зміни на Minebea Mitsumi\",   \"action_date\": \"2023-12-02\",   \"action_time\": \"18:00\",   \"",
     "ts": "2026-12-02T19:33:05.667443"
-  },
-  "msg_event_soon|2026-12-02t19_32_55_709909": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "⏰ **18:00 — початок нічної зміни на Minebea Mitsumi.**  Це якраз той час, коли варто переключити фокус на робочі завдання. Враховуючи, що сьогодні вже 2 грудня,",
-    "ts": "2026-12-02T19:32:55.709909"
-  },
-  "selfact|2026-12-02t19_32_16_079345": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA з нагадуванням про оплату обов'язкового страхування транспортного засобу (EČV LE0",
-    "ts": "2026-12-02T19:32:16.079345"
-  },
-  "selfact|2026-12-02t19_16_30_632632": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Надійшов новий лист від KOOPERATIVA стосовно обов'язкового страхування цивільної відповідальност",
-    "ts": "2026-12-02T19:16:30.632632"
-  },
-  "email_ai_item|2026-12-02t19_14_35_577251": {
-    "topic": "email_ai_item",
-    "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: Meta Account Operations Specialist від Orange Trail та JR-233037 Product Owner від Cust",
-    "ts": "2026-12-02T19:14:35.577251"
-  },
-  "action_detect|2026-12-03t00_16_12_906629": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-03T00:16:12.906629"
   }
 }
