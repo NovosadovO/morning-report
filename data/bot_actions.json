@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олег, твоя наступна зміна — нічна, 01.12, о 17:00.",
-      "detail": "Календар на 7 днів вказує на нічну зміну 01.12 о 17:00.",
-      "module": "selfact",
-      "ts": "2026-11-28T01:28:56"
-    },
-    {
-      "kind": "notify",
       "what": "Олеже, твоя рання зміна на заводі сьогодні, 28.11, починаєть",
       "detail": "Олег має ранкову зміну о 05:00 сьогодні, 28.11.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-02T21:06:39"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-02",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-02T21:10:11"
     }
   ]
 }
