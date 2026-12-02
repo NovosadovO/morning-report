@@ -338,6 +338,45 @@
       "kind": "day_mode",
       "text": "⚡ ЯК ТИ СЬОГОДНІ?\n━━━━━━━━━━━━━━━━━━━━\n🌙 Сьогодні нічна зміна (17:30–06:00)\n\nСкажи одним дотиком — і я перебудую план дня під твій реальний стан, а не під ідеальний.",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-02T15:14:55.062222",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Junior Content Manager (m/w/d) в globe personal services»\n\n<i>«Сповіщення про вакансії в Vienna            \r\nJunior Content Manager (m/w/d)\r\nglobe personal services\r\nVienna, Austria\r\n\r\nЦя компанія активно наймає персонал\r\nПодати заявку за допомогою резюме і профілю\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4494874070/?trackingId=yBSP%2BPUuV...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85443"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85443"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85443"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85443"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85443"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85443"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
