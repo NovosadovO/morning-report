@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-02t03_01_15_686916": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Google AI Plus subscription payment\", \"action_date\": \"2023-12-04\", \"action_time\": null, \"action_summary\": \"Списання",
+    "ts": "2026-12-02T03:01:15.686916"
+  },
+  "proactive_actions|2026-12-02t03_00_20_991438": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-02\",     \"time\": \"\",     \"message\": \"Олеже, тобі при",
+    "ts": "2026-12-02T03:00:20.991438"
+  },
   "selfact|2026-12-02t02_56_38_626084": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, нагадую, що сьогодні о 17:00 починається нічна зміна.\",     \"date\": \"2026-",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-01T21:00:46.718136"
-  },
-  "action_detect|2026-12-01t21_00_35_685384": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про день Олега та збереженою ",
-    "ts": "2026-12-01T21:00:35.685384"
-  },
-  "selfact|2026-12-01t20_59_07_203651": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до закінчення терміну",
-    "ts": "2026-12-01T20:59:07.203651"
   }
 }
