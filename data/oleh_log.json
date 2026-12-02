@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "email_delete_81486",
-      "label": "🗑 Видалити",
-      "ts": "2026-10-27T21:13:42"
-    },
-    {
-      "t": "btn",
       "data": "habit_no_invest",
       "label": "❌ Ні",
       "ts": "2026-10-27T21:14:38"
@@ -7199,6 +7193,12 @@
       "data": "habit_no_cardio_np",
       "label": "❌",
       "ts": "2026-12-01T23:51:49"
+    },
+    {
+      "t": "btn",
+      "data": "rx_done_a12208b35e",
+      "label": "✅ Опрацював",
+      "ts": "2026-12-02T02:57:43"
     }
   ]
 }
