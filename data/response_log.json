@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-18T20:00:48.145961+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_moved_3f19f45a9c"
-    },
-    {
       "ts": "2026-09-18T20:02:17.974796+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14730,6 +14724,16 @@
       "extra": {
         "kind": "reminder",
         "date": "2026-12-02"
+      }
+    },
+    {
+      "ts": "2026-12-02T18:00:33.523227+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист про аналізи",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-03"
       }
     }
   ]
