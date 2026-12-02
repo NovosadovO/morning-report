@@ -147,5 +147,19 @@
     "relation": "робота",
     "silence": 15,
     "ts": "2026-12-01T06:02:52.323971+00:00"
+  },
+  "0d8d7c86b2": {
+    "email": "info@dekoracnyservis.sk",
+    "name": "Dekoračný servis",
+    "topics": [
+      "попередня калькуляція"
+    ],
+    "next_step": "Написати Dekoračný servis, щоб дізнатися статус попередньої калькуляції.",
+    "open_question": "",
+    "my_promises": [],
+    "their_promises": [],
+    "relation": "сервіс",
+    "silence": 135,
+    "ts": "2026-12-02T22:03:04.761366+00:00"
   }
 }
