@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-19T20:35:32.838926+00:00",
-      "category": "event_done",
-      "question": "📅 🍵 Трав'яний чай ❌\nПланувалась до 20:40 — виконано?",
-      "answer": "no"
-    },
-    {
       "ts": "2026-09-19T20:35:34.918255+00:00",
       "category": "event_done",
       "question": "📅 🧖 Сауна ❌\nПланувалась до 20:40 — виконано?",
@@ -14735,6 +14729,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-02T23:08:21.007134+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "pm_skip_0d8d7c86b2"
     }
   ]
 }
