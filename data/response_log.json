@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-19T20:35:05.481212+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_run"
-    },
-    {
       "ts": "2026-09-19T20:35:08.847722+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14735,6 +14729,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_8651dab8a7"
+    },
+    {
+      "ts": "2026-12-02T21:28:20.142383+00:00",
+      "category": "confirm",
+      "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
+      "answer": "yes"
     }
   ]
 }
