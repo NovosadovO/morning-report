@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-02t19_06_29_349624": {
+    "topic": "healthai",
+    "gist": "🌙 Нічна зміна триває, і поки що твоя вага 84.1 кг, що на 9.1 кг більше за ціль 75 кг, хоча дані за минулий день. Цікаво, що середня вага за 7 днів становить 84.",
+    "ts": "2026-12-02T19:06:29.349624"
+  },
+  "deadlines|2026-12-02t19_04_49_566721": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-02T19:04:49.566721"
+  },
   "selfact|2026-12-02t19_01_19_145186": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали листа від KOOPERATIVA щодо обов'язкового страхув",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-02T06:01:29.975794"
-  },
-  "action_detect|2026-12-02t06_01_19_047042": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-12-03\", \"action_time\": \"09:00\", \"action_summary\": \"Має відбутися под",
-    "ts": "2026-12-02T06:01:19.047042"
-  },
-  "proactive_actions|2026-12-02t06_00_19_948635": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-02\",     \"time\": \"\",     \"message\": \"Олеже, є непогашені стр",
-    "ts": "2026-12-02T06:00:19.948635"
   }
 }
