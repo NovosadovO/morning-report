@@ -281,6 +281,45 @@
       "kind": "chunk",
       "text": "🥗 <b>Обід!</b>\n\nЧас заправитись 🍽\n• Тарілка: ½ овочі, ¼ білок, ¼ крупи\n• Не переїдай — вечеря ще буде\n\n<i>Слідкуй за порціями → 75 кг реальні!</i>",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-02T13:14:30.631867",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Project Engineer в Hitachi Energy»\n\n<i>«Сповіщення про вакансії в Košice            \r\nProject Engineer\r\nHitachi Energy\r\nKošice\r\n\r\nЦя компанія активно наймає персонал\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4427901235/?trackingId=fLqSK4V89IJulqa1%2FottHA%3D%3D&amp;refId=qwGIKq89j9jX5pz9eZC8Sg%3D%3D&amp;lipi=urn%3Ali%3Apage%3...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85431"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85431"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85431"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85431"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85431"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85431"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
