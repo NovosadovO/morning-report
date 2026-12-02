@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_no_tea",
-      "label": "❌ Ні",
-      "ts": "2026-10-30T20:48:05"
-    },
-    {
-      "t": "btn",
       "data": "habit_no_run",
       "label": "❌ Ні",
       "ts": "2026-10-30T20:48:07"
@@ -7199,6 +7193,12 @@
       "data": "habit_no_cardio_np",
       "label": "❌",
       "ts": "2026-12-02T21:32:39"
+    },
+    {
+      "t": "btn",
+      "data": "rx_later_532d1df6af",
+      "label": "⏰ Пізніше",
+      "ts": "2026-12-02T21:35:52"
     }
   ]
 }
