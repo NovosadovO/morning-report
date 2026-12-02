@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-19T15:33:17.146662+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "ONDO (твоя позиція) виріс на 6.4% за 24 години (зараз $0.42277)"
-    },
-    {
       "ts": "2026-09-19T20:34:50.941528+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14735,6 +14729,12 @@
       "category": "confirm",
       "question": "gate_fu_skip: 📭 ЧЕКАЄШ ВІДПОВІДЬ 9 дн.",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-02T21:26:49.504816+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "fu_skip_f75b991361"
     }
   ]
 }
