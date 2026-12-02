@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-18T04:55:57.374541+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_ok_0a0b8e8854"
-    },
-    {
       "ts": "2026-09-18T04:55:58.168133+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14737,6 +14731,12 @@
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-02T07:31:11.231112+00:00",
+      "category": "proactive_action",
+      "question": "Кнопка пропозиції",
+      "answer": "pa_skip_880cd69da7"
     }
   ]
 }
