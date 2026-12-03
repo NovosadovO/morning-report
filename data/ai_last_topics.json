@@ -1,4 +1,9 @@
 {
+  "healthideas|2026-12-03t13_49_21_025861": {
+    "topic": "healthideas",
+    "gist": "Олега, ти чудово впорався з денною нормою кроків, перетнувши відмітку 9249, що більше за 8000. Це плюс до твоєї цілі 75 кг.  Після нічної зміни BODY BATTERY ста",
+    "ts": "2026-12-03T13:49:21.025861"
+  },
   "bills|2026-12-03t13_40_28_924210": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Планування бігу\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Олег планує біг н",
     "ts": "2026-12-03T09:00:21.457585"
-  },
-  "action_detect|2026-12-03t09_00_10_526565": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про оподаткування крипто",
-    "ts": "2026-12-03T09:00:10.526565"
   }
 }
