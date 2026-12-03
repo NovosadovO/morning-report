@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-03t13_00_30_365080": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про правильне харчування під час обіду та",
+    "ts": "2026-12-03T13:00:30.365080"
+  },
   "selfact|2026-12-03t12_48_35_873204": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, ти отримав кілька сповіщень від KOOPERATIVA щодо стра",
@@ -293,10 +298,5 @@
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"<b>SOL</b> показав падіння на <b>-6.40%</b> за 24 години, що значно сильніше за падіння BTC (<b>-5.03%</b>). Цей рух виходить за рамки норм",
     "ts": "2026-12-03T08:00:54.699854"
-  },
-  "selfact|2026-12-03t07_55_02_608677": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Привіт, Олег! Отримав листа від KOOPERATIVA щодо обов'язкового страх",
-    "ts": "2026-12-03T07:55:02.608677"
   }
 }
