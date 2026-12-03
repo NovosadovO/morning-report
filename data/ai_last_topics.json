@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-03t11_11_50_278760": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Зважитись\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Зваж себе зараз.\"} ```",
+    "ts": "2026-12-03T11:11:50.278760"
+  },
+  "healthai_truthfix|2026-12-03t11_05_44_524415": {
+    "topic": "healthai/truthfix",
+    "gist": "Твій пульс спокою становить 53 уд/хв, а показник HRV — 46 мс. Ці дані були зафіксовані 2 грудня 2026 року.",
+    "ts": "2026-12-03T11:05:44.524415"
+  },
   "healthai|2026-12-03t11_05_33_711602": {
     "topic": "healthai",
     "gist": "🌙 Твій організм зараз відновлюється після нічної зміни. На цьому тлі, пульс спокою 53 уд/хв та HRV 46 мс (обидва показники за 2026-12-02) свідчать про потенційн",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист про оплату страховки PZ 6641172176 від KOOPERATIVA. Переглянь, будь ласка, щоб уникнути протермін",
     "ts": "2026-12-03T06:20:35.852625"
-  },
-  "action_detect|2026-12-03t06_16_28_650680": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
-    "ts": "2026-12-03T06:16:28.650680"
-  },
-  "action_detect|2026-12-03t06_16_16_813363": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T06:16:16.813363"
   }
 }
