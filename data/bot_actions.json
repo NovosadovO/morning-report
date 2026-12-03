@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-28",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-11-28T08:45:45"
-    },
-    {
       "kind": "notify",
       "what": "Надійшов лист від Maroš Sivák з аналізами для Olexiho. Перег",
       "detail": "Отримано лист з аналізами, який потребує уваги.",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-03T07:10:54"
+    },
+    {
+      "kind": "notify",
+      "what": "Олег, у тебе незабаром нічна зміна. Вона починається о 17:00",
+      "detail": "Календар на 7 днів показує нічну зміну 09.12 о 17:00.",
+      "module": "selfact",
+      "ts": "2026-12-03T07:23:22"
     }
   ]
 }
