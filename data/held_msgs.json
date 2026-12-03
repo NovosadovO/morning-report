@@ -50,6 +50,45 @@
           ]
         ]
       }
+    },
+    {
+      "ts": "2026-12-03T23:14:52.155542",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Technical Analyst (all humans) в Erste Bank und Sparkasse»\n\n<i>«Сповіщення про вакансії в Košice            \r\nTechnical Analyst (all humans)\r\nErste Bank und Sparkasse\r\nKošice\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4495191597/?trackingId=rbP6%2F1iZUFjowm0kefgBKQ%3D%3D&amp;refId=bFR%2B5ARYO%2B87UvA083MRkQ%3D%3D&amp;lipi=urn%3Ali%3Apage%3Aemail_emai...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85661"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85661"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85661"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85661"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85661"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85661"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
