@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-03t06_20_35_852625": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист про оплату страховки PZ 6641172176 від KOOPERATIVA. Переглянь, будь ласка, щоб уникнути протермін",
+    "ts": "2026-12-03T06:20:35.852625"
+  },
+  "action_detect|2026-12-03t06_16_28_650680": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
+    "ts": "2026-12-03T06:16:28.650680"
+  },
+  "action_detect|2026-12-03t06_16_16_813363": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-03T06:16:16.813363"
+  },
+  "action_detect|2026-12-03t06_16_05_923125": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-03T06:16:05.923125"
+  },
   "action_detect|2026-12-03t06_15_48_018113": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити проживання в Кошіце\",   \"action_date\": \"2023-12-15\",   \"action_time\": null,   \"action_summary",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "📬 від Notifikácie KOOPERATIVA → сповіщення про потребу оплати страховки ОСЦПВ для авто з номером LE066BI. Треба перевірити, чи вже сплачено. 📬 від Notifikácie K",
     "ts": "2026-12-03T00:02:08.975084"
-  },
-  "action_detect|2026-12-03t00_01_31_023653": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-28\", \"action_time\": \"09:00\", \"action_summary\": \"Занотувати подію ",
-    "ts": "2026-12-03T00:01:31.023653"
-  },
-  "action_detect|2026-12-03t00_01_19_959322": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про здоров'я та біговий трекер, який включає ",
-    "ts": "2026-12-03T00:01:19.959322"
-  },
-  "action_detect|2026-12-03t00_01_09_450816": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-28\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
-    "ts": "2026-12-03T00:01:09.450816"
-  },
-  "proactive_actions|2026-12-03t00_00_18_283796": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, є сповіщення про",
-    "ts": "2026-12-03T00:00:18.283796"
   }
 }
