@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t10_44_43_977770": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, у тебе незабаром ранкова зміна. Вона починається о 05:00.\",     \"why\": \"Наступна зміна Олега — ранкова, я",
+    "ts": "2026-12-03T10:44:43.977770"
+  },
   "email_ai_item|2026-12-03t10_39_34_087641": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це інформаційний лист від Reserved щодо святкового дрес-коду на грудень. Лист містить пропозиції щодо одягу для вечірок, зокрема з блискітками ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-14\",   \"action_time\": \"09:00\",   \"action_summary\":",
     "ts": "2026-12-03T06:01:31.265469"
-  },
-  "action_detect|2026-12-03t06_01_19_687125": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T06:01:19.687125"
   }
 }
