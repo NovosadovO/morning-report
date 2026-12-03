@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T06:29:40.804902+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Відповісти на лист від Profesia.sk",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-20"
-      }
-    },
-    {
       "ts": "2026-09-20T06:29:44.828432+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14748,6 +14738,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-03T21:20:05.474813+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_spray"
     }
   ]
 }
