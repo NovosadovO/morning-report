@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-03t06_05_37_215918": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Не забудь, що завтра, 5 грудня, у тебе ранкова зміна о 05:00. Потрібно виїжджати заздалегідь, що",
+    "ts": "2026-12-03T06:05:37.215918"
+  },
+  "action_detect|2026-12-03t06_01_31_265469": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-14\",   \"action_time\": \"09:00\",   \"action_summary\":",
+    "ts": "2026-12-03T06:01:31.265469"
+  },
+  "action_detect|2026-12-03t06_01_19_687125": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-03T06:01:19.687125"
+  },
+  "action_detect|2026-12-03t06_01_08_620996": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-03T06:01:08.620996"
+  },
+  "proactive_actions|2026-12-03t06_00_46_841296": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страхування PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, надійш",
+    "ts": "2026-12-03T06:00:46.841296"
+  },
   "selfact|2026-12-03t05_50_03_332920": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається рання зміна на заводі. Час виходити.\",     \"why\": \"Наступна зміна Олега починається о 05:00 05.12.",
@@ -273,35 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату страховки\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан страхо",
     "ts": "2026-12-02T23:54:08.459822"
-  },
-  "bills|2026-12-02t23_39_11_764411": {
-    "topic": "bills",
-    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"EUR\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, ",
-    "ts": "2026-12-02T23:39:11.764411"
-  },
-  "selfact|2026-12-02t23_38_48_596990": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе нічна зміна сьогодні, 2 грудня. Вона розпочалася о 17:00. Нагадую, що ти вже встиг випити вітаміни та тр",
-    "ts": "2026-12-02T23:38:48.596990"
-  },
-  "action_detect|2026-12-02t23_30_36_581084": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Віддати гроші за квартиру\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": ",
-    "ts": "2026-12-02T23:30:36.581084"
-  },
-  "selfact|2026-12-02t23_23_25_086344": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про зміни на заводі\",     \"text\": \"Олеже, ти на нічній зміні сьогодні, 2 грудня. Зміна триває до р",
-    "ts": "2026-12-02T23:23:25.086344"
-  },
-  "email_ai_item|2026-12-02t23_14_58_646930": {
-    "topic": "email_ai_item",
-    "gist": "{   \"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надаються посилання на дві вакансії: 'Director of Operations' від Globe 24-7 у Португалії",
-    "ts": "2026-12-02T23:14:58.646930"
-  },
-  "proactive_actions|2026-12-03t06_00_46_841296": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страхування PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, надійш",
-    "ts": "2026-12-03T06:00:46.841296"
   }
 }
