@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-03t09_25_27_008496": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо страховки\",     \"text\": \"Виявлено лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066",
+    "ts": "2026-12-03T09:25:27.008496"
+  },
+  "action_detect|2026-12-03t09_10_57_818427": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-03T09:10:57.818427"
+  },
   "selfact|2026-12-03t09_10_19_743051": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexiho. Можливо, варто звернути увагу.\",     \"mail_uid\": \"82454\"",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Актуальна інформація щодо страхування\",     \"text\": \"Олеже, є лист від KOOPERATIVA щодо страхування PZ 6641172176 (EČV",
     "ts": "2026-12-03T05:03:52.544614"
-  },
-  "selfact|2026-12-03t04_48_21_350485": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав лист від Maroš Sivák з аналізами для Olexiho. Лист містить два аналізи: INTF Dynamic ETF vs. VUB та INTF Dyn",
-    "ts": "2026-12-03T04:48:21.350485"
-  },
-  "selfact|2026-12-03t04_33_01_870353": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нагадування про ранкову зміну\",     \"text\": \"Олег, завтра, 5 грудня, у тебе ранкова зміна о 05:00. Не забудь про неї",
-    "ts": "2026-12-03T04:33:01.870353"
   }
 }
