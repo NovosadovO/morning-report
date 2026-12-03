@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-03t21_00_29_109241": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про енергію, зроблені справи ",
+    "ts": "2026-12-03T21:00:29.109241"
+  },
   "selfact|2026-12-03t20_52_09_693518": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо страхування вашо",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, тобі надійшов лист від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Також є лист з подякою за оплату. ",
     "ts": "2026-12-03T15:40:01.742192"
-  },
-  "action_detect|2026-12-03t15_37_15_846408": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-28\", \"action_time\": \"09:00\", \"action_summary\": \"Занотувати подію ",
-    "ts": "2026-12-03T15:37:15.846408"
   }
 }
