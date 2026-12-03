@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-03t10_39_34_087641": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це інформаційний лист від Reserved щодо святкового дрес-коду на грудень. Лист містить пропозиції щодо одягу для вечірок, зокрема з блискітками ",
+    "ts": "2026-12-03T10:39:34.087641"
+  },
   "selfact|2026-12-03t10_28_59_375076": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Маєш лист від KOOPERATIVA щодо страховки автомобіля (EČV LE066BI). Судячи з інших листів, ти вже оплачував цю страховку",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-03T06:01:19.687125"
-  },
-  "action_detect|2026-12-03t06_01_08_620996": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-03T06:01:08.620996"
   }
 }
