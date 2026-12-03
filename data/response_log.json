@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T07:59:38.648162+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути пропозиції роботи",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-20"
-      }
-    },
-    {
       "ts": "2026-09-20T07:59:42.967448+00:00",
       "category": "proactive_offer",
       "question": "Пропоную додати в календар",
@@ -14740,6 +14730,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_invest"
+    },
+    {
+      "ts": "2026-12-03T21:20:29.733994+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
