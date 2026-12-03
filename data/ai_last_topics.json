@@ -1,4 +1,19 @@
 {
+  "healthai|2026-12-03t11_05_33_711602": {
+    "topic": "healthai",
+    "gist": "🌙 Твій організм зараз відновлюється після нічної зміни. На цьому тлі, пульс спокою 53 уд/хв та HRV 46 мс (обидва показники за 2026-12-02) свідчать про потенційн",
+    "ts": "2026-12-03T11:05:33.711602"
+  },
+  "action_detect|2026-12-03t11_00_21_832758": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-03T11:00:21.832758"
+  },
+  "selfact|2026-12-03t10_59_46_131136": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Нагадую, що завтра, 5 грудня, у тебе ранкова зміна о 05:00. Не забудь про неї!\",     \"why\": \"Ная",
+    "ts": "2026-12-03T10:59:46.131136"
+  },
   "action_detect|2026-12-03t10_57_57_143623": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-28\",   \"action_time\": \"09:00\",   \"action_summary\":",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-03T06:16:16.813363"
-  },
-  "action_detect|2026-12-03t06_16_05_923125": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T06:16:05.923125"
-  },
-  "action_detect|2026-12-03t06_15_48_018113": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити проживання в Кошіце\",   \"action_date\": \"2023-12-15\",   \"action_time\": null,   \"action_summary",
-    "ts": "2026-12-03T06:15:48.018113"
-  },
-  "selfact|2026-12-03t06_05_37_215918": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Не забудь, що завтра, 5 грудня, у тебе ранкова зміна о 05:00. Потрібно виїжджати заздалегідь, що",
-    "ts": "2026-12-03T06:05:37.215918"
   }
 }
