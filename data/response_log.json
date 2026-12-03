@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-19T21:29:49.273564+00:00",
-      "category": "proactive_offer",
-      "question": "Лист чекає на відповідь",
-      "answer": "Відповісти на лист про нові квартири",
-      "extra": {
-        "kind": "reply",
-        "date": "2026-09-19"
-      }
-    },
-    {
       "ts": "2026-09-19T21:59:24.584942+00:00",
       "category": "confirm",
       "question": "gate_email_star: Google Cloud Platform & APIs: ми отримали Ваш платіж для дом",
@@ -14747,6 +14737,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити страховку PZ 6641172176",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "ts": "2026-12-03T06:00:54.532855+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплатити страхування PZ 6641172176",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-03"
