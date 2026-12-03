@@ -1,4 +1,9 @@
 {
+  "msg_crypto_move|2026-12-03t03_37_51_346742": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "⚠️ Ринок криптовалют демонструє значне падіння, де HYPE вже втратив 5.3% за останні 24 години, а загальна динаміка серед ключових активів також переважно негати",
+    "ts": "2026-12-03T03:37:51.346742"
+  },
   "selfact|2026-12-03t03_31_45_339335": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Знайдено лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE06",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформації про Ол",
     "ts": "2026-12-02T21:02:29.080465"
-  },
-  "action_detect|2026-12-02t21_02_18_105146": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-02T21:02:18.105146"
   }
 }
