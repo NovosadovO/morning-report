@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-19T21:29:40.415799+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Нагадати про реєстрацію до дерматолога",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-19"
-      }
-    },
-    {
       "ts": "2026-09-19T21:29:44.898076+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14747,6 +14737,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Відповісти на аналізи",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "ts": "2026-12-03T04:30:27.313517+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на аналіз від Maroš Sivák",
       "extra": {
         "kind": "reply",
         "date": "2026-12-03"
