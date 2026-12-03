@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-03t19_22_54_696178": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-28\", \"action_time\": \"09:00\", \"action_summary\": \"Занотувати подію ",
+    "ts": "2026-12-03T19:22:54.696178"
+  },
   "selfact|2026-12-03t19_17_45_962806": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від Blockworks з темою \\\"Inside the DAS NYC VIP Pass\\\" містить посилання на онлайн-версію статті. Також присутня інформація про попередні ",
     "ts": "2026-12-03T15:04:11.972745"
-  },
-  "action_detect|2026-12-03t15_03_45_640432": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити рахунки та підписки\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary",
-    "ts": "2026-12-03T15:03:45.640432"
   }
 }
