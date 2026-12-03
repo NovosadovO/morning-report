@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-03t15_50_11_661657": {
+    "topic": "email_ai_item",
+    "gist": "{ \"description\": \"Це інформаційний лист від LinkedIn про групу \\\"AI Innovators Network for Artificial Intelligence, ChatGPT, Claude, Gemini, Perplexity & Copilo",
+    "ts": "2026-12-03T15:50:11.661657"
+  },
+  "bills|2026-12-03t15_40_58_281493": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-03T15:40:58.281493"
+  },
   "selfact|2026-12-03t15_40_01_742192": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, тобі надійшов лист від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Також є лист з подякою за оплату. ",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав сповіщення про оплату страховки PZ для авто з номером LE066BI від KOOPERATIVA. Також є сповіщення про",
     "ts": "2026-12-03T11:47:12.697718"
-  },
-  "email_ai_item|2026-12-03t11_45_17_721883": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Це інформаційний лист від Forbes через LinkedIn, який анонсує статтю про Воррена Баффета, порівнюючи його філантропію з іншими відом",
-    "ts": "2026-12-03T11:45:17.721883"
-  },
-  "bills|2026-12-03t11_40_23_280097": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-03T11:40:23.280097"
   }
 }
