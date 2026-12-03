@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t18_46_05_312881": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація від KOOPERATIVA\",     \"text\": \"Отримано лист від Notifikácie KOOPERATIVA щодо обов'язкового",
+    "ts": "2026-12-03T18:46:05.312881"
+  },
   "selfact|2026-12-03t18_30_34_609912": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від Maroš Sivák з аналізами для Olexiho. Також є вкладення з документами про комісії та по",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют та рекомендації щодо дій з п",
     "ts": "2026-12-03T14:38:56.715557"
-  },
-  "msg_crypto_move_truthfix|2026-12-03t14_38_47_126331": {
-    "topic": "MSG_CRYPTO_MOVE/truthfix",
-    "gist": "📉 Криптовалютний ринок переживає значне падіння: Bitcoin (BTC) втратив 13.4% за останні 24 години, досягнувши ціни $51,713, а Ethereum (ETH) знизився на 9.0% до",
-    "ts": "2026-12-03T14:38:47.126331"
   }
 }
