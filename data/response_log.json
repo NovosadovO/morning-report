@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-19T21:29:44.898076+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Прийняти Armolopid Plus",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-19"
-      }
-    },
-    {
       "ts": "2026-09-19T21:29:49.273564+00:00",
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
@@ -14749,6 +14739,16 @@
       "answer": "Відповісти на аналіз від Maroš Sivák",
       "extra": {
         "kind": "reply",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "ts": "2026-12-03T04:30:34.698408+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити страховку PZ 6641172176",
+      "extra": {
+        "kind": "reminder",
         "date": "2026-12-03"
       }
     }
