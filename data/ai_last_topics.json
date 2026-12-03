@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-03t20_05_21_169825": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, прийшло сповіщення від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066BI). Можливо, це нагадування п",
+    "ts": "2026-12-03T20:05:21.169825"
+  },
+  "action_detect|2026-12-03t20_04_38_313682": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Доваленка під монітором\",   \"action_date\": \"2026-11-28\",   \"action_time\": \"09:00\",   \"action_summary\":",
+    "ts": "2026-12-03T20:04:38.313682"
+  },
+  "people|2026-12-03t20_02_54_124613": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Аналізи для Olexiho\",   ",
+    "ts": "2026-12-03T20:02:54.124613"
+  },
   "hcoach|2026-12-03t20_01_17_844083": {
     "topic": "hcoach",
     "gist": "Олеже, сьогодні 3 грудня, 20:03, і ми бачимо, що твій організм надсилає чіткі сигнали, які вимагають уваги, особливо з огляду на твій змінний графік роботи.  **",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити рахунок\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Потрібно",
     "ts": "2026-12-03T15:19:11.492781"
-  },
-  "action_detect|2026-12-03t15_19_00_428115": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T15:19:00.428115"
-  },
-  "action_detect|2026-12-03t15_18_49_481587": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-03T15:18:49.481587"
-  },
-  "action_detect|2026-12-03t15_18_38_469649": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-03T15:18:38.469649"
   }
 }
