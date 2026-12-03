@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t19_17_45_962806": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-03T19:17:45.962806"
+  },
   "calendar|2026-12-03t19_10_30_974455": {
     "topic": "calendar",
     "gist": "Олеже, бачу, що завтрашній день (4 грудня) у тебе вільний від запланованих подій, що є чудовою можливістю для фокусування на твоїх цілях! 💪 Особливо цінним буде",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити рахунки та підписки\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary",
     "ts": "2026-12-03T15:03:45.640432"
-  },
-  "action_detect|2026-12-03t15_03_34_500738": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз пошти та збережених даних про Олега.\"}",
-    "ts": "2026-12-03T15:03:34.500738"
   }
 }
