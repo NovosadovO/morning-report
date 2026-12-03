@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T05:01:37.024996+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "🚨 АНОМАЛІЯ: токенізований фонд FIGR_HELOC (Figure Heloc) зробив -1.50% за 24 години — такі інструменти мають стояти на м"
-    },
-    {
       "ts": "2026-09-20T06:29:40.804902+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14748,6 +14742,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_tea"
+    },
+    {
+      "ts": "2026-12-03T21:19:56.438816+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_sauna"
     }
   ]
 }
