@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-03t03_46_53_335415": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-03T03:46:53.335415"
+  },
+  "bills|2026-12-03t03_39_33_914617": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-03T03:39:33.914617"
+  },
+  "action_detect|2026-12-03t03_38_19_417146": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют та рекомендації щодо монітор",
+    "ts": "2026-12-03T03:38:19.417146"
+  },
+  "msg_crypto_move_truthfix|2026-12-03t03_38_07_253030": {
+    "topic": "MSG_CRYPTO_MOVE/truthfix",
+    "gist": "На тлі загального спаду на крипторинку, Hyperliquid (HYPE) втратив 4.72% за останні 24 години. Bitcoin (BTC) знизився на 0.8%, Ethereum (ETH) — на 0.72%. Інші а",
+    "ts": "2026-12-03T03:38:07.253030"
+  },
   "msg_crypto_move|2026-12-03t03_37_51_346742": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "⚠️ Ринок криптовалют демонструє значне падіння, де HYPE вже втратив 5.3% за останні 24 години, а загальна динаміка серед ключових активів також переважно негати",
@@ -278,25 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії від LinkedIn: \\\"Partner Sales Manager - IHV Alliances\\\" та \\\"Manager of Enterprise Open Source Sales T",
     "ts": "2026-12-02T21:14:07.245592"
-  },
-  "healthai|2026-12-02t21_06_35_534103": {
-    "topic": "healthai",
-    "gist": "🌙 Змінний графік триває, а твоя вага 84.1 кг (дані за 2026-12-01) залишається на 9.1 кг вищою за ціль 75 кг, при цьому тренд зростає.  *   **Вага:** 84.1 кг (ви",
-    "ts": "2026-12-02T21:06:35.534103"
-  },
-  "selfact|2026-12-02t21_05_18_501836": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення про оплату страхового полісу PZ 66411721",
-    "ts": "2026-12-02T21:05:18.501836"
-  },
-  "action_detect|2026-12-02t21_02_40_146855": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз дня Олега, який включає поради щодо фінансі",
-    "ts": "2026-12-02T21:02:40.146855"
-  },
-  "action_detect|2026-12-02t21_02_29_080465": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформації про Ол",
-    "ts": "2026-12-02T21:02:29.080465"
   }
 }
