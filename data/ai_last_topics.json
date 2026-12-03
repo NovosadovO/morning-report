@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t10_28_59_375076": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Маєш лист від KOOPERATIVA щодо страховки автомобіля (EČV LE066BI). Судячи з інших листів, ти вже оплачував цю страховку",
+    "ts": "2026-12-03T10:28:59.375076"
+  },
   "selfact|2026-12-03t10_13_00_157163": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе незабаром рання зміна. Вона починається о 05:00 5 грудня.\",     \"why\": \"Наступна зміна Олега - ра",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-03T06:01:08.620996"
-  },
-  "proactive_actions|2026-12-03t06_00_46_841296": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страхування PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, надійш",
-    "ts": "2026-12-03T06:00:46.841296"
   }
 }
