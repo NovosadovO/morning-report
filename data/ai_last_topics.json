@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-03t03_15_43_320140": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066BI). Це вже не перший лист, тому варто зве",
+    "ts": "2026-12-03T03:15:43.320140"
+  },
+  "action_detect|2026-12-03t03_01_31_429224": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформаці",
+    "ts": "2026-12-03T03:01:31.429224"
+  },
+  "action_detect|2026-12-03t03_01_20_366714": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-03T03:01:20.366714"
+  },
+  "action_detect|2026-12-03t03_01_09_334299": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-03T03:01:09.334299"
+  },
+  "proactive_actions|2026-12-03t03_00_17_002435": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочи",
+    "ts": "2026-12-03T03:00:17.002435"
+  },
   "selfact|2026-12-03t03_00_05_455972": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Потрібно звернути увагу на страховку авто\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кі",
@@ -273,30 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-02T21:02:07.129435"
-  },
-  "briefing|2026-12-02t21_01_56_590202": {
-    "topic": "briefing",
-    "gist": "🧭 Нічна зміна триває, Олеже. Останні дані Garmin станом на вчора (01.12) показують, що твоя вага становить 84.1 кг, це на 9.1 кг більше за цільові 75 кг, а трен",
-    "ts": "2026-12-02T21:01:56.590202"
-  },
-  "themes_ai|2026-12-02t21_01_47_103026": {
-    "topic": "themes_ai",
-    "gist": "⚡️ Олег, ти зараз на нічній зміні, яка триватиме до 06:00. Твої цілі — фінансова незалежність, схуднення до 75 кг, нова робота та здоровий спосіб життя — вимага",
-    "ts": "2026-12-02T21:01:47.103026"
-  },
-  "action_detect|2026-12-02t21_00_45_428321": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це нагадування про перекус під час зміни, що складаєт",
-    "ts": "2026-12-02T21:00:45.428321"
-  },
-  "action_detect|2026-12-02t21_00_34_469293": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про день та збережено",
-    "ts": "2026-12-02T21:00:34.469293"
-  },
-  "selfact|2026-12-02t20_50_20_168259": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Є лист від Maroš Sivák з аналізом для Олега. Також є вкладення з документами про комісії та порожнє бланкове по",
-    "ts": "2026-12-02T20:50:20.168259"
   }
 }
