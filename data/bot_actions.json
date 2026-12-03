@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-28",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-11-28T07:00:24"
-    },
-    {
       "kind": "hcoach",
       "what": "morning_plan",
       "detail": "ранковий план здоров'я",
@@ -2799,6 +2792,13 @@
       "detail": "Наявний дедлайн 'Підписка Strava — оновлення платіжної інформації' від 04.08, який вимагає оновити платіжну інформацію.",
       "module": "selfact",
       "ts": "2026-12-03T02:45:08"
+    },
+    {
+      "kind": "notify",
+      "what": "Перевірка страховки авто",
+      "detail": "Заплановане нагадування від 2026-11-04T10:00:00 про перевірку страховки авто.",
+      "module": "selfact",
+      "ts": "2026-12-03T03:31:52"
     }
   ]
 }
