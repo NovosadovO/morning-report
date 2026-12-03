@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t03_31_45_339335": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Знайдено лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE06",
+    "ts": "2026-12-03T03:31:45.339335"
+  },
   "selfact|2026-12-03t03_15_43_320140": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066BI). Це вже не перший лист, тому варто зве",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-02T21:02:18.105146"
-  },
-  "action_detect|2026-12-02t21_02_07_129435": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-02T21:02:07.129435"
   }
 }
