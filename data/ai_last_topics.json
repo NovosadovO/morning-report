@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t04_02_01_358701": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали лист від KOOPERATIVA щодо страховки автомобіля з номером",
+    "ts": "2026-12-03T04:02:01.358701"
+  },
   "selfact|2026-12-03t03_46_53_335415": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового страхування вашого авто (EČV LE066BI). Ймовірно, це н",
     "ts": "2026-12-02T21:20:23.444573"
-  },
-  "email_ai_item|2026-12-02t21_14_07_245592": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії від LinkedIn: \\\"Partner Sales Manager - IHV Alliances\\\" та \\\"Manager of Enterprise Open Source Sales T",
-    "ts": "2026-12-02T21:14:07.245592"
   }
 }
