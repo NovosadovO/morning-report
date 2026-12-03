@@ -171,7 +171,7 @@
       "cut": 1
     },
     "healthai": {
-      "checked": 1399,
+      "checked": 1400,
       "issues": 746,
       "fixed": 332,
       "cut": 42
@@ -266,14 +266,6 @@
     }
   },
   "last": [
-    {
-      "at": "2026-12-03 01:10",
-      "tag": "healthai",
-      "action": "зрізано 1 реч. без AI",
-      "issues": [
-        "числа, яких НЕМА в даних: 4.7 мс"
-      ]
-    },
     {
       "at": "2026-12-03 02:38",
       "tag": "MSG_CRYPTO_MOVE",
@@ -859,7 +851,7 @@
     "fixed": 7
   },
   "2026-12-03": {
-    "checked": 43,
+    "checked": 44,
     "issues": 21,
     "fixed": 10,
     "cut": 4
