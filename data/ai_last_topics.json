@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t14_38_12_265450": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, ти отримав сповіщення від KOOPERATIVA щодо обов'язков",
+    "ts": "2026-12-03T14:38:12.265450"
+  },
   "selfact|2026-12-03t14_22_40_344885": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Нагадую, що сьогодні, 3 грудня, о 17:00 у тебе розпочинається нічна зміна. Не забудь підготувати",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є астрологічним аналізом, який надає загаль",
     "ts": "2026-12-03T09:04:33.340194"
-  },
-  "action_detect|2026-12-03t09_04_22_359238": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата квартири\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Подумати ",
-    "ts": "2026-12-03T09:04:22.359238"
   }
 }
