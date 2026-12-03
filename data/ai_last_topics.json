@@ -298,5 +298,10 @@
     "topic": "email_ai_item",
     "gist": "{   \"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надаються посилання на дві вакансії: 'Director of Operations' від Globe 24-7 у Португалії",
     "ts": "2026-12-02T23:14:58.646930"
+  },
+  "proactive_actions|2026-12-03t06_00_46_841296": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страхування PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, надійш",
+    "ts": "2026-12-03T06:00:46.841296"
   }
 }
