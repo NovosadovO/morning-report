@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-03t09_00_10_526565": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про оподаткування крипто",
+    "ts": "2026-12-03T09:00:10.526565"
+  },
   "selfact|2026-12-03t08_55_23_357906": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано лист від KOOPERATIVA щодо обов'язкового страхування",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-03T03:01:20.366714"
-  },
-  "action_detect|2026-12-03t03_01_09_334299": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T03:01:09.334299"
   }
 }
