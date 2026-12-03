@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T04:59:43.527386+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Нагадування про дерматолога",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-21"
-      }
-    },
-    {
       "ts": "2026-09-20T04:59:47.591116+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14760,6 +14750,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_shower"
+    },
+    {
+      "ts": "2026-12-03T21:19:15.263158+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
