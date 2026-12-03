@@ -11,6 +11,45 @@
       "kind": "chunk",
       "text": "🌙 <b>ПІДСУМОК ДНЯ — Четвер, 03.12</b>\n\n💪 <b>Звички</b>  <code>[🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜]</code> 2/5  😐 Середньо\n   🏃 Біг  ❌\n   💧 Вода 2л+  ✅\n   🚿 Хол.душ  ❌\n   🍵 Трав.чай  ✅\n   🧖 Сауна  ❌\n\n⚖️ <b>Вага сьогодні:</b> <b>85.4 кг</b>  ↗️+1.3  (до 75 кг: -10.4)\n\n⌚ <b>Garmin Connect — 2026-12-03</b>\n<i>з кешу (фоновий синк кожні 3г), 03.12.2026 21:30</i>\n\n👟 Кроки: <b>10400</b>\n❤️ Пульс спокою: <b>52 уд/хв</b>\n😴 Сон: <b>4г 42хв</b>\n💓 HRV (за ніч): <b>45 мс</b>\n🔋 Body Battery: <b>43</b>\n😤 Стрес: <b>25</b>\n🫁 SpO2 (за ніч): <b>96%</b>\n🫀 VO2max: <i>немає даних</i>\n⚖️ Вага: <b>85.4 кг</b>\n\n🤖 <i>Олеже, вечір четверга, час видихати. Вчора спав усього 4.7 години при 10400 кроках, а на вагах поки 85.4 кг — до 75 ще пахать і пахать, але з таким недосипом організм просто триматиме воду. Крипта просідає (BTC на -12.3%), але ти ж знаєш, що паніка — гірший радник, краще згадай про 500 євро за квартиру 15-го числа і тримай кеш на контролі. Завтра обов'язково лягай раніше, бо з таким режимом на змінах у Minebea мотор посадиш.</i>\n\n😐 Середній день. Завтра з ранку — чіткіше!",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-03T22:34:06.599678",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Cointelegraph через LinkedIn</b>\n📋 Тема: «Crypto Biz: Solana’s institutional push has memecoin roots»\n\n<i>«Crypto Biz Newsletter\r\n\r\nАвтор: Cointelegraph\r\n\r\n\r\nАвтор: Cointelegraph\r\n\r\n    \r\n    \r\n    Прочитайте цю статтю на LinkedIn, щоб приєднатися до обговорення\r\nПрочитати на LinkedIn\r\nhttps://www.linkedin.com/comm/pulse/crypto-biz-solanas-institutional-push-has-memecoin-roots-mqquc?lipi=urn%3Ali%3Apage%...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_85655"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_85655"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_85655"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_85655"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_85655"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_85655"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
