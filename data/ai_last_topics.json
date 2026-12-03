@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-03t08_55_23_357906": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано лист від KOOPERATIVA щодо обов'язкового страхування",
+    "ts": "2026-12-03T08:55:23.357906"
+  },
   "selfact|2026-12-03t08_40_20_282220": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Наближається твоя рання зміна, яка починається о 05:00 5 грудня. Не забудь підготуватися.\",     \"why\": \"КАЛЕНДАР НА 7 Д",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-03T03:01:09.334299"
-  },
-  "proactive_actions|2026-12-03t03_00_17_002435": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-03\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочи",
-    "ts": "2026-12-03T03:00:17.002435"
   }
 }
