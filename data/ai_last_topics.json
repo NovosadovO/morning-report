@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-05t00_01_28_957904": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-05T00:01:28.957904"
+  },
+  "action_detect|2026-12-05t00_00_50_177728": {
+    "topic": "action_detect",
+    "gist": "{ \"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null }",
+    "ts": "2026-12-05T00:00:50.177728"
+  },
+  "proactive_actions|2026-12-05t00_00_16_772392": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплата страхового полісу PZ 6641172176\",     \"date\": \"2026-12-05\",     \"time\": \"\",     \"message\": \"Олеже, на",
+    "ts": "2026-12-05T00:00:16.772392"
+  },
   "selfact|2026-12-04t23_57_10_899890": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
@@ -283,20 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-04T19:05:59.991509"
-  },
-  "healthai_truthfix|2026-12-04t19_05_49_804173": {
-    "topic": "healthai/truthfix",
-    "gist": "Твій пульс спокою становить 45 уд/хв, що нижче середнього показника за останні 7 днів (48.3 уд/хв). HRV за ніч зріс до 67 мс, що свідчить про хороше відновлення",
-    "ts": "2026-12-04T19:05:49.804173"
-  },
-  "healthai|2026-12-04t19_05_38_521981": {
-    "topic": "healthai",
-    "gist": "👋 Олег, бачу, що твій пульс спокою зараз 45 уд/хв, це нижче середнього за останні 7 днів (48.3 уд/хв), а HRV зріс до 67 мс, що є чудовим показником відновлення.",
-    "ts": "2026-12-04T19:05:38.521981"
-  },
-  "selfact|2026-12-04t19_01_30_783751": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо оплати страховки PZ",
-    "ts": "2026-12-04T19:01:30.783751"
   }
 }
