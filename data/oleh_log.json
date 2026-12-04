@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "t": "btn",
-      "data": "habit_no_invest",
-      "label": "❌",
-      "ts": "2026-11-01T00:57:42"
-    },
-    {
       "t": "msg",
       "kind": "cmd",
       "text": "/звички",
@@ -7199,6 +7193,12 @@
       "data": "habit_no_cardio_np",
       "label": "❌ Ні",
       "ts": "2026-12-04T19:44:54"
+    },
+    {
+      "t": "btn",
+      "data": "habit_yes_water",
+      "label": "✅ Так",
+      "ts": "2026-12-04T19:44:56"
     }
   ]
 }
