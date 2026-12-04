@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-04t04_30_20_621121": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити сповіщення від KOOPERATIVA\",     \"date\": \"2026-12-04\",     \"time\": \"\",     \"message\": \"Олеже, є к",
+    "ts": "2026-12-04T04:30:20.621121"
+  },
   "selfact|2026-12-04t04_15_04_144502": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається рання зміна завтра, 5 грудня, о 05:00. Не забудь про неї.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 05.12:",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз кроків та нагадування про попередні події та і",
     "ts": "2026-12-03T18:00:05.807659"
-  },
-  "selfact|2026-12-03t17_59_19_585721": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Можливо, це стосується наступно",
-    "ts": "2026-12-03T17:59:19.585721"
   }
 }
