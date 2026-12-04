@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-04t13_00_34_032130": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить рекомендації щодо обі",
+    "ts": "2026-12-04T13:00:34.032130"
+  },
   "selfact|2026-12-04t12_46_30_263306": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Несплачена страховка\",     \"text\": \"Привіт, Олеже! У тебе є три сповіщення від KOOPERATIVA щодо сплати страхов",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У вас є невиконані завдання по Maroš Sivák. Потрібно відповісти на лист від Maroš Sivák.\",     \"why\": \"Наявніст",
     "ts": "2026-12-04T08:22:15.938409"
-  },
-  "selfact|2026-12-04t08_07_18_601238": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нова аналітика від Maroš Sivák\",     \"text\": \"Привіт, Олеже! Маю для тебе аналіз від Maroš Sivák щодо інвестиц",
-    "ts": "2026-12-04T08:07:18.601238"
   }
 }
