@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T15:40:31.417461+00:00",
-      "category": "confirm",
-      "question": "gx_later: крипто",
-      "answer": "no"
-    },
-    {
       "ts": "2026-09-20T15:40:31.758256+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14751,6 +14745,16 @@
       "extra": {
         "kind": "reply",
         "date": "2026-12-04"
+      }
+    },
+    {
+      "ts": "2026-12-04T09:00:38.842969+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Підготуватися до ранкової зміни",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-05"
       }
     }
   ]
