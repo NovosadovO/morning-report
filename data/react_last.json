@@ -1,9 +1,9 @@
 {
-  "label": "🙈 Не нагадуй",
-  "action": "mute",
-  "kind": "notify_ack",
-  "title": "Олеже, у тебе незабаром нічна зміна. Вона починається о 17:0",
-  "about": "Олеже, у тебе незабаром нічна зміна. Вона починається о 17:0",
-  "means": "попросив більше не нагадувати",
-  "ts": "2026-12-03T14:23:42"
+  "label": "✅ Опрацював",
+  "action": "done",
+  "kind": "email",
+  "title": "📥 СПЕРШУ ВАЖЛИВЕ",
+  "about": "📥 СПЕРШУ ВАЖЛИВЕ\n\n📬 від Notifikácie KOOPERATIVA → avízo na zaplatenie poistného PZ, що означає повідомлення про оплату страховки.\n📬 від Notifikácie KOOPERATIVA → poďakovanie za úhradu poistného, що означає підтвердження оплати страховки.\n📬 від Maroš Sivák → analýzy pre Olexiho, що означає аналітику від Maroš Sivák.\n\n🎯 ЗАРАЗ: Переглянути аналітику від Maroš Sivák.\n🧹 Реклама: 3 — можна пропустити.",
+  "means": "зробив",
+  "ts": "2026-12-04T07:03:48"
 }
