@@ -1,4 +1,9 @@
 {
+  "themes_ai|2026-12-04t15_00_57_117619": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ За фінансами зараз потрібна увага: у тебе є кілька неоплачених рахунків та підписки, що вимагають оперативного втручання. Сьогодні виділи 15 хвилин, щ",
+    "ts": "2026-12-04T15:00:57.117619"
+  },
   "selfact|2026-12-04t14_51_19_636106": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це астрологічний аналіз, який надає інформацію про по",
     "ts": "2026-12-04T09:02:51.003312"
-  },
-  "action_detect|2026-12-04t09_02_39_944857": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити рахунки\",   \"action_date\": \"2026-12-04\",   \"action_time\": null,   \"action_summary\": \"Оплатити",
-    "ts": "2026-12-04T09:02:39.944857"
   }
 }
