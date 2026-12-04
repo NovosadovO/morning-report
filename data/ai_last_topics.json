@@ -298,5 +298,10 @@
     "topic": "healthai",
     "gist": "💓 HRV за ніч: <b>67</b> мс. Це вище твоєї норми за 14 днів (47 мс), що свідчить про потенційно краще відновлення. Перевір рівень Body Battery після цього показн",
     "ts": "2026-12-04T05:11:19.498181"
+  },
+  "action_detect|2026-12-04t09_30_17_942888": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-04T09:30:17.942888"
   }
 }
