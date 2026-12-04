@@ -1,4 +1,9 @@
 {
+  "planner|2026-12-04t19_53_07_719627": {
+    "topic": "planner",
+    "gist": "[]",
+    "ts": "2026-12-04T19:53:07.719627"
+  },
   "selfact|2026-12-04t19_47_29_597492": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Також є лист з подякою за оплату цього",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
     "ts": "2026-12-04T14:51:19.636106"
-  },
-  "action_detect|2026-12-04t14_39_54_219153": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют та рекомендації щодо монітор",
-    "ts": "2026-12-04T14:39:54.219153"
   }
 }
