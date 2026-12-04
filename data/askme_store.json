@@ -1572,5 +1572,30 @@
       "tag": "report"
     },
     "ts": "2026-12-04T15:01:16.337233+00:00"
+  },
+  "0fa7ace2da": {
+    "key": "q| cryptography cracking its over again",
+    "q": "▫️ Cryptography Cracking, It’s Over Again?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ 🚀 Te",
+      "tag": "report"
+    },
+    "ts": "2026-12-04T15:01:24.096912+00:00"
   }
 }
