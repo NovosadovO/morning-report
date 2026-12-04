@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-04t09_00_20_385245": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-04T09:00:20.385245"
+  },
   "selfact|2026-12-04t08_53_46_221946": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали лист від KOOPERATIVA щодо страхування автомобіля",
@@ -293,10 +298,5 @@
     "topic": "planner",
     "gist": "[{\"title\":\"Вітаміни\",\"date\":\"2026-12-03\",\"time\":null,\"allday\":true},{\"title\":\"Трав'яний чай\",\"date\":\"2026-12-03\",\"time\":null,\"allday\":true}]",
     "ts": "2026-12-03T21:19:01.261641"
-  },
-  "selfact|2026-12-03t21_07_44_166486": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе є два несплачених рахунки від GASTROMILA, spol. s r.o. на суму 4680 EUR кожен. Це може бути помилка, варт",
-    "ts": "2026-12-03T21:07:44.166486"
   }
 }
