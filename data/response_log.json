@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T15:40:08.672966+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "gx_later_710c20ec47"
-    },
-    {
       "ts": "2026-09-20T15:40:31.417461+00:00",
       "category": "confirm",
       "question": "gx_later: крипто",
@@ -14746,6 +14740,16 @@
       "answer": "Перевірити пошту від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "ts": "2026-12-04T09:00:32.443382+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти Maroš Sivák",
+      "extra": {
+        "kind": "reply",
         "date": "2026-12-04"
       }
     }
