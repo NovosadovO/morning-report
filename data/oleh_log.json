@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "t": "btn",
-      "data": "rx_going_dc4c8bfb28",
-      "label": "👌 Буду",
-      "ts": "2026-11-01T00:56:54"
-    },
-    {
-      "t": "btn",
-      "data": "rx_close_5f907fa416",
-      "label": "👌 Прийняв",
-      "ts": "2026-11-01T00:57:00"
-    },
-    {
       "t": "msg",
       "kind": "cmd",
       "text": "/звички",
@@ -7199,6 +7187,18 @@
       "data": "rx_done_459d638a1c",
       "label": "✅ Зробив",
       "ts": "2026-12-04T11:16:47"
+    },
+    {
+      "t": "btn",
+      "data": "evdone_yes_done_06qjecmqkboln2clcp3no0r7m8_2026-12-04",
+      "label": "✅ Виконано",
+      "ts": "2026-12-04T13:25:55"
+    },
+    {
+      "t": "btn",
+      "data": "evdone_yes_done_rpuqpah3higgp00t4cgf5sn7o8_2026-12-04",
+      "label": "✅ Виконано",
+      "ts": "2026-12-04T13:25:55"
     }
   ]
 }
