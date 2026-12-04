@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-04t21_52_54_695194": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, ти отримав кілька листів від KOOPERATIVA щодо страхув",
+    "ts": "2026-12-04T21:52:54.695194"
+  },
   "bills|2026-12-04t21_41_26_568024": {
     "topic": "bills",
     "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexi. У листі також є документи з комісіями VUB та порожнє бланк",
     "ts": "2026-12-04T17:27:29.319510"
-  },
-  "action_detect|2026-12-04t17_23_44_078997": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-04T17:23:44.078997"
   }
 }
