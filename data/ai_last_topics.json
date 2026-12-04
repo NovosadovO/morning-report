@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-04t17_23_44_078997": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-04T17:23:44.078997"
+  },
   "selfact|2026-12-04t17_11_28_269784": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від KOOPERATIVA щодо обов'язкового страхування вашого авто (EČV LE066BI). Це може бути наг",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[]",
     "ts": "2026-12-04T11:41:11.231115"
-  },
-  "selfact|2026-12-04t11_29_02_108818": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від Maroš Sivák з аналізом інвестиційних портфелів. Також є додані документи з інформацією",
-    "ts": "2026-12-04T11:29:02.108818"
   }
 }
