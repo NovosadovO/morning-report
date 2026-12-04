@@ -1,4 +1,24 @@
 {
+  "email_ai_item|2026-12-04t17_54_02_782531": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист містить дайджест новин зі світу технологій, зокрема про те, що вісім великих технологічних компаній закликають до впровадження квантово-ст",
+    "ts": "2026-12-04T17:54:02.782531"
+  },
+  "selfact|2026-12-04t17_43_02_504983": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
+    "ts": "2026-12-04T17:43:02.504983"
+  },
+  "bills|2026-12-04t17_41_19_992657": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-04T17:41:19.992657"
+  },
+  "selfact|2026-12-04t17_27_29_319510": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexi. У листі також є документи з комісіями VUB та порожнє бланк",
+    "ts": "2026-12-04T17:27:29.319510"
+  },
   "action_detect|2026-12-04t17_23_44_078997": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -278,35 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про здоров'я, біговий трекер та астрологічні ",
     "ts": "2026-12-04T12:01:40.010420"
-  },
-  "action_detect|2026-12-04t12_01_28_876203": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-04T12:01:28.876203"
-  },
-  "selfact|2026-12-04t11_59_35_530420": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexiho. Також є документи з попплатками VUB.\",     \"mail_uid\": \"82454\", ",
-    "ts": "2026-12-04T11:59:35.530420"
-  },
-  "selfact|2026-12-04t11_44_23_228306": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
-    "ts": "2026-12-04T11:44:23.228306"
-  },
-  "bills|2026-12-04t11_41_11_231115": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-04T11:41:11.231115"
-  },
-  "bills|2026-12-04t17_41_19_992657": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-04T17:41:19.992657"
-  },
-  "selfact|2026-12-04t17_27_29_319510": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexi. У листі також є документи з комісіями VUB та порожнє бланк",
-    "ts": "2026-12-04T17:27:29.319510"
   }
 }
