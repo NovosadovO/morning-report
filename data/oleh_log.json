@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "t": "msg",
-      "kind": "cmd",
-      "text": "/звички",
-      "ts": "2026-11-01T00:57:37"
-    },
-    {
       "t": "btn",
       "data": "habit_no_invest",
       "label": "❌",
@@ -7199,6 +7193,12 @@
       "data": "habit_no_sauna",
       "label": "❌ Ні",
       "ts": "2026-12-04T19:44:46"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_cardio_np",
+      "label": "❌ Ні",
+      "ts": "2026-12-04T19:44:54"
     }
   ]
 }
