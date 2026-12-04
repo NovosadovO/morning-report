@@ -10450,5 +10450,16 @@
     "about": "У вас є невиконані зобов'язання від info@ionian-cruises.com",
     "state": "closed",
     "ts": "2026-12-04T08:57:33"
+  },
+  "notify_ack|t|у вас є невиконані зобов язання від booking com customer ser": {
+    "kind": "notify_ack",
+    "key": "",
+    "tkey": "у вас є невиконані зобов язання від booking com customer ser",
+    "title": "У вас є невиконані зобов'язання від Booking.com Customer Ser",
+    "action": "mute",
+    "label": "🙈 Не нагадуй",
+    "about": "У вас є невиконані зобов'язання від Booking.com Customer Ser",
+    "state": "closed",
+    "ts": "2026-12-04T08:57:34"
   }
 }
