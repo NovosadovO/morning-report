@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-04t07_36_43_641440": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-04T07:36:43.641440"
+  },
   "proactive_actions|2026-12-04t07_30_22_942121": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-04\",     \"time\": \"\",     \"message\": \"Олеже, є сповіщення про",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про енергію, зроблені справи ",
     "ts": "2026-12-03T21:00:29.109241"
-  },
-  "selfact|2026-12-03t20_52_09_693518": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо страхування вашо",
-    "ts": "2026-12-03T20:52:09.693518"
   }
 }
