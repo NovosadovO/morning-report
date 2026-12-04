@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "1 грудня о 17:00 у тебе нічна зміна. Також 2 грудня о 17:00",
-      "detail": "Календар на 7 днів містить інформацію про нічні та ранкові зміни.",
-      "module": "selfact",
-      "ts": "2026-11-29T18:29:41"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-29",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Завтра рання зміна (06:00); сон за тиждень у середньому 8.0 год",
       "module": "healthai",
       "ts": "2026-12-04T20:01:12"
+    },
+    {
+      "kind": "hcoach",
+      "what": "full_report",
+      "detail": "повна аналітика здоров'я",
+      "module": "selfact",
+      "ts": "2026-12-04T20:01:47"
     }
   ]
 }
