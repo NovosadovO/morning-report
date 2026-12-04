@@ -1456,14 +1456,134 @@
     "saved_at": "2026-11-23 02:37"
   },
   "2026-11-23": {
-    "steps": 371,
-    "sleep_hours": 8.0,
+    "steps": 10487,
+    "sleep_hours": 3.7,
+    "weight_kg": 84.3,
     "hr_avg": 50,
     "hrv": 41,
+    "spo2": 96,
+    "stress": 31,
+    "body_battery": 41,
+    "saved_at": "2026-11-24 02:38"
+  },
+  "2026-11-24": {
+    "steps": 21338,
+    "sleep_hours": 5.5,
+    "hr_avg": 52,
+    "hrv": 38,
     "spo2": 97,
+    "stress": 36,
+    "body_battery": 26,
+    "saved_at": "2026-11-25 02:39"
+  },
+  "2026-11-25": {
+    "steps": 11326,
+    "sleep_hours": 5.3,
+    "weight_kg": 86.2,
+    "hr_avg": 51,
+    "hrv": 40,
+    "spo2": 96,
+    "stress": 31,
+    "body_battery": 29,
+    "saved_at": "2026-11-26 05:43"
+  },
+  "2026-11-26": {
+    "steps": 18572,
+    "sleep_hours": 6.1,
+    "weight_kg": 84.2,
+    "hr_avg": 49,
+    "hrv": 43,
+    "spo2": 97,
+    "stress": 30,
+    "body_battery": 33,
+    "saved_at": "2026-11-27 02:44"
+  },
+  "2026-11-27": {
+    "steps": 19674,
+    "sleep_hours": 7.3,
+    "weight_kg": 85.6,
+    "hr_avg": 48,
+    "hrv": 57,
+    "spo2": 97,
+    "stress": 31,
+    "body_battery": 18,
+    "saved_at": "2026-11-28 01:14"
+  },
+  "2026-11-28": {
+    "steps": 16756,
+    "sleep_hours": 7.1,
+    "weight_kg": 85.3,
+    "hr_avg": 50,
+    "hrv": 45,
+    "spo2": 96,
+    "stress": 28,
+    "body_battery": 19,
+    "saved_at": "2026-11-29 00:46"
+  },
+  "2026-11-29": {
+    "steps": 3460,
+    "sleep_hours": 10.6,
+    "weight_kg": 85.3,
+    "hr_avg": 46,
+    "hrv": 57,
+    "spo2": 97,
+    "stress": 28,
+    "body_battery": 28,
+    "saved_at": "2026-11-30 02:04"
+  },
+  "2026-11-30": {
+    "steps": 15594,
+    "sleep_hours": 11.6,
+    "weight_kg": 84.5,
+    "hr_avg": 48,
+    "hrv": 59,
+    "spo2": 97,
+    "stress": 29,
+    "body_battery": 22,
+    "vo2max": 43.6,
+    "saved_at": "2026-12-01 02:06"
+  },
+  "2026-12-01": {
+    "steps": 11150,
+    "sleep_hours": 8.4,
+    "weight_kg": 84.1,
+    "hr_avg": 52,
+    "hrv": 40,
+    "spo2": 97,
+    "stress": 31,
+    "body_battery": 25,
+    "saved_at": "2026-12-02 02:08"
+  },
+  "2026-12-02": {
+    "steps": 18022,
+    "sleep_hours": 6.9,
+    "hr_avg": 47,
+    "hrv": 46,
+    "spo2": 96,
+    "stress": 31,
+    "body_battery": 43,
+    "saved_at": "2026-12-03 02:09"
+  },
+  "2026-12-03": {
+    "steps": 10647,
+    "sleep_hours": 4.7,
+    "weight_kg": 85.4,
+    "hr_avg": 50,
+    "hrv": 45,
+    "spo2": 96,
     "stress": 26,
-    "body_battery": 57,
-    "saved_at": "2026-11-23 09:08",
+    "body_battery": 35,
+    "saved_at": "2026-12-04 05:11"
+  },
+  "2026-12-04": {
+    "steps": 1456,
+    "sleep_hours": 7.0,
+    "hr_avg": 45,
+    "hrv": 67,
+    "spo2": 96,
+    "stress": 11,
+    "body_battery": 88,
+    "saved_at": "2026-12-04 08:11",
     "sleep_quality": "3",
     "sleep_quality_label": "😊 Добре"
   }
