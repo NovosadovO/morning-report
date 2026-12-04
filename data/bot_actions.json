@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: sleep_good",
-      "detail": "Сон за ніч за Garmin — 10.6 год",
-      "module": "healthai",
-      "ts": "2026-11-29T08:18:39"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-11-29",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Наявність завислої петлі 'promise|додати скріншоти повідомлень від туроператора'.",
       "module": "selfact",
       "ts": "2026-12-04T08:22:25"
+    },
+    {
+      "kind": "notify",
+      "what": "У вас є невиконані зобов'язання від info@ionian-cruises.com",
+      "detail": "Наявність завислої петлі 'promise|скасувати бронювання'.",
+      "module": "selfact",
+      "ts": "2026-12-04T08:22:30"
     }
   ]
 }
