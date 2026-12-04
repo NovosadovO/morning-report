@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T15:50:33.065274+00:00",
-      "category": "calendar_button",
-      "question": "🤝 створити бота на трейдинг",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t2h",
-        "when": "18:00–19:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-20T15:50:33.433658+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14756,6 +14745,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-04T09:08:22.613458+00:00",
+      "category": "confirm",
+      "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
+      "answer": "yes"
     }
   ]
 }
