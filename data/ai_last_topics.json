@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-04t14_51_19_636106": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
+    "ts": "2026-12-04T14:51:19.636106"
+  },
+  "action_detect|2026-12-04t14_39_54_219153": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют та рекомендації щодо монітор",
+    "ts": "2026-12-04T14:39:54.219153"
+  },
+  "msg_crypto_move|2026-12-04t14_39_42_736702": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "📈 ZEC демонструє вражаючий стрибок, додавши +29.8% за останні 24 години, що робить його лідером серед вашого портфеля та одним із найсильніших гравців на ринку ",
+    "ts": "2026-12-04T14:39:42.736702"
+  },
   "selfact|2026-12-04t14_36_12_330947": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано листа від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066BI). Також є лист з подякою за оплату ціє",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити рахунки\",   \"action_date\": \"2026-12-04\",   \"action_time\": null,   \"action_summary\": \"Оплатити",
     "ts": "2026-12-04T09:02:39.944857"
-  },
-  "action_detect|2026-12-04t09_02_29_039188": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Подія 'Доваленка під монітором'\",   \"action_date\": \"2026-11-15\",   \"action_time\": \"09:00\",   \"action_s",
-    "ts": "2026-12-04T09:02:29.039188"
-  },
-  "action_detect|2026-12-04t09_02_17_872583": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-04T09:02:17.872583"
-  },
-  "action_detect|2026-12-04t09_02_06_967937": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Проаналізувати спад активності та запланувати пробіжку\",   \"action_date\": null,   \"action_time\": null,",
-    "ts": "2026-12-04T09:02:06.967937"
   }
 }
