@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-04t22_39_00_045329": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Неоплачені рахунки\",     \"text\": \"Виявлено неоплачені рахунки від GASTROMILA, spol. s r.o. на суму 4680 EUR (р",
+    "ts": "2026-12-04T22:39:00.045329"
+  },
   "selfact|2026-12-04t22_23_58_876094": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшло сповіщення від KOOPERATIVA щодо страховки автомобіля (EČV LE066BI). Можливо, це стосується запл",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це нагадування про вечерю для тих, хто практикує інте",
     "ts": "2026-12-04T18:00:46.416531"
-  },
-  "action_detect|2026-12-04t18_00_12_876598": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз кроків та нагадування про попередні події та і",
-    "ts": "2026-12-04T18:00:12.876598"
   }
 }
