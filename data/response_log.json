@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T20:26:20.520918+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_miss_ee127c4e0a"
-    },
-    {
       "ts": "2026-09-20T20:27:55.391851+00:00",
       "category": "event_done",
       "question": "📅 🏃 Біг ✅\nПланувалась до 20:40 — виконано?",
@@ -14745,6 +14739,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-04T19:45:01.677098+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
