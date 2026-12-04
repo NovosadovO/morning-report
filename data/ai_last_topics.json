@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-04t23_00_17_593604": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це щотижневий бюлетень \\\"Onchain Assets Weekly\\\" від Securitize за 4 грудня 2026 року. У випуску обговорюється токенізація фондів та акцій, вис",
+    "ts": "2026-12-04T23:00:17.593604"
+  },
   "selfact|2026-12-04t22_54_20_260588": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо оплати обов'язкового стра",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-04T18:02:10.066636"
-  },
-  "action_detect|2026-12-04t18_01_59_153283": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-04T18:01:59.153283"
   }
 }
