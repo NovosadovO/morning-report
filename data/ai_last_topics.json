@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-04t17_58_49_698248": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо обов'язкового страхування автомобіля (EČV LE066BI). Можливо, це нагадування ",
+    "ts": "2026-12-04T17:58:49.698248"
+  },
   "email_ai_item|2026-12-04t17_54_02_782531": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить дайджест новин зі світу технологій, зокрема про те, що вісім великих технологічних компаній закликають до впровадження квантово-ст",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень електронної пошти та збережених",
     "ts": "2026-12-04T12:01:51.028245"
-  },
-  "action_detect|2026-12-04t12_01_40_010420": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про здоров'я, біговий трекер та астрологічні ",
-    "ts": "2026-12-04T12:01:40.010420"
   }
 }
