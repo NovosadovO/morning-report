@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T21:15:17.267698+00:00",
-      "category": "confirm",
-      "question": "gx_later: здоров'я і вага",
-      "answer": "no"
-    },
-    {
       "ts": "2026-09-20T21:15:17.624523+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14745,6 +14739,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_invest"
+    },
+    {
+      "ts": "2026-12-05T00:00:26.214348+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплата страхового полісу PZ 6641172176",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-05"
+      }
     }
   ]
 }
