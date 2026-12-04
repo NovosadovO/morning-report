@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-04t13_18_27_364997": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страхування автомобіля (EČV LE066BI). Також є лист з под",
+    "ts": "2026-12-04T13:18:27.364997"
+  },
+  "healthai|2026-12-04t13_06_26_685250": {
+    "topic": "healthai",
+    "gist": "💪 HRV зріс до 67 мс, що є суттєвим покращенням порівняно із середнім показником за тиждень (51.3 мс) — це сигнал про гарне відновлення. Вага 85.4 кг (вимір від ",
+    "ts": "2026-12-04T13:06:26.685250"
+  },
   "deadlines|2026-12-04t13_06_15_174943": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є освітнім матеріалом про секторні ETF, їхн",
     "ts": "2026-12-04T09:00:36.166360"
-  },
-  "proactive_actions|2026-12-04t09_00_21_578780": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від KOOPERATIVA\",     \"date\": \"2026-12-04\",     \"time\": \"\",     \"message\": \"Олеже, є непроч",
-    "ts": "2026-12-04T09:00:21.578780"
-  },
-  "action_detect|2026-12-04t09_00_20_385245": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-04T09:00:20.385245"
   }
 }
