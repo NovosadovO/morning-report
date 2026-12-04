@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "email_delete_81733",
-      "label": "🗑 Видалити",
-      "ts": "2026-11-01T00:55:46"
-    },
-    {
-      "t": "btn",
       "data": "email_delete_81732",
       "label": "🗑 Видалити",
       "ts": "2026-11-01T00:55:47"
@@ -7199,6 +7193,12 @@
       "data": "evdone_yes_done_rpuqpah3higgp00t4cgf5sn7o8_2026-12-04",
       "label": "✅ Виконано",
       "ts": "2026-12-04T11:15:08"
+    },
+    {
+      "t": "btn",
+      "data": "habit_yes_shower",
+      "label": "✅ Так",
+      "ts": "2026-12-04T11:15:45"
     }
   ]
 }
