@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "t": "btn",
+      "data": "rx_close_5f907fa416",
+      "label": "👌 Прийняв",
+      "ts": "2026-11-01T00:57:00"
+    },
+    {
       "t": "msg",
       "kind": "cmd",
       "text": "/звички",
@@ -7199,6 +7205,12 @@
       "data": "evdone_yes_done_rpuqpah3higgp00t4cgf5sn7o8_2026-12-04",
       "label": "✅ Виконано",
       "ts": "2026-12-04T13:25:55"
+    },
+    {
+      "t": "btn",
+      "data": "mr_no_c4370cee61",
+      "label": "⏭ Не треба",
+      "ts": "2026-12-04T13:25:57"
     }
   ]
 }
