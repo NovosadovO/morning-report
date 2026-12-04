@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-04t10_58_28_100423": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе є невиконані зобов'язання від Booking.com Customer Service та info@ionian-cruises.com. Варто звер",
+    "ts": "2026-12-04T10:58:28.100423"
+  },
   "selfact|2026-12-04t10_42_20_090631": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо страхового полісу PZ 664",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від Zeno з Resend інформує про досягнення компанії за місяць: рекордну кількість доставлених листів під час BFCM, перехід API на Go, покра",
     "ts": "2026-12-04T06:38:31.905667"
-  },
-  "selfact|2026-12-04t06_35_18_926851": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано лист від KOOPERATIVA щодо страхування вашого авто (",
-    "ts": "2026-12-04T06:35:18.926851"
   }
 }
