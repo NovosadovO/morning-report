@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-04t23_05_42_938497": {
+    "topic": "healthai",
+    "gist": "🔥 HRV досяг 67 мс, що є чудовим показником відновлення порівняно із середнім за тиждень (51.3 мс). Твоя енергія (body battery) на рівні 37, і стрес поки що низь",
+    "ts": "2026-12-04T23:05:42.938497"
+  },
+  "email_ai_item|2026-12-04t23_00_28_561661": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від The Economist через LinkedIn містить статтю \\\"When China makes everything\\\", яка аналізує залежність світу від китайського виробництва",
+    "ts": "2026-12-04T23:00:28.561661"
+  },
   "email_ai_item|2026-12-04t23_00_17_593604": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це щотижневий бюлетень \\\"Onchain Assets Weekly\\\" від Securitize за 4 грудня 2026 року. У випуску обговорюється токенізація фондів та акцій, вис",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-04T18:02:32.094806"
-  },
-  "action_detect|2026-12-04t18_02_21_386576": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збережених даних, що",
-    "ts": "2026-12-04T18:02:21.386576"
-  },
-  "action_detect|2026-12-04t18_02_10_066636": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-04T18:02:10.066636"
   }
 }
