@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-20T21:14:59.431164+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "gx_later_83eef3987a"
-    },
-    {
       "ts": "2026-09-20T21:15:17.267698+00:00",
       "category": "confirm",
       "question": "gx_later: здоров'я і вага",
@@ -14745,6 +14739,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_tea"
+    },
+    {
+      "ts": "2026-12-04T19:53:30.107676+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
