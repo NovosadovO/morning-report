@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-04t08_22_15_938409": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У вас є невиконані завдання по Maroš Sivák. Потрібно відповісти на лист від Maroš Sivák.\",     \"why\": \"Наявніст",
+    "ts": "2026-12-04T08:22:15.938409"
+  },
+  "selfact|2026-12-04t08_07_18_601238": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нова аналітика від Maroš Sivák\",     \"text\": \"Привіт, Олеже! Маю для тебе аналіз від Maroš Sivák щодо інвестиц",
+    "ts": "2026-12-04T08:07:18.601238"
+  },
   "healthai|2026-12-04t08_05_28_367580": {
     "topic": "healthai",
     "gist": "📈 HRV сьогодні 67 мс — це значний стрибок порівняно із середнім показником за тиждень (51.3 мс). Це може бути пов'язано з останніми даними про сон: поки що зафі",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{ \"action_type\": \"calendar\", \"action_title\": \"Спливає знижка на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": null, \"action_summary\": \"Термі",
     "ts": "2026-12-03T21:02:52.760536"
-  },
-  "action_detect|2026-12-03t21_02_41_640879": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T21:02:41.640879"
-  },
-  "action_detect|2026-12-03t21_02_30_615303": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-03T21:02:30.615303"
   }
 }
