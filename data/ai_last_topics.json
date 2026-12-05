@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-05t14_05_46_353163": {
+    "topic": "healthai",
+    "gist": "🔥 Олеже, сьогоднішня вага 85.0 кг, що на 10.0 кг вище за ціль 75 кг, свідчить про зростаючий тренд. HRV зріс до 51.0 мс, що є хорошим показником відновлення, ал",
+    "ts": "2026-12-05T14:05:46.353163"
+  },
+  "action_detect|2026-12-05t14_03_06_572034": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-05T14:03:06.572034"
+  },
   "selfact|2026-12-05t14_00_39_200203": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш лист від Maroš Sivák з аналізами для Olexi. Також є документ з інформацією про комісії та порожнє бланкове",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-05T09:03:13.114194"
-  },
-  "action_detect|2026-12-05t09_03_02_568321": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити квартиру\", \"action_date\": \"2023-12-15\", \"action_time\": null, \"action_summary\": \"Потрібно оплатити квартиру",
-    "ts": "2026-12-05T09:03:02.568321"
-  },
-  "action_detect|2026-12-05t09_02_51_208749": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збереженої ін",
-    "ts": "2026-12-05T09:02:51.208749"
   }
 }
