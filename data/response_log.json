@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T11:27:54.091389+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_miss_b218bd9901"
-    },
-    {
       "ts": "2026-09-21T12:39:34.358805+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14745,6 +14739,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-05T21:17:05.059001+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
