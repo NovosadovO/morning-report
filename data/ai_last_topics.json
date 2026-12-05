@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-05t18_15_59_261396": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано інформацію про ранкову зміну, ",
+    "ts": "2026-12-05T18:15:59.261396"
+  },
   "selfact|2026-12-05t18_10_32_822388": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Необхідно відповісти на лист\",     \"text\": \"Є лист від Maroš Sivák, який потребує відповіді. Ймовірно, це стосується а",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn сповіщає про дві вакансії: \\\"Junior Sales Specialist with Slovak\\\" в WhitePress® Polska та \\\"Digital Business Product Owner\\\"",
     "ts": "2026-12-05T13:14:17.593017"
-  },
-  "selfact|2026-12-05t13_12_50_007130": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Отримав аналізи від Maroš Sivák, які стосуються інвестицій та пор",
-    "ts": "2026-12-05T13:12:50.007130"
   }
 }
