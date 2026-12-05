@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T11:09:15.780916+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "XLM виріс на 9.3% за 24 години (зараз $0.20711)"
-    },
-    {
       "ts": "2026-09-21T11:27:54.091389+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14745,6 +14739,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-05T21:16:53.552132+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
