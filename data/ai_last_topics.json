@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-05t12_00_31_497841": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Середина зміни. Поїж зараз — інакше о 16:00 з'їси вдв",
+    "ts": "2026-12-05T12:00:31.497841"
+  },
   "selfact|2026-12-05t11_55_53_121914": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Надійшов лист від Maroš Sivák з аналізами. Також є лист від KOOPERATIVA щодо страховки авто, яки",
@@ -293,10 +298,5 @@
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "💹 Ринок криптовалют переживає глибоке занурення: за останні 24 години Bitcoin (BTC) втратив 13.7%, Ethereum (ETH) — 9.5%, а Binance Coin (BNB) — 13.8%. Цей масш",
     "ts": "2026-12-05T07:30:38.606235"
-  },
-  "run_insight|2026-12-05t07_30_14_511224": {
-    "topic": "run_insight",
-    "gist": "```json {   \"text\": \"Так, варто бігти сьогодні. Твій стан дозволяє це, адже показники <b>hrv=51.0</b> та <b>rhr=44.0</b> у нормі, а <b>body_battery=90</b> свідч",
-    "ts": "2026-12-05T07:30:14.511224"
   }
 }
