@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав сповіщення від KOOPERATIVA щодо обов'язкового страхування авто (EČV LE066BI). Будь ласка",
     "ts": "2026-12-04T23:09:38.007617"
+  },
+  "action_detect|2026-12-05t05_00_15_073705": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про снідан",
+    "ts": "2026-12-05T05:00:15.073705"
   }
 }
