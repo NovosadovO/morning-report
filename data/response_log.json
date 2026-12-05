@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:54:46.313366+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_2528b9e6c7"
-    },
-    {
       "ts": "2026-09-21T12:57:10.958142+00:00",
       "category": "confirm",
       "question": "gate_cal_add: Особистий Новий Рік",
@@ -14745,6 +14739,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_spray"
+    },
+    {
+      "ts": "2026-12-05T21:17:29.659127+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_tea"
     }
   ]
 }
