@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "cal_all_done_today",
-      "label": "✅ Виконано",
-      "ts": "2026-11-01T05:04:48"
-    },
-    {
-      "t": "btn",
       "data": "pa_skip_9a0faae84c",
       "label": "❌ Не треба",
       "ts": "2026-11-01T05:06:44"
@@ -7199,6 +7193,12 @@
       "data": "calrem_add_gen_1796441450637",
       "label": "",
       "ts": "2026-12-05T07:13:04"
+    },
+    {
+      "t": "btn",
+      "data": "habit_yes_vitamins",
+      "label": "✅ Так",
+      "ts": "2026-12-05T11:43:35"
     }
   ]
 }
