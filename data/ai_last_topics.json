@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-05t19_00_51_168802": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення про вечерю та пораду щодо практики 16",
+    "ts": "2026-12-05T19:00:51.168802"
+  },
+  "selfact|2026-12-05t18_58_17_142940": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Необхідно відповісти на лист\",     \"text\": \"Олеже, є лист, який потребує відповіді.\",     \"mail_uid\": \"82454\" ",
+    "ts": "2026-12-05T18:58:17.142940"
+  },
   "proactive_ai|2026-12-05t18_55_20_224242": {
     "topic": "proactive_ai",
     "gist": "Як минула сьогоднішня рання зміна, Олеже? Сподіваюся, не надто виснажливо.",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-05T14:03:06.572034"
-  },
-  "selfact|2026-12-05t14_00_39_200203": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш лист від Maroš Sivák з аналізами для Olexi. Також є документ з інформацією про комісії та порожнє бланкове",
-    "ts": "2026-12-05T14:00:39.200203"
-  },
-  "selfact|2026-12-05t13_45_18_198808": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Лист від KOOPERATIVA щодо страхування авто LE066BI. Є два схожих листа, один з них – про сплату, інший – попередження п",
-    "ts": "2026-12-05T13:45:18.198808"
   }
 }
