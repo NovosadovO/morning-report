@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-05t05_56_58_608609": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: оплата страховки\",     \"text\": \"Олеже, нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
+    "ts": "2026-12-05T05:56:58.608609"
+  },
+  "bills|2026-12-05t05_41_51_346456": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-05T05:41:51.346456"
+  },
+  "selfact|2026-12-05t05_41_41_387747": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA про оплату страховки PZ 6641172176 для авто з номером LE066BI. Також є лист",
+    "ts": "2026-12-05T05:41:41.387747"
+  },
   "msg_crypto_move|2026-12-05t05_40_29_448198": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "📈 Ринок криптовалют демонструє значне падіння, що вимагає спокійного аналізу та перегляду позицій. Біткоїн (BTC) втратив 14.1% за останні 24 години, опустившись",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "📬 від Notifikácie KOOPERATIVA → avízo na zaplatenie poistného PZ — повідомлення про необхідність сплатити страховку авто. Потрібно перевірити, чи була оплата. 📬",
     "ts": "2026-12-05T00:02:01.559505"
-  },
-  "action_detect|2026-12-05t00_01_51_189260": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Зустріч 'Доваленка під монітором'\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": ",
-    "ts": "2026-12-05T00:01:51.189260"
-  },
-  "action_detect|2026-12-05t00_01_40_180563": {
-    "topic": "action_detect",
-    "gist": "{ \"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-21\", \"action_time\": \"09:00\", \"action_summary\": \"Занотува",
-    "ts": "2026-12-05T00:01:40.180563"
-  },
-  "action_detect|2026-12-05t00_01_28_957904": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-05T00:01:28.957904"
   }
 }
