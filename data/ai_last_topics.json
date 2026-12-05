@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-05t03_29_53_489200": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-05T03:29:53.489200"
+  },
   "selfact|2026-12-05t03_21_16_723304": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан страх",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страхування автомобіля (E",
     "ts": "2026-12-04T21:37:20.619487"
-  },
-  "action_detect|2026-12-04t21_31_14_802938": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Друга пробіжка за тиждень\",   \"action_date\": \"2026-12-05\",   \"action_time\": \"09:00\",   \"action_summary",
-    "ts": "2026-12-04T21:31:14.802938"
   }
 }
