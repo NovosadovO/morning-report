@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-05t10_22_16_864477": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кінця терм",
+    "ts": "2026-12-05T10:22:16.864477"
+  },
+  "selfact|2026-12-05t10_06_51_718775": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Сьогодні 05.12, ти вже пройшов ранкову зміну і прийняв холодний душ. Наступна зміна — 06.12 о 05",
+    "ts": "2026-12-05T10:06:51.718775"
+  },
+  "healthai|2026-12-05t10_06_22_173051": {
+    "topic": "healthai",
+    "gist": "🔥 Олег, твоя енергія (body battery) сьогодні на рівні 70.0, що значно вище середнього за останні 14 днів (31.0), і це чудово. Водночас, стрес зафіксовано на пок",
+    "ts": "2026-12-05T10:06:22.173051"
+  },
   "deadlines|2026-12-05t10_06_12_186618": {
     "topic": "deadlines",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-05T06:01:47.544141"
-  },
-  "action_detect|2026-12-05t06_01_36_545716": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-05T06:01:36.545716"
-  },
-  "action_detect|2026-12-05t06_01_25_599858": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-05T06:01:25.599858"
-  },
-  "selfact|2026-12-05t05_56_58_608609": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: оплата страховки\",     \"text\": \"Олеже, нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
-    "ts": "2026-12-05T05:56:58.608609"
   }
 }
