@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олеже, твоя наступна зміна — нічна, 2 грудня, о 17:00.",
-      "detail": "КАЛЕНДАР НА 7 ДНІВ: 02.12: 17:00 Нічна зміна",
-      "module": "selfact",
-      "ts": "2026-11-30T03:53:20"
-    },
-    {
-      "kind": "notify",
       "what": "Олеже, твоя наступна зміна — рання, 5 грудня, о 05:00.",
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 05.12: 05:00 Рання зміна",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-05T08:42:43"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-05T09:05:30"
     }
   ]
 }
