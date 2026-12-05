@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_yes_tea",
-      "label": "✅ Так",
-      "ts": "2026-11-01T21:04:14"
-    },
-    {
-      "t": "btn",
       "data": "habit_yes_water",
       "label": "✅ Так",
       "ts": "2026-11-01T21:04:15"
@@ -7199,6 +7193,12 @@
       "kind": "cmd",
       "text": "/звички",
       "ts": "2026-12-05T21:17:32"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_invest",
+      "label": "❌",
+      "ts": "2026-12-05T21:17:38"
     }
   ]
 }
