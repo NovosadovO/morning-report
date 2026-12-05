@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-05t17_14_19_807859": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист є сповіщенням про вакансії від LinkedIn. Він містить дві пропозиції роботи: \\\"Junior Sales Specialist with Slovak\\\" від WhitePr",
+    "ts": "2026-12-05T17:14:19.807859"
+  },
+  "selfact|2026-12-05t17_07_32_760568": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали лист від Maroš Sivák з аналізами. Потрібно відповісти.\",     \"mail_uid\": \"82454\"   },   {     \"type",
+    "ts": "2026-12-05T17:07:32.760568"
+  },
   "healthai|2026-12-05t17_05_45_131990": {
     "topic": "healthai",
     "gist": "✨ Олег, поки ранкова зміна триває (до 18:00), зверни увагу на тренд відновлення: HRV зріс до 51.0 мс (сер.7д 52.1 мс), що разом з падінням пульсу спокою до 44 у",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-05T12:01:38.069319"
-  },
-  "action_detect|2026-12-05t12_01_27_180006": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-05T12:01:27.180006"
-  },
-  "healthideas|2026-12-05t12_01_25_488033": {
-    "topic": "healthideas",
-    "gist": "Олеже, твоя вага 85.0 кг, що на 10.0 кг вище за ціль 75 кг, при цьому тренд за останні 14 днів зростає (+0.2). Сьогодні зафіксовано 8224 кроки, що вкладається в",
-    "ts": "2026-12-05T12:01:25.488033"
   }
 }
