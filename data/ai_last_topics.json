@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-05t19_42_54_077718": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-05T19:42:54.077718"
+  },
   "selfact|2026-12-05t19_28_28_715664": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Привіт, Олег! Маєш важливий лист від Maroš Sivák з аналізом інвес",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло нове сповіщення від KOOPERATIVA щодо страхування вашого а",
     "ts": "2026-12-05T14:32:24.229613"
-  },
-  "action_detect|2026-12-05t14_32_10_872301": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Аналіз портфеля та вивчення BTW\", \"action_date\": null, \"action_time\": \"18:00\", \"action_summary\": \"Після завершення ",
-    "ts": "2026-12-05T14:32:10.872301"
   }
 }
