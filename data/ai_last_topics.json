@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-05t13_06_15_997584": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-05T13:06:15.997584"
+  },
   "selfact|2026-12-05t12_56_57_912916": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення про оплату страховки PZ 6641172176. Переглянь,",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст пояснює поняття ринку биків та ведмедів, а ",
     "ts": "2026-12-05T09:00:46.912917"
-  },
-  "selfact|2026-12-05t08_48_47_704929": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав листа від Maroš Sivák з аналізами для Olexiho. Також є лист від KOOPERATIVA про страхування, ",
-    "ts": "2026-12-05T08:48:47.704929"
   }
 }
