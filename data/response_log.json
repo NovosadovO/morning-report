@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T04:30:16.259776+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії Profesia.sk",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-21"
-      }
-    },
-    {
       "ts": "2026-09-21T04:30:20.448044+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14750,6 +14740,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Оплатити страховий поліс PZ 6641172176",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "ts": "2026-12-05T01:30:28.362864+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплатити страховку PZ 6641172176",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-05"
