@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-05t04_39_00_114869": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, твоя рання зміна на заводі починається о 05:00. Не запізнись!\",",
+    "ts": "2026-12-05T04:39:00.114869"
+  },
+  "action_detect|2026-12-05t04_31_16_030294": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Перевірити оплату страхового поліса\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\"",
+    "ts": "2026-12-05T04:31:16.030294"
+  },
+  "msg_event_soon|2026-12-05t04_31_05_397895": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "⏰ **04:30. Наближається ранкова зміна.**  <b>Підготуйся до роботи</b>: *   **Що взяти:** Не забудь теплий одяг, адже на Minebea Mitsumi, ймовірно, буде прохолод",
+    "ts": "2026-12-05T04:31:05.397895"
+  },
+  "action_detect|2026-12-05t04_30_51_324492": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Річниця та хата за 500 євро\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Підготувати фінанси до к",
+    "ts": "2026-12-05T04:30:51.324492"
+  },
   "proactive_actions|2026-12-05t04_30_21_073504": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити страховку PZ 6641172176\",     \"date\": \"2026-12-05\",     \"time\": \"\",     \"message\": \"Олеже, надійшло",
@@ -278,25 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від The Economist через LinkedIn містить статтю \\\"When China makes everything\\\", яка аналізує залежність світу від китайського виробництва",
     "ts": "2026-12-04T23:00:28.561661"
-  },
-  "email_ai_item|2026-12-04t23_00_17_593604": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це щотижневий бюлетень \\\"Onchain Assets Weekly\\\" від Securitize за 4 грудня 2026 року. У випуску обговорюється токенізація фондів та акцій, вис",
-    "ts": "2026-12-04T23:00:17.593604"
-  },
-  "selfact|2026-12-04t22_54_20_260588": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо оплати обов'язкового стра",
-    "ts": "2026-12-04T22:54:20.260588"
-  },
-  "msg_crypto_move_truthfix|2026-12-04t22_40_16_634793": {
-    "topic": "MSG_CRYPTO_MOVE/truthfix",
-    "gist": "Падіння на крипторинку за останні 24 години виглядає значним. Bitcoin (BTC) втратив 5.16%, а Ethereum (ETH) – 5.2%. Monero (XMR) показав найбільше зниження сере",
-    "ts": "2026-12-04T22:40:16.634793"
-  },
-  "msg_crypto_move|2026-12-04t22_40_05_446688": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "📉 Падіння на крипторинку за останні 24 години виглядає значним, з Bitcoin (BTC) втративши 7.4%, а Ethereum (ETH) – 5.2%. Загальний тренд свідчить про синхронний",
-    "ts": "2026-12-04T22:40:05.446688"
   }
 }
