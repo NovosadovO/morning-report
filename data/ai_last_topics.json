@@ -1,4 +1,49 @@
 {
+  "email_ai_item|2026-12-05t15_15_33_814215": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надаються посилання на дві вакансії: \\\"Digital Business Product Owner\\\" від Cater",
+    "ts": "2026-12-05T15:15:33.814215"
+  },
+  "healthai|2026-12-05t15_05_18_610074": {
+    "topic": "healthai",
+    "gist": "🔥 Олеже, поки рання зміна триває, звернув увагу на те, що середня тривалість твого сну за останні 14 днів становить 7.2 години, хоча останнім часом тренд зроста",
+    "ts": "2026-12-05T15:05:18.610074"
+  },
+  "selfact|2026-12-05t15_03_04_830111": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Потрібна увага: рахунок від GASTROMILA\",     \"text\": \"Олеже, ти отримав рахунок від GASTROMILA, spol. s r.o. на суму 4",
+    "ts": "2026-12-05T15:03:04.830111"
+  },
+  "action_detect|2026-12-05t15_02_40_656650": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-05T15:02:40.656650"
+  },
+  "action_detect|2026-12-05t15_02_29_778731": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Зустріч 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотув",
+    "ts": "2026-12-05T15:02:29.778731"
+  },
+  "action_detect|2026-12-05t15_02_18_695731": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-05T15:02:18.695731"
+  },
+  "action_detect|2026-12-05t15_02_07_777722": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити підписку Garmin\",   \"action_date\": \"2023-12-05\",   \"action_time\": null,   \"action_summary\": \"",
+    "ts": "2026-12-05T15:02:07.777722"
+  },
+  "briefing|2026-12-05t15_01_57_500709": {
+    "topic": "briefing",
+    "gist": "🧭 Олег, твій тиждень триває, але цього тижня є дві важливі події, які вимагають твоєї уваги: **07.12** — лист, що потребує відповіді, та **05.12** (сьогодні!) —",
+    "ts": "2026-12-05T15:01:57.500709"
+  },
+  "themes_ai_truthfix|2026-12-05t15_01_54_419957": {
+    "topic": "themes_ai/truthfix",
+    "gist": "💰 ФІНАНСИ Зараз є кілька неоплачених рахунків. Заплановано платіж на €500 15 грудня.  🏃 БІГ Останнє тренування – 10.01 км за 62 хвилини, що відбулося 30 листопа",
+    "ts": "2026-12-05T15:01:54.419957"
+  },
   "themes_ai|2026-12-05t15_01_47_426843": {
     "topic": "themes_ai",
     "gist": "💰 ФІНАНСИ Наразі немає конкретних даних щодо твого поточного фінансового стану, окрім суми €475.10, що потребує оплати, та щомісячних підписок на €138.82. Варто",
@@ -253,50 +298,5 @@
     "topic": "garmin_insight",
     "gist": "```json {   \"text\": \"<b>Пульс спокою 44 уд/хв</b> — це відмінний показник, значно кращий за норму, що свідчить про гарне відновлення. Водночас, різке падіння <b",
     "ts": "2026-12-05T10:01:02.692496"
-  },
-  "selfact|2026-12-05t09_50_47_259726": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізом інвестиційних портфелів. Олег, переглянь його, будь ласка.\",     \"why\"",
-    "ts": "2026-12-05T09:50:47.259726"
-  },
-  "bills|2026-12-05t09_41_50_144836": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-05T09:41:50.144836"
-  },
-  "selfact|2026-12-05t09_35_22_411389": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе повідомлення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового страхува",
-    "ts": "2026-12-05T09:35:22.411389"
-  },
-  "selfact|2026-12-05t09_20_02_709399": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо страхування автомобіля (E",
-    "ts": "2026-12-05T09:20:02.709399"
-  },
-  "action_detect|2026-12-05t09_16_57_762709": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити квартиру\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Сплатит",
-    "ts": "2026-12-05T09:16:57.762709"
-  },
-  "action_detect|2026-12-05t09_16_46_532393": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-05T09:16:46.532393"
-  },
-  "action_detect|2026-12-05t09_16_35_555722": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-05T09:16:35.555722"
-  },
-  "action_detect|2026-12-05t09_16_24_560237": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про день, погоду, трафік та криптовалюти.\"}",
-    "ts": "2026-12-05T09:16:24.560237"
-  },
-  "briefing_truthfix|2026-12-05t09_16_17_239113": {
-    "topic": "briefing/truthfix",
-    "gist": "🧭 Олег, ти на ранковій зміні, яка триває до 18:00. Фізична активність за сьогодні становить 5,216 кроків, що суттєво нижче твого середнього показника.  🎯 Дії: *",
-    "ts": "2026-12-05T09:16:17.239113"
   }
 }
