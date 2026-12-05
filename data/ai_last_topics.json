@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-05t17_23_35_755611": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про оплату страхового полісу P",
+    "ts": "2026-12-05T17:23:35.755611"
+  },
+  "email_ai_item|2026-12-05t17_14_31_032593": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист від NOVA Premium Spa & Wellness запрошує відвідати їхній спа-центр, пропонуючи 2 години релаксу в саунах та джакузі за 34 євро.",
+    "ts": "2026-12-05T17:14:31.032593"
+  },
   "email_ai_item|2026-12-05t17_14_19_807859": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист є сповіщенням про вакансії від LinkedIn. Він містить дві пропозиції роботи: \\\"Junior Sales Specialist with Slovak\\\" від WhitePr",
@@ -288,15 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"аналізи для Olexiho\",   ",
     "ts": "2026-12-05T12:03:00.070336"
-  },
-  "action_detect|2026-12-05t12_01_49_083448": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збере",
-    "ts": "2026-12-05T12:01:49.083448"
-  },
-  "action_detect|2026-12-05t12_01_38_069319": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-05T12:01:38.069319"
   }
 }
