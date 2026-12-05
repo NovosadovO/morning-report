@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:54:33.071738+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Оплата підписок",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-21T12:54:46.313366+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14745,6 +14739,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-05T21:17:18.683212+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_spray"
     }
   ]
 }
