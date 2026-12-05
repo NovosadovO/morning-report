@@ -1,4 +1,9 @@
 {
+  "msg_crypto_move|2026-12-05t05_40_29_448198": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "📈 Ринок криптовалют демонструє значне падіння, що вимагає спокійного аналізу та перегляду позицій. Біткоїн (BTC) втратив 14.1% за останні 24 години, опустившись",
+    "ts": "2026-12-05T05:40:29.448198"
+  },
   "selfact|2026-12-05t05_25_58_792706": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату страховки\",     \"text\": \"Олеже, нагадую, що тобі потрібно перевірити стан страховки на ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-05T00:01:28.957904"
-  },
-  "action_detect|2026-12-05t00_00_50_177728": {
-    "topic": "action_detect",
-    "gist": "{ \"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null }",
-    "ts": "2026-12-05T00:00:50.177728"
   }
 }
