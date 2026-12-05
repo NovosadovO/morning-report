@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T06:02:16.119572+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-21"
-      }
-    },
-    {
       "ts": "2026-09-21T06:02:20.263485+00:00",
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
@@ -14754,6 +14744,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити аналізи",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "ts": "2026-12-05T04:30:33.111198+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити страховку PZ 6641172176",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-05"
