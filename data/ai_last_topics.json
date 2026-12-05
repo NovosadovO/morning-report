@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-05t03_36_56_307848": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, нагадую, що сьогодні, 5 грудня, у тебе ранкова зміна на заводі. Початок о 05:00.\",     \"why\": \"Календар ",
+    "ts": "2026-12-05T03:36:56.307848"
+  },
   "action_detect|2026-12-05t03_29_53_489200": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
     "ts": "2026-12-04T21:41:26.568024"
-  },
-  "selfact|2026-12-04t21_37_20_619487": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо страхування автомобіля (E",
-    "ts": "2026-12-04T21:37:20.619487"
   }
 }
