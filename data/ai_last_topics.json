@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-05t18_42_36_866934": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе повідомлення від KOOPERATIVA\",     \"text\": \"Ви отримали повідомлення від KOOPERATIVA щодо обов'язковог",
+    "ts": "2026-12-05T18:42:36.866934"
+  },
   "email_ai_item|2026-12-05t18_36_28_563867": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист від Financial Times через LinkedIn містить інформацію про найкращу бізнес-книгу 2026 року – \\\"The Infinity Machine\\\" Себастьяна",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
     "ts": "2026-12-05T13:42:00.797407"
-  },
-  "action_detect|2026-12-05t13_35_28_949331": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано текст, але не виявлено конкретних дій,",
-    "ts": "2026-12-05T13:35:28.949331"
   }
 }
