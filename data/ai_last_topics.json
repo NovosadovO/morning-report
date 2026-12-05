@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-05t14_00_39_200203": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш лист від Maroš Sivák з аналізами для Olexi. Також є документ з інформацією про комісії та порожнє бланкове",
+    "ts": "2026-12-05T14:00:39.200203"
+  },
+  "selfact|2026-12-05t13_45_18_198808": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Лист від KOOPERATIVA щодо страхування авто LE066BI. Є два схожих листа, один з них – про сплату, інший – попередження п",
+    "ts": "2026-12-05T13:45:18.198808"
+  },
   "bills|2026-12-05t13_42_00_797407": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збереженої ін",
     "ts": "2026-12-05T09:02:51.208749"
-  },
-  "action_detect|2026-12-05t09_02_40_081918": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-05T09:02:40.081918"
-  },
-  "action_detect|2026-12-05t09_02_29_144059": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-05T09:02:29.144059"
   }
 }
