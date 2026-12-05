@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-05t09_00_46_912917": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст пояснює поняття ринку биків та ведмедів, а ",
+    "ts": "2026-12-05T09:00:46.912917"
+  },
   "selfact|2026-12-05t08_48_47_704929": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав листа від Maroš Sivák з аналізами для Olexiho. Також є лист від KOOPERATIVA про страхування, ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан страх",
     "ts": "2026-12-05T03:21:16.723304"
-  },
-  "selfact|2026-12-05t03_05_20_664307": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
-    "ts": "2026-12-05T03:05:20.664307"
   }
 }
