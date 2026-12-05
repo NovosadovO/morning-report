@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T07:31:21.314024+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити дані про дерматолога",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-21"
-      }
-    },
-    {
       "ts": "2026-09-21T07:31:25.299363+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14754,6 +14744,15 @@
       "category": "confirm",
       "question": "gate_calrem_add: Річниця та хата за 500 євро",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-05T07:13:10.858694+00:00",
+      "category": "calendar_reminder_confirm",
+      "question": "Річниця та хата за 500 євро",
+      "answer": "✅ Поставлено",
+      "extra": {
+        "date": "2026-12-07"
+      }
     }
   ]
 }
