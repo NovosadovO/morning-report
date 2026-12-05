@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-05t06_01_25_599858": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-05T06:01:25.599858"
+  },
   "selfact|2026-12-05t05_56_58_608609": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: оплата страховки\",     \"text\": \"Олеже, нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
@@ -293,10 +298,5 @@
     "topic": "foresight/truthfix",
     "gist": "📬 від Notifikácie KOOPERATIVA — це повідомлення про оплату страховки автомобіля.  Також у вас є лист від Maroš Sivák з аналітичними матеріалами, які варто перег",
     "ts": "2026-12-05T00:02:13.042049"
-  },
-  "foresight|2026-12-05t00_02_01_559505": {
-    "topic": "foresight",
-    "gist": "📬 від Notifikácie KOOPERATIVA → avízo na zaplatenie poistného PZ — повідомлення про необхідність сплатити страховку авто. Потрібно перевірити, чи була оплата. 📬",
-    "ts": "2026-12-05T00:02:01.559505"
   }
 }
