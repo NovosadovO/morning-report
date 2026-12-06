@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-06t12_00_40_997659": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Обід + пів літра води зараз знімає ту втому, ",
+    "ts": "2026-12-06T12:00:40.997659"
+  },
   "selfact|2026-12-06t11_49_46_940302": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо страхування автомобі",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист від LinkedIn про вакансію Platform Security Engineer / DevSecOps в Orsun Tech, яка відповідає попередньому пошуку за ключовим с",
     "ts": "2026-12-06T07:13:56.753379"
-  },
-  "selfact|2026-12-06t07_10_13_918844": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе є лист від Maroš Sivák з аналізом для Olexi. Не забудь його переглянути.\",     \"mail_uid\": \"82454",
-    "ts": "2026-12-06T07:10:13.918844"
   }
 }
