@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t10_17_22_227456": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо страхування вашо",
+    "ts": "2026-12-06T10:17:22.227456"
+  },
   "deadlines|2026-12-06t10_07_42_723683": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт за день, що включає інформацію про по",
     "ts": "2026-12-06T06:00:40.267392"
-  },
-  "proactive_actions|2026-12-06t06_00_21_693562": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Відповісти на лист від KOOPERATIVA про страхування\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\"",
-    "ts": "2026-12-06T06:00:21.693562"
   }
 }
