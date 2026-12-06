@@ -1,4 +1,9 @@
 {
+  "msg_crypto_move|2026-12-06t14_32_45_509763": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "📈 Значний стрибок у криптовалютному ринку сьогодні, особливо помітний у другій половині дня.  Після періоду спокою, схоже, настала фаза активного зростання для ",
+    "ts": "2026-12-06T14:32:45.509763"
+  },
   "selfact|2026-12-06t14_25_50_062503": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали нового листа від Maroš Sivák з аналізом для Olexiho. В темі листа зазначено 'Analýzy pre Olexiho :)",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-06T09:02:13.119850"
-  },
-  "action_detect|2026-12-06t09_02_02_162328": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-06T09:02:02.162328"
   }
 }
