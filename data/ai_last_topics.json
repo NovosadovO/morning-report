@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t14_25_50_062503": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали нового листа від Maroš Sivák з аналізом для Olexiho. В темі листа зазначено 'Analýzy pre Olexiho :)",
+    "ts": "2026-12-06T14:25:50.062503"
+  },
   "selfact|2026-12-06t14_10_27_173377": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У вас є лист від KOOPERATIVA щодо страховки PZ, який потребує відповіді.\",     \"why\": \"07.12: 🔔 Лист від потреб",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-06T09:02:02.162328"
-  },
-  "action_detect|2026-12-06t09_01_51_256288": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про день, погоду, трафік та криптовалюти.\"}",
-    "ts": "2026-12-06T09:01:51.256288"
   }
 }
