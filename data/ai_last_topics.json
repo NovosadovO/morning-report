@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-06t17_43_06_034612": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-06T17:43:06.034612"
+  },
   "selfact|2026-12-06t17_32_12_558159": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexiho. Можливо, варто переглянути.\",     \"mail_uid\": \"82454\"   },   {  ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-06T12:01:29.884879"
-  },
-  "action_detect|2026-12-06t12_01_18_875319": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-06T12:01:18.875319"
   }
 }
