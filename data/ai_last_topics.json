@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-06t14_41_08_864517": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано лист про оплату страховки PZ 6641172176 від KOOPERATIVA. Це стосується автомобіля з номером LE066BI.\",     \"ma",
+    "ts": "2026-12-06T14:41:08.864517"
+  },
+  "action_detect|2026-12-06t14_33_00_863830": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це просто інформація про ринок криптовалют та його ди",
+    "ts": "2026-12-06T14:33:00.863830"
+  },
   "msg_crypto_move|2026-12-06t14_32_45_509763": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "📈 Значний стрибок у криптовалютному ринку сьогодні, особливо помітний у другій половині дня.  Після періоду спокою, схоже, настала фаза активного зростання для ",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Відповісти на лист\", \"action_date\": \"2026-12-07\", \"action_time\": null, \"action_summary\": \"Приділи увагу листу, який",
     "ts": "2026-12-06T09:02:35.219570"
-  },
-  "action_detect|2026-12-06t09_02_24_260647": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Сплатити рахунок\", \"action_date\": \"2023-12-15\", \"action_time\": null, \"action_summary\": \"Сплатити 500€ до 15 грудня.",
-    "ts": "2026-12-06T09:02:24.260647"
-  },
-  "action_detect|2026-12-06t09_02_13_119850": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-06T09:02:13.119850"
   }
 }
