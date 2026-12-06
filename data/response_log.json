@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T13:01:54.204518+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_note_6451135239"
-    },
-    {
       "ts": "2026-09-21T13:02:23.419555+00:00",
       "category": "calendar_button",
       "question": "month",
@@ -14763,6 +14757,16 @@
       "extra": {
         "kind": "reply",
         "date": "2026-12-06"
+      }
+    },
+    {
+      "ts": "2026-12-06T09:00:26.800205+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Відповісти на лист від KOOPERATIVA щодо страхування",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-07"
       }
     }
   ]
