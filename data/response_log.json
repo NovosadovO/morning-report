@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:57:18.053404+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_9cf1c2800f"
-    },
-    {
       "ts": "2026-09-21T12:57:22.626180+00:00",
       "category": "calendar_confirm",
       "question": "Особистий Новий Рік",
@@ -14751,6 +14745,16 @@
       "answer": "Відповісти на лист від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "ts": "2026-12-06T04:30:48.847361+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист від Maroš Sivák",
+      "extra": {
+        "kind": "reply",
         "date": "2026-12-07"
       }
     }
