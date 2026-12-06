@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-06t07_57_27_748539": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення про оплату страховки PZ 6641172176 (EČV LE066B",
+    "ts": "2026-12-06T07:57:27.748539"
+  },
+  "bills|2026-12-06t07_42_44_880711": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-06T07:42:44.880711"
+  },
   "selfact|2026-12-06t07_42_03_761462": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Неоплачені рахунки\",     \"text\": \"У вас є неоплачені рахунки від GASTROMILA, spol. s r.o. на суму 4680.00 EUR.",
@@ -288,15 +298,5 @@
     "topic": "healthai",
     "gist": "✨ Олеже, рання зміна позаду, ти вдома. Зверни увагу на стабільність сну: хоча його тривалість зростає, загальна стабільність сну залишається \"дуже нерівною\" з р",
     "ts": "2026-12-05T21:06:35.537143"
-  },
-  "action_detect|2026-12-05t21_02_27_693354": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити квартиру\",   \"action_date\": \"2023-12-15\",   \"action_time\": null,   \"action_summary\": \"Оплатит",
-    "ts": "2026-12-05T21:02:27.693354"
-  },
-  "action_detect|2026-12-05t21_02_16_635105": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень електронної пошти та збережених",
-    "ts": "2026-12-05T21:02:16.635105"
   }
 }
