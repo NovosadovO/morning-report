@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-06t04_30_19_932428": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"calendar\",     \"title\": \"Рання зміна\",     \"date\": \"2026-12-06\",     \"time\": \"06:00\",     \"message\": \"Олеже, сьогодні твоя ранкова зм",
+    "ts": "2026-12-06T04:30:19.932428"
+  },
   "selfact|2026-12-06t04_19_22_084121": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про ранкову зміну\",     \"text\": \"Олеже, зараз 04:19, а твоя ранкова зміна починається о 05:00. Не ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Вирішення листа\",   \"action_date\": \"2026-12-06\",   \"action_time\": null,   \"action_summary\": \"Приділи у",
     "ts": "2026-12-05T18:02:33.433246"
-  },
-  "action_detect|2026-12-05t18_02_22_482305": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-05T18:02:22.482305"
   }
 }
