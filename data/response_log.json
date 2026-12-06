@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:57:16.593039+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_9cf1c2800f"
-    },
-    {
       "ts": "2026-09-21T12:57:18.053404+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14748,6 +14742,16 @@
       "extra": {
         "kind": "calendar",
         "date": "2026-12-06"
+      }
+    },
+    {
+      "ts": "2026-12-06T04:30:43.543796+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Відповісти на лист від KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-07"
       }
     }
   ]
