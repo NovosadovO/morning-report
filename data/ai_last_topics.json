@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-06t17_15_05_634107": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії від LinkedIn: \\\"EMEA Lease Program Manager - Datacenters\\\" в Microsoft та \\\"Bid/Sales Manager\\\" в Siem",
+    "ts": "2026-12-06T17:15:05.634107"
+  },
   "healthai|2026-12-06t17_06_45_797063": {
     "topic": "healthai",
     "gist": "☀️ Рання зміна триває, Олег, до 18:00 ще далеко, тому фокус на відновленні – поки що зафіксовано 6.6 години сну, це трохи менше за середнє за тиждень (7.6 год).",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Обід + пів літра води зараз знімає ту втому, ",
     "ts": "2026-12-06T12:00:40.997659"
-  },
-  "selfact|2026-12-06t11_49_46_940302": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо страхування автомобі",
-    "ts": "2026-12-06T11:49:46.940302"
   }
 }
