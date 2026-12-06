@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t05_52_29_288758": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Терміновий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про необхідність оплати стра",
+    "ts": "2026-12-06T05:52:29.288758"
+  },
   "bills|2026-12-06t05_42_39_894725": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Потрібно звернути увагу на лист від Maroš Sivák\",     \"text\": \"Отримано лист від Maroš Sivák з аналізом інвест",
     "ts": "2026-12-05T19:59:28.999572"
-  },
-  "email_ai_item|2026-12-05t19_56_31_502189": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn сповіщає про вакансії Platform Security Engineer / DevSecOps в Orsun Tech та Senior IT Application Support Engineer в Multitu",
-    "ts": "2026-12-05T19:56:31.502189"
   }
 }
