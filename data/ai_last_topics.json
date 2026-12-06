@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t10_32_31_056774": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали лист від KOOPERATIVA щодо страхування вашого авт",
+    "ts": "2026-12-06T10:32:31.056774"
+  },
   "selfact|2026-12-06t10_17_22_227456": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо страхування вашо",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-06T06:00:51.057545"
-  },
-  "action_detect|2026-12-06t06_00_40_267392": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт за день, що включає інформацію про по",
-    "ts": "2026-12-06T06:00:40.267392"
   }
 }
