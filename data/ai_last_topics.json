@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t04_19_22_084121": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про ранкову зміну\",     \"text\": \"Олеже, зараз 04:19, а твоя ранкова зміна починається о 05:00. Не ",
+    "ts": "2026-12-06T04:19:22.084121"
+  },
   "deadlines|2026-12-06t04_07_32_690169": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-05T18:02:22.482305"
-  },
-  "action_detect|2026-12-05t18_02_11_279653": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-05T18:02:11.279653"
   }
 }
