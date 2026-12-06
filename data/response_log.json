@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:57:15.878870+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_n_9cf1c2800f"
-    },
-    {
       "ts": "2026-09-21T12:57:16.593039+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14745,6 +14739,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-06T04:30:35.862299+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную додати в календар",
+      "answer": "Рання зміна",
+      "extra": {
+        "kind": "calendar",
+        "date": "2026-12-06"
+      }
     }
   ]
 }
