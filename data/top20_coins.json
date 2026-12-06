@@ -1,5 +1,5 @@
 {
-  "ts": 1796469044.8951328,
+  "ts": 1796555523.133218,
   "id_map": {
     "BTC": "bitcoin",
     "ETH": "ethereum",
@@ -8,8 +8,8 @@
     "SOL": "solana",
     "FIGR_HELOC": "figure-heloc",
     "TRX": "tron",
-    "ZEC": "zcash",
     "HYPE": "hyperliquid",
+    "ZEC": "zcash",
     "LEO": "leo-token",
     "DOGE": "dogecoin",
     "LINK": "chainlink",
@@ -19,7 +19,7 @@
     "XLM": "stellar",
     "NEAR": "near",
     "BCH": "bitcoin-cash",
-    "BTW": "bitway",
-    "LTC": "litecoin"
+    "CC": "canton-network",
+    "BTW": "bitway"
   }
 }
