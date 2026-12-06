@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:59:03.923157+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "gx_note_fe599713f2"
-    },
-    {
       "ts": "2026-09-21T12:59:46.247964+00:00",
       "category": "ai_button",
       "question": "calendar",
@@ -14759,6 +14753,16 @@
       "extra": {
         "kind": "reminder",
         "date": "2026-12-07"
+      }
+    },
+    {
+      "ts": "2026-12-06T07:30:28.531936+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист від Notifikácie KOOPERATIVA",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-06"
       }
     }
   ]
