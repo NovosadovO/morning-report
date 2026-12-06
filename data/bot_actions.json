@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-01",
-      "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-01T06:08:34"
-    },
-    {
       "kind": "notify",
       "what": "Купити піжаму і тапочки",
       "detail": "Знайдено заплановане нагадування від 2026-10-14T10:00:00 про необхідність купити піжаму і тапочки.",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-06T18:06:11"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-06",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-06T18:14:45"
     }
   ]
 }
