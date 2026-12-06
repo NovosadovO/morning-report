@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "t": "msg",
-      "kind": "msg",
-      "text": "Завтра біг",
-      "ts": "2026-11-01T21:05:35"
-    },
-    {
       "t": "btn",
       "data": "cal_all_done_today",
       "label": "✅ Виконано",
@@ -7199,6 +7193,12 @@
       "data": "habit_no_invest",
       "label": "❌ Ні",
       "ts": "2026-12-06T21:19:44"
+    },
+    {
+      "t": "btn",
+      "data": "rx_mute_d9f2ae26b3",
+      "label": "🙈 Не нагадуй",
+      "ts": "2026-12-06T21:20:02"
     }
   ]
 }
