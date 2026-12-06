@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-06t19_21_37_019013": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Привіт, Олеже! Від Maroš Sivák надійшов лист з аналізами для тебе",
+    "ts": "2026-12-06T19:21:37.019013"
+  },
+  "calendar_truthfix|2026-12-06t19_13_07_526380": {
+    "topic": "calendar/truthfix",
+    "gist": "Олеже, завтра, 7 грудня, вільний від роботи день. Це гарна нагода для відновлення.  Пріоритетом на цей день є лист, що потребує відповіді.  Твоя мета — схуднути",
+    "ts": "2026-12-06T19:13:07.526380"
+  },
   "calendar|2026-12-06t19_12_57_259251": {
     "topic": "calendar",
     "gist": "Олеже, завтрашній день, 7 грудня, обіцяє бути спокійним, адже він позначений як вільний від роботи 🥳. Це чудова можливість для відновлення сил після робочого ти",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Відповісти на терміновий лист\",   \"action_date\": \"2023-12-07\",   \"action_time\": null,   \"action_summar",
     "ts": "2026-12-06T15:02:25.197342"
-  },
-  "action_detect|2026-12-06t15_02_14_205192": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію про непр",
-    "ts": "2026-12-06T15:02:14.205192"
-  },
-  "action_detect|2026-12-06t15_02_03_336170": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-06T15:02:03.336170"
   }
 }
