@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:57:22.626180+00:00",
-      "category": "calendar_confirm",
-      "question": "Особистий Новий Рік",
-      "answer": "✅ Додано",
-      "extra": {
-        "events": [
-          "Особистий Новий Рік"
-        ]
-      }
-    },
-    {
       "ts": "2026-09-21T12:57:26.333175+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14755,6 +14744,16 @@
       "answer": "Відповісти на лист від Maroš Sivák",
       "extra": {
         "kind": "reply",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "ts": "2026-12-06T06:00:34.034833+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Відповісти на лист від KOOPERATIVA про страхування",
+      "extra": {
+        "kind": "reminder",
         "date": "2026-12-07"
       }
     }
