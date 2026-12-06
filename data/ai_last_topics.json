@@ -1,4 +1,29 @@
 {
+  "action_detect|2026-12-06t04_45_12_921369": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Зваж себе зараз. Вага підтягнеться з Garmin C",
+    "ts": "2026-12-06T04:45:12.921369"
+  },
+  "selfact|2026-12-06t04_34_18_965698": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! За декілька хвилин розпочнеться твоя ранкова зміна на заводі. Бажаю продуктивного дня!\",     \"wh",
+    "ts": "2026-12-06T04:34:18.965698"
+  },
+  "action_detect|2026-12-06t04_31_32_836433": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Початок зміни на Minebea Mitsumi\",   \"action_date\": null,   \"action_time\": \"04:30\",   \"action_summary\"",
+    "ts": "2026-12-06T04:31:32.836433"
+  },
+  "msg_event_soon|2026-12-06t04_31_22_678705": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "⏰ **04:30.** Олег, зміна на Minebea Mitsumi починається вже за годину та 30 хвилин.  **Що взяти з собою:** *   **Документи:** не забудь паспорт або ID-карту, пр",
+    "ts": "2026-12-06T04:31:22.678705"
+  },
+  "action_detect|2026-12-06t04_30_25_335621": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Відписати на листок\",   \"action_date\": \"null\",   \"action_time\": \"null\",   \"action_summary\": \"Завтра не",
+    "ts": "2026-12-06T04:30:25.335621"
+  },
   "proactive_actions|2026-12-06t04_30_19_932428": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"calendar\",     \"title\": \"Рання зміна\",     \"date\": \"2026-12-06\",     \"time\": \"06:00\",     \"message\": \"Олеже, сьогодні твоя ранкова зм",
@@ -273,30 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Олеже, ти отримав лист від Maroš Sivák з аналізом інвестицій. Він",
     "ts": "2026-12-05T18:26:38.226894"
-  },
-  "defi_digest|2026-12-05t18_16_35_482378": {
-    "topic": "defi_digest",
-    "gist": "За останні 24 години на ринку DeFi спостерігається значна волатильність, з найбільшими падіннями в таких активах, як Forward Industries SOL (-78.9%), Circle Bit",
-    "ts": "2026-12-05T18:16:35.482378"
-  },
-  "action_detect|2026-12-05t18_15_59_261396": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано інформацію про ранкову зміну, ",
-    "ts": "2026-12-05T18:15:59.261396"
-  },
-  "selfact|2026-12-05t18_10_32_822388": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Необхідно відповісти на лист\",     \"text\": \"Є лист від Maroš Sivák, який потребує відповіді. Ймовірно, це стосується а",
-    "ts": "2026-12-05T18:10:32.822388"
-  },
-  "healthai|2026-12-05t18_05_28_701304": {
-    "topic": "healthai",
-    "gist": "✨ Олеже, зверни увагу на те, як HRV відновлюється, хоча загальний тренд кроків падає — показник HRV за сьогодні 51.0 мс, що вищий за середні за 7 та 14 днів (52",
-    "ts": "2026-12-05T18:05:28.701304"
-  },
-  "action_detect|2026-12-05t18_02_33_433246": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Вирішення листа\",   \"action_date\": \"2026-12-06\",   \"action_time\": null,   \"action_summary\": \"Приділи у",
-    "ts": "2026-12-05T18:02:33.433246"
   }
 }
