@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t04_49_44_640919": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, твоя ранкова зміна на заводі починається о 05:00.\",     \"date\":",
+    "ts": "2026-12-06T04:49:44.640919"
+  },
   "action_detect|2026-12-06t04_45_12_921369": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Зваж себе зараз. Вага підтягнеться з Garmin C",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист від Financial Times через LinkedIn містить інформацію про найкращу бізнес-книгу 2026 року – \\\"The Infinity Machine\\\" Себастьяна",
     "ts": "2026-12-05T18:36:28.563867"
-  },
-  "selfact|2026-12-05t18_26_38_226894": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Олеже, ти отримав лист від Maroš Sivák з аналізом інвестицій. Він",
-    "ts": "2026-12-05T18:26:38.226894"
   }
 }
