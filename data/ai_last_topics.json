@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Необхідно відповісти на лист\",     \"text\": \"Олеже, є лист, який потребує відповіді.\",     \"mail_uid\": \"82454\" ",
     "ts": "2026-12-05T18:58:17.142940"
+  },
+  "action_detect|2026-12-06t05_10_22_326418": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-06T05:10:22.326418"
   }
 }
