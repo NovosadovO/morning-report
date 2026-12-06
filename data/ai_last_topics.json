@@ -1,4 +1,29 @@
 {
+  "healthai|2026-12-06t12_05_33_113429": {
+    "topic": "healthai",
+    "gist": "☀️ Рання зміна триває, Олеже. Сьогодні зафіксовано поки що 6.6 годин сну, а середня за тиждень — 7.6 годин.",
+    "ts": "2026-12-06T12:05:33.113429"
+  },
+  "people|2026-12-06t12_03_06_168916": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Аналізи для Olexiho\",   ",
+    "ts": "2026-12-06T12:03:06.168916"
+  },
+  "action_detect|2026-12-06t12_01_29_884879": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-06T12:01:29.884879"
+  },
+  "action_detect|2026-12-06t12_01_18_875319": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-06T12:01:18.875319"
+  },
+  "action_detect|2026-12-06t12_01_12_879025": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-06T12:01:12.879025"
+  },
   "action_detect|2026-12-06t12_00_40_997659": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Обід + пів літра води зараз знімає ту втому, ",
@@ -273,30 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Відповісти на лист\",   \"action_date\": \"2023-12-07\",   \"action_time\": null,   \"action_summary\": \"Переві",
     "ts": "2026-12-06T07:33:47.479880"
-  },
-  "msg_event_soon_truthfix|2026-12-06t07_33_36_561890": {
-    "topic": "MSG_EVENT_SOON/truthfix",
-    "gist": "✅ Ранкова зміна на Minebea Mitsumi триває з 06:00 до 18:00. Фокусуйся на робочих завданнях.  Сьогодні, 07.12, у тебе в календарі є лист, що потребує відповіді. ",
-    "ts": "2026-12-06T07:33:36.561890"
-  },
-  "msg_event_soon|2026-12-06t07_33_25_960935": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "✅ на ранній зміні (06:00–18:00) — фокус на робочих задачах.  Олеже, ти вже на роботі, тож зараз найважливіше — сконцентруватися на поточних завданнях. За резуль",
-    "ts": "2026-12-06T07:33:25.960935"
-  },
-  "proactive_actions|2026-12-06t07_30_19_575267": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Підготувати фінанси до кінця місяця\",     \"date\": \"2026-12-07\",     \"time\": \"01:00\",     \"message\": \"Олеже, завтра в",
-    "ts": "2026-12-06T07:30:19.575267"
-  },
-  "selfact|2026-12-06t07_26_18_299358": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У вас є несплачений рахунок від GASTROMILA, spol. s r.o. на суму 4680.00 EUR.\",     \"why\": \"Знайдено неоплачені",
-    "ts": "2026-12-06T07:26:18.299358"
-  },
-  "email_ai_item|2026-12-06t07_13_56_753379": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від LinkedIn про вакансію Platform Security Engineer / DevSecOps в Orsun Tech, яка відповідає попередньому пошуку за ключовим с",
-    "ts": "2026-12-06T07:13:56.753379"
   }
 }
