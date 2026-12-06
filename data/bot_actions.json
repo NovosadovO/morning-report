@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олеже, твоя наступна зміна — рання, 6 грудня, о 05:00. Перев",
-      "detail": "Календар на 7 днів показує наступну зміну 06.12: 05:00 Рання зміна.",
-      "module": "selfact",
-      "ts": "2026-11-30T23:52:23"
-    },
-    {
-      "kind": "notify",
       "what": "Олеже, нагадую, що сьогодні, 1 грудня, о 18:10 мала бути сау",
       "detail": "У календарі на 01.12 вказано 18:10 🧖 Сауна ❌, що означає, що запланована дія не була виконана.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-06T14:14:07"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-06",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-06T14:45:01"
     }
   ]
 }
