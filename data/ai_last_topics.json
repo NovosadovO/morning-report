@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-06t17_01_41_159973": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе є лист від Maroš Sivák з аналізами для Olexi. Потрібно звернути увагу на деталі щодо порівняння п",
+    "ts": "2026-12-06T17:01:41.159973"
+  },
   "selfact|2026-12-06t16_46_26_461263": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Лист від Maroš Sivák\",     \"text\": \"Привіт, Олеже! Отримав від Maroš Sivák лист з аналізами для тебе. Він прик",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[]",
     "ts": "2026-12-06T11:42:50.265452"
-  },
-  "msg_vip_email_truthfix|2026-12-06t11_40_29_530589": {
-    "topic": "MSG_VIP_EMAIL/truthfix",
-    "gist": "📧 **Повідомлення від KOOPERATIVA щодо оплати страхування.**  Надійшов лист від **KOOPERATIVA <notifikacie@eko>** з темою **\"Avízo na zaplatenie poistného PZ 664",
-    "ts": "2026-12-06T11:40:29.530589"
   }
 }
