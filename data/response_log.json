@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T12:57:26.333175+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_38cae85b8b"
-    },
-    {
       "ts": "2026-09-21T12:59:03.923157+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14752,6 +14746,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Відповісти на лист від KOOPERATIVA про страхування",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-07"
+      }
+    },
+    {
+      "ts": "2026-12-06T06:00:39.749641+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Підготувати фінанси до кінця місяця",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-07"
