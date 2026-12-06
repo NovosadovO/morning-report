@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-06t17_32_12_558159": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Olexiho. Можливо, варто переглянути.\",     \"mail_uid\": \"82454\"   },   {  ",
+    "ts": "2026-12-06T17:32:12.558159"
+  },
+  "selfact|2026-12-06t17_17_38_888705": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе сьогодні була ранкова зміна, яка почалася о 05:00. Зараз 17:17, тому зміна вже закінчилася. Не забудь пр",
+    "ts": "2026-12-06T17:17:38.888705"
+  },
   "email_ai_item|2026-12-06t17_15_05_634107": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії від LinkedIn: \\\"EMEA Lease Program Manager - Datacenters\\\" в Microsoft та \\\"Bid/Sales Manager\\\" в Siem",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-06T12:01:18.875319"
-  },
-  "action_detect|2026-12-06t12_01_12_879025": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-06T12:01:12.879025"
-  },
-  "action_detect|2026-12-06t12_00_40_997659": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Обід + пів літра води зараз знімає ту втому, ",
-    "ts": "2026-12-06T12:00:40.997659"
   }
 }
