@@ -10516,5 +10516,16 @@
     "about": "⚡ Крипто алерт!\n\n💥 ETH -5.7% за ~1г\n   Зараз: $1,276.85  Було: $1,353.83",
     "state": "open",
     "ts": "2026-12-05T14:03:20"
+  },
+  "notify_ack|t|важливий лист від kooperativa": {
+    "kind": "notify_ack",
+    "key": "",
+    "tkey": "важливий лист від kooperativa",
+    "title": "Важливий лист від KOOPERATIVA",
+    "action": "mute",
+    "label": "🙈 Не нагадуй",
+    "about": "Важливий лист від KOOPERATIVA",
+    "state": "closed",
+    "ts": "2026-12-06T21:20:03"
   }
 }
