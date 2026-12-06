@@ -21815,7 +21815,24 @@
     "action": "calrem_skip",
     "pid": "gen_1796577335134",
     "subject": "Розберешся з листом",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 130343,
+        "kb": [
+          [
+            {
+              "text": "✅ Поставити",
+              "callback_data": "calrem_add_gen_1796577335134"
+            },
+            {
+              "text": "❌ Не треба",
+              "callback_data": "calrem_skip_gen_1796577335134"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-06T21:22:27.629676+00:00"
   }
 }
