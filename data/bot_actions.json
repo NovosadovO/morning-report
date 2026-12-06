@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-11-30",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
-      "ts": "2026-11-30T22:07:25"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-11-30",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
-      "module": "qwsync",
       "ts": "2026-11-30T22:37:59"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "Сьогодні 8955 кроків при цілі 8000",
       "module": "healthai",
       "ts": "2026-12-06T12:20:29"
+    },
+    {
+      "kind": "notify",
+      "what": "Потрібна відповідь на лист",
+      "detail": "Календар на 7 днів вказує, що 07.12 є лист, що потребує відповіді.",
+      "module": "selfact",
+      "ts": "2026-12-06T12:37:23"
     }
   ]
 }
