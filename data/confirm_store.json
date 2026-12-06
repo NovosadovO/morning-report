@@ -21790,7 +21790,24 @@
     "action": "calrem_skip",
     "pid": "weeklyrep_1796579184841",
     "subject": "Закрити прострочені рахунки",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 130355,
+        "kb": [
+          [
+            {
+              "text": "✅ Поставити",
+              "callback_data": "calrem_add_weeklyrep_1796579184841"
+            },
+            {
+              "text": "❌ Не треба",
+              "callback_data": "calrem_skip_weeklyrep_1796579184841"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-06T21:21:54.065682+00:00"
   }
 }
