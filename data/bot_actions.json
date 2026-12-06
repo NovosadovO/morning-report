@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Надійшов лист від Kozmetika.sk з інформацією про Ваше замовл",
-      "detail": "Отримано новий лист від Kozmetika.sk з інформацією про замовлення.",
-      "module": "selfact",
-      "ts": "2026-12-01T04:49:08"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-01",
       "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-06T16:46:01"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-06T17:06:55"
     }
   ]
 }
