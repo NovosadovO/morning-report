@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t14_57_17_713963": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medical Group\",     \"text\": \"Ви отримали результати аналізу крові від Medical Group. Рекомен",
+    "ts": "2026-12-07T14:57:17.713963"
+  },
   "selfact|2026-12-07t14_41_18_629415": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@medic",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"День бігу\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Провести 20-30 хв легки",
     "ts": "2026-12-07T09:31:02.697022"
-  },
-  "selfact|2026-12-07t09_25_31_403723": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Олеже, надійшов лист від KOOPERATIVA щодо страховки автомобіля (EČV LE066",
-    "ts": "2026-12-07T09:25:31.403723"
   }
 }
