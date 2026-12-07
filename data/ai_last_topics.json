@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Олеже, тобі надійшов лист від KOOPERATIVA щодо страхування автомо",
     "ts": "2026-12-07T11:47:18.473475"
+  },
+  "action_detect|2026-12-07t16_39_47_370624": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-07T16:39:47.370624"
   }
 }
