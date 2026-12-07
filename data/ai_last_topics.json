@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-07t15_43_55_920938": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"PZ 6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-07T15:43:55.920938"
+  },
+  "action_detect|2026-12-07t15_39_27_679984": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є",
+    "ts": "2026-12-07T15:39:27.679984"
+  },
   "selfact|2026-12-07t15_28_53_886310": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: результати аналізу крові\",     \"text\": \"Олеже, отримано результати аналізу крові від medicalgroup@med",
@@ -288,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Бот помітив одночасно кілька тривожних сигнал",
     "ts": "2026-12-07T11:01:07.049710"
-  },
-  "selfact|2026-12-07t10_59_46_158424": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Привіт, Олеже! Маринош Сівак надіслав тобі аналізи для Olexi :) т",
-    "ts": "2026-12-07T10:59:46.158424"
-  },
-  "healthideas|2026-12-07t10_54_35_585214": {
-    "topic": "healthideas",
-    "gist": "Твоя вага 85.1 кг (замір від 06.12) на 10.1 кг перевищує ціль 75 кг. Тренд ваги падає (-0.5), але суттєвий розкид у стабільності сну (±2.0 год) може впливати на",
-    "ts": "2026-12-07T10:54:35.585214"
-  },
-  "action_detect|2026-12-07t15_39_27_679984": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є",
-    "ts": "2026-12-07T15:39:27.679984"
   }
 }
