@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t14_25_19_257393": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від медичної групи\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medical",
+    "ts": "2026-12-07T14:25:19.257393"
+  },
   "selfact|2026-12-07t14_09_56_729967": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримано результати аналізів крові від medicalgroup@medicalg",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-07T09:10:21.744910"
-  },
-  "selfact|2026-12-07t09_10_07_687666": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Потрібна увага: Лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про сплату страхового полісу PZ",
-    "ts": "2026-12-07T09:10:07.687666"
   }
 }
