@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t17_00_53_141311": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Олега. Варто зверну",
+    "ts": "2026-12-07T17:00:53.141311"
+  },
   "selfact|2026-12-07t16_45_35_040612": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Прийшли результати аналізів крові від medicalgroup@medicalgroup.sk. П",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Notifikácie KOOPERATIVA\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\": \"Олеже, є неп",
     "ts": "2026-12-07T12:01:01.453996"
-  },
-  "action_detect|2026-12-07t12_01_00_176726": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T12:01:00.176726"
   }
 }
