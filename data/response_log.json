@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T18:46:55.472208+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_done_2b9ea8d54e"
-    },
-    {
       "ts": "2026-09-21T19:45:31.626394+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14761,6 +14755,12 @@
     },
     {
       "ts": "2026-12-07T18:47:32.052337+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "rp_one_42575d2ef6"
+    },
+    {
+      "ts": "2026-12-07T18:48:06.560596+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "rp_one_42575d2ef6"
