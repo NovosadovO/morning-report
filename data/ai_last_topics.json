@@ -1,4 +1,39 @@
 {
+  "healthai|2026-12-07t19_05_51_293428": {
+    "topic": "healthai",
+    "gist": "🔥 HRV 48 мс і пульс спокою 47 уд/хв сьогодні — це стабільні показники відновлення, що вказують на гарний стан організму. Зафіксовані 10.4 год сну (поки що) є ча",
+    "ts": "2026-12-07T19:05:51.293428"
+  },
+  "selfact|2026-12-07t18_50_18_784159": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Потрібно переглянути.\",     \"mail_uid\": ",
+    "ts": "2026-12-07T18:50:18.784159"
+  },
+  "action_detect|2026-12-07t18_48_07_079069": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
+    "ts": "2026-12-07T18:48:07.079069"
+  },
+  "action_detect|2026-12-07t18_47_49_812597": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при постановці тренування.\"}",
+    "ts": "2026-12-07T18:47:49.812597"
+  },
+  "action_detect|2026-12-07t18_47_38_781365": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
+    "ts": "2026-12-07T18:47:38.781365"
+  },
+  "action_detect|2026-12-07t18_47_27_776450": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при постановці тренування.\"}",
+    "ts": "2026-12-07T18:47:27.776450"
+  },
+  "action_detect|2026-12-07t18_47_16_823612": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
+    "ts": "2026-12-07T18:47:16.823612"
+  },
   "selfact|2026-12-07t18_34_51_316693": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medicalgroup\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.",
@@ -263,45 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримано результати аналізів крові від medicalgroup@medicalg",
     "ts": "2026-12-07T14:09:56.729967"
-  },
-  "healthai|2026-12-07t14_05_34_294865": {
-    "topic": "healthai",
-    "gist": "📈 HRV 48 мс та пульс спокою 47 уд/хв сьогодні — це стабільні показники відновлення. Body Battery 74% також вказує на хороший заряд енергії, але пам'ятай, що доб",
-    "ts": "2026-12-07T14:05:34.294865"
-  },
-  "selfact|2026-12-07t13_54_01_581677": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізів крові від medicalgroup@medicalgroup.sk. Також є сповіщення про сплату страховки PZ",
-    "ts": "2026-12-07T13:54:01.581677"
-  },
-  "bills|2026-12-07t13_43_52_026195": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-07T13:43:52.026195"
-  },
-  "selfact|2026-12-07t13_39_03_328264": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від медичної групи\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgrou",
-    "ts": "2026-12-07T13:39:03.328264"
-  },
-  "proactive_actions|2026-12-07t13_30_26_610059": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист з результатами аналізів\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\": \"Олеже, с",
-    "ts": "2026-12-07T13:30:26.610059"
-  },
-  "selfact|2026-12-07t13_21_38_417531": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Олега. Варто його п",
-    "ts": "2026-12-07T13:21:38.417531"
-  },
-  "email_ai_item|2026-12-07t13_15_36_129763": {
-    "topic": "email_ai_item",
-    "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Energetický manažer\\\" в WaterAI Slovensko та \\\"Predajca a servisný technik mobilných ",
-    "ts": "2026-12-07T13:15:36.129763"
-  },
-  "action_detect|2026-12-07t18_47_16_823612": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
-    "ts": "2026-12-07T18:47:16.823612"
   }
 }
