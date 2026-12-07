@@ -298,5 +298,20 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримано результати аналізів крові від medicalgroup@medicalg",
     "ts": "2026-12-07T14:09:56.729967"
+  },
+  "action_detect|2026-12-07t19_12_45_702636": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-08\", \"action_time\": null, \"action_summary\": \"Завтра очікується сніг, тем",
+    "ts": "2026-12-07T19:12:45.702636"
+  },
+  "deadlines|2026-12-07t19_08_43_727511": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-07T19:08:43.727511"
+  },
+  "selfact|2026-12-07t19_06_25_992342": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Також є лист від Maroš Sivák з аналізами дл",
+    "ts": "2026-12-07T19:06:25.992342"
   }
 }
