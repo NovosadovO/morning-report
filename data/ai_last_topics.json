@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-07t04_00_51_953542": {
+    "topic": "healthai",
+    "gist": "HRV 56 мс за 2026-12-06 – це добрий показник відновлення, значно вище за середній за тиждень 50.8 мс. Це добре впливає на рівень енергії Body Battery (23.0 за 2",
+    "ts": "2026-12-07T04:00:51.953542"
+  },
   "selfact|2026-12-06t21_26_30_139532": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист від KOOPERATIVA щодо страхування авто (EČV LE066BI). Ймовірно, це нагадування про оплату а",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-06T18:02:15.554210"
-  },
-  "action_detect|2026-12-06t18_02_05_019467": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-06T18:02:05.019467"
   }
 }
