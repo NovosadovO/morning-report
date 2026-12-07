@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-01",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-01T14:38:19"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-01",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-01T15:09:11"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-07T05:01:00"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-07",
+      "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-07T05:14:33"
     }
   ]
 }
