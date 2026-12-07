@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T17:36:33.878927+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "lc_skip_a60dfa3e6a"
-    },
-    {
       "ts": "2026-09-21T17:36:55.961044+00:00",
       "category": "calendar_button",
       "question": "🔔 Привітати Мар'яна з днем народження",
@@ -14772,6 +14766,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_f4be91aa82"
+    },
+    {
+      "ts": "2026-12-07T13:15:58.450225+00:00",
+      "category": "confirm",
+      "question": "gate_calrem_add: Поставити",
+      "answer": "no"
     }
   ]
 }
