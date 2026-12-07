@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t09_56_59_469687": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Привіт, Олеже! Отримав лист від Maroš Sivák з аналізом для Olexi. Він над",
+    "ts": "2026-12-07T09:56:59.469687"
+  },
   "bills|2026-12-07t09_43_57_640869": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Лист від Maroš Sivák\",     \"text\": \"Привіт, Олег! Надійшов лист від Maroš Sivák з аналізами для Olexiho. Також",
     "ts": "2026-12-07T06:01:59.173767"
-  },
-  "action_detect|2026-12-07t06_01_47_542519": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-07T06:01:47.542519"
   }
 }
