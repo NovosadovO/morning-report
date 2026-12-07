@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t04_29_25_343749": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Невдалий платіж за підписку Runable\",     \"text\": \"Виникла проблема з оплатою підписки Runable на $10.00. Потр",
+    "ts": "2026-12-07T04:29:25.343749"
+  },
   "selfact|2026-12-07t04_14_09_153712": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано лист від Notifikácie KOOPERATIVA щодо оплати страховки PZ 6641172176 (EČV LE066BI). Також є лист про п",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Запланована подія",
     "ts": "2026-12-06T18:46:00.239241"
-  },
-  "action_detect|2026-12-06t18_45_49_282185": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про вагу та біг, а також",
-    "ts": "2026-12-06T18:45:49.282185"
   }
 }
