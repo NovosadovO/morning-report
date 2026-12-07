@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T15:49:24.797384+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_3bcf3dc10c"
-    },
-    {
       "ts": "2026-09-21T15:49:33.126365+00:00",
       "category": "calendar_button",
       "question": "🔔 Привітати Мар'яна з днем народження",
@@ -14777,6 +14771,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "sleep_7"
+    },
+    {
+      "ts": "2026-12-07T10:42:27.792350+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "sleep_8"
     }
   ]
 }
