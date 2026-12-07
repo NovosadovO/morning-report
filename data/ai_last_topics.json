@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-07t09_38_05_704318": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист містить добірку статей від TREND.sk, що стосуються безпеки малого бізнесу, цін на електроенергію в Європі, підготовки до блекау",
+    "ts": "2026-12-07T09:38:05.704318"
+  },
   "action_detect|2026-12-07t09_31_02_697022": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"День бігу\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Провести 20-30 хв легки",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-07T06:01:25.394986"
-  },
-  "proactive_actions|2026-12-07t06_00_21_409093": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Відповісти на лист від KOOPERATIVA про страхування\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\"",
-    "ts": "2026-12-07T06:00:21.409093"
   }
 }
