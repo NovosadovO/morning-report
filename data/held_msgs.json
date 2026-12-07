@@ -41,6 +41,45 @@
       "kind": "chunk",
       "text": "📬 <b>ПОШТА</b>  🔴 7 непрочитаних",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-08T00:16:22.452442",
+      "kind": "offer",
+      "text": "📩 🔴 <b>НОВЕ</b>\n📌 <b>Your Garmin Connect Weekly Wellness Report for 16-22 Novembe</b>\n👤 Garmin Connect Summary Report &lt;Connect.NoReply@gar",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ AI-Draft відповіді",
+              "callback_data": "email_reply_84021"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_84021"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_84021"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_84021"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_84021"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_84021"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
