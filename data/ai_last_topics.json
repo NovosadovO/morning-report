@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-07t11_43_47_617673": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-07T11:43:47.617673"
+  },
   "selfact|2026-12-07t11_32_06_999761": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про сплату страховки PZ 6641172176. Та",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Сповіщення ",
     "ts": "2026-12-07T07:43:54.253010"
-  },
-  "selfact|2026-12-07t07_34_30_606368": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Неоплачені рахунки\",     \"text\": \"Олеже, є неоплачені рахунки від GASTROMILA, spol. s r.o. на суму 4680.00 EUR (інвойс",
-    "ts": "2026-12-07T07:34:30.606368"
   }
 }
