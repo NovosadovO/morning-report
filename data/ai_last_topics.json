@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t21_58_33_189407": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нові результати аналізу крові\",     \"text\": \"Добрий день, Олег. Отримав від medicalgroup@medicalgroup.sk резул",
+    "ts": "2026-12-07T21:58:33.189407"
+  },
   "healthideas|2026-12-07t21_49_24_739723": {
     "topic": "healthideas",
     "gist": "Твоя вага 85.1 кг (станом на 06.12) на 10.1 кг вища за цільову позначку 75 кг, хоча тренд показника падає (-0.5). Середній сон за 7 днів складає 7.4 години, а п",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендації щодо вечері для тих, хто практикує ін",
     "ts": "2026-12-07T18:00:57.891633"
-  },
-  "action_detect|2026-12-07t18_00_21_521531": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз прогресу кроків та нагадування про ціл",
-    "ts": "2026-12-07T18:00:21.521531"
   }
 }
