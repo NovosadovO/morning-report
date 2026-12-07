@@ -1,4 +1,19 @@
 {
+  "hcoach|2026-12-07t20_01_18_184557": {
+    "topic": "hcoach",
+    "gist": "Олеже, давай розберемо твої поточні показники.  📌 **Загальний стан здоров'я:** В цілому, показники стабільні, але є чіткий тренд до набору ваги, що вимагає уваг",
+    "ts": "2026-12-07T20:01:18.184557"
+  },
+  "assistant|2026-12-07t20_00_51_699010": {
+    "topic": "assistant",
+    "gist": "Оскільки завтра на тебе чекає цілий день \"Плану харчування та активності\", подбай сьогодні про якісний відпочинок, щоб мати максимум енергії. Переглянь план заз",
+    "ts": "2026-12-07T20:00:51.699010"
+  },
+  "action_detect|2026-12-07t20_00_07_299330": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про інтервальне голодува",
+    "ts": "2026-12-07T20:00:07.299330"
+  },
   "email_ai_item|2026-12-07t19_57_15_768778": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: \\\"Predajca a servisný technik mobilných zariadení\\\" від PCexpres у Кошице та \\\"Technical Production O",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплата квартири\", \"action_date\": \"2023-12-15\", \"action_time\": \"09:00\", \"action_summary\": \"Оплатити квартиру 15 груд",
     "ts": "2026-12-07T15:02:34.730315"
-  },
-  "action_detect|2026-12-07t15_02_23_544668": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T15:02:23.544668"
-  },
-  "action_detect|2026-12-07t15_02_12_577108": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T15:02:12.577108"
-  },
-  "action_detect|2026-12-07t15_02_01_710606": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Перевірка підписки AthletEdata\", \"action_date\": \"2023-12-12\", \"action_time\": null, \"action_summary\": \"Перевірити пі",
-    "ts": "2026-12-07T15:02:01.710606"
   }
 }
