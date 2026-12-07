@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "garmin_periodic",
-      "what": "Garmin: що нового + AI",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-02T05:09:04"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-02",
       "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Зараз 1030 кроків при цілі 8000",
       "module": "healthai",
       "ts": "2026-12-07T15:01:45"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-07T15:06:17"
     }
   ]
 }
