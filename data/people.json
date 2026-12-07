@@ -1037,5 +1037,23 @@
     "last_out": "",
     "updated": "2026-12-01",
     "pinged_at": ""
+  },
+  "medicalgroup@medicalgroup.sk": {
+    "name": "Medicalgroup",
+    "relation": "сервіс",
+    "vip": false,
+    "topics": [
+      "Результати аналізів"
+    ],
+    "my_promises": [],
+    "their_promises": [],
+    "open_question": "",
+    "next_step": "Переглянути результати аналізів, які надіслала Medicalgroup.",
+    "ping_in_days": -1,
+    "last_in": "",
+    "last_subject": "",
+    "last_out": "",
+    "updated": "2026-12-07",
+    "pinged_at": ""
   }
 }
