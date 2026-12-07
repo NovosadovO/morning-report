@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-07t08_00_14_790221": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Лист від ... потребує відповіді\", \"action_date\": \"2020-12-07\", \"action_time\": \"01:00\", \"action_summary\": \"Відповіст",
+    "ts": "2026-12-07T08:00:14.790221"
+  },
   "selfact|2026-12-07t07_49_53_452260": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Прийшов лист від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Є також лист з подякою за оплату цього ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити квартиру\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Зробити переказ на покриття боргу ",
     "ts": "2026-12-06T21:02:08.100233"
-  },
-  "action_detect|2026-12-06t21_01_57_033944": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень та збережених даних про Олега.\"}",
-    "ts": "2026-12-06T21:01:57.033944"
   }
 }
