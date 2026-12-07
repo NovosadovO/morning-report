@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t07_49_53_452260": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Прийшов лист від KOOPERATIVA щодо страхування автомобіля (EČV LE066BI). Є також лист з подякою за оплату цього ",
+    "ts": "2026-12-07T07:49:53.452260"
+  },
   "bills|2026-12-07t07_43_54_253010": {
     "topic": "bills",
     "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Сповіщення ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень та збережених даних про Олега.\"}",
     "ts": "2026-12-06T21:01:57.033944"
-  },
-  "action_detect|2026-12-06t21_01_46_021940": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-06T21:01:46.021940"
   }
 }
