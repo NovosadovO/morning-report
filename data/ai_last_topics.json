@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t16_30_18_850164": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Також є цікавий лист від Mar",
+    "ts": "2026-12-07T16:30:18.850164"
+  },
   "selfact|2026-12-07t16_15_15_495247": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Також є лист від KOOPERATIVA щодо страхуванн",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Олеже, тобі надійшов лист від KOOPERATIVA щодо страхування автомо",
     "ts": "2026-12-07T11:47:18.473475"
-  },
-  "bills|2026-12-07t11_43_47_617673": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-07T11:43:47.617673"
   }
 }
