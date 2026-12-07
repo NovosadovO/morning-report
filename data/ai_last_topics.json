@@ -1,4 +1,19 @@
 {
+  "email_ai_item|2026-12-07t13_15_36_129763": {
+    "topic": "email_ai_item",
+    "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Energetický manažer\\\" в WaterAI Slovensko та \\\"Predajca a servisný technik mobilných ",
+    "ts": "2026-12-07T13:15:36.129763"
+  },
+  "deadlines|2026-12-07t13_08_37_363664": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-07T13:08:37.363664"
+  },
+  "selfact|2026-12-07t13_06_23_478584": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від медичної групи\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medical",
+    "ts": "2026-12-07T13:06:23.478584"
+  },
   "healthai|2026-12-07t13_05_51_676139": {
     "topic": "healthai",
     "gist": "📉 Твоя вага 85.1 кг (за виміром від 06.12) все ще перевищує ціль 75 кг на 10.1 кг, а середні показники за 7 та 14 днів також вказують на стагнацію. Тренд ваги з",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біговий трекер, астроло",
     "ts": "2026-12-07T09:02:36.190715"
-  },
-  "action_detect|2026-12-07t09_02_25_010525": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-07T09:02:25.010525"
-  },
-  "briefing_truthfix|2026-12-07t09_02_16_717148": {
-    "topic": "briefing/truthfix",
-    "gist": "🧭 Олег, твоя рання зміна на заводі триває.  • Дані Garmin за ніч: сон 10 год 23 хв, HRV 48 мс, пульс спокою 47 уд/хв, Body Battery 87/100. Це свідчить про гарне",
-    "ts": "2026-12-07T09:02:16.717148"
-  },
-  "briefing|2026-12-07t09_02_10_665642": {
-    "topic": "briefing",
-    "gist": "🧭 Ти зараз на ранній зміні. Тиждень 50 року, 7 грудня 2026, 09:02, Кошице. 🎯 Дії: * Перевір, чи заплановано щось після завершення ранкової зміни. У календарі на",
-    "ts": "2026-12-07T09:02:10.665642"
   }
 }
