@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t13_21_38_417531": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Олега. Варто його п",
+    "ts": "2026-12-07T13:21:38.417531"
+  },
   "email_ai_item|2026-12-07t13_15_36_129763": {
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Energetický manažer\\\" в WaterAI Slovensko та \\\"Predajca a servisný technik mobilných ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз останніх листів та збереженої інформації пр",
     "ts": "2026-12-07T09:02:47.175149"
-  },
-  "action_detect|2026-12-07t09_02_36_190715": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біговий трекер, астроло",
-    "ts": "2026-12-07T09:02:36.190715"
   }
 }
