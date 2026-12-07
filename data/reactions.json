@@ -10566,10 +10566,11 @@
     "key": "",
     "tkey": "невирішена підписка runable",
     "title": "Невирішена підписка Runable",
-    "action": "mute",
-    "label": "🙈 Не нагадуй",
+    "action": "later",
+    "label": "⏰ Пізніше",
     "about": "Невирішена підписка Runable",
-    "state": "closed",
-    "ts": "2026-12-07T12:15:58"
+    "state": "snoozed",
+    "ts": "2026-12-07T12:16:00",
+    "until": "2026-12-07T18:16:00"
   }
 }
