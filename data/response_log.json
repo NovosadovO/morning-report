@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T18:46:46.594206+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_done_2b9ea8d54e"
-    },
-    {
       "ts": "2026-09-21T18:46:47.006757+00:00",
       "category": "calendar_button",
       "question": "🔔 Привітати Мар'яна з днем народження",
@@ -14774,6 +14768,12 @@
         "kind": "reply",
         "date": "2026-12-07"
       }
+    },
+    {
+      "ts": "2026-12-07T18:47:11.659481+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "rp_all_42575d2ef6"
     }
   ]
 }
