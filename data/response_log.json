@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T15:49:24.415186+00:00",
-      "category": "calendar_button",
-      "question": "🔔 Привітати Мар'яна з днем народження",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t2h",
-        "when": "18:00–18:30",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-21T15:49:24.797384+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14782,6 +14771,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-07T10:42:23.040937+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "sleep_7"
     }
   ]
 }
