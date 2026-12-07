@@ -298,5 +298,10 @@
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Energetický manažer\\\" в WaterAI Slovensko та \\\"Predajca a servisný technik mobilných ",
     "ts": "2026-12-07T13:15:36.129763"
+  },
+  "action_detect|2026-12-07t18_47_16_823612": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
+    "ts": "2026-12-07T18:47:16.823612"
   }
 }
