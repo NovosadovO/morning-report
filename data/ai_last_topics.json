@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-07t07_43_54_253010": {
+    "topic": "bills",
+    "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Сповіщення ",
+    "ts": "2026-12-07T07:43:54.253010"
+  },
   "selfact|2026-12-07t07_34_30_606368": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Неоплачені рахунки\",     \"text\": \"Олеже, є неоплачені рахунки від GASTROMILA, spol. s r.o. на суму 4680.00 EUR (інвойс",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-06T21:01:46.021940"
-  },
-  "action_detect|2026-12-06t21_01_35_153561": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Перевірити оплату підписки athletedata\",   \"action_date\": \"2026-12-12\",   \"action_time\": null,   \"acti",
-    "ts": "2026-12-06T21:01:35.153561"
   }
 }
