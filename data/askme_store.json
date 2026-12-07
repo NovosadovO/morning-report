@@ -2640,5 +2640,30 @@
       "tag": "report"
     },
     "ts": "2026-12-08T00:16:09.884179+00:00"
+  },
+  "30320139d4": {
+    "key": "q|  the end of randomness",
+    "q": "▫️ 🟪 The end of randomness?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 Останні 10 листів (🔴 непрочитані)",
+      "desc": "📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ 🟪 The end of randomness? — The Breakdown\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report —",
+      "tag": "report"
+    },
+    "ts": "2026-12-08T00:16:24.558416+00:00"
   }
 }
