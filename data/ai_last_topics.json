@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t13_39_03_328264": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від медичної групи\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgrou",
+    "ts": "2026-12-07T13:39:03.328264"
+  },
   "proactive_actions|2026-12-07t13_30_26_610059": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист з результатами аналізів\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\": \"Олеже, с",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Додати активність\", \"action_date\": \"2026-12-07\", \"action_time\": \"17:00\", \"action_summary\": \"Додати до свого дня хоч",
     "ts": "2026-12-07T09:03:09.070740"
-  },
-  "action_detect|2026-12-07t09_02_58_198233": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Відповісти на лист\",   \"action_date\": \"2023-12-07\",   \"action_time\": null,   \"action_summary\": \"Відпов",
-    "ts": "2026-12-07T09:02:58.198233"
   }
 }
