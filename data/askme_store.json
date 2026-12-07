@@ -2740,5 +2740,30 @@
       "tag": "report"
     },
     "ts": "2026-12-08T00:46:34.783296+00:00"
+  },
+  "1e90d4da94": {
+    "key": "q|  the end of randomness",
+    "q": "▫️ 🟪 The end of randomness?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ 🟪 Th",
+      "tag": "report"
+    },
+    "ts": "2026-12-08T00:46:41.544784+00:00"
   }
 }
