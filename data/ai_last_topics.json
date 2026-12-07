@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-07t16_45_35_040612": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Прийшли результати аналізів крові від medicalgroup@medicalgroup.sk. П",
+    "ts": "2026-12-07T16:45:35.040612"
+  },
+  "market_insight|2026-12-07t16_40_03_898409": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"<b>+6.77%</b> за 24 години для LTC значно вищий за <b>+2.72%</b> BTC, що вказує на можливий окремий рух монети, а не загальний ринковий.  Ц",
+    "ts": "2026-12-07T16:40:03.898409"
+  },
+  "action_detect|2026-12-07t16_39_47_370624": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-07T16:39:47.370624"
+  },
   "selfact|2026-12-07t16_30_18_850164": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Також є цікавий лист від Mar",
@@ -283,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-07T12:01:00.176726"
-  },
-  "healthideas_truthfix|2026-12-07t11_54_55_771222": {
-    "topic": "healthideas/truthfix",
-    "gist": "Вага 85.1 кг, зафіксована 6 грудня, на 10.1 кг перевищує ціль 75 кг. Тренд за 7 днів показує спад на 0.5 кг.  Сон: зафіксовано 10 год 23 хв. Тренд за 14 днів па",
-    "ts": "2026-12-07T11:54:55.771222"
-  },
-  "healthideas|2026-12-07t11_54_45_260481": {
-    "topic": "healthideas",
-    "gist": "Твоя вага 85.1 кг, за виміром від 6 грудня, все ще на 10.1 кг перевищує ціль 75 кг, проте тренд за 7 днів показує спад на 0.5 кг. Це добре узгоджується з твоїми",
-    "ts": "2026-12-07T11:54:45.260481"
-  },
-  "selfact|2026-12-07t11_47_18_473475": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Олеже, тобі надійшов лист від KOOPERATIVA щодо страхування автомо",
-    "ts": "2026-12-07T11:47:18.473475"
-  },
-  "action_detect|2026-12-07t16_39_47_370624": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T16:39:47.370624"
   }
 }
