@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-07t17_32_13_148520": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medical Group\",     \"text\": \"Олеже, ти отримав лист з результатами аналізу крові від medical",
+    "ts": "2026-12-07T17:32:13.148520"
+  },
+  "selfact|2026-12-07t17_16_36_330955": {
+    "topic": "selfact",
+    "gist": "[{\"type\": \"notify\", \"title\": \"Результати аналізів крові\", \"text\": \"Олеже, отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути ",
+    "ts": "2026-12-07T17:16:36.330955"
+  },
   "email_ai_item|2026-12-07t17_15_23_438677": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn сповіщає про дві вакансії: EMEA Vehicle Management & Allocation Manager в Tesla та Head of Payments в iTalent PLUS. Одержувач",
@@ -288,15 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"notifikacie@ekooperativa.sk\",     \"name\": \"KOOPERATIVA\",     \"relation\": \"сервіс\",     \"topics\": [       \"сповіщення про страхування",
     "ts": "2026-12-07T12:04:12.256431"
-  },
-  "selfact|2026-12-07t12_02_59_125582": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Олеже, отримав лист від Maroš Sivák з аналізами для Olexiho. Він ",
-    "ts": "2026-12-07T12:02:59.125582"
-  },
-  "action_detect|2026-12-07t12_01_22_422463": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію про непр",
-    "ts": "2026-12-07T12:01:22.422463"
   }
 }
