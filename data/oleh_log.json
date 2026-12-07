@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_yes_water",
-      "label": "✅ 💧 Вода (2л+)",
-      "ts": "2026-11-02T21:58:04"
-    },
-    {
-      "t": "btn",
       "data": "habit_yes_tea",
       "label": "✅ Так",
       "ts": "2026-11-02T21:58:17"
@@ -7199,6 +7193,12 @@
       "data": "rx_read_adb28fb53b",
       "label": "👍 Прочитав",
       "ts": "2026-12-07T18:48:34"
+    },
+    {
+      "t": "btn",
+      "data": "rx_useful_adb28fb53b",
+      "label": "💡 Корисно",
+      "ts": "2026-12-07T18:48:37"
     }
   ]
 }
