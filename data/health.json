@@ -1576,14 +1576,46 @@
     "saved_at": "2026-12-04 05:11"
   },
   "2026-12-04": {
-    "steps": 1456,
+    "steps": 16983,
     "sleep_hours": 7.0,
     "hr_avg": 45,
     "hrv": 67,
     "spo2": 96,
-    "stress": 11,
-    "body_battery": 88,
-    "saved_at": "2026-12-04 08:41",
+    "stress": 26,
+    "body_battery": 30,
+    "saved_at": "2026-12-05 02:12"
+  },
+  "2026-12-05": {
+    "steps": 19615,
+    "sleep_hours": 7.8,
+    "weight_kg": 85.0,
+    "hr_avg": 44,
+    "hrv": 51,
+    "spo2": 97,
+    "stress": 29,
+    "body_battery": 21,
+    "saved_at": "2026-12-06 05:13"
+  },
+  "2026-12-06": {
+    "steps": 17441,
+    "sleep_hours": 6.6,
+    "weight_kg": 85.1,
+    "hr_avg": 47,
+    "hrv": 56,
+    "spo2": 96,
+    "stress": 26,
+    "body_battery": 22,
+    "saved_at": "2026-12-07 05:14"
+  },
+  "2026-12-07": {
+    "steps": 83,
+    "sleep_hours": 10.4,
+    "hr_avg": 47,
+    "hrv": 48,
+    "spo2": 97,
+    "stress": 18,
+    "body_battery": 87,
+    "saved_at": "2026-12-07 10:15",
     "sleep_quality": "3",
     "sleep_quality_label": "😊 Добре"
   }
