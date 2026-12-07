@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T15:34:43.178077+00:00",
-      "category": "calendar_button",
-      "question": "Yevhenii, Classic strih, Staré Mesto 463, 040 01 Košice",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t2h",
-        "when": "17:30–18:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-21T15:34:43.688309+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14787,6 +14776,12 @@
       "category": "confirm",
       "question": "calrem_skip: День бігу",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-07T10:40:09.891392+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_fcf9e127d5"
     }
   ]
 }
