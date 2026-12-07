@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-07t04_14_09_153712": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано лист від Notifikácie KOOPERATIVA щодо оплати страховки PZ 6641172176 (EČV LE066BI). Також є лист про п",
+    "ts": "2026-12-07T04:14:09.153712"
+  },
   "deadlines|2026-12-07t04_08_24_487018": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про вагу та біг, а також",
     "ts": "2026-12-06T18:45:49.282185"
-  },
-  "action_detect|2026-12-06t18_45_38_159687": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз звичок та збережених даних про Олега.\"}",
-    "ts": "2026-12-06T18:45:38.159687"
   }
 }
