@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T15:49:33.357555+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ai_3bcf3dc10c"
-    },
-    {
       "ts": "2026-09-21T16:15:13.672671+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14772,6 +14766,12 @@
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-07T10:43:13.341319+00:00",
+      "category": "proactive_action",
+      "question": "Кнопка пропозиції",
+      "answer": "pa_skip_f4ce058920"
     }
   ]
 }
