@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-07t17_06_13_380208": {
+    "topic": "healthai",
+    "gist": "🔥 HRV 48 мс та пульс спокою 47 уд/хв — це стабільні показники відновлення, які вказують на гарний стан організму. Зважаючи на те, що сьогодні вихідний, це чудов",
+    "ts": "2026-12-07T17:06:13.380208"
+  },
   "selfact|2026-12-07t17_00_53_141311": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Олега. Варто зверну",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-07T12:01:10.965154"
-  },
-  "proactive_actions|2026-12-07t12_01_01_453996": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Notifikácie KOOPERATIVA\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\": \"Олеже, є неп",
-    "ts": "2026-12-07T12:01:01.453996"
   }
 }
