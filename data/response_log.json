@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T18:46:47.006757+00:00",
-      "category": "calendar_button",
-      "question": "🔔 Привітати Мар'яна з днем народження",
-      "answer": "done",
-      "extra": {
-        "stage": "after",
-        "when": "18:00–18:30",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-21T18:46:47.433845+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14774,6 +14763,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "rp_all_42575d2ef6"
+    },
+    {
+      "ts": "2026-12-07T18:47:13.236529+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "rp_one_42575d2ef6"
     }
   ]
 }
