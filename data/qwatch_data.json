@@ -2597,7 +2597,14 @@
     "stress": 18,
     "date": "2026-12-07",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-07 08:14",
-    "steps": 35
+    "saved_at": "2026-12-07 08:45",
+    "steps": 83,
+    "sleep_total_min": 623,
+    "sleep_deep_min": 66,
+    "sleep_rem_min": 178,
+    "sleep_light_min": 379,
+    "sleep_awake_min": 10,
+    "hrv": 48,
+    "sleep_hours": 10.38
   }
 }
