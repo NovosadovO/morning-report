@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-07t09_43_57_640869": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-07T09:43:57.640869"
+  },
+  "selfact|2026-12-07t09_40_54_863636": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав лист від Maroš Sivák з аналізами для Olexi. Текст листа містить посилання на два документи з ана",
+    "ts": "2026-12-07T09:40:54.863636"
+  },
   "email_ai_item|2026-12-07t09_38_05_704318": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист містить добірку статей від TREND.sk, що стосуються безпеки малого бізнесу, цін на електроенергію в Європі, підготовки до блекау",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
     "ts": "2026-12-07T06:01:47.542519"
-  },
-  "action_detect|2026-12-07t06_01_36_491020": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T06:01:36.491020"
-  },
-  "action_detect|2026-12-07t06_01_25_394986": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T06:01:25.394986"
   }
 }
