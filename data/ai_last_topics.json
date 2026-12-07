@@ -1,4 +1,9 @@
 {
+  "lunch_ai|2026-12-07t12_31_29_710595": {
+    "topic": "LUNCH_AI",
+    "gist": "Олеже, добрий день!  Зараз 12:31, і твій календар свідчить про вільний час, що дозволяє нам зафіксувати основні моменти.  За даними Garmin, твої показники здоро",
+    "ts": "2026-12-07T12:31:29.710595"
+  },
   "selfact|2026-12-07t12_19_03_855313": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Отримано лист від KOOPERATIVA щодо страхування авто (EČV LE066BI)",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст пояснює концепцію середньої вартості позиці",
     "ts": "2026-12-07T09:01:05.166055"
-  },
-  "action_detect|2026-12-07t09_00_31_581786": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Починаємо день правильно 💪 Повноцінний сніданок = ене",
-    "ts": "2026-12-07T09:00:31.581786"
   }
 }
