@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-07t18_34_51_316693": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medicalgroup\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.",
+    "ts": "2026-12-07T18:34:51.316693"
+  },
+  "selfact|2026-12-07t18_19_27_011935": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Несплачена підписка Runable\",     \"text\": \"Платіж на $10.00 для підписки Runable був невдалим. Потрібно оновит",
+    "ts": "2026-12-07T18:19:27.011935"
+  },
   "defi_digest|2026-12-07t18_15_57_209251": {
     "topic": "defi_digest",
     "gist": "За останні 24 години на ринку DeFi спостерігалася помітна волатильність: Shift DeFi показав значне зростання (+32.5%), тоді як Stader та Drift Staked SOL зазнал",
@@ -288,15 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Energetický manažer\\\" в WaterAI Slovensko та \\\"Predajca a servisný technik mobilných ",
     "ts": "2026-12-07T13:15:36.129763"
-  },
-  "deadlines|2026-12-07t13_08_37_363664": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-07T13:08:37.363664"
-  },
-  "selfact|2026-12-07t13_06_23_478584": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від медичної групи\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medical",
-    "ts": "2026-12-07T13:06:23.478584"
   }
 }
