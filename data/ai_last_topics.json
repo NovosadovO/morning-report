@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-07t13_30_26_610059": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист з результатами аналізів\",     \"date\": \"2026-12-07\",     \"time\": \"\",     \"message\": \"Олеже, с",
+    "ts": "2026-12-07T13:30:26.610059"
+  },
   "selfact|2026-12-07t13_21_38_417531": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізами для Олега. Варто його п",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Відповісти на лист\",   \"action_date\": \"2023-12-07\",   \"action_time\": null,   \"action_summary\": \"Відпов",
     "ts": "2026-12-07T09:02:58.198233"
-  },
-  "action_detect|2026-12-07t09_02_47_175149": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз останніх листів та збереженої інформації пр",
-    "ts": "2026-12-07T09:02:47.175149"
   }
 }
