@@ -1,4 +1,24 @@
 {
+  "healthai|2026-12-08t04_00_42_668021": {
+    "topic": "healthai",
+    "gist": "Твоя вага 85.1 кг (замір від 06.12) ще на 10.1 кг перевищує ціль 75 кг. Сон тривав 10.4 год (замір від 07.12), але його якість дуже нерівномірна (±1.99 год розк",
+    "ts": "2026-12-08T04:00:42.668021"
+  },
+  "selfact|2026-12-07t22_14_24_343029": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нові результати аналізів крові\",     \"text\": \"Олеже, отримав результати аналізів крові від medicalgroup@medica",
+    "ts": "2026-12-07T22:14:24.343029"
+  },
+  "action_detect|2026-12-07t22_13_04_666872": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Просто аналіз настрою та інформації про Олега.\"}",
+    "ts": "2026-12-07T22:13:04.666872"
+  },
+  "action_detect|2026-12-07t22_12_47_119379": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не зміг розпізнати жодної події. Спробуй чіткіше: зав",
+    "ts": "2026-12-07T22:12:47.119379"
+  },
   "planner|2026-12-07t22_12_35_946205": {
     "topic": "planner",
     "gist": "[]",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Привіт! Потрібно відповісти на лист від Maroš Sivák. Також, є два документи з аналізом від нього.\",     \"why\": \"Отриман",
     "ts": "2026-12-07T18:03:26.065062"
-  },
-  "action_detect|2026-12-07t18_02_40_547028": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Записати ідеї\",   \"action_date\": \"2026-12-07\",   \"action_time\": null,   \"action_summary\": \"Перед сном ",
-    "ts": "2026-12-07T18:02:40.547028"
-  },
-  "action_detect|2026-12-07t18_02_29_583453": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-07T18:02:29.583453"
-  },
-  "action_detect|2026-12-07t18_02_18_463728": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T18:02:18.463728"
-  },
-  "action_detect|2026-12-07t18_02_07_556013": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Списання підписки athletedata\", \"action_date\": \"2026-12-12\", \"action_time\": null, \"action_summary\": \"Списання підпи",
-    "ts": "2026-12-07T18:02:07.556013"
   }
 }
