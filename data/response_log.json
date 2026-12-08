@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T04:30:25.095824+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Привітати Мар'яна з Днем народження",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-22"
-      }
-    },
-    {
       "ts": "2026-09-22T06:00:45.737560+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14789,6 +14779,12 @@
       "category": "confirm",
       "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-08T13:35:05.170972+00:00",
+      "category": "proactive_action",
+      "question": "Кнопка пропозиції",
+      "answer": "pa_skip_c89c2c8465"
     }
   ]
 }
