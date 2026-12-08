@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T07:30:47.803687+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Низький рівень сну та оцінка дня",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-22"
-      }
-    },
-    {
       "ts": "2026-09-22T09:00:45.425564+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14773,6 +14763,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-08T19:16:08.171560+00:00",
+      "category": "confirm",
+      "question": "gate_email_star: Byt A24 v polyfunkcii - Pod Zeleným Dvorom",
+      "answer": "yes"
     }
   ]
 }
