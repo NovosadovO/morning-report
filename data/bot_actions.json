@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "У тебе незапланована нічна зміна сьогодні, 2 грудня. Починає",
-      "detail": "Календар містить запис '17:00 Нічна зміна' на сьогодні, 02.12.2026.",
-      "module": "selfact",
-      "ts": "2026-12-02T23:08:10"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-02",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-08T11:17:28"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: sleep_good",
+      "detail": "Сон за ніч за Garmin — 11.1 год",
+      "module": "healthai",
+      "ts": "2026-12-08T11:17:38"
     }
   ]
 }
