@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-08t14_41_07_934726": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримано результати аналізу крові від medicalgroup@medicalgroup",
+    "ts": "2026-12-08T14:41:07.934726"
+  },
   "selfact|2026-12-08t14_25_48_663273": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Якщо потрібно, можеш переглянути їх.\"",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інформації п",
     "ts": "2026-12-08T09:02:24.946491"
-  },
-  "action_detect|2026-12-08t09_02_13_749718": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-08T09:02:13.749718"
   }
 }
