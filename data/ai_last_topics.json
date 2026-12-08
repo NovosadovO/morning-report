@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-08t05_44_25_751977": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-08T05:44:25.751977"
+  },
+  "selfact|2026-12-08t05_34_49_886478": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш нові результати аналізів крові від medicalgroup@medicalgroup.sk. Також прийшло сповіщення від KOOPERATIVA ",
+    "ts": "2026-12-08T05:34:49.886478"
+  },
   "selfact|2026-12-08t05_18_55_934312": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
@@ -288,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk.\",     \"why\": \"Надійшов новий лист з результ",
     "ts": "2026-12-07T19:37:36.013400"
-  },
-  "email_ai_item|2026-12-07t19_32_38_081707": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить новини зі світу AI, зокрема про те, що уряд США попросив великі AI-лабораторії призупинити дослідження, які можуть зламати інтерне",
-    "ts": "2026-12-07T19:32:38.081707"
-  },
-  "selfact|2026-12-07t19_22_04_214056": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
-    "ts": "2026-12-07T19:22:04.214056"
-  },
-  "selfact|2026-12-08t05_34_49_886478": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш нові результати аналізів крові від medicalgroup@medicalgroup.sk. Також прийшло сповіщення від KOOPERATIVA ",
-    "ts": "2026-12-08T05:34:49.886478"
   }
 }
