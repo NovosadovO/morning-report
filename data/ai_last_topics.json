@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-08t06_05_49_567601": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати аналізів крові від medicalgroup@medicalgrou",
+    "ts": "2026-12-08T06:05:49.567601"
+  },
+  "action_detect|2026-12-08t06_01_43_439438": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз пошти та збереженої інформації про Олега.\"}",
+    "ts": "2026-12-08T06:01:43.439438"
+  },
+  "action_detect|2026-12-08t06_01_32_241730": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T06:01:32.241730"
+  },
+  "action_detect|2026-12-08t06_01_21_205710": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T06:01:21.205710"
+  },
   "proactive_actions|2026-12-08t06_00_24_934932": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-08\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
@@ -278,25 +298,5 @@
     "topic": "hcoach",
     "gist": "Олеже, давай розберемо твої поточні показники.  📌 **Загальний стан здоров'я:** В цілому, показники стабільні, але є чіткий тренд до набору ваги, що вимагає уваг",
     "ts": "2026-12-07T20:01:18.184557"
-  },
-  "assistant|2026-12-07t20_00_51_699010": {
-    "topic": "assistant",
-    "gist": "Оскільки завтра на тебе чекає цілий день \"Плану харчування та активності\", подбай сьогодні про якісний відпочинок, щоб мати максимум енергії. Переглянь план заз",
-    "ts": "2026-12-07T20:00:51.699010"
-  },
-  "action_detect|2026-12-07t20_00_07_299330": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про інтервальне голодува",
-    "ts": "2026-12-07T20:00:07.299330"
-  },
-  "email_ai_item|2026-12-07t19_57_15_768778": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: \\\"Predajca a servisný technik mobilných zariadení\\\" від PCexpres у Кошице та \\\"Technical Production O",
-    "ts": "2026-12-07T19:57:15.768778"
-  },
-  "selfact|2026-12-07t19_53_11_595534": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Також є лист від Maroš Sivák з аналізами для",
-    "ts": "2026-12-07T19:53:11.595534"
   }
 }
