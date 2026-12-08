@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T10:21:59.697982+00:00",
-      "category": "deadline_found",
-      "question": "Підписка CapCut — закінчення терміну дії",
-      "answer": "2026-09-23",
-      "extra": {
-        "kind": "contract"
-      }
-    },
-    {
       "ts": "2026-09-22T11:22:07.931646+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14765,6 +14756,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-08T19:18:07.836522+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
