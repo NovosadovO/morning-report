@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-08t13_06_21_638393": {
+    "topic": "healthai",
+    "gist": "🔥 HRV 53.0 мс (сьогодні) та пульс спокою 50 уд/хв (сьогодні) вказують на хороше відновлення після нічної зміни. 😴 Твоє поточне значення сну — 11.1 год, що поки ",
+    "ts": "2026-12-08T13:06:21.638393"
+  },
   "action_detect|2026-12-08t13_00_50_529591": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей урок пояснює різницю між P&L (чистий фінансовий р",
     "ts": "2026-12-08T09:00:20.922440"
-  },
-  "selfact|2026-12-08t08_59_04_024895": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Потр",
-    "ts": "2026-12-08T08:59:04.024895"
   }
 }
