@@ -1,4 +1,44 @@
 {
+  "healthai|2026-12-08t18_06_13_060425": {
+    "topic": "healthai",
+    "gist": "💪 HRV 53.0 мс (сьогодні) та пульс спокою 50 уд/хв (сьогодні) вказують на добре відновлення, що приємно бачити на фоні тренду зростання HRV. Проте, вага 85.0 кг ",
+    "ts": "2026-12-08T18:06:13.060425"
+  },
+  "action_detect|2026-12-08t18_02_35_764136": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T18:02:35.764136"
+  },
+  "selfact|2026-12-08t18_02_29_966433": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
+    "ts": "2026-12-08T18:02:29.966433"
+  },
+  "action_detect|2026-12-08t18_02_24_718782": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T18:02:24.718782"
+  },
+  "action_detect|2026-12-08t18_02_13_684067": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T18:02:13.684067"
+  },
+  "action_detect|2026-12-08t18_02_02_676307": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про день, погоду, трафік, криптовалют",
+    "ts": "2026-12-08T18:02:02.676307"
+  },
+  "astro_ai|2026-12-08t18_01_51_215997": {
+    "topic": "astro_ai",
+    "gist": "Сьогодні, 8 грудня 2026 року, вечір у Кошице. Юпітер вже п'ять місяців перебуває у твоєму 2-му домі, що створює сприятливі умови для фінансового зростання та пі",
+    "ts": "2026-12-08T18:01:51.215997"
+  },
+  "action_detect|2026-12-08t18_00_26_840833": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про досягнення Оле",
+    "ts": "2026-12-08T18:00:26.840833"
+  },
   "action_detect|2026-12-08t18_00_09_037987": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це нагадування про вечерю для тих, хто практикує інте",
@@ -258,45 +298,5 @@
     "topic": "healthai",
     "gist": "🔥 HRV 53.0 мс (сьогодні) та пульс спокою 50 уд/хв (сьогодні) вказують на хороше відновлення після нічної зміни. 😴 Твоє поточне значення сну — 11.1 год, що поки ",
     "ts": "2026-12-08T13:06:21.638393"
-  },
-  "action_detect|2026-12-08t13_00_50_529591": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-08T13:00:50.529591"
-  },
-  "selfact|2026-12-08t12_54_37_893998": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізу крові від medicalgroup@medicalgroup.sk. Перегляньте їх.\",     \"mail_uid\": \"86174\"  ",
-    "ts": "2026-12-08T12:54:37.893998"
-  },
-  "selfact|2026-12-08t12_39_20_054196": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@med",
-    "ts": "2026-12-08T12:39:20.054196"
-  },
-  "lunch_ai_truthfix|2026-12-08t12_31_14_394023": {
-    "topic": "LUNCH_AI/truthfix",
-    "gist": "Олеже, сьогодні вівторок, 8 грудня 2026 року, 12:31.  Ринок криптовалют демонструє змішану динаміку: BTC тримається на рівні $47,866 з незначним зростанням за д",
-    "ts": "2026-12-08T12:31:14.394023"
-  },
-  "lunch_ai|2026-12-08t12_31_04_643184": {
-    "topic": "LUNCH_AI",
-    "gist": "Олеже, черговий зріз даних за вівторок, 8 грудня 2026, 12:30.  Поки що жодних VIP-листів не надійшло.  Ринок криптовалют демонструє змішану динаміку: BTC тримає",
-    "ts": "2026-12-08T12:31:04.643184"
-  },
-  "selfact|2026-12-08t12_24_13_677546": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від medicalgroup@medicalgroup.sk\",     \"text\": \"Отримано результати аналізів крові від medicalgroup@medi",
-    "ts": "2026-12-08T12:24:13.677546"
-  },
-  "run_insight|2026-12-08t12_18_17_153942": {
-    "topic": "run_insight",
-    "gist": "```json {   \"text\": \"Пробіжка 08.12 була дещо повільнішою за медіану: темп 6:22/км проти 6:22/км, пульс 153 уд/хв проти 151 уд/хв. Економність покращилася на 1.",
-    "ts": "2026-12-08T12:18:17.153942"
-  },
-  "selfact|2026-12-08t12_08_43_824815": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати аналізу крові з medicalgroup@medicalgroup.sk. Можеш переглянути їх, коли буде",
-    "ts": "2026-12-08T12:08:43.824815"
   }
 }
