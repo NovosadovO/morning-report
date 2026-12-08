@@ -496,13 +496,11 @@
     "name": "Oleg Novosadov",
     "relation": "робота",
     "vip": true,
-    "topics": [
-      "Б"
-    ],
+    "topics": [],
     "my_promises": [],
     "their_promises": [],
-    "open_question": "Що означає тема листа 'Б'?",
-    "next_step": "З'ясувати зміст листа з темою 'Б' від Oleg Novosadov.",
+    "open_question": "Що означає лист без теми?",
+    "next_step": "З'ясувати зміст листа без теми від Oleg Novosadov.",
     "ping_in_days": 0,
     "last_in": "",
     "last_subject": "",
