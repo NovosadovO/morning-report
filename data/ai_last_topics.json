@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-08t12_01_41_146409": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T12:01:41.146409"
+  },
   "selfact|2026-12-08t11_52_24_279032": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Можеш ознайомитись.\",     \"mail_uid\":",
@@ -293,10 +298,5 @@
     "topic": "run_insight",
     "gist": "```json {   \"text\": \"🟢 Готовий до бігу. Ваш HRV <b>48.0</b> (майже на рівні бази 48.93) та RHR <b>50.0</b> (трохи вище бази 48.29) свідчать про хороше відновлен",
     "ts": "2026-12-08T07:30:37.058632"
-  },
-  "proactive_actions|2026-12-08t07_30_26_439940": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-08\",     \"time\": \"\",     \"message\": \"Олеже, отримав ли",
-    "ts": "2026-12-08T07:30:26.439940"
   }
 }
