@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Привіт, Олег! Сьогодні 3 грудня. Твоя наступна зміна — рання",
-      "detail": "Олег має заплановані зміни на заводі 05.12 та 09.12, і важливо нагадати йому про них, враховуючи поточну дату.",
-      "module": "selfact",
-      "ts": "2026-12-03T07:38:51"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-03",
       "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
       "ts": "2026-12-08T16:47:41"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-08T17:06:19"
     }
   ]
 }
