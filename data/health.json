@@ -1608,14 +1608,25 @@
     "saved_at": "2026-12-07 05:14"
   },
   "2026-12-07": {
-    "steps": 83,
+    "steps": 8764,
     "sleep_hours": 10.4,
     "hr_avg": 47,
     "hrv": 48,
     "spo2": 97,
+    "stress": 24,
+    "body_battery": 37,
+    "saved_at": "2026-12-08 05:16"
+  },
+  "2026-12-08": {
+    "steps": 12441,
+    "sleep_hours": 11.1,
+    "hr_avg": 50,
+    "hrv": 53,
+    "spo2": 97,
     "stress": 18,
-    "body_battery": 87,
-    "saved_at": "2026-12-07 10:15",
+    "body_battery": 62,
+    "vo2max": 43.6,
+    "saved_at": "2026-12-08 13:18",
     "sleep_quality": "3",
     "sleep_quality_label": "😊 Добре"
   }
