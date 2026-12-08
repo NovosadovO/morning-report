@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Олег, у тебе незабаром нічна зміна. Вона починається о 17:00",
-      "detail": "Календар на 7 днів показує нічну зміну 09.12 о 17:00.",
-      "module": "selfact",
-      "ts": "2026-12-03T07:23:22"
-    },
-    {
-      "kind": "notify",
       "what": "Привіт, Олег! Сьогодні 3 грудня. Твоя наступна зміна — рання",
       "detail": "Олег має заплановані зміни на заводі 05.12 та 09.12, і важливо нагадати йому про них, враховуючи поточну дату.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
       "ts": "2026-12-08T16:17:16"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-08",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
+      "module": "qwsync",
+      "ts": "2026-12-08T16:47:41"
     }
   ]
 }
