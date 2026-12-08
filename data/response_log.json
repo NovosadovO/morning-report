@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T14:22:39.222909+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dl_due_snooze_e36a0b43e3"
-    },
-    {
       "ts": "2026-09-22T17:34:35.717979+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14759,6 +14753,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_invest"
+    },
+    {
+      "ts": "2026-12-08T23:21:06.547483+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
