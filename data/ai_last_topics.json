@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-08t07_56_46_739176": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати твоїх аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути їх.\"",
+    "ts": "2026-12-08T07:56:46.739176"
+  },
+  "bills|2026-12-08t07_44_25_279445": {
+    "topic": "bills",
+    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"EUR\", \"invoice_no\": \"PZ 6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": fals",
+    "ts": "2026-12-08T07:44:25.279445"
+  },
   "selfact|2026-12-08t07_40_41_788486": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз дня, який надає інформацію про самопочуття,",
     "ts": "2026-12-07T21:02:52.924214"
-  },
-  "action_detect|2026-12-07t21_02_41_532240": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-07T21:02:41.532240"
-  },
-  "action_detect|2026-12-07t21_02_28_106113": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз даних про здоров'я, біговий трекер та астролог",
-    "ts": "2026-12-07T21:02:28.106113"
   }
 }
