@@ -1,4 +1,14 @@
 {
+  "msg_crypto_move|2026-12-08t04_35_51_926113": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "💹 Рух ринку криптовалют цієї ночі демонструє певну волатильність, де окремі активи демонструють значні коливання, що може бути пов'язано з низкою факторів. Особ",
+    "ts": "2026-12-08T04:35:51.926113"
+  },
+  "selfact|2026-12-08t04_32_27_439522": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізу крові від medicalgroup@medicalgroup.sk. Також є повідомлення про страхування автомо",
+    "ts": "2026-12-08T04:32:27.439522"
+  },
   "proactive_actions|2026-12-08t04_30_20_876305": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-08\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Потрібно переглянути.\",     \"mail_uid\": ",
     "ts": "2026-12-07T18:50:18.784159"
-  },
-  "action_detect|2026-12-07t18_48_07_079069": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
-    "ts": "2026-12-07T18:48:07.079069"
-  },
-  "action_detect|2026-12-07t18_47_49_812597": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при постановці тренування.\"}",
-    "ts": "2026-12-07T18:47:49.812597"
   }
 }
