@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-08t20_24_23_773715": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, надійшли результати аналізу крові від medicalgroup@medicalgroup",
+    "ts": "2026-12-08T20:24:23.773715"
+  },
+  "selfact|2026-12-08t20_08_36_255882": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"86174\"   },   ",
+    "ts": "2026-12-08T20:08:36.255882"
+  },
   "healthai|2026-12-08t20_05_31_154240": {
     "topic": "healthai",
     "gist": "💪 HRV 53.0 мс (сьогодні) та пульс спокою 50 уд/хв (сьогодні) свідчать про гарне відновлення, а тренд зростання HRV (+3.6 за 14 днів) підтверджує це. 📈 Вага 85.0",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-08T15:02:31.456728"
-  },
-  "action_detect|2026-12-08t15_02_20_759555": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-08T15:02:20.759555"
-  },
-  "action_detect|2026-12-08t15_02_09_518585": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-08T15:02:09.518585"
   }
 }
