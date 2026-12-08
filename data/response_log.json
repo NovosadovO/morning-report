@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T09:00:45.425564+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Низька оцінка дня",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-22"
-      }
-    },
-    {
       "ts": "2026-09-22T09:52:25.733975+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14769,6 +14759,12 @@
       "category": "confirm",
       "question": "gate_email_star: Byt A24 v polyfunkcii - Pod Zeleným Dvorom",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-08T19:16:34.172138+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_8fc03624e1"
     }
   ]
 }
