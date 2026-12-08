@@ -1,4 +1,9 @@
 {
+  "themes_ai|2026-12-08t15_01_33_010596": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Поточний стан портфеля показує приріст $67 за 24 години, загальний P&L складає $3,147. Однак, ринок криптовалют демонструє загальне падіння за останні",
+    "ts": "2026-12-08T15:01:33.010596"
+  },
   "selfact|2026-12-08t14_56_38_477100": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові. Можеш переглянути їх ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити квартиру\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Оплатит",
     "ts": "2026-12-08T09:02:46.861627"
-  },
-  "action_detect|2026-12-08t09_02_35_793593": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-08T09:02:35.793593"
   }
 }
