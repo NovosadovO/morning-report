@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
     "ts": "2026-12-07T19:22:04.214056"
+  },
+  "selfact|2026-12-08t05_34_49_886478": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш нові результати аналізів крові від medicalgroup@medicalgroup.sk. Також прийшло сповіщення від KOOPERATIVA ",
+    "ts": "2026-12-08T05:34:49.886478"
   }
 }
