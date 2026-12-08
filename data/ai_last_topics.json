@@ -1,4 +1,14 @@
 {
+  "healthideas|2026-12-08t17_50_18_410080": {
+    "topic": "healthideas",
+    "gist": "Твій сон за сьогодні поки що становить 11.1 години, але варто пам'ятати, що дані можуть бути частковими. Кількість кроків за сьогодні — 15506, що значно перевищ",
+    "ts": "2026-12-08T17:50:18.410080"
+  },
+  "selfact|2026-12-08t17_47_15_279987": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути їх.\",     \"mail_uid\": \"86174\" ",
+    "ts": "2026-12-08T17:47:15.279987"
+  },
   "bills|2026-12-08t17_44_53_838633": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -288,15 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"ETF аналізи\",       \"інв",
     "ts": "2026-12-08T12:03:09.305883"
-  },
-  "action_detect|2026-12-08t12_02_03_283690": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-08T12:02:03.283690"
-  },
-  "action_detect|2026-12-08t12_01_52_178748": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-08T12:01:52.178748"
   }
 }
