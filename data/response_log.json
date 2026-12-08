@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-21T21:52:04.665756+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_shower"
-    },
-    {
       "ts": "2026-09-21T21:52:16.249773+00:00",
       "category": "diary",
       "question": "3 питання про день",
@@ -14757,6 +14751,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "ts": "2026-12-08T04:30:35.697500+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити страховку",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-08"
