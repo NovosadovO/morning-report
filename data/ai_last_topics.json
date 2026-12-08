@@ -1,4 +1,9 @@
 {
+  "astro_ai|2026-12-08t08_50_17_340124": {
+    "topic": "astro_ai",
+    "gist": "Наразі ти beradaєш у Кошице, Словаччина, а 8 грудня 2026 року — це ранній ранок, 08:49.  Новий аспект, що впливає на тебе сьогодні, — це **Квінконкс транзитного",
+    "ts": "2026-12-08T08:50:17.340124"
+  },
   "selfact|2026-12-08t08_44_00_917637": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"not",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Також є лист від Maroš Sivák з аналізами",
     "ts": "2026-12-07T21:42:49.207096"
-  },
-  "action_detect|2026-12-07t21_35_48_188941": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз волатильності крипторинку та рекомендації щодо",
-    "ts": "2026-12-07T21:35:48.188941"
   }
 }
