@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-08t04_30_20_876305": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-08\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
+    "ts": "2026-12-08T04:30:20.876305"
+  },
   "selfact|2026-12-08t04_17_17_114404": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, надійшли результати аналізів крові від medicalgroup@medicalg",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при постановці тренування.\"}",
     "ts": "2026-12-07T18:47:49.812597"
-  },
-  "action_detect|2026-12-07t18_47_38_781365": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про помилку при спробі поставити тренува",
-    "ts": "2026-12-07T18:47:38.781365"
   }
 }
