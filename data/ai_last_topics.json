@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-08t09_10_17_584026": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T09:10:17.584026"
+  },
   "healthai|2026-12-08t09_05_28_028071": {
     "topic": "healthai",
     "gist": "🔥 HRV 48.0 мс (вимір від 07.12) демонструє тенденцію до зниження протягом останніх 7 днів, що може вказувати на недостатнє відновлення, хоча енергія (body batte",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізу крові від medicalgroup@medicalgroup.sk. Також є повідомлення про страхування автомо",
     "ts": "2026-12-08T04:32:27.439522"
-  },
-  "proactive_actions|2026-12-08t04_30_20_876305": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-08\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
-    "ts": "2026-12-08T04:30:20.876305"
   }
 }
