@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-08t17_44_53_838633": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-08T17:44:53.838633"
+  },
   "market_insight|2026-12-08t17_38_44_451602": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"Рух монети FIGURE на <b>-4.34%</b> за 24 години значно сильніший за рух BTC (<b>-2.60%</b>). Це свідчить про можливий локальний дисбаланс, ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-08T12:01:52.178748"
-  },
-  "action_detect|2026-12-08t12_01_41_146409": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-08T12:01:41.146409"
   }
 }
