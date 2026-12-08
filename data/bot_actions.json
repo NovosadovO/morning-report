@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Привіт, Олег! Оскільки сьогодні нічна зміна, а зараз 00:40,",
-      "detail": "Сьогоднішній календар показує нічну зміну, яка розпочалася о 17:00. Поточний час 00:40, що означає, що Олег, ймовірно, спить після зміни. Запланований ранковий біг о 08:00 може бути надмірним навантаженням.",
-      "module": "selfact",
-      "ts": "2026-12-03T00:41:01"
-    },
-    {
-      "kind": "notify",
       "what": "сповіщення про здоров'я: energy_low",
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 25.8 — нижче за 30, організм виснажений",
       "module": "healthai",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
       "ts": "2026-12-08T12:18:07"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-08",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress, vo2max",
+      "module": "qwsync",
+      "ts": "2026-12-08T12:48:14"
     }
   ]
 }
