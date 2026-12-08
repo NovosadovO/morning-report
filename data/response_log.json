@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T19:34:45.246023+00:00",
-      "category": "deadline_found",
-      "question": "Закриття фонду Innovators Fund",
-      "answer": "2026-09-26",
-      "extra": {
-        "kind": "other"
-      }
-    },
-    {
       "ts": "2026-09-22T19:34:49.456570+00:00",
       "category": "deadline_found",
       "question": "Використати знижкову картку Temu",
@@ -14759,6 +14750,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_spray"
+    },
+    {
+      "ts": "2026-12-08T23:21:26.825575+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
