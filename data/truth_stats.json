@@ -172,7 +172,7 @@
     },
     "healthai": {
       "checked": 1501,
-      "issues": 766,
+      "issues": 767,
       "fixed": 343,
       "cut": 42
     },
@@ -874,6 +874,7 @@
     "fixed": 15
   },
   "2026-12-08": {
-    "checked": 1
+    "checked": 1,
+    "issues": 1
   }
 }
