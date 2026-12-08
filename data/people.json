@@ -1045,14 +1045,16 @@
       "Результати аналізів"
     ],
     "my_promises": [],
-    "their_promises": [],
+    "their_promises": [
+      "Надіслати результати аналізів"
+    ],
     "open_question": "",
-    "next_step": "Переглянути результати аналізів, які надіслала Medicalgroup.",
+    "next_step": "Переглянути результати аналізів, надіслані Medicalgroup.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "pinged_at": ""
   }
 }
