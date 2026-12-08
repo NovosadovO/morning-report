@@ -98,6 +98,45 @@
       "kind": "MSG_FORESIGHT_MAIL",
       "text": "📥 СПЕРШУ ВАЖЛИВЕ\n\n📬 ВАЖЛИВІ ЛИСТИ\n• medicalgroup@medicalgroup.sk → Výsledky z krvi\n• Notifikácie KOOPERATIVA  → Avízo na zaplatenie poistného PZ 6641172176 – povinného zmluvného poistenia MV, EČV LE066BI\n• Notifikácie KOOPERATIVA  → Poďakovanie za úhradu poistného - povinného zmluvného poistenia, EČV LE066BI\n• Maroš Sivák  → Analýzy pre Olexiho :)\n\n🧹 Реклама: 3 — можна пропустити.",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-08T02:43:35.284954",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Forbes через LinkedIn</b>\n📋 Тема: «The Oracle Of Iowa: How Warren Buffett’s Handpicked Successor Won The »\n\n<i>«Forbes P.M.\r\n\r\nАвтор: Forbes\r\n\r\n\r\nАвтор: Forbes\r\n\r\n    \r\n    \r\n    Прочитайте цю статтю на LinkedIn, щоб приєднатися до обговорення\r\nПрочитати на LinkedIn\r\nhttps://www.linkedin.com/comm/pulse/oracle-iowa-how-warren-buffetts-handpicked-successor-won-igfhe?lipi=urn%3Ali%3Apage%3Aemail_email_series_fol...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_86268"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_86268"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_86268"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_86268"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_86268"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_86268"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
