@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-08t08_44_00_917637": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"not",
+    "ts": "2026-12-08T08:44:00.917637"
+  },
   "selfact|2026-12-08t08_29_07_461599": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Також є сповіщення від KOOPERATIVA що",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз волатильності крипторинку та рекомендації щодо",
     "ts": "2026-12-07T21:35:48.188941"
-  },
-  "msg_crypto_move|2026-12-07t21_35_28_551650": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "⚠️ Крипторинок демонструє значну волатильність сьогодні ввечері, з помітними падіннями в деяких активах, але й неочікуваними зростаннями. Особливо виділяються H",
-    "ts": "2026-12-07T21:35:28.551650"
   }
 }
