@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Незаплановані активності",
-      "detail": "В календарі на сьогодні (02.12) зазначено '🏃 Біг ❌' та '🧖 Сауна ❌', що свідчить про невиконані заплановані активності. Поточний час 21:35, тому ці активності вже неможливо виконати сьогодні.",
-      "module": "selfact",
-      "ts": "2026-12-02T21:35:43"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-02",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-08T10:06:18"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: run_ready",
+      "detail": "HRV 53.0 мс (тижнева норма 52.3 мс), сон 11.1 год, body battery 100.0",
+      "module": "healthai",
+      "ts": "2026-12-08T10:17:09"
     }
   ]
 }
