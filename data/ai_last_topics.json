@@ -1,4 +1,24 @@
 {
+  "healthai|2026-12-08t12_06_46_438434": {
+    "topic": "healthai",
+    "gist": "🔥 HRV 53.0 мс (сьогодні) та пульс спокою 50 уд/хв (сьогодні) свідчать про гарне відновлення, що добре видно з енергії (Body Battery) на 100%. Завтра у тебе нічн",
+    "ts": "2026-12-08T12:06:46.438434"
+  },
+  "people|2026-12-08t12_03_09_305883": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak.sro@gmail.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"ETF аналізи\",       \"інв",
+    "ts": "2026-12-08T12:03:09.305883"
+  },
+  "action_detect|2026-12-08t12_02_03_283690": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T12:02:03.283690"
+  },
+  "action_detect|2026-12-08t12_01_52_178748": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T12:01:52.178748"
+  },
   "action_detect|2026-12-08t12_01_41_146409": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цього тижня крипторинок демонструє суттєвий відтік ка",
     "ts": "2026-12-08T08:00:13.615981"
-  },
-  "selfact|2026-12-08t07_56_46_739176": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати твоїх аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути їх.\"",
-    "ts": "2026-12-08T07:56:46.739176"
-  },
-  "bills|2026-12-08t07_44_25_279445": {
-    "topic": "bills",
-    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"EUR\", \"invoice_no\": \"PZ 6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": fals",
-    "ts": "2026-12-08T07:44:25.279445"
-  },
-  "selfact|2026-12-08t07_40_41_788486": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
-    "ts": "2026-12-08T07:40:41.788486"
-  },
-  "run_insight|2026-12-08t07_30_37_058632": {
-    "topic": "run_insight",
-    "gist": "```json {   \"text\": \"🟢 Готовий до бігу. Ваш HRV <b>48.0</b> (майже на рівні бази 48.93) та RHR <b>50.0</b> (трохи вище бази 48.29) свідчать про хороше відновлен",
-    "ts": "2026-12-08T07:30:37.058632"
   }
 }
