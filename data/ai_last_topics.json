@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-08t13_00_50_529591": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-08T13:00:50.529591"
+  },
   "selfact|2026-12-08t12_54_37_893998": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізу крові від medicalgroup@medicalgroup.sk. Перегляньте їх.\",     \"mail_uid\": \"86174\"  ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Потр",
     "ts": "2026-12-08T08:59:04.024895"
-  },
-  "astro_ai_truthfix|2026-12-08t08_50_26_757939": {
-    "topic": "astro_ai/truthfix",
-    "gist": "Сьогодні, 8 грудня 2026 року, ранній ранок у Кошице.  Garmin зафіксував 10 годин 23 хвилини сну минулої ночі. Пульс спокою становить 50 уд/хв, а показник Body B",
-    "ts": "2026-12-08T08:50:26.757939"
   }
 }
