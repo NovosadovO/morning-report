@@ -298,5 +298,15 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про досягнення Оле",
     "ts": "2026-12-08T18:00:26.840833"
+  },
+  "planner|2026-12-08t23_20_55_434501": {
+    "topic": "planner",
+    "gist": "[]",
+    "ts": "2026-12-08T23:20:55.434501"
+  },
+  "mailcal_extract|2026-12-08t23_18_07_519456": {
+    "topic": "mailcal_extract",
+    "gist": "[]",
+    "ts": "2026-12-08T23:18:07.519456"
   }
 }
