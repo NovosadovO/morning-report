@@ -2608,13 +2608,20 @@
     "sleep_hours": 10.38
   },
   "2026-12-08": {
-    "steps": 31,
+    "steps": 39,
     "hr_avg": 50,
     "spo2": 97,
-    "body_battery": 75,
-    "stress": 20,
+    "body_battery": 100,
+    "stress": 16,
     "date": "2026-12-08",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-08 09:16"
+    "saved_at": "2026-12-08 09:47",
+    "sleep_total_min": 664,
+    "sleep_deep_min": 83,
+    "sleep_rem_min": 218,
+    "sleep_light_min": 363,
+    "sleep_awake_min": 6,
+    "hrv": 53,
+    "sleep_hours": 11.07
   }
 }
