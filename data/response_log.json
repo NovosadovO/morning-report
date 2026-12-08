@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-22T06:00:45.737560+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії на Profesia.sk",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-22"
-      }
-    },
-    {
       "ts": "2026-09-22T06:00:52.345281+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14785,6 +14775,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_c89c2c8465"
+    },
+    {
+      "ts": "2026-12-08T13:35:05.171480+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_654c3219fb"
     }
   ]
 }
