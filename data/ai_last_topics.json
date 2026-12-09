@@ -1,4 +1,19 @@
 {
+  "healthai|2026-12-09t14_05_39_841358": {
+    "topic": "healthai",
+    "gist": "🌙 Нічна зміна вже скоро, а рівень енергії (Body Battery) становить 69.0/100. Це добрий показник, який вказує на гарне відновлення, особливо враховуючи, що серед",
+    "ts": "2026-12-09T14:05:39.841358"
+  },
+  "market_insight|2026-12-09t14_01_26_438880": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"CANTON демонструє незвично сильний рух <b>+6.46%</b> за 24 години, що перевищує показники BTC <b>+3.98%</b>. Це вказує на можливий самостій",
+    "ts": "2026-12-09T14:01:26.438880"
+  },
+  "action_detect|2026-12-09t14_01_00_801145": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T14:01:00.801145"
+  },
   "selfact|2026-12-09t13_58_23_854118": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата квартири\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Запланова",
     "ts": "2026-12-09T09:02:46.075957"
-  },
-  "action_detect|2026-12-09t09_02_34_948976": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T09:02:34.948976"
-  },
-  "action_detect|2026-12-09t09_02_24_058400": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T09:02:24.058400"
-  },
-  "action_detect|2026-12-09t09_02_13_136483": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Сплатити за квартиру\",   \"action_date\": \"2023-12-15\",   \"action_time\": \"09:00\",   \"action_summary\": \"1",
-    "ts": "2026-12-09T09:02:13.136483"
   }
 }
