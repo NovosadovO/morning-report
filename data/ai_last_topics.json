@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-09t16_50_22_350367": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@med",
+    "ts": "2026-12-09T16:50:22.350367"
+  },
   "action_detect|2026-12-09t16_42_21_635203": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already_paid\": ",
     "ts": "2026-12-09T11:45:29.573993"
-  },
-  "selfact|2026-12-09t11_38_09_259540": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
-    "ts": "2026-12-09T11:38:09.259540"
   }
 }
