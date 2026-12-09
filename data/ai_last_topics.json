@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-09t13_06_25_441969": {
+    "topic": "healthai",
+    "gist": "🌙 Через ~6.5 годин почнеться нічна зміна, а поки що рівень енергії (Body Battery) становить 86.0/100. HRV за ніч — 57 мс, що стабільно вище середнього за тижден",
+    "ts": "2026-12-09T13:06:25.441969"
+  },
   "selfact|2026-12-09t12_56_46_104014": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати твоїх аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути їх у",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізу крові від medicalgroup@medicalgroup.sk. Можна переглянути.\",     \"mail_uid\": \"86174",
     "ts": "2026-12-09T09:01:06.787908"
-  },
-  "action_detect|2026-12-09t09_00_35_932410": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про ризик-менеджмент у ф",
-    "ts": "2026-12-09T09:00:35.932410"
   }
 }
