@@ -976,22 +976,22 @@
     "pinged_at": ""
   },
   "notifikacie@ekooperativa.sk": {
-    "name": "KOOPERATIVA",
+    "name": "Notifikácie KOOPERATIVA",
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "сповіщення про страхування",
-      "оплата страхування"
+      "Повідомлення про оплату страховки",
+      "Підтвердження оплати страховки"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити статус страхування PZ 6641172176.",
+    "next_step": "Перевірити статус оплати страховки PZ 6641172176.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2026-12-07",
+    "updated": "2026-12-09",
     "pinged_at": ""
   },
   "garmin@registration.garmin.com": {
