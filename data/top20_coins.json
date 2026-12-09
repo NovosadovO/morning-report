@@ -1,5 +1,5 @@
 {
-  "ts": 1796728542.5425816,
+  "ts": 1796815017.9355495,
   "id_map": {
     "BTC": "bitcoin",
     "ETH": "ethereum",
@@ -17,9 +17,9 @@
     "LINK": "chainlink",
     "ADA": "cardano",
     "XLM": "stellar",
-    "NEAR": "near",
     "BCH": "bitcoin-cash",
-    "LTC": "litecoin",
-    "CC": "canton-network"
+    "NEAR": "near",
+    "CC": "canton-network",
+    "LTC": "litecoin"
   }
 }
