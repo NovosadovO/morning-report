@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-09t06_07_46_041377": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримано результати аналізів крові від medicalgroup@medicalgroup.sk.",
+    "ts": "2026-12-09T06:07:46.041377"
+  },
+  "action_detect|2026-12-09t06_01_21_361619": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-09T06:01:21.361619"
+  },
+  "action_detect|2026-12-09t06_01_10_592149": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T06:01:10.592149"
+  },
+  "action_detect|2026-12-09t06_00_58_021479": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-09T06:00:58.021479"
+  },
+  "proactive_actions|2026-12-09t06_00_23_783646": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-09\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочита",
+    "ts": "2026-12-09T06:00:23.783646"
+  },
   "selfact|2026-12-09t05_52_22_141581": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, у тебе сьогодні нічна зміна з 17:00. Не забудь про це.\",     \"why\": \"Сьогодні 09.12.2026, і в календарі вказано,",
@@ -273,35 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-08T21:00:59.326832"
-  },
-  "selfact|2026-12-08t20_55_34_691904": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"",
-    "ts": "2026-12-08T20:55:34.691904"
-  },
-  "selfact|2026-12-08t20_39_47_896250": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Отримано лист від Maroš Sivák з аналізами для Олега. У листі згад",
-    "ts": "2026-12-08T20:39:47.896250"
-  },
-  "evening_ai_truthfix|2026-12-08t20_31_11_627679": {
-    "topic": "EVENING_AI/truthfix",
-    "gist": "Олеже, 8 грудня 2026 року, 20:31.  Зафіксовано 16,860 кроків сьогодні. Оплатити квартиру потрібно 15.12 (€500). Термін дії знижки на проживання в Ждіарі — 30.12",
-    "ts": "2026-12-08T20:31:11.627679"
-  },
-  "evening_ai|2026-12-08t20_31_01_430307": {
-    "topic": "EVENING_AI",
-    "gist": "Привіт, Олеже!  Щойно завершується цей грудневий день, і поки що твій точний статус залишається невідомим – чи це спокійна домашня вечірка, чи початок нічної зм",
-    "ts": "2026-12-08T20:31:01.430307"
-  },
-  "selfact|2026-12-08t20_24_23_773715": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, надійшли результати аналізу крові від medicalgroup@medicalgroup",
-    "ts": "2026-12-08T20:24:23.773715"
-  },
-  "proactive_actions|2026-12-09t06_00_23_783646": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-09\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочита",
-    "ts": "2026-12-09T06:00:23.783646"
   }
 }
