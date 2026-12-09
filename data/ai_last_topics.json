@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-09t09_15_37_131659": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Digital Distribution Manager\\\" в Bitcoin Suisse (Братислава) та \\\"Logistics Supervisor",
+    "ts": "2026-12-09T09:15:37.131659"
+  },
+  "action_detect|2026-12-09t09_10_16_371445": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T09:10:16.371445"
+  },
   "healthai|2026-12-09t09_05_51_486438": {
     "topic": "healthai",
     "gist": "🌙 Нічна зміна щойно закінчилась. Хоча сон тривав 11.1 год (замір від 08.12), стабільність його не найкраща — рівень стресу за сьогодні 19, що значно нижче серед",
@@ -288,20 +298,5 @@
     "topic": "foresight/truthfix",
     "gist": "Надійшов лист від Maroš Sivák <maros.sivak.sro@gmail.com> з аналізами для Олега.  Наразі Олег на нічній зміні, яка триває до 06:00.",
     "ts": "2026-12-09T04:02:34.271962"
-  },
-  "foresight|2026-12-09t04_02_23_544110": {
-    "topic": "foresight",
-    "gist": "📬 від medicalgroup@medicalgroup.sk → Результати аналізу крові. Переглянути. 📬 від Notifikácie KOOPERATIVA <notifikacie@ekooperativa.sk> → Подяка за оплату страх",
-    "ts": "2026-12-09T04:02:23.544110"
-  },
-  "selfact|2026-12-09t04_02_02_003919": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",     \"da",
-    "ts": "2026-12-09T04:02:02.003919"
-  },
-  "action_detect|2026-12-09t09_10_16_371445": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T09:10:16.371445"
   }
 }
