@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-23T19:20:26.049672+00:00",
-      "category": "bill_found",
-      "question": "Google Cloud Platform",
-      "answer": "сума не вказана",
-      "extra": {
-        "due": ""
-      }
-    },
-    {
       "ts": "2026-09-23T19:46:48.154249+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14754,6 +14745,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_bed27f423f"
+    },
+    {
+      "ts": "2026-12-09T10:05:35.591804+00:00",
+      "category": "confirm",
+      "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
+      "answer": "yes"
     }
   ]
 }
