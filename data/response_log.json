@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T09:01:28.715542+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Прогрес до цілі по вазі",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-24"
-      }
-    },
-    {
       "ts": "2026-09-24T09:06:12.544037+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14724,6 +14714,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-09T23:46:54.625321+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
