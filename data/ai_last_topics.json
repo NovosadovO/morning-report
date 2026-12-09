@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",     \"da",
     "ts": "2026-12-09T04:02:02.003919"
+  },
+  "action_detect|2026-12-09t09_10_16_371445": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T09:10:16.371445"
   }
 }
