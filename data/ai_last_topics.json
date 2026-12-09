@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-09t11_06_10_410961": {
+    "topic": "healthai",
+    "gist": "🌙 Нічна зміна почнеться через ~6.5 годин, а поки що Body Battery 86.0 свідчить про хороше відновлення, спостерігай за цим показником, особливо після того, як за",
+    "ts": "2026-12-09T11:06:10.410961"
+  },
   "selfact|2026-12-09t10_51_06_046813": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Може",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-09T06:01:21.361619"
-  },
-  "action_detect|2026-12-09t06_01_10_592149": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T06:01:10.592149"
   }
 }
