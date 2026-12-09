@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-03",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-03T18:41:03"
-    },
-    {
       "kind": "notify",
       "what": "Олег, у тебе є невиконані завдання зі списку звичок за сього",
       "detail": "В календарі на 7 днів зазначено, що Олег не виконав 'Холодний душ' 03.12.",
@@ -2799,6 +2792,13 @@
       "detail": "Ціль 8000 кроків виконана 9 дні(в) підряд",
       "module": "healthai",
       "ts": "2026-12-09T08:11:17"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-09",
+      "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-09T08:19:22"
     }
   ]
 }
