@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Рекомендую переглянути їх.\",     \"mail_u",
     "ts": "2026-12-08T22:27:45.204902"
+  },
+  "action_detect|2026-12-09t09_00_35_932410": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про ризик-менеджмент у ф",
+    "ts": "2026-12-09T09:00:35.932410"
   }
 }
