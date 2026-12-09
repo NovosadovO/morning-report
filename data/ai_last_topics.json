@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-09t21_51_17_126718": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
+    "ts": "2026-12-09T21:51:17.126718"
+  },
   "bills|2026-12-09t21_45_54_057969": {
     "topic": "bills",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
     "ts": "2026-12-09T17:45:44.184065"
-  },
-  "selfact|2026-12-09t17_38_36_685971": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У вас є новий лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Також надійшов лист від Maroš Sivák з",
-    "ts": "2026-12-09T17:38:36.685971"
   }
 }
