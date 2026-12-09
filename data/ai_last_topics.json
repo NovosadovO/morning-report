@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-09t21_28_12_004004": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T21:28:12.004004"
+  },
   "selfact|2026-12-09t21_20_19_732354": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup@medicalgroup.",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
     "ts": "2026-12-09T16:42:21.635203"
-  },
-  "selfact|2026-12-09t16_35_07_558329": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@medic",
-    "ts": "2026-12-09T16:35:07.558329"
   }
 }
