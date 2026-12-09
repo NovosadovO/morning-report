@@ -1,4 +1,24 @@
 {
+  "healthai|2026-12-09t04_00_58_419217": {
+    "topic": "healthai",
+    "gist": "Ти ще на зміні, Олег. Енергія (body battery) за тиждень у середньому 28.5, що нижче за 30, вказує на виснаження організму. Твоя вага 85.0 кг, що на 10 кг більше",
+    "ts": "2026-12-09T04:00:58.419217"
+  },
+  "action_detect|2026-12-08t23_21_06_662770": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"лікар, спортзал\", \"action_date\": \"null\", \"action_time\": \"null\", \"action_summary\": \"Записати в календар: лікар, спор",
+    "ts": "2026-12-08T23:21:06.662770"
+  },
+  "planner|2026-12-08t23_20_55_434501": {
+    "topic": "planner",
+    "gist": "[]",
+    "ts": "2026-12-08T23:20:55.434501"
+  },
+  "mailcal_extract|2026-12-08t23_18_07_519456": {
+    "topic": "mailcal_extract",
+    "gist": "[]",
+    "ts": "2026-12-08T23:18:07.519456"
+  },
   "selfact|2026-12-08t23_14_16_344503": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Тобі надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Також є лист з Kooperativa що",
@@ -278,35 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-08T18:02:24.718782"
-  },
-  "action_detect|2026-12-08t18_02_13_684067": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-08T18:02:13.684067"
-  },
-  "action_detect|2026-12-08t18_02_02_676307": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про день, погоду, трафік, криптовалют",
-    "ts": "2026-12-08T18:02:02.676307"
-  },
-  "astro_ai|2026-12-08t18_01_51_215997": {
-    "topic": "astro_ai",
-    "gist": "Сьогодні, 8 грудня 2026 року, вечір у Кошице. Юпітер вже п'ять місяців перебуває у твоєму 2-му домі, що створює сприятливі умови для фінансового зростання та пі",
-    "ts": "2026-12-08T18:01:51.215997"
-  },
-  "action_detect|2026-12-08t18_00_26_840833": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про досягнення Оле",
-    "ts": "2026-12-08T18:00:26.840833"
-  },
-  "planner|2026-12-08t23_20_55_434501": {
-    "topic": "planner",
-    "gist": "[]",
-    "ts": "2026-12-08T23:20:55.434501"
-  },
-  "mailcal_extract|2026-12-08t23_18_07_519456": {
-    "topic": "mailcal_extract",
-    "gist": "[]",
-    "ts": "2026-12-08T23:18:07.519456"
   }
 }
