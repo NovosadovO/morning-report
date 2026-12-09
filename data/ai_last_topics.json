@@ -1,4 +1,49 @@
 {
+  "selfact|2026-12-09t21_04_45_553818": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати твоїх аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути їх у",
+    "ts": "2026-12-09T21:04:45.553818"
+  },
+  "action_detect|2026-12-09t21_02_54_157663": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T21:02:54.157663"
+  },
+  "action_detect|2026-12-09t21_02_43_360415": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-09T21:02:43.360415"
+  },
+  "action_detect|2026-12-09t21_02_32_173065": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T21:02:32.173065"
+  },
+  "action_detect|2026-12-09t21_02_21_339940": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2023-12-10\", \"action_time\": null, \"action_summary\": \"Перевірити пла",
+    "ts": "2026-12-09T21:02:21.339940"
+  },
+  "briefing|2026-12-09t21_02_10_712930": {
+    "topic": "briefing",
+    "gist": "🧭 **ГОЛОВНЕ** — твоя вага становить 84.6 кг, що є найнижчим показником за останній тиждень, але до цілі 75 кг ще +9.6 кг. 🎯 **ДІЇ** — 1. Зверни увагу на рівень ",
+    "ts": "2026-12-09T21:02:10.712930"
+  },
+  "themes_ai_truthfix|2026-12-09t21_02_06_259660": {
+    "topic": "themes_ai/truthfix",
+    "gist": "На нічній зміні, Олеже.  💰 ФІНАНСИ Портфель наразі становить $3,375, за останні 24 години зафіксовано приріст $60. Загальний P&L складає $3,178.  🏃 БІГ Останнє ",
+    "ts": "2026-12-09T21:02:06.259660"
+  },
+  "themes_ai|2026-12-09t21_02_01_199766": {
+    "topic": "themes_ai",
+    "gist": "9 грудня 2026, 21:01. Олег, ти зараз на нічній зміні.  💰 ФІНАНСИ Поточний стан портфеля $3,375 демонструє приріст $60 за останні 24 години, загальний P&L станов",
+    "ts": "2026-12-09T21:02:01.199766"
+  },
+  "action_detect|2026-12-09t21_00_54_246895": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про енергію, зроблені",
+    "ts": "2026-12-09T21:00:54.246895"
+  },
   "action_detect|2026-12-09t21_00_26_952857": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про легкий перекус на зміні, щоб тримати ",
@@ -253,50 +298,5 @@
     "topic": "MSG_EVENT_SOON/truthfix",
     "gist": "⏰ **18:00.** Нічна зміна на Minebea Mitsumi розпочнеться за годину та 29 хвилин.  На сьогоднішній день вага становить 85.0 кг, що на 10.0 кг більше за цільовий ",
     "ts": "2026-12-09T16:31:38.049770"
-  },
-  "msg_event_soon|2026-12-09t16_31_27_698477": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "⏰ **18:00** — твоя нічна зміна на Minebea Mitsumi скоро розпочнеться.  **Що взяти з собою:** *   **Їжа:** контейнер з вечерею, щоб підтримати енергію протягом з",
-    "ts": "2026-12-09T16:31:27.698477"
-  },
-  "action_detect|2026-12-09t16_30_35_101198": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Нічна зміна\",   \"action_date\": null,   \"action_time\": \"18:00\",   \"action_summary\": \"Початок нічної змі",
-    "ts": "2026-12-09T16:30:35.101198"
-  },
-  "selfact|2026-12-09t16_19_42_098775": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок нічної зміни\",     \"text\": \"Олеже, скоро почнеться твоя нічна зміна на заводі.\",     \"date\": \"2026-1",
-    "ts": "2026-12-09T16:19:42.098775"
-  },
-  "action_detect|2026-12-09t16_12_09_852882": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T16:12:09.852882"
-  },
-  "deadlines|2026-12-09t16_09_40_580908": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-09T16:09:40.580908"
-  },
-  "healthai|2026-12-09t16_06_09_918055": {
-    "topic": "healthai",
-    "gist": "🌙 Нічна зміна наближається, а рівень енергії (Body Battery) становить 69.0/100. Стабільність сну залишається нерівною, з розкидом ±1.99 год, що може впливати на",
-    "ts": "2026-12-09T16:06:09.918055"
-  },
-  "selfact|2026-12-09t16_04_17_915871": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, ти отримав результати аналізів крові від medicalgroup@medica",
-    "ts": "2026-12-09T16:04:17.915871"
-  },
-  "email_ai_item|2026-12-09t15_50_08_493172": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від LinkedIn запрошує долучитися до мережі AI Innovators Network, яка налічує понад мільйон учасників. Обговорюються теми, пов'",
-    "ts": "2026-12-09T15:50:08.493172"
-  },
-  "selfact|2026-12-09t15_49_12_778636": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@med",
-    "ts": "2026-12-09T15:49:12.778636"
   }
 }
