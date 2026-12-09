@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-09t06_54_47_514480": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові. Потрібно переглянути.\",     \"why\": \"Надійшов новий лист від medicalgroup@medicalgrou",
+    "ts": "2026-12-09T06:54:47.514480"
+  },
   "selfact|2026-12-09t06_39_13_837188": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Також є сповіщення від KOOPERATIVA щодо стр",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-08T21:02:26.976493"
-  },
-  "action_detect|2026-12-08t21_02_16_266283": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Перевірити прогноз погоди\",   \"action_date\": \"2023-12-08\",   \"action_time\": \"23:00\",   \"action_summary",
-    "ts": "2026-12-08T21:02:16.266283"
   }
 }
