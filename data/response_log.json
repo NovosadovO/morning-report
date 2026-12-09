@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T04:30:13.899333+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Низька тривалість сну",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-24"
-      }
-    },
-    {
       "ts": "2026-09-24T04:30:18.245750+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14751,6 +14741,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-09T10:08:45.461269+00:00",
+      "category": "confirm",
+      "question": "gate_cal_add: Сплатити квартиру",
+      "answer": "yes"
     }
   ]
 }
