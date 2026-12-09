@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-23T19:47:12.455729+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_run"
-    },
-    {
       "ts": "2026-09-24T04:30:13.899333+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14751,6 +14745,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "sleep_8"
+    },
+    {
+      "ts": "2026-12-09T10:06:51.424439+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
