@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T07:31:27.290536+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Низький сон 21 вересня",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-24"
-      }
-    },
-    {
       "ts": "2026-09-24T07:31:31.625938+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14733,6 +14723,12 @@
     },
     {
       "ts": "2026-12-09T20:30:04.339844+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-09T20:30:55.477190+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
