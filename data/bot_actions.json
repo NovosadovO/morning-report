@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-03",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-03T14:40:35"
-    },
-    {
       "kind": "idea",
       "what": "ідея здоров'я: weight_move",
       "detail": "Вага 85.4 кг (+0.5 кг за період), до цілі 75 кг — 10.4 кг",
@@ -2799,6 +2792,13 @@
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 28.5 — нижче за 30, організм виснажений",
       "module": "healthai",
       "ts": "2026-12-09T04:01:14"
+    },
+    {
+      "kind": "notify",
+      "what": "сповіщення про здоров'я: sleep_unstable",
+      "detail": "😴 Сон дуже нерівний останні дні (розкид ±2.06 год) — тіло не встигає підлаштуватись під ритм",
+      "module": "healthai",
+      "ts": "2026-12-09T04:01:35"
     }
   ]
 }
