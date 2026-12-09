@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-09t16_19_42_098775": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок нічної зміни\",     \"text\": \"Олеже, скоро почнеться твоя нічна зміна на заводі.\",     \"date\": \"2026-1",
+    "ts": "2026-12-09T16:19:42.098775"
+  },
+  "action_detect|2026-12-09t16_12_09_852882": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T16:12:09.852882"
+  },
   "deadlines|2026-12-09t16_09_40_580908": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{   \"description\": \"Це сповіщення від LinkedIn про вакансію Key Account Manager (Only Travel Industry) в компанії TBO.COM, що знаходиться в Словаччині. Лист над",
     "ts": "2026-12-09T11:14:07.921402"
-  },
-  "selfact|2026-12-09t11_06_48_012526": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати аналізів крові від medicalgroup@medicalgrou",
-    "ts": "2026-12-09T11:06:48.012526"
-  },
-  "healthai|2026-12-09t11_06_10_410961": {
-    "topic": "healthai",
-    "gist": "🌙 Нічна зміна почнеться через ~6.5 годин, а поки що Body Battery 86.0 свідчить про хороше відновлення, спостерігай за цим показником, особливо після того, як за",
-    "ts": "2026-12-09T11:06:10.410961"
   }
 }
