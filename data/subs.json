@@ -277,8 +277,8 @@
         "uid": "82299"
       }
     ],
-    "active": true,
-    "cancelled": false,
+    "active": false,
+    "cancelled": true,
     "confirmed": true,
     "skipped": false,
     "first_seen": "2026-11-12",
@@ -288,6 +288,7 @@
     "subject": "your free trial ends tomorrow",
     "uid": "82299",
     "last_seen": "2026-11-12",
-    "next_due": "2026-12-12"
+    "next_due": "2026-12-12",
+    "cancelled_at": "2026-12-09"
   }
 }
