@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T04:30:18.245750+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Привітати Мар'яна з днем народження",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-24"
-      }
-    },
-    {
       "ts": "2026-09-24T04:30:22.069323+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14747,6 +14737,17 @@
       "category": "confirm",
       "question": "gate_cal_add: Сплатити квартиру",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-09T10:08:57.041244+00:00",
+      "category": "calendar_confirm",
+      "question": "Сплатити квартиру",
+      "answer": "✅ Додано",
+      "extra": {
+        "events": [
+          "Сплатити квартиру"
+        ]
+      }
     }
   ]
 }
