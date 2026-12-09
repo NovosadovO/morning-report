@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T07:31:31.625938+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Низька оцінка дня 21 вересня",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-24"
-      }
-    },
-    {
       "ts": "2026-09-24T09:01:24.173811+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14732,6 +14722,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-09T20:31:03.811429+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_spray"
     }
   ]
 }
