@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-09t20_18_07_948048": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав твої результати аналізів крові від medicalgroup@medica",
+    "ts": "2026-12-09T20:18:07.948048"
+  },
+  "healthai|2026-12-09t20_05_35_217627": {
+    "topic": "healthai",
+    "gist": "🌙 Нічна зміна триває, а середні показники стресу за 7 днів знизилися до 26.6. Це найнижчий показник за останні 14 днів, що може свідчити про покращення відновле",
+    "ts": "2026-12-09T20:05:35.217627"
+  },
+  "people|2026-12-09t20_03_19_426834": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"medicalgroup@medicalgroup.sk\",     \"name\": \"Medicalgroup\",     \"relation\": \"сервіс\",     \"topics\": [       \"Результати аналізів\"    ",
+    "ts": "2026-12-09T20:03:19.426834"
+  },
   "selfact|2026-12-09t20_01_57_756014": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізу крові\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgrou",
@@ -283,20 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії у Відні: \\\"Key Account Junior\\\" в UNOX S.p.A. та \\\"Team Leader / Investment Project Coordination\\\" в N",
     "ts": "2026-12-09T15:15:17.462742"
-  },
-  "healthai|2026-12-09t15_05_14_595803": {
-    "topic": "healthai",
-    "gist": "🌙 Попереду нічна зміна, а енергія (Body Battery) на рівні 69.0, що вказує на значний потенціал для відновлення. При цьому, хоча поки що зафіксовано 8.8 годин сн",
-    "ts": "2026-12-09T15:05:14.595803"
-  },
-  "action_detect|2026-12-09t15_02_36_919891": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T15:02:36.919891"
-  },
-  "action_detect|2026-12-09t15_02_25_922608": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T15:02:25.922608"
   }
 }
