@@ -1,4 +1,29 @@
 {
+  "healthai|2026-12-09t12_05_56_841196": {
+    "topic": "healthai",
+    "gist": "🌙 Нічна зміна вже скоро, а поки що рівень енергії (Body Battery) становить 86.0, що вказує на хороше відновлення, а стрес за сьогодні — 17.0, що нижче за середн",
+    "ts": "2026-12-09T12:05:56.841196"
+  },
+  "people|2026-12-09t12_03_18_065899": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"medicalgroup@medicalgroup.sk\",     \"name\": \"Medicalgroup\",     \"relation\": \"сервіс\",     \"topics\": [       \"результати аналізів\"    ",
+    "ts": "2026-12-09T12:03:18.065899"
+  },
+  "action_detect|2026-12-09t12_01_10_727226": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T12:01:10.727226"
+  },
+  "action_detect|2026-12-09t12_00_59_784349": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-09T12:00:59.784349"
+  },
+  "action_detect|2026-12-09t12_00_48_770424": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T12:00:48.770424"
+  },
   "selfact|2026-12-09t11_54_18_476432": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримано результати аналізу крові від medicalgroup@medicalgroup",
@@ -273,35 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Також є повідомлення про сплату страховк",
     "ts": "2026-12-09T07:41:54.809399"
-  },
-  "proactive_actions|2026-12-09t07_30_25_135107": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Переглянути результати аналізу крові\",     \"date\": \"2026-12-09\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непроч",
-    "ts": "2026-12-09T07:30:25.135107"
-  },
-  "selfact|2026-12-09t07_26_02_089542": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
-    "ts": "2026-12-09T07:26:02.089542"
-  },
-  "selfact|2026-12-09t07_10_53_266250": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Рекомендую ознайомитися.\",     \"mail_uid\": ",
-    "ts": "2026-12-09T07:10:53.266250"
-  },
-  "deadlines|2026-12-09t07_09_24_223658": {
-    "topic": "deadlines",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"kind\": \"insurance\",     \"title\": \"Обов'язкове страхування авто — оплата\",     \"org\": \"KOOPERATIVA\",     \"deadline\": null,",
-    "ts": "2026-12-09T07:09:24.223658"
-  },
-  "healthai|2026-12-09t07_05_26_215087": {
-    "topic": "healthai",
-    "gist": "💪 HRV 53.0 мс (замір від 08.12) та пульс спокою 51 уд/хв (сьогодні) вказують на добре відновлення після нічної зміни, але варто пам'ятати, що сон тривав 11.1 го",
-    "ts": "2026-12-09T07:05:26.215087"
-  },
-  "action_detect|2026-12-09t12_00_48_770424": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T12:00:48.770424"
   }
 }
