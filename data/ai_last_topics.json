@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-09t09_45_27_805512": {
+    "topic": "bills",
+    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
+    "ts": "2026-12-09T09:45:27.805512"
+  },
   "selfact|2026-12-09t09_32_31_271603": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Також є новий лист від KOOPERATIVA щодо ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"event\",     \"title\": \"Нічна зміна на заводі\",     \"text\": \"Початок нічної зміни на заводі.\",     \"date\": \"2026-12-09\",     \"time\": \"17:00\",  ",
     "ts": "2026-12-09T04:33:37.463813"
-  },
-  "proactive_actions|2026-12-09t04_30_25_205211": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-09\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочит",
-    "ts": "2026-12-09T04:30:25.205211"
   }
 }
