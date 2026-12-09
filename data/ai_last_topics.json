@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-09t18_57_32_417844": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@medica",
+    "ts": "2026-12-09T18:57:32.417844"
+  },
   "selfact|2026-12-09t18_42_08_027595": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Потрібно їх переглянути.\",   ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Також є лист від Maroš Sivák з аналізами для",
     "ts": "2026-12-09T13:42:55.315857"
-  },
-  "selfact|2026-12-09t13_27_26_596265": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Також є лист від Maroš Sivák з аналізами",
-    "ts": "2026-12-09T13:27:26.596265"
   }
 }
