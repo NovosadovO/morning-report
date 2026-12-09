@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-09t21_00_26_952857": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про легкий перекус на зміні, щоб тримати ",
+    "ts": "2026-12-09T21:00:26.952857"
+  },
   "selfact|2026-12-09t20_49_22_661270": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати аналізів крові від medicalgroup@medicalgr",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@med",
     "ts": "2026-12-09T15:49:12.778636"
-  },
-  "bills|2026-12-09t15_45_36_835061": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-09T15:45:36.835061"
   }
 }
