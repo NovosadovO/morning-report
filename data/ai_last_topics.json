@@ -1,4 +1,54 @@
 {
+  "email_ai_item|2026-12-09t15_15_17_462742": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії у Відні: \\\"Key Account Junior\\\" в UNOX S.p.A. та \\\"Team Leader / Investment Project Coordination\\\" в N",
+    "ts": "2026-12-09T15:15:17.462742"
+  },
+  "healthai|2026-12-09t15_05_14_595803": {
+    "topic": "healthai",
+    "gist": "🌙 Попереду нічна зміна, а енергія (Body Battery) на рівні 69.0, що вказує на значний потенціал для відновлення. При цьому, хоча поки що зафіксовано 8.8 годин сн",
+    "ts": "2026-12-09T15:05:14.595803"
+  },
+  "action_detect|2026-12-09t15_02_36_919891": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T15:02:36.919891"
+  },
+  "action_detect|2026-12-09t15_02_25_922608": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T15:02:25.922608"
+  },
+  "action_detect|2026-12-09t15_02_14_946758": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-09T15:02:14.946758"
+  },
+  "action_detect|2026-12-09t15_02_03_960840": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Нічна зміна\", \"action_date\": \"2023-12-09\", \"action_time\": \"18:00\", \"action_summary\": \"Початок нічної зміни сьогодні",
+    "ts": "2026-12-09T15:02:03.960840"
+  },
+  "briefing_truthfix|2026-12-09t15_01_55_316754": {
+    "topic": "briefing/truthfix",
+    "gist": "🧭 Олег, сьогодні середа, 9 грудня 2026 року, 15:01. Твоя готовність до бігу зараз \"червона\", адже вчора, 8 грудня, ти пробіг 10.01 км.  🎯 Важливо врахувати, що ",
+    "ts": "2026-12-09T15:01:55.316754"
+  },
+  "briefing|2026-12-09t15_01_48_615477": {
+    "topic": "briefing",
+    "gist": "🧭 Олег, твоє тіло потребує відновлення після останнього тренування. Готовність до бігу зараз \"червона\" через інтенсивний біг 10.01 км, який був учора.  🎯 ДІЇ: 1",
+    "ts": "2026-12-09T15:01:48.615477"
+  },
+  "themes_ai_truthfix|2026-12-09t15_01_43_902338": {
+    "topic": "themes_ai/truthfix",
+    "gist": "💰 ФІНАНСИ Твій портфель за 24 години показав приріст у $33. Загальний P&L складає $3,177.  🏃 БІГ Останнє тренування 8 грудня: 10.01 км за 63 хвилини. Цього тижн",
+    "ts": "2026-12-09T15:01:43.902338"
+  },
+  "selfact|2026-12-09t15_01_32_610924": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Також надійшло сповіщення від KOOPERATIVA про страх",
+    "ts": "2026-12-09T15:01:32.610924"
+  },
   "themes_ai|2026-12-09t15_01_27_024829": {
     "topic": "themes_ai",
     "gist": "💰 ФІНАНСИ Твій портфель наразі виглядає цілком стабільно, судячи з динаміки за останні 24 години. За сьогодні він приріс на $33, а загальний прибуток (P&L) сяга",
@@ -248,55 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є аналізом попередніх відповідей та збереже",
     "ts": "2026-12-09T10:05:49.775743"
-  },
-  "action_detect|2026-12-09t10_05_08_373740": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"На це питання ти вже відповів — нічого не змі",
-    "ts": "2026-12-09T10:05:08.373740"
-  },
-  "email_ai_item|2026-12-09t10_04_42_964772": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить статтю про те, що 44% словацьких працівників є внутрішньо відключеними від своєї роботи, що є найвищим показником з 2022 року. У с",
-    "ts": "2026-12-09T10:04:42.964772"
-  },
-  "action_detect|2026-12-09t10_04_11_779224": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-09T10:04:11.779224"
-  },
-  "selfact|2026-12-09t10_03_33_722358": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@medicalgroup.",
-    "ts": "2026-12-09T10:03:33.722358"
-  },
-  "action_detect|2026-12-09t10_01_07_816506": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Сплатити квартиру\", \"action_date\": \"2026-12-15\", \"action_time\": null, \"action_summary\": \"Сплатити квартиру 500 євро",
-    "ts": "2026-12-09T10:01:07.816506"
-  },
-  "selfact|2026-12-09t09_47_33_569072": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"why\": \"Отримано л",
-    "ts": "2026-12-09T09:47:33.569072"
-  },
-  "bills|2026-12-09t09_45_27_805512": {
-    "topic": "bills",
-    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
-    "ts": "2026-12-09T09:45:27.805512"
-  },
-  "selfact|2026-12-09t09_32_31_271603": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Також є новий лист від KOOPERATIVA щодо ",
-    "ts": "2026-12-09T09:32:31.271603"
-  },
-  "healthreport|2026-12-09t09_19_47_224626": {
-    "topic": "healthreport",
-    "gist": "```json {   \"summary\": \"Сон тривалістю 8.8 годин перевищує норму, що позитивно впливає на показник HRV, який також вищий за норму (+17.4%). Пульс спокою відпові",
-    "ts": "2026-12-09T09:19:47.224626"
-  },
-  "healthideas|2026-12-09t09_19_36_212705": {
-    "topic": "healthideas",
-    "gist": "Вага 85.0 кг за 8 грудня, що на 10.0 кг перевищує ціль 75 кг, тоді як тренд ваги падає на 0.1 кг. Зафіксовано поки що 8.8 години сну, проте стабільність сну зал",
-    "ts": "2026-12-09T09:19:36.212705"
   }
 }
