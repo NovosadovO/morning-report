@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-09t16_42_21_635203": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
+    "ts": "2026-12-09T16:42:21.635203"
+  },
   "selfact|2026-12-09t16_35_07_558329": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@medic",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Вар",
     "ts": "2026-12-09T11:38:09.259540"
-  },
-  "action_detect|2026-12-09t11_37_46_118666": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринкової ситуації та портфеля, з рекомендацією",
-    "ts": "2026-12-09T11:37:46.118666"
   }
 }
