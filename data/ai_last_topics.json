@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-09t07_57_58_558112": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ти отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Переглянь їх.\",     \"mail_uid\": \"86174\"  ",
+    "ts": "2026-12-09T07:57:58.558112"
+  },
+  "bills|2026-12-09t07_45_19_705923": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-09T07:45:19.705923"
+  },
   "selfact|2026-12-09t07_41_54_809399": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Також є повідомлення про сплату страховк",
@@ -288,15 +298,5 @@
     "topic": "bills",
     "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
     "ts": "2026-12-08T21:44:56.471880"
-  },
-  "selfact|2026-12-08t21_41_38_673033": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримано результати аналізів крові від medicalgroup@medicalg",
-    "ts": "2026-12-08T21:41:38.673033"
-  },
-  "action_detect|2026-12-08t21_30_45_182334": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2026-12-09\", \"action_time\": null, \"action_summary\": \"Завтра в кален",
-    "ts": "2026-12-08T21:30:45.182334"
   }
 }
