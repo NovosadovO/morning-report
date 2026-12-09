@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-09t10_35_14_208282": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нові результати аналізу крові\",     \"text\": \"Олеже, тобі надійшли результати аналізу крові від medicalgroup@me",
+    "ts": "2026-12-09T10:35:14.208282"
+  },
   "selfact|2026-12-09t10_19_33_018116": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Отримано результати аналізів крові. Варто ознайомитись.\",     \"why\": ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-09T06:00:58.021479"
-  },
-  "proactive_actions|2026-12-09t06_00_23_783646": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-09\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочита",
-    "ts": "2026-12-09T06:00:23.783646"
   }
 }
