@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-09t14_14_36_317209": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізу крові\",     \"text\": \"Олеже, ти отримав результати аналізу крові від medicalgroup@me",
+    "ts": "2026-12-09T14:14:36.317209"
+  },
   "healthai|2026-12-09t14_05_39_841358": {
     "topic": "healthai",
     "gist": "🌙 Нічна зміна вже скоро, а рівень енергії (Body Battery) становить 69.0/100. Це добрий показник, який вказує на гарне відновлення, особливо враховуючи, що серед",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2026-12-10\", \"action_time\": null, \"action_summary\": \"Заплановано \\\"",
     "ts": "2026-12-09T09:02:57.065830"
-  },
-  "action_detect|2026-12-09t09_02_46_075957": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата квартири\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Запланова",
-    "ts": "2026-12-09T09:02:46.075957"
   }
 }
