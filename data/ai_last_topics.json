@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-11t00_12_34_633227": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, сьогодні в тебе нічна зміна. Будь уважним на роботі.\",     \"date\": \"2026-1",
+    "ts": "2026-12-11T00:12:34.633227"
+  },
+  "action_detect|2026-12-11t00_01_47_583683": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-11T00:01:47.583683"
+  },
+  "action_detect|2026-12-11t00_01_36_635754": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про здоров'я, біговий тр",
+    "ts": "2026-12-11T00:01:36.635754"
+  },
   "action_detect|2026-12-11t00_01_25_389791": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-09T21:02:32.173065"
-  },
-  "action_detect|2026-12-09t21_02_21_339940": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2023-12-10\", \"action_time\": null, \"action_summary\": \"Перевірити пла",
-    "ts": "2026-12-09T21:02:21.339940"
-  },
-  "briefing|2026-12-09t21_02_10_712930": {
-    "topic": "briefing",
-    "gist": "🧭 **ГОЛОВНЕ** — твоя вага становить 84.6 кг, що є найнижчим показником за останній тиждень, але до цілі 75 кг ще +9.6 кг. 🎯 **ДІЇ** — 1. Зверни увагу на рівень ",
-    "ts": "2026-12-09T21:02:10.712930"
-  },
-  "themes_ai_truthfix|2026-12-09t21_02_06_259660": {
-    "topic": "themes_ai/truthfix",
-    "gist": "На нічній зміні, Олеже.  💰 ФІНАНСИ Портфель наразі становить $3,375, за останні 24 години зафіксовано приріст $60. Загальний P&L складає $3,178.  🏃 БІГ Останнє ",
-    "ts": "2026-12-09T21:02:06.259660"
   }
 }
