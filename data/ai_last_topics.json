@@ -1,4 +1,14 @@
 {
+  "msg_event_soon_truthfix|2026-12-10t22_34_33_121050": {
+    "topic": "MSG_EVENT_SOON/truthfix",
+    "gist": "⏰ **18:00 — Нічна зміна на Minebea Mitsumi розпочалася.** Олеже, зараз ти фізично на роботі.  🌙 Зміна триває, вже 22:34. • **Вага:** 84.8 кг (ціль 75 кг, залиши",
+    "ts": "2026-12-10T22:34:33.121050"
+  },
+  "msg_event_soon|2026-12-10t22_34_21_471687": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "⏰ 18:00 — Нічна зміна на Minebea Mitsumi розпочалася. Ти зараз фізично на роботі.  **Що взяти з собою:** *   **Термос з водою/чаєм** — гідратація ключова під ча",
+    "ts": "2026-12-10T22:34:21.471687"
+  },
   "proactive_actions|2026-12-10t22_30_27_542858": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-11\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочитани",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Прийшли результати аналізу крові від medicalgroup@medicalgroup.sk. Також є аналізи від Maroš Sivák, які стосуют",
     "ts": "2026-12-09T19:29:18.207588"
-  },
-  "action_detect|2026-12-09t19_15_57_560803": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-10\", \"action_time\": null, \"action_summary\": \"Завтра очікується сніг, тем",
-    "ts": "2026-12-09T19:15:57.560803"
-  },
-  "email_ai_item|2026-12-09t19_14_22_356461": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії в компанії Volvo Cars у місті Кошице: Logistics Supervisor (VCK) та Production Supervisor",
-    "ts": "2026-12-09T19:14:22.356461"
   }
 }
