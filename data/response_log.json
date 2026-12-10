@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T04:30:13.971464+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-25"
-      }
-    },
-    {
       "ts": "2026-09-25T04:30:18.513724+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14729,6 +14719,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-10T23:41:38.598905+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
