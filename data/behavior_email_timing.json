@@ -1,9 +1,4 @@
 {
-  "82689": {
-    "sender": "message@message.reserved.com",
-    "sender_raw": "Reserved <message@message.reserved.com>",
-    "seen_ts": "2026-11-15T08:31:05.447532+00:00"
-  },
   "82701": {
     "sender": "newsletters-noreply@linkedin.com",
     "sender_raw": "Linas Beliūnas через LinkedIn<newsletters-noreply@linkedin.com>",
@@ -1498,5 +1493,10 @@
     "sender": "onboarding@resend.dev",
     "sender_raw": "Morning Report <onboarding@resend.dev>",
     "seen_ts": "2026-12-09T21:57:04.432610+00:00"
+  },
+  "86580": {
+    "sender": "newsletters-noreply@linkedin.com",
+    "sender_raw": "Forbes через LinkedIn<newsletters-noreply@linkedin.com>",
+    "seen_ts": "2026-12-10T02:23:46.311364+00:00"
   }
 }
