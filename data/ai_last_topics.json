@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-11t00_27_02_347564": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-11T00:27:02.347564"
+  },
   "selfact|2026-12-11t00_12_34_633227": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, сьогодні в тебе нічна зміна. Будь уважним на роботі.\",     \"date\": \"2026-1",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-09T21:02:43.360415"
-  },
-  "action_detect|2026-12-09t21_02_32_173065": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T21:02:32.173065"
   }
 }
