@@ -2651,7 +2651,14 @@
     "body_battery": 47,
     "date": "2026-12-10",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-10 14:21",
-    "stress": 33
+    "saved_at": "2026-12-10 14:51",
+    "stress": 33,
+    "sleep_total_min": 324,
+    "sleep_deep_min": 56,
+    "sleep_rem_min": 22,
+    "sleep_light_min": 246,
+    "sleep_awake_min": 27,
+    "hrv": 41,
+    "sleep_hours": 5.4
   }
 }
