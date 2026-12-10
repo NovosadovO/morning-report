@@ -1,4 +1,14 @@
 {
+  "foresight|2026-12-11t00_35_49_428806": {
+    "topic": "foresight",
+    "gist": "📬 від Minebea Benefity → підтвердження замовлення бенефітів. Можна пропустити. 📬 від medicalgroup@medicalgroup.sk → результати аналізу крові. Варто переглянути ",
+    "ts": "2026-12-11T00:35:49.428806"
+  },
+  "selfact|2026-12-11t00_28_28_773194": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про оплату\",     \"text\": \"Отримано лист від KOOPERATIVA щодо авізо на оплату страхового полісу PZ 6",
+    "ts": "2026-12-11T00:28:28.773194"
+  },
   "openloop_promises|2026-12-11t00_27_02_347564": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати твоїх аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути їх у",
     "ts": "2026-12-09T21:04:45.553818"
-  },
-  "action_detect|2026-12-09t21_02_54_157663": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-09T21:02:54.157663"
-  },
-  "action_detect|2026-12-09t21_02_43_360415": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-09T21:02:43.360415"
   }
 }
