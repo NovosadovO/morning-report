@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T04:58:49.828019+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_ok_564c446fbe"
-    },
-    {
       "ts": "2026-09-25T05:04:12.509507+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14714,6 +14708,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_9488de8932"
+    },
+    {
+      "ts": "2026-12-10T23:43:51.899211+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_3d36d2b6d4"
     }
   ]
 }
