@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T21:38:44.969582+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-09-24T21:39:37.534590+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14723,6 +14717,16 @@
       "answer": "Переглянути лист про страхування",
       "extra": {
         "kind": "reply",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "ts": "2026-12-10T22:30:48.582372+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Переглянути пропозиції від Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
         "date": "2026-12-11"
       }
     }
