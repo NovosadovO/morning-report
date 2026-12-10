@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T05:04:12.509507+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "XLM виріс на 8.5% за 24 години (зараз $0.21922)"
-    },
-    {
       "ts": "2026-09-25T06:01:57.042664+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14714,6 +14708,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_3d36d2b6d4"
+    },
+    {
+      "ts": "2026-12-10T23:43:53.977558+00:00",
+      "category": "proactive_action",
+      "question": "Кнопка пропозиції",
+      "answer": "pa_skip_ed427a549d"
     }
   ]
 }
