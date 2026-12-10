@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T21:39:39.470263+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_sauna"
-    },
-    {
       "ts": "2026-09-24T21:39:46.363129+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14729,6 +14723,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-10T23:40:42.580448+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_tea"
     }
   ]
 }
