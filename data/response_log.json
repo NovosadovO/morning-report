@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T04:30:18.513724+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Привітати Мар'яна з Днем народження",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-25"
-      }
-    },
-    {
       "ts": "2026-09-25T04:30:22.911594+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14725,6 +14715,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-10T23:43:21.394437+00:00",
+      "category": "confirm",
+      "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
+      "answer": "yes"
     }
   ]
 }
