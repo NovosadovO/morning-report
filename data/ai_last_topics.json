@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-10t22_30_27_542858": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-11\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочитани",
+    "ts": "2026-12-10T22:30:27.542858"
+  },
   "selfact|2026-12-10t22_23_24_197477": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про оплату\",     \"text\": \"Олеже, отримано сповіщення про оплату страховки PZ 6641172176 (об",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії в компанії Volvo Cars у місті Кошице: Logistics Supervisor (VCK) та Production Supervisor",
     "ts": "2026-12-09T19:14:22.356461"
-  },
-  "selfact|2026-12-09t19_13_21_315843": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Рекомендую переглянути їх.\",     \"why\": ",
-    "ts": "2026-12-09T19:13:21.315843"
   }
 }
