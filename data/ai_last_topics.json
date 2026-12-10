@@ -1,4 +1,9 @@
 {
+  "msg_crypto_move|2026-12-10t23_39_26_469153": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "📉 **Ринок криптовалют переживає значне зниження, але твоя нічна зміна — час для спокійного аналізу, а не паніки.**  За останні 24 години спостерігається помітни",
+    "ts": "2026-12-10T23:39:26.469153"
+  },
   "action_detect|2026-12-10t23_30_30_252882": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2026-12-11\", \"action_time\": null, \"action_summary\": \"Завтра, 11 гру",
@@ -293,10 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"medicalgroup@medicalgroup.sk\",     \"name\": \"Medicalgroup\",     \"relation\": \"сервіс\",     \"topics\": [       \"Результати аналізів\"    ",
     "ts": "2026-12-09T20:03:19.426834"
-  },
-  "selfact|2026-12-09t20_01_57_756014": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізу крові\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgrou",
-    "ts": "2026-12-09T20:01:57.756014"
   }
 }
