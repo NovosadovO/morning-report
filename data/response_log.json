@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-24T21:38:43.021071+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_run"
-    },
-    {
       "ts": "2026-09-24T21:38:44.969582+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14717,6 +14711,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Переглянути результати аналізів",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "ts": "2026-12-10T22:30:42.877657+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути лист про страхування",
       "extra": {
         "kind": "reply",
         "date": "2026-12-11"
