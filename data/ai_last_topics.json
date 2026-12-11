@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-11t14_39_31_653627": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Рання зміна на заводі\",     \"text\": \"Олеже, завтра, 13 грудня, у тебе ранкова зміна на заводі. Початок о 05:00.\",   ",
+    "ts": "2026-12-11T14:39:31.653627"
+  },
   "selfact|2026-12-11t14_23_09_706813": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"event\",     \"title\": \"Seňa Classic strih UpCut\",     \"text\": \"Заплановано стрижку Seňa Classic strih UpCut.\",     \"date\": \"2026-12-12\",     \"",
     "ts": "2026-12-11T09:22:18.980235"
-  },
-  "email_ai_item|2026-12-11t09_14_35_759788": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Junior Specialista/ka operativního nákupu s nemčinou\\\" в Deloitte та \\\"Operations Spec",
-    "ts": "2026-12-11T09:14:35.759788"
   }
 }
