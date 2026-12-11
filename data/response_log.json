@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T09:01:47.487265+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії на Profesia.sk",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-26"
-      }
-    },
-    {
       "ts": "2026-09-25T09:34:32.810189+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14722,6 +14712,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "ts": "2026-12-11T01:30:48.925158+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити сповіщення про страхування",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-11"
