@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-11t19_56_01_074439": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn сповіщає про вакансію 'Maintenance Supervisor (Body)' у Volvo Cars у Кошице. Вакансія відповідає попередньому пошуку за ключо",
+    "ts": "2026-12-11T19:56:01.074439"
+  },
+  "selfact|2026-12-11t19_52_24_860711": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date",
+    "ts": "2026-12-11T19:52:24.860711"
+  },
   "bills|2026-12-11t19_49_37_075091": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є аналізом різних сфер життя користувача, в",
     "ts": "2026-12-11T15:02:54.922156"
-  },
-  "action_detect|2026-12-11t15_02_43_622146": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-11T15:02:43.622146"
-  },
-  "action_detect|2026-12-11t15_02_30_264696": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата квартири\",   \"action_date\": \"2024-12-15\",   \"action_time\": \"09:00\",   \"action_summary\": \"Оплати",
-    "ts": "2026-12-11T15:02:30.264696"
   }
 }
