@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T14:42:18.503329+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "pm_skip_4f24255ba3"
-    },
-    {
       "ts": "2026-09-25T15:40:44.458544+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14722,6 +14716,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "ts": "2026-12-12T00:01:05.104998+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-12"
