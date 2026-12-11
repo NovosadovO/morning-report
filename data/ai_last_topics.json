@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-11t03_05_06_492223": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, нагадую, що завтра, 13 грудня, о 05:00 розпочинається рання зміна на за",
+    "ts": "2026-12-11T03:05:06.492223"
+  },
+  "action_detect|2026-12-11t03_01_56_821589": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень електронної пошти та зб",
+    "ts": "2026-12-11T03:01:56.821589"
+  },
+  "action_detect|2026-12-11t03_01_45_699724": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-11T03:01:45.699724"
+  },
+  "action_detect|2026-12-11t03_01_34_664563": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-11T03:01:34.664563"
+  },
   "proactive_actions|2026-12-11t03_00_28_433832": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-11\",     \"time\": \"\",     \"message\": \"Олеже, отримав лист з резуль",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про оплату\",     \"text\": \"Надійшов лист від Minebea Benefity щодо замовлення на 500.00 балів. Це ст",
     "ts": "2026-12-10T22:54:44.958190"
-  },
-  "selfact|2026-12-10t22_38_26_722892": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Олеже, 15.11 потрібно оплатити квартиру на суму €500. Нагадую, що сього",
-    "ts": "2026-12-10T22:38:26.722892"
-  },
-  "action_detect|2026-12-10t22_34_48_424637": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити страхування KOOPERATIVA\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не пропустити можли",
-    "ts": "2026-12-10T22:34:48.424637"
-  },
-  "msg_event_soon_truthfix|2026-12-10t22_34_33_121050": {
-    "topic": "MSG_EVENT_SOON/truthfix",
-    "gist": "⏰ **18:00 — Нічна зміна на Minebea Mitsumi розпочалася.** Олеже, зараз ти фізично на роботі.  🌙 Зміна триває, вже 22:34. • **Вага:** 84.8 кг (ціль 75 кг, залиши",
-    "ts": "2026-12-10T22:34:33.121050"
-  },
-  "msg_event_soon|2026-12-10t22_34_21_471687": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "⏰ 18:00 — Нічна зміна на Minebea Mitsumi розпочалася. Ти зараз фізично на роботі.  **Що взяти з собою:** *   **Термос з водою/чаєм** — гідратація ключова під ча",
-    "ts": "2026-12-10T22:34:21.471687"
   }
 }
