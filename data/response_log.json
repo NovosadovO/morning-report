@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T12:01:48.867610+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Збільшення ваги",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-25"
-      }
-    },
-    {
       "ts": "2026-09-25T12:01:53.292541+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14739,6 +14729,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_ok_07a8b2625b"
+    },
+    {
+      "ts": "2026-12-11T20:40:30.576912+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
