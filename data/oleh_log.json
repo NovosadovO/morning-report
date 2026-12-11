@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "evdone_yes_done_eh368lauaa27hf92h63v3nj52k_2026-11-05",
-      "label": "✅ Виконано",
-      "ts": "2026-11-05T11:30:03"
-    },
-    {
-      "t": "btn",
       "data": "rx_read_135469a843",
       "label": "👍 Прочитав",
       "ts": "2026-11-05T11:32:39"
@@ -7199,6 +7193,12 @@
       "data": "habit_no_invest",
       "label": "❌ Ні",
       "ts": "2026-12-11T20:40:28"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_sauna",
+      "label": "❌ Ні",
+      "ts": "2026-12-11T20:40:36"
     }
   ]
 }
