@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-11t05_25_28_725426": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада тобі потрібно перевірити стан с",
+    "ts": "2026-12-11T05:25:28.725426"
+  },
   "email_ai_item|2026-12-11t05_15_47_187988": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансії на посаду Director of Operations у компаніях Rise Technical та Ploomo. Зазначено, що компанії",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-11T00:01:25.389791"
-  },
-  "proactive_actions|2026-12-11t00_00_28_208918": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-11\",     \"time\": \"\",     \"message\": \"Олеже, є непрочитані лис",
-    "ts": "2026-12-11T00:00:28.208918"
   }
 }
