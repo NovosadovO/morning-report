@@ -2663,13 +2663,20 @@
     "weight_kg": 84.8
   },
   "2026-12-11": {
-    "steps": 9105,
-    "hr_avg": 52,
+    "steps": 9212,
+    "hr_avg": 50,
     "spo2": 96,
-    "body_battery": 8,
-    "stress": 35,
+    "body_battery": 56,
+    "stress": 28,
     "date": "2026-12-11",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-11 14:22"
+    "saved_at": "2026-12-11 14:52",
+    "sleep_total_min": 343,
+    "sleep_deep_min": 80,
+    "sleep_rem_min": 64,
+    "sleep_light_min": 199,
+    "sleep_awake_min": 15,
+    "hrv": 60,
+    "sleep_hours": 5.72
   }
 }
