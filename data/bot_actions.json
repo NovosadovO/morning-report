@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: steps_streak",
-      "detail": "Ціль 8000 кроків виконана 6 дні(в) підряд",
-      "module": "healthai",
-      "ts": "2026-12-06T08:10:14"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-06",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-11T20:23:43"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-11",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-11T20:54:20"
     }
   ]
 }
