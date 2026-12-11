@@ -10947,5 +10947,10 @@
     "q": "▫️ Apple App Store 2.0? Anthropic just launched Claude’s o — Linas from Linas's Newslette",
     "kind": "confirm",
     "asked_at": "2026-12-11T12:01:34"
+  },
+  "reminder|заплатити за квартиру": {
+    "q": "🔔 Хочу поставити нагадування:\n\n« Заплатити за квартиру »\n🕐 15.12 о 08:00\n\nНагадую, що 15.12 потрібно оплатити квартиру на суму €500.\n\nПоставити?",
+    "kind": "remind",
+    "asked_at": "2026-12-11T14:07:04"
   }
 }
