@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T08:49:14.079572+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_shower"
-    },
-    {
       "ts": "2026-09-25T09:01:47.487265+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14718,6 +14712,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "ts": "2026-12-11T01:30:42.757673+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити результати аналізів",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-11"
