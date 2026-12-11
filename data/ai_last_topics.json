@@ -298,5 +298,10 @@
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Лист від NOVA Premium Spa & Wellness про різдвяні подарункові сертифікати. Пропонуються три варіанти наборів послуг: для двох (прива",
     "ts": "2026-12-11T17:10:19.353886"
+  },
+  "action_detect|2026-12-11t21_31_12_649378": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Перукарня\",   \"action_date\": \"2026-12-12\",   \"action_time\": \"10:50\",   \"action_summary\": \"Відвідати пе",
+    "ts": "2026-12-11T21:31:12.649378"
   }
 }
