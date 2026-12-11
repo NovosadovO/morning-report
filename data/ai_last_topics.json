@@ -1,4 +1,19 @@
 {
+  "email_ai_item|2026-12-11t22_43_34_543889": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист містить огляд новин зі світу технологій, зокрема про зміни у продажах чіпів NVIDIA, інтеграцію Claude в Gemini від Google, інцидент з Open",
+    "ts": "2026-12-11T22:43:34.543889"
+  },
+  "action_detect|2026-12-11t22_28_50_835064": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не зміг розпізнати жодної події. Спробуй чіткіше: зав",
+    "ts": "2026-12-11T22:28:50.835064"
+  },
+  "planner|2026-12-11t22_28_39_662474": {
+    "topic": "planner",
+    "gist": "[]",
+    "ts": "2026-12-11T22:28:39.662474"
+  },
   "selfact|2026-12-11t22_28_30_290137": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Рання зміна на заводі\",     \"text\": \"Олег, сьогодні у тебе ранкова зміна на заводі.\",     \"date\": \"2026-12-13\",",
@@ -283,20 +298,5 @@
     "topic": "healthai",
     "gist": "🌙 Ти вже натиснув «✅ Зробив» під нагадуванням про відновлення після нічної зміни, зафіксувавши поки що 5.7 годин сну, що при розкиді ±2.14 год може бути неповни",
     "ts": "2026-12-11T18:06:04.660722"
-  },
-  "action_detect|2026-12-11t18_02_58_372130": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"План харчування та активності\",   \"action_date\": \"2026-12-12\",   \"action_time\": null,   \"action_summar",
-    "ts": "2026-12-11T18:02:58.372130"
-  },
-  "action_detect|2026-12-11t18_02_47_339277": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-11T18:02:47.339277"
-  },
-  "action_detect|2026-12-11t18_02_36_503364": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-11T18:02:36.503364"
   }
 }
