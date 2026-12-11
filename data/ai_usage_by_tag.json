@@ -1470,5 +1470,171 @@
       1,
       1320
     ]
+  },
+  "2026-12-11": {
+    "proactive_actions": [
+      3,
+      9076
+    ],
+    "action_detect": [
+      51,
+      97328
+    ],
+    "selfact": [
+      91,
+      737955
+    ],
+    "openloop_promises": [
+      16,
+      21793
+    ],
+    "foresight": [
+      5,
+      54578
+    ],
+    "foresight/truthfix": [
+      3,
+      31579
+    ],
+    "MSG_CRYPTO_MOVE": [
+      6,
+      85053
+    ],
+    "MSG_CRYPTO_MOVE/truthfix": [
+      4,
+      82261
+    ],
+    "deadlines": [
+      8,
+      15438
+    ],
+    "bills": [
+      12,
+      34618
+    ],
+    "healthai": [
+      41,
+      492509
+    ],
+    "astro_ai": [
+      4,
+      63903
+    ],
+    "astro_ai/truthfix": [
+      7,
+      75085
+    ],
+    "people": [
+      3,
+      9281
+    ],
+    "calendar": [
+      3,
+      33194
+    ],
+    "calendar/truthfix": [
+      2,
+      21285
+    ],
+    "email_ai_item": [
+      13,
+      38471
+    ],
+    "MORNING_AI": [
+      2,
+      23945
+    ],
+    "proactive_ai": [
+      2,
+      21767
+    ],
+    "hcoach": [
+      4,
+      53198
+    ],
+    "hcoach/truthfix": [
+      1,
+      10979
+    ],
+    "assistant": [
+      1,
+      10804
+    ],
+    "healthai/truthfix": [
+      16,
+      162873
+    ],
+    "healthideas": [
+      6,
+      69570
+    ],
+    "market_insight": [
+      2,
+      3355
+    ],
+    "themes_ai": [
+      7,
+      84721
+    ],
+    "themes_ai/truthfix": [
+      4,
+      43776
+    ],
+    "briefing": [
+      5,
+      72134
+    ],
+    "briefing/truthfix": [
+      2,
+      19736
+    ],
+    "garmin_insight": [
+      1,
+      2379
+    ],
+    "LUNCH_AI": [
+      2,
+      24178
+    ],
+    "LUNCH_AI/truthfix": [
+      1,
+      10600
+    ],
+    "run_insight": [
+      1,
+      2653
+    ],
+    "healthideas/truthfix": [
+      2,
+      20615
+    ],
+    "healthreport": [
+      1,
+      1806
+    ],
+    "AFTERNOON_AI": [
+      1,
+      11577
+    ],
+    "AFTERNOON_AI/truthfix": [
+      2,
+      22282
+    ],
+    "defi_digest": [
+      1,
+      10967
+    ],
+    "EVENING_AI": [
+      1,
+      11741
+    ],
+    "EVENING_AI/truthfix": [
+      2,
+      22068
+    ],
+    "planner": [
+      1,
+      1313
+    ]
   }
 }
