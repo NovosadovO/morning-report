@@ -1,4 +1,14 @@
 {
+  "healthideas|2026-12-11t14_00_58_860339": {
+    "topic": "healthideas",
+    "gist": "Твоя вага 84.8 кг станом на 2026-12-10, що на 9.8 кг більше за цільові 75 кг. Сон за 2026-12-10 тривав 5.4 години, а стабільність сну дуже нерівна (розкид ±2.11",
+    "ts": "2026-12-11T14:00:58.860339"
+  },
+  "selfact|2026-12-11t13_50_51_236467": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-11T13:50:51.236467"
+  },
   "bills|2026-12-11t13_49_03_239618": {
     "topic": "bills",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-11T09:02:24.707649"
-  },
-  "action_detect|2026-12-11t09_02_13_776185": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збереженої ін",
-    "ts": "2026-12-11T09:02:13.776185"
-  },
-  "action_detect|2026-12-11t09_02_02_604102": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-11T09:02:02.604102"
   }
 }
