@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-06",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-06T08:13:43"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-06",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-06T08:43:14"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-11T20:54:20"
+    },
+    {
+      "kind": "notify",
+      "what": "Завершення налаштування Socios.com",
+      "detail": "Дедлайн 'Socios.com: зміна способу входу' від 27.08.2026, який вже минув, але дія ще не виконана.",
+      "module": "selfact",
+      "ts": "2026-12-11T20:56:10"
     }
   ]
 }
