@@ -1,4 +1,9 @@
 {
+  "market_insight|2026-12-11t16_40_00_211572": {
+    "topic": "market_insight",
+    "gist": "```json { \"text\": \"LINK встановив новий мінімум вікна на рівні <b>$6.92629</b>, що нижче за <b>-17.48%</b> за тиждень. Падіння LINK (-5.99%) за 24 години було г",
+    "ts": "2026-12-11T16:40:00.211572"
+  },
   "selfact|2026-12-11t16_27_54_981950": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
@@ -293,10 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"medicalgroup@medicalgroup.sk\",     \"name\": \"Medicalgroup\",     \"relation\": \"сервіс\",     \"topics\": [       \"Результати аналізів кров",
     "ts": "2026-12-11T12:03:22.493029"
-  },
-  "action_detect|2026-12-11t12_01_43_865146": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-11T12:01:43.865146"
   }
 }
