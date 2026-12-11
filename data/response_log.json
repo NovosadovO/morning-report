@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T14:10:17.289201+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "LINK виріс на 15.3% за 24 години (зараз $14.080); ONDO (твоя позиція) виріс на 18.0% за 24 години (зараз $0.54043)"
-    },
-    {
       "ts": "2026-09-25T14:42:18.503329+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14718,6 +14712,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від Medicalgroup",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "ts": "2026-12-12T00:00:37.221554+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту від Minebea Benefity",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-12"
