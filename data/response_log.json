@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T13:14:29.784605+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_347d69b3f4"
-    },
-    {
       "ts": "2026-09-25T13:14:39.869405+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14726,6 +14720,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_tea"
+    },
+    {
+      "ts": "2026-12-11T22:29:06.249709+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
