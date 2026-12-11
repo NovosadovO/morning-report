@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T13:14:19.915253+00:00",
-      "category": "confirm",
-      "question": "gate_cal_add: Зважитись та перевірити пульс",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-25T13:14:25.958546+00:00",
       "category": "calendar_confirm",
       "question": "Зважитись та перевірити пульс",
@@ -14731,6 +14725,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-11T22:28:45.635050+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_shower"
     }
   ]
 }
