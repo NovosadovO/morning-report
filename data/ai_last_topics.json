@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-11t02_09_56_775616": {
+    "topic": "healthai",
+    "gist": "Нічна зміна триває, а минулої доби твій сон тривав 5.4 години, що менше середнього за тиждень (8.3 год). Завтра вихідний, тож варто подумати про більш якісне ві",
+    "ts": "2026-12-11T02:09:56.775616"
+  },
   "selfact|2026-12-11t02_02_50_265690": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе сьогодні, 11 грудня, заплановано \\\"План харчування та активності\\\" двічі. Також є запис про \\\"Seňa Classic strih",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-10T21:02:27.212580"
-  },
-  "action_detect|2026-12-10t21_02_16_400751": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-10T21:02:16.400751"
   }
 }
