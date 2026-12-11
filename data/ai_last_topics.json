@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-11t02_02_50_265690": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе сьогодні, 11 грудня, заплановано \\\"План харчування та активності\\\" двічі. Також є запис про \\\"Seňa Classic strih",
+    "ts": "2026-12-11T02:02:50.265690"
+  },
   "openloop_promises|2026-12-11t01_57_18_192014": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-10T21:02:16.400751"
-  },
-  "action_detect|2026-12-10t21_02_05_557673": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Сплатити за квартиру\",   \"action_date\": \"2023-12-15\",   \"action_time\": \"09:00\",   \"action_summary\": \"1",
-    "ts": "2026-12-10T21:02:05.557673"
   }
 }
