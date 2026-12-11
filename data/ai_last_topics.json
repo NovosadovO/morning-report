@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-11t18_00_37_719508": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-11T18:00:37.719508"
+  },
+  "bills|2026-12-11t17_49_22_293276": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": null,     \"currency\": null,     \"invoice_no\": \"6641172176\",     \"due\": null,     \"a",
+    "ts": "2026-12-11T17:49:22.293276"
+  },
   "selfact|2026-12-11t17_46_51_714375": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
@@ -288,15 +298,5 @@
     "topic": "healthai",
     "gist": "🌙 Після завершення нічної зміни, найважливіше зараз — відновлення, але твій показник **HRV** за 7 днів становить 51.0 мс, що на 4.6 мс вище, ніж 14 днів тому, а",
     "ts": "2026-12-11T13:06:13.472597"
-  },
-  "selfact|2026-12-11t13_03_24_645667": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страху",
-    "ts": "2026-12-11T13:03:24.645667"
-  },
-  "action_detect|2026-12-11t13_00_32_526574": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про правильне харчування під час обіду, з",
-    "ts": "2026-12-11T13:00:32.526574"
   }
 }
