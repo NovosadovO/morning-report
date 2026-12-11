@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-11t13_00_32_526574": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про правильне харчування під час обіду, з",
+    "ts": "2026-12-11T13:00:32.526574"
+  },
   "selfact|2026-12-11t12_47_43_504810": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про оплату\",     \"text\": \"Олеже, нагадую, що 15.11 потрібно оплатити квартиру на суму €500",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є освітнім матеріалом про стейкінг у крипто",
     "ts": "2026-12-11T09:00:49.042326"
-  },
-  "action_detect|2026-12-11t09_00_14_078444": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це повідомлення про важливість сні",
-    "ts": "2026-12-11T09:00:14.078444"
   }
 }
