@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-11t05_41_03_556969": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Нагадую, що 15.12 потрібно сплатити за квартиру €500.\",     \"why\": \"У к",
+    "ts": "2026-12-11T05:41:03.556969"
+  },
   "selfact|2026-12-11t05_25_28_725426": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада тобі потрібно перевірити стан с",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про здоров'я, біговий тр",
     "ts": "2026-12-11T00:01:36.635754"
-  },
-  "action_detect|2026-12-11t00_01_25_389791": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-11T00:01:25.389791"
   }
 }
