@@ -1,9 +1,4 @@
 {
-  "82912": {
-    "sender": "failed-payments+acct_1gelrri1t19amw9r@stripe.com",
-    "sender_raw": "\"Abacus.AI\" <failed-payments+acct_1GElrRI1t19amW9R@stripe.com>",
-    "seen_ts": "2026-11-16T17:41:22.202434+00:00"
-  },
   "82926": {
     "sender": "newsletters-noreply@linkedin.com",
     "sender_raw": "GenAI Works через LinkedIn<newsletters-noreply@linkedin.com>",
@@ -1498,5 +1493,10 @@
     "sender": "newsletters-noreply@linkedin.com",
     "sender_raw": "The Economist через LinkedIn<newsletters-noreply@linkedin.com>",
     "seen_ts": "2026-12-11T19:24:41.167825+00:00"
+  },
+  "86869": {
+    "sender": "newsletters-noreply@linkedin.com",
+    "sender_raw": "Oleh Bezuhlyi через LinkedIn<newsletters-noreply@linkedin.com>",
+    "seen_ts": "2026-12-11T19:26:50.426183+00:00"
   }
 }
