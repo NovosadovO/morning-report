@@ -1,4 +1,39 @@
 {
+  "email_ai_item|2026-12-12t00_11_29_580225": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це тижневий дайджест новин про токенізовані активи від Securitize. У випуску обговорюються розширення компанії на Близькому Сході та в Азії, за",
+    "ts": "2026-12-12T00:11:29.580225"
+  },
+  "selfact|2026-12-12t00_03_42_991704": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Прийом вітамінів\",     \"text\": \"Олеже, не забудь сьогодні вранці прийняти вітаміни.\",     \"date\": \"2026-12-1",
+    "ts": "2026-12-12T00:03:42.991704"
+  },
+  "foresight_truthfix|2026-12-12t00_02_07_494128": {
+    "topic": "foresight/truthfix",
+    "gist": "Привіт, Олег!  Зважаючи на те, що ти зараз на нічній зміні (18:00–06:00), ось що варто переглянути:  *   **Результати аналізів крові від medicalgroup:** Ці дані",
+    "ts": "2026-12-12T00:02:07.494128"
+  },
+  "action_detect|2026-12-12t00_02_02_919970": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-12T00:02:02.919970"
+  },
+  "foresight|2026-12-12t00_01_56_491443": {
+    "topic": "foresight",
+    "gist": "📬 від Minebea Benefity → підтвердження замовлення бенефітів, перевірити, чи все збігається. 📬 від medicalgroup → результати аналізу крові. Треба переглянути, ос",
+    "ts": "2026-12-12T00:01:56.491443"
+  },
+  "action_detect|2026-12-12t00_01_51_900467": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-12T00:01:51.900467"
+  },
+  "action_detect|2026-12-12t00_01_40_685452": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-12T00:01:40.685452"
+  },
   "proactive_actions|2026-12-12t00_00_19_228478": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Medicalgroup\",     \"date\": \"2026-12-12\",     \"time\": \"\",     \"message\": \"Олеже, у тебе ",
@@ -263,40 +298,5 @@
     "topic": "healthai",
     "gist": "🌙 Олег, бачу, що наразі зафіксовано 5.7 годин сну, але це ще не повне значення. *   Твій HRV за ніч — 60 мс, це позитивний тренд (+1.0 за 14 днів). *   Загальна",
     "ts": "2026-12-11T20:06:18.043423"
-  },
-  "openloop_promises|2026-12-11t20_06_06_451834": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-11T20:06:06.451834"
-  },
-  "people|2026-12-11t20_03_25_222701": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"medicalgroup@medicalgroup.sk\",     \"name\": \"Medicalgroup\",     \"relation\": \"сервіс\",     \"topics\": [       \"результати аналізів\"    ",
-    "ts": "2026-12-11T20:03:25.222701"
-  },
-  "hcoach|2026-12-11t20_01_42_868443": {
-    "topic": "hcoach",
-    "gist": "Олеже, минула доба, схоже, пройшла під знаком відновлення після нічної зміни, але дані показують, що тобі все ще доводиться наздоганяти.  **1. Стан здоров'я: че",
-    "ts": "2026-12-11T20:01:42.868443"
-  },
-  "action_detect|2026-12-11t20_00_41_098763": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Надано інформацію про інтервальне голодування",
-    "ts": "2026-12-11T20:00:41.098763"
-  },
-  "action_detect|2026-12-11t20_00_30_295853": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано звички за тиждень та прогрес у досягне",
-    "ts": "2026-12-11T20:00:30.295853"
-  },
-  "email_ai_item|2026-12-11t19_56_01_074439": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn сповіщає про вакансію 'Maintenance Supervisor (Body)' у Volvo Cars у Кошице. Вакансія відповідає попередньому пошуку за ключо",
-    "ts": "2026-12-11T19:56:01.074439"
-  },
-  "selfact|2026-12-11t19_52_24_860711": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date",
-    "ts": "2026-12-11T19:52:24.860711"
   }
 }
