@@ -1,12 +1,6 @@
 {
   "items": [
     {
-      "t": "msg",
-      "kind": "cmd",
-      "text": "/прокинувся",
-      "ts": "2026-11-05T11:29:27"
-    },
-    {
       "t": "btn",
       "data": "evdone_yes_done_eh368lauaa27hf92h63v3nj52k_2026-11-05",
       "label": "✅ Виконано",
@@ -7199,6 +7193,12 @@
       "data": "rx_done_d6bcbcec60",
       "label": "✅ Зробив",
       "ts": "2026-12-11T20:39:41"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_invest",
+      "label": "❌ Ні",
+      "ts": "2026-12-11T20:40:28"
     }
   ]
 }
