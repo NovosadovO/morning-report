@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T10:31:52.100686+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Створити Recovery Kit для Socios.com",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-25"
-      }
-    },
-    {
       "ts": "2026-09-25T11:04:22.366833+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14726,6 +14716,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "ts": "2026-12-11T03:00:41.657392+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути замовлення бенефітів",
       "extra": {
         "kind": "reply",
         "date": "2026-12-11"
