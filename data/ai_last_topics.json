@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-11t01_15_28_675950": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сповіщення про вакансію\",     \"text\": \"LinkedIn надіслав сповіщення про вакансію Purchasing Specialist в Carme",
+    "ts": "2026-12-11T01:15:28.675950"
+  },
+  "action_detect|2026-12-11t01_12_06_384482": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-11T01:12:06.384482"
+  },
   "deadlines|2026-12-11t01_10_35_169560": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-09T22:09:35.956803"
-  },
-  "selfact|2026-12-09t22_07_01_470237": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові від medicalgroup@medic",
-    "ts": "2026-12-09T22:07:01.470237"
-  },
-  "healthai|2026-12-09t22_06_30_878853": {
-    "topic": "healthai",
-    "gist": "🌙 Нічна зміна триває, а показник SpO2 за 7 днів впав до 96.4%, що може вказувати на потребу звернути увагу на дихання під час роботи.",
-    "ts": "2026-12-09T22:06:30.878853"
   }
 }
