@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T20:59:35.279911+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_4768ab960c"
-    },
-    {
       "ts": "2026-09-25T21:21:35.423133+00:00",
       "category": "deadline_found",
       "question": "Інвестиції в The Innovators Fund",
@@ -14756,6 +14750,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_done_0b3f3f2a38"
+    },
+    {
+      "ts": "2026-12-12T12:30:29.895973+00:00",
+      "category": "event_done",
+      "question": "📅 Seňa Classic strih UpCut\nПланувалась до 11:20 — виконано?",
+      "answer": "yes"
     }
   ]
 }
