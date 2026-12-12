@@ -1,4 +1,24 @@
 {
+  "openloop_promises|2026-12-12t20_17_17_096522": {
+    "topic": "openloop_promises",
+    "gist": "```json [] ```",
+    "ts": "2026-12-12T20:17:17.096522"
+  },
+  "selfact|2026-12-12t20_06_32_152526": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-12T20:06:32.152526"
+  },
+  "healthai|2026-12-12t20_05_57_410849": {
+    "topic": "healthai",
+    "gist": "⚡️ HRV 70 мс — чудовий показник відновлення, але вага 84.8 кг (остання мірка від 10.12) ще далека від цілі 75 кг. Сон сьогодні поки що зафіксовано 11.1 год, що ",
+    "ts": "2026-12-12T20:05:57.410849"
+  },
+  "healthai|2026-12-12t20_05_45_437011": {
+    "topic": "healthai",
+    "gist": "🪫 Body Battery знизився до 56, що менше, ніж було кілька годин тому, а тренд ваги зростає (+0.1 за 14 днів), що ще далі від цілі 75 кг. Схоже, сьогоднішній вихі",
+    "ts": "2026-12-12T20:05:45.437011"
+  },
   "bills|2026-12-12t20_05_33_518009": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"PZ 6641172176\",     \"due\": \"\",     \"alre",
@@ -278,25 +298,5 @@
     "topic": "healthai",
     "gist": "⚡️ Твій Body Battery сьогодні 76.0, але останні дані про вагу — 84.8 кг від 10.12, що вказує на +9.8 кг до цілі.  *   Незважаючи на тривалість сну (поки що 11.1",
     "ts": "2026-12-12T15:05:39.321936"
-  },
-  "action_detect|2026-12-12t15_01_41_516595": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-12T15:01:41.516595"
-  },
-  "action_detect|2026-12-12t15_01_30_547164": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформаці",
-    "ts": "2026-12-12T15:01:30.547164"
-  },
-  "action_detect|2026-12-12t15_01_19_709006": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астролог",
-    "ts": "2026-12-12T15:01:19.709006"
-  },
-  "action_detect|2026-12-12t15_01_08_503106": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата квартири\",   \"action_date\": \"2023-12-15\",   \"action_time\": null,   \"action_summary\": \"Запланова",
-    "ts": "2026-12-12T15:01:08.503106"
   }
 }
