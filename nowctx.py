@@ -196,6 +196,14 @@ def _calendar_shift():
             tok = None
         info = _c.get_shift_from_calendar() or {}
         shift = info.get("today") or "free"
+        # 01.12: «night» = нічна, що ПОЧИНАЄТЬСЯ СЬОГОДНІ ввечері (today_start — сьогодні),
+        # а не та, що закінчилась зранку. Без цього о 06–10 бот казав «щойно з нічної».
+        try:
+            _ts = info.get("today_start")
+            _LAST["tonight"] = bool(shift == "night" and _ts is not None
+                                    and _ts.date() == now().date())
+        except Exception:
+            _LAST["tonight"] = False
         # без токена «free» — це не факт, а відсутність даних
         return shift, bool(tok)
     except Exception as e:
@@ -203,14 +211,17 @@ def _calendar_shift():
         return None, False
 
 
-_LAST = {"shift": None}
+_LAST = {"shift": None, "tonight": False}
 
 
-def _phase(kind, h):
-    """Де ми в межах зміни `kind` о годині h: before | in_progress | ended."""
+def _phase(kind, h, tonight=False):
+    """Де ми в межах зміни `kind` о годині h: before | in_progress | ended.
+    tonight=True — нічна починається СЬОГОДНІ о 18:00 (вранці вона ще НЕ була)."""
     if kind == "early":
         return "before" if h < 6 else ("in_progress" if h < 18 else "ended")
     if kind == "night":
+        if tonight:
+            return "in_progress" if h >= 18 else "before"
         if h >= 18 or h < 6:
             return "in_progress"
         return "ended" if h < 10 else "before"
@@ -224,10 +235,11 @@ def where():
     state: 'work' | 'home' | 'after_night' | 'unknown'
     shift: early|night|after_night|free|None; phase: before|in_progress|ended|''"""
     _LAST["shift"] = None
+    _LAST["tonight"] = False
     w = dict(_where_impl())
     kind = _LAST.get("shift")
     w["shift"] = kind
-    w["phase"] = _phase(kind, now().hour) if kind else ""
+    w["phase"] = _phase(kind, now().hour, bool(_LAST.get("tonight"))) if kind else ""
     return w
 
 
@@ -293,13 +305,11 @@ def _where_impl():
             return {"state": "work", "sure": True,
                     "source": "Олег сам сказав: сьогодні НІЧНА зміна",
                     "label": "НА НІЧНІЙ ЗМІНІ (18:00-06:00) — фізично на роботі"}
-        if 6 <= h < 10:
-            return {"state": "after_night", "sure": True,
-                    "source": "Олег сам сказав: була нічна зміна",
-                    "label": "щойно з нічної зміни — вдома, має спати"}
+        # 01.12: «сьогодні нічна» сказане сьогодні = ввечері, а не «щойно з нічної»
+        _LAST["tonight"] = True
         return {"state": "home", "sure": True,
                 "source": "Олег сам сказав: сьогодні нічна зміна",
-                "label": "вдома, ввечері нічна зміна (початок ~17:30)"}
+                "label": "вдома, ввечері нічна зміна (початок ~18:00); нічної ще НЕ було"}
     if ms == "free":
         return {"state": "home", "sure": True,
                 "source": "Олег сам сказав: сьогодні вихідний",
@@ -308,6 +318,9 @@ def _where_impl():
     shift, cal_ok = _calendar_shift()
     _LAST["shift"] = shift
 
+    if shift == "night" and _LAST.get("tonight") and h < 18:
+        return {"state": "home", "sure": True, "source": "Google Calendar",
+                "label": "вдома, ввечері нічна зміна (початок ~18:00); нічної ще НЕ було"}
     if shift == "night":
         if h >= 18 or h < 6:
             return {"state": "work", "sure": True, "source": "Google Calendar",
