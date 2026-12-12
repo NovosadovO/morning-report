@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T15:41:04.195946+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_n_a55df4dd25"
-    },
-    {
       "ts": "2026-09-25T15:52:49.764814+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14734,6 +14728,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "ts": "2026-12-12T03:00:34.380347+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути лист про страхування",
       "extra": {
         "kind": "reply",
         "date": "2026-12-12"
