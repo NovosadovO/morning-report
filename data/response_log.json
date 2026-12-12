@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T15:40:44.458544+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "gx_later_244dcd7cee"
-    },
-    {
       "ts": "2026-09-25T15:41:03.837389+00:00",
       "category": "confirm",
       "question": "gx_later: здоров'я і вага",
@@ -14726,6 +14720,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "ts": "2026-12-12T01:30:29.434864+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту від Medical Group",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-12"
