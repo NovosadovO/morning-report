@@ -2683,10 +2683,17 @@
     "hr_avg": 44,
     "spo2": 97,
     "body_battery": 100,
-    "stress": 6,
+    "stress": 8,
     "date": "2026-12-12",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-12 09:55",
-    "steps": 21
+    "saved_at": "2026-12-12 10:25",
+    "steps": 41,
+    "sleep_total_min": 667,
+    "sleep_deep_min": 79,
+    "sleep_rem_min": 220,
+    "sleep_light_min": 368,
+    "sleep_awake_min": 0,
+    "hrv": 70,
+    "sleep_hours": 11.12
   }
 }
