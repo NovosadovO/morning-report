@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:21:40.100607+00:00",
-      "category": "deadline_found",
-      "question": "Закінчення паркування Košice A2",
-      "answer": "2026-09-25",
-      "extra": {
-        "kind": "vehicle"
-      }
-    },
-    {
       "ts": "2026-09-25T21:23:24.404019+00:00",
       "category": "confirm",
       "question": "gate_dl_skip: 🚗 ДЕДЛАЙН У ПОШТІ — АВТО",
@@ -14750,6 +14741,12 @@
     },
     {
       "ts": "2026-12-12T12:30:45.654889+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-12T12:31:02.157572+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
