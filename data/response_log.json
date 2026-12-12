@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:23:47.182645+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dl_due_done_e051e32840"
-    },
-    {
       "ts": "2026-09-25T21:23:47.182850+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14750,6 +14744,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "ts": "2026-12-13T00:00:33.349800+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Оплатити страховку",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-13"
