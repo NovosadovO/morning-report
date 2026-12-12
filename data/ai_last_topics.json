@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-12t22_42_10_642072": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
+    "ts": "2026-12-12T22:42:10.642072"
+  },
+  "action_detect|2026-12-12t22_31_19_786263": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют, де FIGR_HELOC демонструє зн",
+    "ts": "2026-12-12T22:31:19.786263"
+  },
   "msg_crypto_move|2026-12-12t22_31_02_783447": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "📈 FIGR_HELOC демонструє значне зростання на +5.3% за останні 24 години, виділяючись на фоні загального ринку, який також демонструє позитивну динаміку. Поточна ",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збере",
     "ts": "2026-12-12T18:02:13.312725"
-  },
-  "action_detect|2026-12-12t18_02_02_266993": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-12T18:02:02.266993"
-  },
-  "action_detect|2026-12-12t18_01_51_336962": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт за 12 грудня з інформацією про погоду",
-    "ts": "2026-12-12T18:01:51.336962"
   }
 }
