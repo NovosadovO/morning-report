@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_yes_tea",
-      "label": "✅ Так",
-      "ts": "2026-11-05T23:08:22"
-    },
-    {
-      "t": "btn",
       "data": "habit_yes_water",
       "label": "✅ Так",
       "ts": "2026-11-05T23:08:24"
@@ -7199,6 +7193,12 @@
       "data": "habit_yes_shower",
       "label": "✅ Так",
       "ts": "2026-12-12T12:31:00"
+    },
+    {
+      "t": "btn",
+      "data": "rx_close_43d0c81fed",
+      "label": "👌 Прийняв",
+      "ts": "2026-12-12T12:55:32"
     }
   ]
 }
