@@ -27,9 +27,9 @@ HRV/сон/кроки вищі — краще, пульс спокою/стре�
 """
 import io
 import math
-import os
 import re
 import statistics
+import healthextra as X
 from datetime import datetime, timedelta
 
 import ai_kit as K
@@ -59,8 +59,9 @@ SINCE_WHY = ("Пульс спокою і HRV до {d} у Garmin-даних ви�
              "HRV ~35→~55) — для чесних трендів беру їх лише з {d}.")
 INCOMPLETE_TODAY = ("steps", "stress", "body_battery")
 CORE = ("sleep_hours", "hrv", "hr_avg")
-MIN_N = {"day": 7, "month": 10, "year": 20}
-PERIOD_NAME = {"day": "день", "month": "місяць", "year": "рік"}
+MIN_N = {"day": 7, "week": 4, "month": 10, "year": 20}
+PERIOD_NAME = {"day": "день", "week": "тиждень", "month": "місяць", "year": "рік"}
+PREV_LABEL = {"week": "попередні 7 днів", "month": "попередні 30 днів"}
 ARROW = {1: "↗", -1: "↘", 0: "→"}
 
 
@@ -199,6 +200,10 @@ def windows(period, today, health):
         end = _d(max(days)) if days else today
         return {"start": end, "end": end, "pstart": end - timedelta(days=30), "pend": end - timedelta(days=1),
                 "tstart": end - timedelta(days=13)}
+    if period == "week":
+        end = today
+        return {"start": end - timedelta(days=6), "end": end, "pstart": end - timedelta(days=13),
+                "pend": end - timedelta(days=7), "tstart": end - timedelta(days=6)}
     if period == "month":
         end = today
         return {"start": end - timedelta(days=29), "end": end, "pstart": end - timedelta(days=59),
@@ -248,7 +253,7 @@ def analyze_metric(health, spec, period, w, today):
             row["cmp"] = {"base": bm, "sd": sd, "pct": round(pct, 1), "z": round(z, 2), "n": len(base),
                           "dir": dirn, "label": "норма за 30 днів", "state": cmp_state}
             row["base_vals"] = base
-    elif period == "month":
+    elif period in ("month", "week"):
         prev = _series(health, field, w["pstart"], w["pend"], today)
         if len(prev) >= min_n:
             pm = statistics.mean(prev.values())
@@ -257,7 +262,7 @@ def analyze_metric(health, spec, period, w, today):
             dirn = (1 if mean > pm else -1) if notable else 0
             cmp_state = _sgn_state(dirn, sign)
             row["cmp"] = {"base": pm, "pct": round(pct, 1), "dir": dirn, "n": len(prev),
-                          "label": "попередні 30 днів", "state": cmp_state}
+                          "label": PREV_LABEL[period], "state": cmp_state, "prev_vals": prev}
     else:
         # рік: перші 30 днів історії проти останніх 30
         ks = sorted(cur)
@@ -274,7 +279,8 @@ def analyze_metric(health, spec, period, w, today):
     # ── лінія тренду ──
     tstart = w["tstart"]
     tvals = _series(health, field, tstart, w["end"], today) if period == "day" else cur
-    tr = _trend(tvals, tstart, w["end"], thr, sign, MIN_N["day"] if period == "day" else min_n)
+    # тиждень = 7 точок: лінія тренду на них — шум (сон 4.7→11.1 дав би «+7 год»), тому лише порівняння з попереднім
+    tr = None if period == "week" else _trend(tvals, tstart, w["end"], thr, sign, MIN_N["day"] if period == "day" else min_n)
     row["trend"] = tr
     row["tvals"] = tvals
     row["state"] = _combine(cmp_state, tr["state"] if tr else "flat")
@@ -317,7 +323,12 @@ def runs_stats(period, w, acts=None, today=None):
                 "longest": round(max(r["km"] for r in L), 1)}
     cur = pick(w["start"], w["end"])
     out = {"cur": agg(cur), "list": cur}
-    if w["pstart"] and period == "month":
+    km_by = {}
+    for r in rs:
+        k = _ds(r["date"].date())
+        km_by[k] = km_by.get(k, 0.0) + r["km"]
+    out["all_km"] = km_by
+    if w["pstart"] and period in ("month", "week"):
         out["prev"] = agg(pick(w["pstart"], w["pend"]))
     if period == "year":
         mon = {}
@@ -356,8 +367,29 @@ def analyze(health, period, today=None, acts=None):
     a["last_data_day"] = ds[-1] if ds else ""
     a["first_data_day"] = ds[0] if ds else ""
     a["notes"] = _notes(a)
+    try:
+        _extras(a, health)
+    except Exception as e:
+        _log("extras: " + str(e))
     a["recs"] = rules(a)
     return a
+
+
+def _extras(a, health):
+    """Індекс відновлення, кореляції, патерн днів тижня, рекорди, ціль — усе кодом, з Garmin."""
+    w, today, per = a["w"], a["today"], a["period"]
+    a["rec"] = X.recovery_summary(health, w["start"], w["end"], w["pstart"], w["pend"], _series, today)
+    lo = max(w["end"] - timedelta(days=89 if per != "year" else 400), _d(HISTORY_START))
+    km = (a.get("runs") or {}).get("all_km")
+    a["corr"] = X.correlations(health, lo, w["end"], _series, today, run_km=km)
+    wd = []
+    for f in ("sleep_hours", "hrv", "stress", "steps"):
+        x = X.weekday(health, f, lo, w["end"], _series, today)
+        if x:
+            wd.append(x)
+    a["wd"] = wd
+    a["records"] = X.records(health, w["start"], w["end"], _series, today) if per != "day" else {}
+    a["goal"] = X.goal(health, _series, today, GOAL_KG, _d(HISTORY_START))
 
 
 def _notes(a):
@@ -377,6 +409,10 @@ def _notes(a):
     clipped = [f for f in SINCE if any(r["field"] == f for r in a["rows"]) and lo < _d(SINCE[f])]
     if clipped:
         N.append(SINCE_WHY.format(d=_dm(_d(SINCE[clipped[0]]))))
+    if a["period"] == "week":
+        n = a["days_with_data"]
+        if n and n < 5:
+            N.append(f"З 7 днів дані є лише за {n} — висновки тижня приблизні.")
     if a["period"] == "month":
         n = a["days_with_data"]
         if n and n < 20:
@@ -434,21 +470,41 @@ def rules(a):
         R.append(("-", "Активність (кроки) просіла — додай короткі прогулянки в дні без бігу."))
     elif steps and _st(steps) == "good":
         R.append(("+", "Щоденна активність росте."))
+    rc = a.get("rec")
+    if rc and rc.get("delta") is not None and per != "day":
+        if rc["delta"] <= -8:
+            R.append(("-", f"Індекс відновлення впав: {rc['prev_mean']:.0f} → {rc['mean']:.0f}. "
+                           "Подивись, який компонент просів (сон, HRV чи пульс), і почни зі сну."))
+        elif rc["delta"] >= 8:
+            R.append(("+", f"Індекс відновлення виріс: {rc['prev_mean']:.0f} → {rc['mean']:.0f} — режим працює."))
+    if rc and per == "day" and rc["last"] < 40:
+        R.append(("-", f"Індекс відновлення сьогодні {rc['last']} з 100 — день без інтенсиву, рано лягти."))
+    for c in ((a.get("corr") or [])[:1] if per != "day" else []):
+        R.append(("•", c["text"] + " (звʼязок, а не доведена причина)."))
+    for x in (a.get("wd") or []):
+        if x["field"] == "sleep_hours" and per != "day":
+            R.append(("•", f"Найкоротший сон у твоїх даних — {X.WEEKDAYS[x['lo']]} ({x['means'][x['lo']]:.1f} год), "
+                           f"найдовший — {X.WEEKDAYS[x['hi']]} ({x['means'][x['hi']]:.1f} год): "
+                           "плануй відбій перед днем із коротким сном."))
+            break
     if wt:
         last = wt["last"]
         if last > GOAL_KG:
             msg = f"Вага {last:.1f} кг, до цілі {GOAL_KG:g} кг ще {last - GOAL_KG:.1f} кг."
             if wt["trend"] and wt["trend"]["dir"] < 0:
-                R.append(("+", msg + " Тренд іде вниз — тримай темп."))
+                g = a.get("goal") or {}
+                eta = (f" Якщо темп {g['per_week']:+.2f} кг/тиж. збережеться, це ~{g['eta_days']} дн. (екстраполяція, не обіцянка)."
+                       if g.get("eta_days") and g.get("per_week") else "")
+                R.append(("+", msg + " Тренд іде вниз — тримай темп." + eta))
             elif wt["trend"] and wt["trend"]["dir"] > 0:
                 R.append(("-", msg + " Але тренд іде вгору — переглянь харчування у дні зі змінами."))
             else:
                 R.append(("•", msg + " Тренд стабільний."))
     runs = a.get("runs") or {}
     c, p = runs.get("cur"), runs.get("prev")
-    if per == "month" and c is not None:
+    if per in ("week", "month") and c is not None:
         if c["n"] == 0:
-            R.append(("-", "За 30 днів жодної пробіжки в даних Garmin."))
+            R.append(("-", ("За 7 днів" if per == "week" else "За 30 днів") + " жодної пробіжки в даних Garmin."))
         elif p and p["km"] > 0 and c["km"] > p["km"] * 1.3 and _st(hrv) in ("bad", "mixed") or \
                 (p and p["km"] > 0 and c["km"] > p["km"] * 1.3 and _st(hr) == "bad"):
             R.append(("-", f"Кілометраж виріс ({p['km']:g} → {c['km']:g} км), а показники відновлення гіршають — "
@@ -484,8 +540,8 @@ def _line(r, per):
         return s
     s = f"{st} <b>{r['name']}</b>: сер. {_fmt(r['mean'], d)}{_u(r)}"
     c = r["cmp"]
-    if c and per == "month":
-        s += f" ({c['pct']:+.0f}% до попередніх 30 дн.)"
+    if c and per in ("month", "week"):
+        s += f" ({c['pct']:+.0f}% до попередніх {7 if per == 'week' else 30} дн.)"
     elif c and per == "year":
         s += f" (було {_fmt(c['base'], d)} → стало {_fmt(c['now'], d)}, {c['pct']:+.0f}%)"
     tr = r["trend"]
@@ -526,7 +582,7 @@ def _runs_text(a):
         s += f", пульс {c['hr']}"
     p = runs.get("prev")
     if p and p["n"]:
-        s += f"\n   попередні 30 днів: {p['n']} пр., {p['km']:g} км" + (f", темп {_pace(p['pace'])}/км" if p["pace"] else "")
+        s += f"\n   {PREV_LABEL.get(per, 'попередній період')}: {p['n']} пр., {p['km']:g} км" + (f", темп {_pace(p['pace'])}/км" if p["pace"] else "")
     if runs.get("weeks"):
         s += "\n   км по тижнях: " + " · ".join(f"{x:g}" for x in runs["weeks"])
     if runs.get("months"):
@@ -538,6 +594,8 @@ def head(a):
     per, w = a["period"], a["w"]
     if per == "day":
         return f"📅 <b>Garmin · день {_dm(w['end'])}</b>"
+    if per == "week":
+        return f"🗒 <b>Garmin · тиждень</b> · {_dm(w['start'])}–{_dm(w['end'])}"
     if per == "month":
         return f"🗓 <b>Garmin · місяць</b> · {_dm(w['start'])}–{_dm(w['end'])}"
     return f"📆 <b>Garmin · рік</b> · {_dm(w['start'])}.{w['start'].year}–{_dm(w['end'])}.{w['end'].year}"
@@ -569,11 +627,42 @@ def facts_text(a):
     rt = _runs_text(a)
     if rt:
         L.append(re.sub(r"<[^>]+>", "", rt))
+    L.extend(extras_facts(a))
     if a["skipped"]:
         L.append("Нема даних: " + ", ".join(a["skipped"]))
     for n in a["notes"]:
         L.append("Увага: " + n)
     return "\n".join(L)
+
+
+def extras_facts(a):
+    L = []
+    rc = a.get("rec")
+    if rc:
+        s = (f"Індекс відновлення 0–100 (рахує код; {X.FORMULA}): "
+             + (f"сьогодні/останній {rc['last']} ({_dm(_d(rc['last_day']))})" if a["period"] == "day"
+                else f"середнє {rc['mean']:.0f} ({rc['label']}, n={rc['n']})"))
+        if rc.get("delta") is not None:
+            s += f"; було {rc['prev_mean']:.0f}, зміна {rc['delta']:+.0f}"
+        if a["period"] != "day":
+            s += f"; найкращий день {_dm(_d(rc['best'][0]))} ({rc['best'][1]}), найгірший {_dm(_d(rc['worst'][0]))} ({rc['worst'][1]})"
+        L.append(s)
+    for c in a.get("corr") or []:
+        L.append("Звʼязок (кореляція, не причина): " + c["text"])
+    for x in a.get("wd") or []:
+        nm = next((f[1] for f in FIELDS if f[0] == x["field"]), x["field"])
+        L.append(f"Дні тижня, {nm}: найвище {X.WEEKDAYS[x['hi']]} ({_fmt(x['means'][x['hi']], 1)}), "
+                 f"найнижче {X.WEEKDAYS[x['lo']]} ({_fmt(x['means'][x['lo']], 1)}), розкид {x['spread']}% (n={x['n']})")
+    for f, (k, v) in (a.get("records") or {}).items():
+        nm = next((q[1] for q in FIELDS if q[0] == f), f)
+        L.append(f"Рекорд періоду, {nm}: {_fmt(v, 1)} ({_dm(_d(k))})")
+    g = a.get("goal")
+    if g:
+        s = f"Вага: {g['last']:.1f} кг ({_dm(_d(g['last_day']))}), до цілі {GOAL_KG:g} кг: {g['to_goal']:+.1f}; від початку історії {g['change']:+.1f} кг"
+        if g.get("per_week") is not None:
+            s += f"; темп за 30 днів {g['per_week']:+.2f} кг/тиж."
+        L.append(s)
+    return L
 
 
 _PROMPT = """Ти особистий асистент Олега (Кошице, нічні/ранні зміни, ціль 75 кг, біг).
@@ -622,6 +711,21 @@ def build_ai(a):
     return out if out["summary"] else {}
 
 
+def recovery_line(a):
+    rc = a.get("rec")
+    if not rc:
+        return ""
+    if a["period"] == "day":
+        s = f"🔋 <b>Відновлення:</b> {rc['last']}/100 ({X.label(rc['last'])})"
+        if rc.get("delta") is not None:
+            s += f" · середнє за 30 дн. {rc['prev_mean']:.0f}"
+        return s
+    s = f"🔋 <b>Відновлення:</b> {rc['mean']:.0f}/100 ({rc['label']})"
+    if rc.get("delta") is not None:
+        s += f" · {ARROW[(rc['delta'] > 2) - (rc['delta'] < -2)]} {rc['delta']:+.0f} до попереднього періоду"
+    return s
+
+
 def render(a, ai=None):
     per = a["period"]
     L = [head(a)]
@@ -647,6 +751,9 @@ def render(a, ai=None):
     L.append("📌 <b>Підсумок:</b> " + (("✅ краще: " + ", ".join(good)) if good else "✅ покращень нема")
              + " · " + (("⚠️ гірше: " + ", ".join(bad)) if bad else "⚠️ погіршень нема")
              + ((" · ↔️ суперечливо: " + ", ".join(mixed)) if mixed else ""))
+    rl = recovery_line(a)
+    if rl:
+        L.append(rl)
     if ai and ai.get("summary"):
         L.append("\n🧠 " + K.esc(ai["summary"]))
     acts = (ai or {}).get("actions") or []
@@ -671,8 +778,10 @@ def chart(a) -> bytes:
     per = a["period"]
     rows = [r for r in a["rows"] if len(r["tvals"] if per == "day" else r["cur_vals"]) >= 3]
     runs = a.get("runs") or {}
-    show_runs = per != "day" and bool(runs.get("weeks") or runs.get("months"))
-    n = len(rows) + (1 if show_runs else 0)
+    show_runs = per != "day" and bool(runs.get("weeks") or runs.get("months") or (per == "week" and runs.get("list")))
+    rc = a.get("rec") or {}
+    show_rec = per != "day" and len(rc.get("series") or {}) >= 3
+    n = len(rows) + (1 if show_runs else 0) + (1 if show_rec else 0)
     if n < 2:
         return b""
     ncol = 3
@@ -689,7 +798,7 @@ def chart(a) -> bytes:
         ys = [vals[k] for k in ks]
         col = COL[r["state"]]
         ax.plot(xs, ys, "o", color="#8B949E", ms=3, alpha=0.9)
-        win = 3 if per == "day" else 7 if per == "month" else 14
+        win = 3 if per in ("day", "week") else 7 if per == "month" else 14
         ro = _rolling(vals, win)
         if len(ro) >= 3:
             ax.plot([datetime.strptime(k, "%Y-%m-%d") for k in sorted(ro)], [ro[k] for k in sorted(ro)],
@@ -720,17 +829,44 @@ def chart(a) -> bytes:
         for sp in ax.spines.values():
             sp.set_color("#30363D")
         ax.grid(color="#30363D", lw=0.5, alpha=0.6)
-    if show_runs:
-        ax = axes[len(rows)]
+    k = len(rows)
+    if show_rec:
+        ax = axes[k]
+        k += 1
         ax.set_facecolor("#161B22")
-        if per == "month":
+        sr = rc["series"]
+        ks = sorted(sr)
+        xs = [datetime.strptime(x, "%Y-%m-%d") for x in ks]
+        ys = [sr[x] for x in ks]
+        ax.axhspan(0, 40, color="#F85149", alpha=0.08)
+        ax.axhspan(75, 100, color="#3FB950", alpha=0.08)
+        ax.plot(xs, ys, "o-" if per == "week" else "o", color="#A371F7", ms=3, lw=1.2)
+        ro = _rolling(sr, 3 if per == "week" else 7 if per == "month" else 14)
+        if len(ro) >= 3:
+            ax.plot([datetime.strptime(x, "%Y-%m-%d") for x in sorted(ro)], [ro[x] for x in sorted(ro)],
+                    color="#C9D1D9", lw=1.4)
+        ax.set_ylim(0, 100)
+        ax.set_title(f"Відновлення: {rc['mean']:.0f}/100", color="#A371F7", fontsize=11, loc="left")
+        ax.tick_params(colors="#8B949E", labelsize=8)
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m" if per != "year" else "%m.%y"))
+        ax.xaxis.set_major_locator(mdates.AutoDateLocator(maxticks=5))
+        for sp in ax.spines.values():
+            sp.set_color("#30363D")
+        ax.grid(color="#30363D", lw=0.5, alpha=0.6)
+    if show_runs:
+        ax = axes[k]
+        ax.set_facecolor("#161B22")
+        if per == "week":
+            labs = [r["date"].strftime("%d.%m") for r in runs["list"]]
+            vals = [r["km"] for r in runs["list"]]
+        elif per == "month":
             labs = [f"т{i + 1}" for i in range(len(runs["weeks"]))]
             vals = runs["weeks"]
         else:
             labs = [m[5:] + "." + m[2:4] for m in runs["months"]]
             vals = [v["km"] for v in runs["months"].values()]
         ax.bar(labs, vals, color="#58A6FF")
-        ax.set_title("Біг, км " + ("по тижнях" if per == "month" else "по місяцях"), color="#58A6FF",
+        ax.set_title("Біг, км " + ("по пробіжках" if per == "week" else "по тижнях" if per == "month" else "по місяцях"), color="#58A6FF",
                      fontsize=11, loc="left")
         ax.tick_params(colors="#8B949E", labelsize=8)
         for sp in ax.spines.values():
@@ -739,6 +875,7 @@ def chart(a) -> bytes:
     for ax in axes[n:]:
         ax.axis("off")
     sub = {"day": "день проти норми за 30 днів; пунктир — лінія тренду 14 днів",
+           "week": "7 днів: точки — дні, біла лінія — середнє за 3 дні, пунктир — лінія тренду",
            "month": "30 днів: точки — дні, біла лінія — середнє за 7 днів, пунктир — лінія тренду",
            "year": "уся історія: точки — дні, біла — середнє за 14 днів, пунктир — лінія тренду"}[per]
     fig.suptitle(f"Garmin · {_dm(a['w']['end']) if per == 'day' else PERIOD_NAME[per]} · {sub}  (зелений=краще, червоний=гірше)",
@@ -748,6 +885,277 @@ def chart(a) -> bytes:
     fig.savefig(buf, format="png", facecolor=fig.get_facecolor())
     plt.close(fig)
     return buf.getvalue()
+
+
+# ─── ПОРІВНЯННЯ ──────────────────────────────────────────────────────────────
+
+def compare_text(a):
+    """Таблиця «зараз проти раніше» (HTML). Лише з чисел; день — проти норми 30 днів,
+    тиждень/місяць — проти попереднього такого ж періоду, рік — по місяцях."""
+    per = a["period"]
+    rows = a["rows"]
+    if not rows:
+        return "Порівнювати нема чого — у Garmin-даних за період порожньо."
+    st = {"good": "✅", "bad": "⚠️", "mixed": "↔️", "flat": "➖"}
+    L = []
+    if per == "year":
+        months = sorted({m for r in rows for m in (r.get("months") or {})})
+        if len(months) < 2:
+            return "Для порівняння по місяцях треба хоча б 2 місяці даних (≥5 днів у кожному)."
+        sel = [r for r in rows if r["field"] in ("sleep_hours", "hrv", "hr_avg", "stress", "steps") and r.get("months")]
+        hdr = "міс.   " + " ".join(f"{r['name'][:6]:>7}" for r in sel) + "   км"
+        L.append(hdr)
+        runs = (a.get("runs") or {}).get("months") or {}
+        for m in months:
+            cells = []
+            for r in sel:
+                v = (r["months"].get(m) or (None,))[0]
+                cells.append(f"{_fmt(v, r['dec']):>7}" if v is not None else f"{'—':>7}")
+            km = runs.get(m, {}).get("km")
+            L.append(f"{m[5:]}.{m[2:4]}  " + " ".join(cells) + f"  {km:g}" if km is not None else f"{m[5:]}.{m[2:4]}  " + " ".join(cells) + "   —")
+        return (head(a) + "\n<b>Порівняння по місяцях</b> (середнє за місяць, місяці з ≥5 днів)\n<pre>"
+                + K.esc("\n".join(L)) + "</pre>")
+    lab = {"day": "норма 30 дн.", "week": "поперед. 7 дн.", "month": "поперед. 30 дн."}[per]
+    L.append(f"{'':<13}{'зараз':>8}{lab:>16}{'Δ':>8}{'%':>7}")
+    shown = 0
+    for r in rows:
+        c = r["cmp"]
+        if not c:
+            continue
+        cur = r["last"] if per == "day" else r["mean"]
+        d = r["dec"]
+        delta = cur - c["base"]
+        L.append(f"{r['name'][:12]:<13}{_fmt(cur, d):>8}{_fmt(c['base'], d):>16}{delta:>+8.{d}f}{c['pct']:>+6.0f}% {st[r['state']]}")
+        shown += 1
+    rc = a.get("rec")
+    if rc and rc.get("delta") is not None:
+        cur = rc["last"] if per == "day" else rc["mean"]
+        L.append(f"{'Відновлення':<13}{cur:>8.0f}{rc['prev_mean']:>16.0f}{rc['delta']:>+8.0f}")
+        shown += 1
+    runs = a.get("runs") or {}
+    c, p = runs.get("cur"), runs.get("prev")
+    if c is not None and p is not None and (c["n"] or p["n"]):
+        L.append(f"{'Біг, км':<13}{c['km']:>8g}{p['km']:>16g}{c['km'] - p['km']:>+8.1f}")
+        L.append(f"{'Пробіжок':<13}{c['n']:>8}{p['n']:>16}{c['n'] - p['n']:>+8}")
+        shown += 1
+    if not shown:
+        return head(a) + "\nУ попередньому періоді замало даних для порівняння — не вигадую."
+    foot = "\n<i>✅ краще · ⚠️ гірше · ➖ без суттєвої зміни (порогові відсотки різні для кожної метрики)</i>"
+    return head(a) + "\n<b>Порівняння</b>\n<pre>" + K.esc("\n".join(L)) + "</pre>" + foot
+
+
+def chart_compare(a) -> bytes:
+    """Поточний період (суцільна лінія) проти попереднього (сірий пунктир), по днях від початку періоду."""
+    per = a["period"]
+    if per == "day":
+        return b""
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except Exception as e:
+        _log("matplotlib: " + str(e))
+        return b""
+    COL = {"good": "#3FB950", "bad": "#F85149", "mixed": "#D29922", "flat": "#58A6FF"}
+    w = a["w"]
+    panels = []
+    if per == "year":
+        for r in a["rows"]:
+            if r.get("months") and len(r["months"]) >= 2 and r["field"] in ("sleep_hours", "hrv", "hr_avg", "stress", "steps", "weight_kg"):
+                ms = sorted(r["months"])
+                panels.append((r["name"], ms, [r["months"][m][0] for m in ms], None, COL[r["state"]], r))
+    else:
+        for r in a["rows"]:
+            c = r["cmp"]
+            pv = (c or {}).get("prev_vals")
+            if c and pv and len(r["cur_vals"]) >= 3:
+                cx = sorted(r["cur_vals"])
+                px = sorted(pv)
+                panels.append((r["name"],
+                               [(_d(k) - w["start"]).days + 1 for k in cx], [r["cur_vals"][k] for k in cx],
+                               ([(_d(k) - w["pstart"]).days + 1 for k in px], [pv[k] for k in px]),
+                               COL[r["state"]], r))
+        rc = a.get("rec") or {}
+        if rc.get("prev_series") and len(rc.get("series") or {}) >= 3:
+            cx, px = sorted(rc["series"]), sorted(rc["prev_series"])
+            panels.append(("Відновлення", [(_d(k) - w["start"]).days + 1 for k in cx], [rc["series"][k] for k in cx],
+                           ([(_d(k) - w["pstart"]).days + 1 for k in px], [rc["prev_series"][k] for k in px]),
+                           "#A371F7", None))
+    if len(panels) < 2:
+        return b""
+    ncol = 3
+    nrow = (len(panels) + ncol - 1) // ncol
+    fig, axes = plt.subplots(nrow, ncol, figsize=(12, 3.1 * nrow), dpi=100)
+    fig.patch.set_facecolor("#0D1117")
+    axes = [axes] if nrow * ncol == 1 else list(getattr(axes, "flat", axes))
+    for ax, (name, xs, ys, prev, col, r) in zip(axes, panels):
+        ax.set_facecolor("#161B22")
+        if prev:
+            ax.plot(prev[0], prev[1], "--o", color="#8B949E", ms=2.5, lw=1.2, label="раніше")
+            ax.axhline(sum(prev[1]) / len(prev[1]), color="#8B949E", lw=0.7, ls=":")
+        if per == "year":
+            ax.plot(range(len(xs)), ys, "-o", color=col, lw=2, ms=4)
+            ax.set_xticks(range(len(xs)))
+            ax.set_xticklabels([m[5:] for m in xs], fontsize=8)
+        else:
+            ax.plot(xs, ys, "-o", color=col, lw=2, ms=3.5, label="зараз")
+            ax.axhline(sum(ys) / len(ys), color=col, lw=0.7, ls=":")
+        t = name
+        if r and r.get("cmp") and per != "year":
+            t += f": {r['mean']:.{r['dec']}f} ({r['cmp']['pct']:+.0f}%)"
+        ax.set_title(t, color=col, fontsize=11, loc="left")
+        ax.tick_params(colors="#8B949E", labelsize=8)
+        for sp in ax.spines.values():
+            sp.set_color("#30363D")
+        ax.grid(color="#30363D", lw=0.5, alpha=0.6)
+    for ax in axes[len(panels):]:
+        ax.axis("off")
+    what = {"week": "7 днів проти попередніх 7", "month": "30 днів проти попередніх 30",
+            "year": "середнє по місяцях"}[per]
+    fig.suptitle(f"Garmin · порівняння · {what}  (суцільна — зараз, сіра пунктирна — раніше, вісь X — день періоду)",
+                 color="#E6EDF3", fontsize=11)
+    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    buf = io.BytesIO()
+    fig.savefig(buf, format="png", facecolor=fig.get_facecolor())
+    plt.close(fig)
+    return buf.getvalue()
+
+
+def chart_weekday(a) -> bytes:
+    wd = a.get("wd") or []
+    if not wd:
+        return b""
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except Exception as e:
+        _log("matplotlib: " + str(e))
+        return b""
+    n = len(wd)
+    fig, axes = plt.subplots(1, n, figsize=(4 * n if n > 1 else 6, 3.2), dpi=100)
+    fig.patch.set_facecolor("#0D1117")
+    axes = [axes] if n == 1 else list(axes)
+    for ax, x in zip(axes, wd):
+        ax.set_facecolor("#161B22")
+        nm = next((f[1] for f in FIELDS if f[0] == x["field"]), x["field"])
+        sign = next((f[3] for f in FIELDS if f[0] == x["field"]), 0)
+        vals = [x["means"][i] for i in range(7)]
+        good_i = x["hi"] if sign < 0 else x["lo"]
+        bad_i = x["lo"] if sign < 0 else x["hi"]
+        cols = ["#58A6FF"] * 7
+        if sign:
+            cols[good_i], cols[bad_i] = "#3FB950", "#F85149"
+        ax.bar(X.WEEKDAYS, vals, color=cols)
+        ax.axhline(x["overall"], color="#8B949E", lw=0.8, ls=":")
+        lo, hi = min(vals), max(vals)
+        pad = (hi - lo) * 0.4 or 1
+        ax.set_ylim(lo - pad, hi + pad)
+        ax.set_title(f"{nm} за днями тижня", color="#E6EDF3", fontsize=11, loc="left")
+        ax.tick_params(colors="#8B949E", labelsize=9)
+        for sp in ax.spines.values():
+            sp.set_color("#30363D")
+        ax.grid(color="#30363D", lw=0.5, alpha=0.6, axis="y")
+    fig.suptitle("Garmin · патерн за днями тижня (останні ~90 днів; зелений — найкращий, червоний — найгірший)",
+                 color="#E6EDF3", fontsize=10)
+    fig.tight_layout(rect=[0, 0, 1, 0.93])
+    buf = io.BytesIO()
+    fig.savefig(buf, format="png", facecolor=fig.get_facecolor())
+    plt.close(fig)
+    return buf.getvalue()
+
+
+# ─── ГЛИБОКИЙ AI-РОЗБІР ──────────────────────────────────────────────────────
+
+_DEEP_PROMPT = """Ти особистий аналітик здоров'я Олега (Кошице, нічні/ранні зміни, ціль 75 кг, біг). Нижче РЕАЛЬНІ дані його Garmin за {per}.
+Позначки ПОЗИТИВНО/НЕГАТИВНО, індекс відновлення, кореляції — вже пораховані кодом, не оскаржуй і не перераховуй.
+{facts}
+
+Рекомендації від правил:
+{rules}
+
+Зроби глибокий розбір українською, без привітання і кліше. СУВОРО: використовуй ТІЛЬКИ числа й факти з тексту вище.
+Не вигадуй причин, самопочуття, настрою, медичних діагнозів. Кореляція — не причина: так і формулюй («схоже на звʼязок»).
+Якщо чогось з даних не видно — напиши «з даних не видно».
+Формат — ТІЛЬКИ JSON:
+{{"verdict":"2-3 речення: головна картина періоду",
+"improved":["що стало краще (з числами), до 3 пунктів"],
+"worsened":["що стало гірше (з числами), до 3 пунктів"],
+"links":["як показники повʼязані між собою, лише якщо видно з чисел, до 3"],
+"running":"що з бігом: навантаження, темп, відновлення; 2-3 речення (або 'пробіжок у періоді немає')",
+"sleep":"сон: що видно за даними і одна конкретна дія; 2 речення",
+"plan":["4-5 конкретних дій на найближчий тиждень, кожна до 120 символів"],
+"watch":["на що звернути увагу / ризики, до 2 пунктів"]}}"""
+
+
+def build_deep(a):
+    prompt = _DEEP_PROMPT.format(per=PERIOD_NAME[a["period"]], facts=facts_text(a),
+                                 rules="\n".join(f"{t} {x}" for t, x in a["recs"]) or "—")
+    try:
+        data = K.gemini_json(prompt, max_tokens=1800, temperature=0.5, tag="healthreport_deep", want="dict")
+    except Exception as e:
+        _log("deep ai: " + str(e))
+        return {}
+    if not isinstance(data, dict) or not str(data.get("verdict") or "").strip():
+        return {}
+
+    def ver(x, lim=420):
+        x = str(x or "").strip()[:lim]
+        if not x:
+            return ""
+        try:
+            import truth
+            x = (truth.verify(prompt, x, "healthreport") or "").strip()
+        except Exception as e:
+            _log("truth: " + str(e))
+        return x
+
+    out = {"verdict": ver(data.get("verdict"), 600), "running": ver(data.get("running")),
+           "sleep": ver(data.get("sleep"))}
+    for key, mx, lim in (("improved", 3, 260), ("worsened", 3, 260), ("links", 3, 260), ("plan", 5, 160), ("watch", 2, 260)):
+        v = data.get(key) or []
+        if isinstance(v, str):
+            v = [v]
+        out[key] = [y for y in (ver(x, lim) for x in v[:mx]) if y]
+    return out if out["verdict"] else {}
+
+
+def render_deep(a, d):
+    """-> [str] (кожен < 3900 символів)."""
+    h = head(a) + " · 🧠 <b>глибокий розбір</b>"
+    if not d:
+        base = ["⚠️ AI зараз не відповів (або відповідь не пройшла перевірку фактів). Ось розбір за правилами, без AI:"]
+        base += [f"{t} {K.esc(x)}" for t, x in a["recs"]] or ["Правил-висновків за цей період нема."]
+        rl = recovery_line(a)
+        return [h + "\n\n" + "\n".join(([rl] if rl else []) + base)]
+    parts = [h, "", "📌 " + K.esc(d["verdict"])]
+    rl = recovery_line(a)
+    if rl:
+        parts.append("\n" + rl)
+
+    def sec(title, items):
+        if items:
+            parts.append(f"\n{title}\n" + "\n".join("• " + K.esc(x) for x in items))
+    sec("✅ <b>Стало краще</b>", d.get("improved"))
+    sec("⚠️ <b>Стало гірше</b>", d.get("worsened"))
+    sec("🔗 <b>Звʼязки між показниками</b>", d.get("links"))
+    if d.get("running"):
+        parts.append("\n🏃 <b>Біг</b>\n" + K.esc(d["running"]))
+    if d.get("sleep"):
+        parts.append("\n😴 <b>Сон</b>\n" + K.esc(d["sleep"]))
+    sec("🎯 <b>План на найближчий тиждень</b>", d.get("plan"))
+    sec("👀 <b>На що звернути увагу</b>", d.get("watch"))
+    parts.append("\n<i>Усі числа — з Garmin, рахує код; AI лише пояснює. Звʼязки — кореляції, не доведені причини.</i>")
+    msgs, cur = [], ""
+    for blk in "\n".join(parts).split("\n\n"):
+        if len(cur) + len(blk) + 2 > 3700 and cur:
+            msgs.append(cur)
+            cur = blk
+        else:
+            cur = (cur + "\n\n" + blk) if cur else blk
+    if cur:
+        msgs.append(cur)
+    return [m[:3900] for m in msgs]
 
 
 # ─── ЗБІРКА І ВІДПРАВКА ──────────────────────────────────────────────────────
@@ -762,10 +1170,15 @@ def make(period, health=None, acts=None, with_ai=True, with_chart=True, today=No
 
 def keyboard(period, chart_btn=False):
     row = [{"text": ("• " if p == period else "") + t, "callback_data": "hrp_" + p}
-           for p, t in (("day", "📅 День"), ("month", "🗓 Місяць"), ("year", "📆 Рік"))]
+           for p, t in (("day", "📅 День"), ("week", "🗒 Тиждень"), ("month", "🗓 Місяць"), ("year", "📆 Рік"))]
     kb = [row]
+    r2 = []
     if chart_btn:
-        kb.append([{"text": "📈 Графік", "callback_data": "hrp_chart_" + period}])
+        r2.append({"text": "📈 Графік", "callback_data": "hrp_chart_" + period})
+    r2.append({"text": "⚖️ Порівняння", "callback_data": "hrp_cmp_" + period})
+    kb.append(r2)
+    kb.append([{"text": "🧠 Глибокий AI-розбір", "callback_data": "hrp_deep_" + period},
+               {"text": "🗓 Дні тижня", "callback_data": "hrp_wd_" + period}])
     return kb
 
 
@@ -789,6 +1202,69 @@ def send_report(period, with_chart=True, sender=None, chart_btn=False):
         except Exception as e:
             _log("photo: " + str(e))
     return (sender or (lambda t, kb: K.send_card(t, kb, tag=TAG)))(rep["text"], keyboard(period, chart_btn))
+
+
+def _photo(png, caption):
+    if not png:
+        return False
+    import garmin_weekly
+    import quiet
+    if quiet.blocked("msg"):
+        return False
+    return garmin_weekly._send_photo(png, caption)
+
+
+def _fresh():
+    try:
+        import garmin_fresh
+        garmin_fresh.ensure_fresh()
+    except Exception as e:
+        _log("ensure_fresh: " + str(e))
+
+
+def send_compare(period):
+    _fresh()
+    health = _health()
+    a = analyze(health, period)
+    if not a["rows"]:
+        return K.send_card(render(a), keyboard(period), tag=TAG)
+    png = chart_compare(a)
+    if png:
+        try:
+            _photo(png, head(a) + " · порівняння")
+        except Exception as e:
+            _log("cmp photo: " + str(e))
+    return K.send_card(compare_text(a), keyboard(period), tag=TAG)
+
+
+def send_weekday(period):
+    _fresh()
+    a = analyze(_health(), period)
+    png = chart_weekday(a)
+    if not png:
+        return K.send_card("🗓 Для патерну за днями тижня треба хоча б по 3 виміри на кожен день тижня — поки даних замало, не вигадую.",
+                           keyboard(period), tag=TAG)
+    ok = _photo(png, "🗓 Garmin · дні тижня")
+    L = []
+    for x in a["wd"]:
+        nm = next((f[1] for f in FIELDS if f[0] == x["field"]), x["field"])
+        L.append(f"• {nm}: найвище — {X.WEEKDAYS[x['hi']]} ({_fmt(x['means'][x['hi']], 1)}), "
+                 f"найнижче — {X.WEEKDAYS[x['lo']]} ({_fmt(x['means'][x['lo']], 1)}), розкид {x['spread']:.0f}%")
+    K.send_card("🗓 <b>Дні тижня (~90 днів)</b>\n" + "\n".join(L) +
+                "\n<i>Це описова статистика, а не причини; зміни кількох тижнів можуть її зсунути.</i>", keyboard(period), tag=TAG)
+    return ok
+
+
+def send_deep(period):
+    _fresh()
+    a = analyze(_health(), period)
+    if not a["rows"]:
+        return K.send_card(render(a), keyboard(period), tag=TAG)
+    msgs = render_deep(a, build_deep(a))
+    ok = True
+    for i, m in enumerate(msgs):
+        ok = K.send_card(m, keyboard(period) if i == len(msgs) - 1 else None, tag=TAG) and ok
+    return ok
 
 
 def send_chart(period):
@@ -911,11 +1387,16 @@ def run(force=False):
 
 def handle(data):
     """hrp_day|hrp_month|hrp_year|hrp_chart_<p> -> {'ok','text'}; відправку робить сам."""
-    m = re.match(r"^hrp_(day|month|year)$", data or "")
+    m = re.match(r"^hrp_(day|week|month|year)$", data or "")
     if m:
         ok = send_report(m.group(1), chart_btn=(m.group(1) == "day"))
         return {"ok": bool(ok), "text": "Звіт надіслано" if ok else "Не вдалось надіслати звіт"}
-    m = re.match(r"^hrp_chart_(day|month|year)$", data or "")
+    m = re.match(r"^hrp_(cmp|deep|wd)_(day|week|month|year)$", data or "")
+    if m:
+        fn = {"cmp": send_compare, "deep": send_deep, "wd": send_weekday}[m.group(1)]
+        ok = fn(m.group(2))
+        return {"ok": bool(ok), "text": "Надіслано" if ok else "Не вдалось надіслати"}
+    m = re.match(r"^hrp_chart_(day|week|month|year)$", data or "")
     if m:
         ok = send_chart(m.group(1))
         return {"ok": bool(ok), "text": "Графік надіслано" if ok else "Нема даних для графіка"}

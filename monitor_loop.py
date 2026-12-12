@@ -1365,6 +1365,13 @@ def run_assistant_watcher():
                 _wh.track("healthreport", _hrp_w.run)
             except Exception as _e_hrp:
                 print(f"[healthreport] watcher error: {_e_hrp}", flush=True)
+            # Астро-звіти: місяць (1–3 числа) і рік (1–3 січня), раз на період.
+            try:
+                import astroreport as _ar_w
+                import watch_health as _wh
+                _wh.track("astroreport", _ar_w.run)
+            except Exception as _e_arw:
+                print(f"[astroreport] watcher error: {_e_arw}", flush=True)
             try:
                 import market_insight as _mi_w
                 import watch_health as _wh

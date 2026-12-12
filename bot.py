@@ -2462,6 +2462,8 @@ HELP_TEXT = """
 /календар — події на сьогодні
 /листи — останні email
 /астро — астрологічний прогноз
+/звіт_астро — астро-звіти кнопками (День / 7 днів / Місяць / Рік)
+/астро_день, /астро_тиждень, /астро_місяць, /астро_рік — головні аспекти періоду, трактування, рекомендації, графік (+ кнопки: ◀▶, Глибокий розбір, Карта на дату). Місячний звіт сам приходить 1–3 числа, річний — 1–3 січня
 /dd — DeFi дайджест 24h (зміни TVL, DEX, yields, stables)
 /defiall — ПОВНИЙ DeFi-огляд: TVL, chains, RWA, liquid staking, restaking, lending, DEX, yields, стейблкоіни
 /rwa — RWA-радар (топ-10 монет + TVL сектора + Restaking TVL)
@@ -2500,7 +2502,7 @@ HELP_TEXT = """
 /здоров'я тиждень — тижневий health звіт
 /здоров'я місяць — місячний health звіт
 /звіт_здоровя — Garmin-звіти з трендами, змінами, плюсами/мінусами і рекомендаціями (кнопки День/Місяць/Рік)
-/здоров_день, /здоров_місяць, /здоров_рік — той самий звіт одразу за обраний період
+/здоров_день, /здоров_тиждень, /здоров_місяць, /здоров_рік — той самий звіт одразу за обраний період (+ кнопки: Графік, Порівняння, Глибокий AI-розбір, Дні тижня, індекс відновлення)
 /здоров_авто — вмикати/вимикати щоденний авто-звіт (місячний і річний приходять самі)
 Напиши просто число (напр. 82.5) — записати вагу вручну (Garmin має пріоритет, якщо є його дані за день)
 
@@ -4257,6 +4259,7 @@ def handle_command(chat_id, text):
     # Олег: «тиша працює тільки коли я введу /тиша, а о 04:00 бот сам
     # відновлюється». Ніякої автоматики за графіком змін.
     elif text.lower().strip() in ["/здоров_день", "/здоров_місяць", "/здоров_рік", "/здоров_міс",
+                                  "/здоров_тиждень", "/здоров_тиж",
                                   "/звіт_здоровя", "/звіт_здоров'я", "/garmin_report", "/здоров_авто"]:
         # Звіти Garmin за день/місяць/рік: тренди, зміни, рекомендації (healthreport.py)
         _t_hr = text.lower().strip()
@@ -4276,7 +4279,7 @@ def handle_command(chat_id, text):
                         "тільки з даних Garmin Connect.", "reply_markup": {"inline_keyboard": _hr.keyboard("")}})
                     return
                 per = {"/здоров_день": "day", "/здоров_місяць": "month", "/здоров_міс": "month",
-                       "/здоров_рік": "year"}[_t_hr]
+                       "/здоров_рік": "year", "/здоров_тиждень": "week", "/здоров_тиж": "week"}[_t_hr]
                 send(chat_id, "⏳ Збираю Garmin-звіт за " + _hr.PERIOD_NAME[per] + "…")
                 if not _hr.send_report(per, chart_btn=(per == "day")):
                     send(chat_id, "⚠️ Не вдалось надіслати звіт (див. логи healthreport).")
@@ -4284,6 +4287,33 @@ def handle_command(chat_id, text):
                 send(chat_id, f"⚠️ Помилка Garmin-звіту: {str(_e_hr)[:300]}")
         import threading as _th_hr
         _th_hr.Thread(target=_run_hrep, daemon=True, name="healthreport").start()
+
+    elif text.lower().strip() in ["/астро_день", "/астро_тиждень", "/астро_тиж", "/астро_місяць", "/астро_міс",
+                                  "/астро_рік", "/звіт_астро"]:
+        # Астро-звіти день/7 днів/місяць/рік: аспекти, трактування, рекомендації, графік (astroreport.py)
+        _t_ar = text.lower().strip()
+
+        def _run_arep():
+            try:
+                import astroreport as _ar
+                if _t_ar == "/звіт_астро":
+                    api("sendMessage", {"chat_id": chat_id, "text": "🔮 <b>Астро-звіти</b> — обери період. "
+                        "Аспекти й дати рахуються кодом (ефемериди), AI лише трактує.", "parse_mode": "HTML",
+                        "reply_markup": {"inline_keyboard": [[
+                            {"text": "📅 День", "callback_data": "asr_day"},
+                            {"text": "🗒 7 днів", "callback_data": "asr_week"},
+                            {"text": "🗓 Місяць", "callback_data": "asr_month"},
+                            {"text": "📆 Рік", "callback_data": "asr_year"}]]}})
+                    return
+                per = {"/астро_день": "day", "/астро_тиждень": "week", "/астро_тиж": "week",
+                       "/астро_місяць": "month", "/астро_міс": "month", "/астро_рік": "year"}[_t_ar]
+                send(chat_id, "⏳ Рахую транзити (" + _ar.PERIOD_NAME[per] + ")…")
+                if not _ar.send_report(per):
+                    send(chat_id, "⚠️ Не вдалось надіслати астро-звіт (див. логи astroreport).")
+            except Exception as _e_ar:
+                send(chat_id, f"⚠️ Помилка астро-звіту: {str(_e_ar)[:300]}")
+        import threading as _th_ar
+        _th_ar.Thread(target=_run_arep, daemon=True, name="astroreport").start()
 
     elif text.lower() in ["/голос", "/голос_так", "/голос_ні", "/voice"]:
         try:
@@ -6312,6 +6342,22 @@ def _route_callback(cb, confirmed: bool = False):
             send(chat_id, f"⚠️ garmin_insight: {str(_e_gicb)[:200]}")
         return
     # ── astro_view / garmin_weekly: кнопки під картою транзитів і тижневим Garmin ─
+    if data.startswith("asr_"):
+        try:
+            import astroreport as _ar_cb
+            import threading as _th_arcb
+
+            def _run_arcb():
+                try:
+                    _r = _ar_cb.handle(data)
+                    if not _r.get("ok"):
+                        send(chat_id, "⚠️ " + str(_r.get("text", ""))[:200])
+                except Exception as _e:
+                    send(chat_id, f"⚠️ Астро-звіт: {str(_e)[:200]}")
+            _th_arcb.Thread(target=_run_arcb, daemon=True, name="astroreport-cb").start()
+        except Exception as _e_arcb:
+            send(chat_id, f"⚠️ Астро-звіт: {str(_e_arcb)[:200]}")
+        return
     if data.startswith("hrp_"):
         try:
             import healthreport as _hr_cb

@@ -111,7 +111,7 @@ def _spread_planets(lons, min_gap=9.0):
     return display
 
 
-def generate_natal_chart(output_path=None):
+def generate_natal_chart(output_path=None, when=None):
     if not _OK:
         return None
 
@@ -120,7 +120,9 @@ def generate_natal_chart(output_path=None):
         output_path = tmp.name
         tmp.close()
 
-    now_utc   = datetime.now(timezone.utc)
+    now_utc   = when if when is not None else datetime.now(timezone.utc)
+    if now_utc.tzinfo is None:
+        now_utc = now_utc.replace(tzinfo=timezone.utc)
     now_local = now_utc + local_offset()
 
     natal = AstrologicalSubject(
