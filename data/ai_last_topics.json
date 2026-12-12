@@ -1,4 +1,49 @@
 {
+  "bills|2026-12-12t18_05_15_764762": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-12T18:05:15.764762"
+  },
+  "action_detect|2026-12-12t18_02_24_316353": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити квартиру\", \"action_date\": \"2023-12-15\", \"action_time\": \"09:00\", \"action_summary\": \"Здійснити оплату кварти",
+    "ts": "2026-12-12T18:02:24.316353"
+  },
+  "action_detect|2026-12-12t18_02_13_312725": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збере",
+    "ts": "2026-12-12T18:02:13.312725"
+  },
+  "action_detect|2026-12-12t18_02_02_266993": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-12T18:02:02.266993"
+  },
+  "action_detect|2026-12-12t18_01_51_336962": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт за 12 грудня з інформацією про погоду",
+    "ts": "2026-12-12T18:01:51.336962"
+  },
+  "astro_ai_truthfix|2026-12-12t18_01_41_471430": {
+    "topic": "astro_ai/truthfix",
+    "gist": "Зараз зафіксовано 1042 кроки, що значно менше за середній показник за 7 днів — 11850.7.  Наближається 15 грудня, коли потрібно сплатити квартиру на суму €500.  ",
+    "ts": "2026-12-12T18:01:41.471430"
+  },
+  "astro_ai|2026-12-12t18_01_36_873315": {
+    "topic": "astro_ai",
+    "gist": "Твій Body Battery зараз 76/100, а середній показник за тиждень — 22.6. Це свідчить про достатній рівень відновлення, але враховуючи, що доба ще не завершена, ці",
+    "ts": "2026-12-12T18:01:36.873315"
+  },
+  "selfact|2026-12-12t18_01_02_410598": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"da",
+    "ts": "2026-12-12T18:01:02.410598"
+  },
+  "action_detect|2026-12-12t18_00_47_513900": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це рекомендації щодо вечері для ти",
+    "ts": "2026-12-12T18:00:47.513900"
+  },
   "action_detect|2026-12-12t18_00_10_428885": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кроки, цілі ",
@@ -253,50 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що 15 грудня потрібно оплатити квартиру на суму €500.\",     \"date\"",
     "ts": "2026-12-12T13:04:18.394672"
-  },
-  "action_detect|2026-12-12t13_00_41_478933": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це інформація про обід та нагадування про цільову ваг",
-    "ts": "2026-12-12T13:00:41.478933"
-  },
-  "action_detect|2026-12-12t13_00_30_454009": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": null,   \"action_time\": \"14:00\",   \"action_summary\": \"Зробити 20 хв пробіжк",
-    "ts": "2026-12-12T13:00:30.454009"
-  },
-  "email_ai_item|2026-12-12t12_49_20_066849": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це інформаційний лист від Dr. Max, який заохочує одержувача поповнити або придбати подарункову карту Dr. Max протягом грудня. За поповнення або",
-    "ts": "2026-12-12T12:49:20.066849"
-  },
-  "selfact|2026-12-12t12_48_46_273752": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"",
-    "ts": "2026-12-12T12:48:46.273752"
-  },
-  "openloop_promises|2026-12-12t12_43_38_665045": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-12T12:43:38.665045"
-  },
-  "selfact|2026-12-12t12_32_50_938828": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав лист від Notifikácie KOOPERATIVA щодо обов'язкового страхування цивільної відповідальності (PZ 6",
-    "ts": "2026-12-12T12:32:50.938828"
-  },
-  "lunch_ai_truthfix|2026-12-12t12_31_21_164217": {
-    "topic": "LUNCH_AI/truthfix",
-    "gist": "Олеже, зараз 12:31. Зміна у тебе сьогодні вільна, а в календарі жодних подій не позначено.  Щодо крипторинку: BTC коштує $47,728, показавши зростання на 1.7% за",
-    "ts": "2026-12-12T12:31:21.164217"
-  },
-  "lunch_ai|2026-12-12t12_31_09_830399": {
-    "topic": "LUNCH_AI",
-    "gist": "Олеже, зараз 12:30, і, зважаючи на відсутність подій у календарі, ти, схоже, маєш вільний час. Звісно, це лише припущення, адже в тебе не завжди відображаються ",
-    "ts": "2026-12-12T12:31:09.830399"
-  },
-  "selfact|2026-12-12t12_17_02_227324": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна\",     \"text\": \"Олеже, завтра о 05:00 починається ранкова зміна на заводі. Не забудь про це.\",     \"dat",
-    "ts": "2026-12-12T12:17:02.227324"
   }
 }
