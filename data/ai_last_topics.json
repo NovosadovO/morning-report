@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-12t02_02_14_656445": {
+    "topic": "healthai",
+    "gist": "Вага 84.8 кг — вимір від 2026-12-10, а середнє за тиждень 84.9 кг. Сон вчора склав 5.7 год, що нижче за середнє за останній тиждень (8.0 год) і значно впливає н",
+    "ts": "2026-12-12T02:02:14.656445"
+  },
+  "selfact|2026-12-12t01_52_41_626170": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, зверни увагу на лист від KOOPERATIVA щодо страховки PZ ",
+    "ts": "2026-12-12T01:52:41.626170"
+  },
   "bills|2026-12-12t01_50_11_291193": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"PZ 6641172176\",     \"due\": \"\",     \"alre",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Сплатити за квартиру\", \"action_date\": \"2023-12-15\", \"action_time\": null, \"action_summary\": \"Заплановано спл",
     "ts": "2026-12-11T21:02:53.968016"
-  },
-  "action_detect|2026-12-11t21_02_43_156634": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-11T21:02:43.156634"
-  },
-  "action_detect|2026-12-11t21_02_31_899033": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-11T21:02:31.899033"
   }
 }
