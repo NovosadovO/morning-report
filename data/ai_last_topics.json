@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-12t01_50_11_291193": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"PZ 6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-12T01:50:11.291193"
+  },
   "selfact|2026-12-12t01_37_28_456907": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €50",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-11T21:02:31.899033"
-  },
-  "action_detect|2026-12-11t21_02_21_020578": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-11T21:02:21.020578"
   }
 }
