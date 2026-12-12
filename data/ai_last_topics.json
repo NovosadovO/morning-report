@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-12t14_21_27_031563": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Це щоденний дайджест криптоновин від Олега Безуглого за 12 грудня. Лист містить інформацію про падіння біткоїна, відкликання ETF від",
+    "ts": "2026-12-12T14:21:27.031563"
+  },
   "openloop_promises|2026-12-12t14_14_16_028688": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Стрижка\",   \"action_date\": \"2023-12-12\",   \"action_time\": \"10:50\",   \"action_summary\": \"Запланована ст",
     "ts": "2026-12-12T09:02:27.009674"
-  },
-  "action_detect|2026-12-12t09_02_16_023982": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про 7 непрочитаних листів та ост",
-    "ts": "2026-12-12T09:02:16.023982"
   }
 }
