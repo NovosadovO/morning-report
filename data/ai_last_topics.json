@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-12t06_00_18_667745": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Підготовка до ранкової зміни\",     \"text\": \"Олеже, завтра о 05:00 починається рання зміна. Перевір, чи готов",
+    "ts": "2026-12-12T06:00:18.667745"
+  },
+  "bills|2026-12-12t05_50_27_278481": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-12T05:50:27.278481"
+  },
   "selfact|2026-12-12t05_44_58_221219": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, тобі потрібно сплатити за ква",
@@ -288,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-12T00:01:40.685452"
-  },
-  "proactive_actions|2026-12-12t00_00_19_228478": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Medicalgroup\",     \"date\": \"2026-12-12\",     \"time\": \"\",     \"message\": \"Олеже, у тебе ",
-    "ts": "2026-12-12T00:00:19.228478"
-  },
-  "bills|2026-12-11t23_49_57_496959": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-11T23:49:57.496959"
-  },
-  "bills|2026-12-12t05_50_27_278481": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-12T05:50:27.278481"
   }
 }
