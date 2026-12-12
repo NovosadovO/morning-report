@@ -2680,12 +2680,13 @@
     "sleep_hours": 5.72
   },
   "2026-12-12": {
-    "hr_avg": 45,
+    "hr_avg": 44,
     "spo2": 97,
-    "body_battery": 75,
-    "stress": 10,
+    "body_battery": 100,
+    "stress": 6,
     "date": "2026-12-12",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-12 07:25"
+    "saved_at": "2026-12-12 07:55",
+    "steps": 21
   }
 }
