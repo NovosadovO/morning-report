@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Важливий лист від KOOPERATIVA",
-      "detail": "Наявність листа від KOOPERATIVA uid=85062, uid=82462, uid=80711, який потребує уваги.",
-      "module": "selfact",
-      "ts": "2026-12-06T20:25:03"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-06",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Олеже, нагадую, що сьогодні, 12.12, ти вже прийняв холодний душ о 08:00 та мав стрижку Seňa Classic strih UpCut о 09:50. Це чудово!",
       "module": "selfact",
       "ts": "2026-12-12T12:48:59"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-12",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-12T12:51:43"
     }
   ]
 }
