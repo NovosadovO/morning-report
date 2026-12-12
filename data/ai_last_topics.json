@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-12t22_58_10_662593": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-12T22:58:10.662593"
+  },
   "selfact|2026-12-12t22_42_10_642072": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити квартиру\", \"action_date\": \"2023-12-15\", \"action_time\": \"09:00\", \"action_summary\": \"Здійснити оплату кварти",
     "ts": "2026-12-12T18:02:24.316353"
-  },
-  "action_detect|2026-12-12t18_02_13_312725": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збере",
-    "ts": "2026-12-12T18:02:13.312725"
   }
 }
