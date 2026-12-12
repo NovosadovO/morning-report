@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-12t04_11_12_151363": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-12T04:11:12.151363"
+  },
   "people|2026-12-12t04_03_26_384697": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить огляд новин зі світу технологій, зокрема про зміни у продажах чіпів NVIDIA, інтеграцію Claude в Gemini від Google, інцидент з Open",
     "ts": "2026-12-11T22:43:34.543889"
-  },
-  "action_detect|2026-12-11t22_28_50_835064": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не зміг розпізнати жодної події. Спробуй чіткіше: зав",
-    "ts": "2026-12-11T22:28:50.835064"
   }
 }
