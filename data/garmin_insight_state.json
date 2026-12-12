@@ -1,15 +1,15 @@
 {
   "recent": [
-    "body_battery",
     "hrv",
     "hr_avg",
     "sleep_hours",
     "stress",
-    "hrv"
+    "hrv",
+    "hr_avg"
   ],
   "last": {
-    "field": "hrv",
-    "day": "2026-12-11",
-    "z": -1.47
+    "field": "hr_avg",
+    "day": "2026-12-12",
+    "z": -1.91
   }
 }
