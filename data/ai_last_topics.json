@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-12t12_48_46_273752": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"",
+    "ts": "2026-12-12T12:48:46.273752"
+  },
   "openloop_promises|2026-12-12t12_43_38_665045": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "healthai",
     "gist": "🔥 Body Battery: 100/100. Це максимальний показник. ⚡️ Ваш пульс спокою становить 44 уд/хв. 😴 Сон склав 5 годин 43 хвилини (11.12).",
     "ts": "2026-12-12T08:25:56.710301"
-  },
-  "selfact|2026-12-12t08_21_20_635149": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"event\",     \"title\": \"Seňa Classic strih UpCut\",     \"text\": \"Стрижка у Seňa Classic.\",     \"date\": \"2026-12-12\",     \"time\": \"09:50\",     \"w",
-    "ts": "2026-12-12T08:21:20.635149"
   }
 }
