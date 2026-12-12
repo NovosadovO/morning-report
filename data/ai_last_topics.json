@@ -1,4 +1,64 @@
 {
+  "healthai|2026-12-12t09_05_36_211282": {
+    "topic": "healthai",
+    "gist": "🔥 Body Battery 100.0 — це чудовий показник, але твій сон за 11.12 був лише 5.7 год, що нижче за середнє за 7 днів (8.0 год) і свідчить про недостатнє відновленн",
+    "ts": "2026-12-12T09:05:36.211282"
+  },
+  "action_detect|2026-12-12t09_02_38_039260": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата за квартиру\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Заплат",
+    "ts": "2026-12-12T09:02:38.039260"
+  },
+  "action_detect|2026-12-12t09_02_27_009674": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Стрижка\",   \"action_date\": \"2023-12-12\",   \"action_time\": \"10:50\",   \"action_summary\": \"Запланована ст",
+    "ts": "2026-12-12T09:02:27.009674"
+  },
+  "action_detect|2026-12-12t09_02_16_023982": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про 7 непрочитаних листів та ост",
+    "ts": "2026-12-12T09:02:16.023982"
+  },
+  "action_detect|2026-12-12t09_02_05_093708": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-12T09:02:05.093708"
+  },
+  "action_detect|2026-12-12t09_01_54_020056": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Seňa Classic strih UpCut\",   \"action_date\": \"2023-12-12\",   \"action_time\": \"10:50\",   \"action_summary\"",
+    "ts": "2026-12-12T09:01:54.020056"
+  },
+  "briefing|2026-12-12t09_01_43_411723": {
+    "topic": "briefing",
+    "gist": "🧭 ГОЛОВНЕ — сьогоднішня оцінка дня — 29/100, що значно нижче, ніж учорашні 77, і найнижча за тиждень. 🎯 ДІЇ — *   Заплановано \"Seňa Classic strih UpCut\" на 10:5",
+    "ts": "2026-12-12T09:01:43.411723"
+  },
+  "themes_ai|2026-12-12t09_01_33_100926": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Портфель наразі демонструє приріст +$55 за 24 години, загальний P&L становить $3,117. Найбільший внесок у приріст роблять ETH, AVAX та AAVE. Зважаючи ",
+    "ts": "2026-12-12T09:01:33.100926"
+  },
+  "assistant_truthfix|2026-12-12t09_01_27_899591": {
+    "topic": "assistant/truthfix",
+    "gist": "Завтра, 12 грудня, о 10:50 у тебе заплановано Seňa Classic strih UpCut.",
+    "ts": "2026-12-12T09:01:27.899591"
+  },
+  "assistant|2026-12-12t09_01_23_246139": {
+    "topic": "assistant",
+    "gist": "Ось кілька корисних справ, які можна додати до календаря сьогодні, 12 грудня 2026 року:  - Приділи 30 хвилин для медитації або дихальних вправ, щоб знизити ріве",
+    "ts": "2026-12-12T09:01:23.246139"
+  },
+  "astro_ai|2026-12-12t09_01_20_299272": {
+    "topic": "astro_ai",
+    "gist": "Сьогодні, 12 грудня 2026 року, твій підхід до грошей та ресурсів зазнає цікавих змін. Транзитний Марс у твоєму 2-му домі (гроші, самооцінка) утворює гармонійний",
+    "ts": "2026-12-12T09:01:20.299272"
+  },
+  "action_detect|2026-12-12t09_00_56_711091": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є освітнім матеріалом про Real World Assets",
+    "ts": "2026-12-12T09:00:56.711091"
+  },
   "action_detect|2026-12-12t09_00_28_033320": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Починаємо день правильно з повноцінного сніда",
@@ -238,65 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
     "ts": "2026-12-12T04:27:59.041349"
-  },
-  "selfact|2026-12-12t04_12_36_197608": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"event\",     \"title\": \"Ранкова зміна\",     \"text\": \"Олег, сьогодні у тебе ранкова зміна на заводі.\",     \"date\": \"2026-12-13\",     \"time\": \"05",
-    "ts": "2026-12-12T04:12:36.197608"
-  },
-  "deadlines|2026-12-12t04_11_12_151363": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-12T04:11:12.151363"
-  },
-  "people|2026-12-12t04_03_26_384697": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
-    "ts": "2026-12-12T04:03:26.384697"
-  },
-  "selfact|2026-12-12t03_57_04_131775": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна на заводі\",     \"text\": \"Олеже, нагадую, що завтра, 13 грудня, у тебе ранкова зміна на заводі ",
-    "ts": "2026-12-12T03:57:04.131775"
-  },
-  "bills|2026-12-12t03_50_21_671872": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-12T03:50:21.671872"
-  },
-  "selfact|2026-12-12t03_41_15_166991": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",   ",
-    "ts": "2026-12-12T03:41:15.166991"
-  },
-  "openloop_promises|2026-12-12t03_39_47_074315": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-12T03:39:47.074315"
-  },
-  "selfact|2026-12-12t03_25_37_013168": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна на заводі\",     \"text\": \"Олеже, нагадую, що завтра, 13 грудня, о 05:00 починається ранкова змі",
-    "ts": "2026-12-12T03:25:37.013168"
-  },
-  "selfact|2026-12-12t03_09_53_654469": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нагадування про ранкову зміну\",     \"text\": \"Олеже, завтра, 13 грудня, у тебе ранкова зміна на заводі о 05:0",
-    "ts": "2026-12-12T03:09:53.654469"
-  },
-  "action_detect|2026-12-12t03_01_14_513994": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-12T03:01:14.513994"
-  },
-  "action_detect|2026-12-12t03_01_04_518118": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-12T03:01:04.518118"
-  },
-  "action_detect|2026-12-12t03_00_52_728508": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-12T03:00:52.728508"
   }
 }
