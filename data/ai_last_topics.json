@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-12t13_19_46_250492": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-12T13:19:46.250492"
+  },
   "healthai|2026-12-12t13_05_48_060549": {
     "topic": "healthai",
     "gist": "⚡️ Сьогодні твій Body Battery 100%, але ціль 75 кг попереду.  *   Вага 84.8 кг — це вимір від 10.12. *   Зафіксовано поки що 11.1 год сну, середнє за 7 днів — 8",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є освітнім матеріалом про Real World Assets",
     "ts": "2026-12-12T09:00:56.711091"
-  },
-  "action_detect|2026-12-12t09_00_28_033320": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Починаємо день правильно з повноцінного сніда",
-    "ts": "2026-12-12T09:00:28.033320"
   }
 }
