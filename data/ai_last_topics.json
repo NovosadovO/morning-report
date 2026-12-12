@@ -1,4 +1,19 @@
 {
+  "healthai|2026-12-12t13_05_48_060549": {
+    "topic": "healthai",
+    "gist": "⚡️ Сьогодні твій Body Battery 100%, але ціль 75 кг попереду.  *   Вага 84.8 кг — це вимір від 10.12. *   Зафіксовано поки що 11.1 год сну, середнє за 7 днів — 8",
+    "ts": "2026-12-12T13:05:48.060549"
+  },
+  "selfact|2026-12-12t13_04_18_394672": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що 15 грудня потрібно оплатити квартиру на суму €500.\",     \"date\"",
+    "ts": "2026-12-12T13:04:18.394672"
+  },
+  "action_detect|2026-12-12t13_00_41_478933": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це інформація про обід та нагадування про цільову ваг",
+    "ts": "2026-12-12T13:00:41.478933"
+  },
   "action_detect|2026-12-12t13_00_30_454009": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": null,   \"action_time\": \"14:00\",   \"action_summary\": \"Зробити 20 хв пробіжк",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Починаємо день правильно з повноцінного сніда",
     "ts": "2026-12-12T09:00:28.033320"
-  },
-  "selfact|2026-12-12t08_52_37_480787": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Seňa Classic strih UpCut\",     \"text\": \"Стрижка у Seňa Classic\",     \"date\": \"2026-12-12\",     \"time\": \"09:50\",",
-    "ts": "2026-12-12T08:52:37.480787"
-  },
-  "calendar_truthfix|2026-12-12t08_38_55_389352": {
-    "topic": "calendar/truthfix",
-    "gist": "Завтра, 12 грудня, о 10:50 у тебе заплановано Seňa Classic strih UpCut.  Згідно з даними від 10 грудня, твоя вага становить 84.8 кг, що на 9.8 кг вище за ціль у",
-    "ts": "2026-12-12T08:38:55.389352"
-  },
-  "calendar|2026-12-12t08_38_44_505500": {
-    "topic": "calendar",
-    "gist": "Олеже, наступна подія в календарі — Seňa Classic strih UpCut о 10:50. Хоча цей день вільний від змін, це чудова можливість переглянути свої фінансові цілі. Згід",
-    "ts": "2026-12-12T08:38:44.505500"
   }
 }
