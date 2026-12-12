@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-12t21_31_17_029081": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити квартиру\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"15-го ч",
+    "ts": "2026-12-12T21:31:17.029081"
+  },
   "selfact|2026-12-12t21_24_38_045867": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Executive Assistant - Receptionist\\\" від Minebea AccessSolutions Europe та \\\"Junior Bu",
     "ts": "2026-12-12T17:14:55.335483"
-  },
-  "selfact|2026-12-12t17_13_23_825337": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
-    "ts": "2026-12-12T17:13:23.825337"
   }
 }
