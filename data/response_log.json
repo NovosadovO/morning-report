@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T20:59:29.423954+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "gx_note_bd67e7a153"
-    },
-    {
       "ts": "2026-09-25T20:59:35.279911+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14756,6 +14750,12 @@
         "when": "10:50–11:20",
         "note": null
       }
+    },
+    {
+      "ts": "2026-12-12T12:30:19.675311+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cw_done_0b3f3f2a38"
     }
   ]
 }
