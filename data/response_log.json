@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:23:47.182850+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_678a826c4a"
-    },
-    {
       "ts": "2026-09-25T21:23:59.287569+00:00",
       "category": "confirm",
       "question": "gate_dl_skip: 📌 ДЕДЛАЙН У ПОШТІ — ТЕРМІН",
@@ -14754,6 +14748,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Оплатити страховку",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "ts": "2026-12-13T00:00:45.152416+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити замовлення пільг",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-13"
