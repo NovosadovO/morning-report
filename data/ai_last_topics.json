@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-12t06_15_43_049210": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про оплату\",     \"text\": \"Надійшов лист від KOOPERATIVA щодо обов'язкового з\\u006d\\u0066\\u0",
+    "ts": "2026-12-12T06:15:43.049210"
+  },
+  "action_detect|2026-12-12t06_01_21_612729": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-12T06:01:21.612729"
+  },
+  "action_detect|2026-12-12t06_01_10_695504": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-12T06:01:10.695504"
+  },
+  "action_detect|2026-12-12t06_00_59_728020": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-12T06:00:59.728020"
+  },
   "selfact|2026-12-12t06_00_18_667745": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Підготовка до ранкової зміни\",     \"text\": \"Олеже, завтра о 05:00 починається рання зміна. Перевір, чи готов",
@@ -278,25 +298,5 @@
     "topic": "foresight/truthfix",
     "gist": "Привіт, Олег!  Зважаючи на те, що ти зараз на нічній зміні (18:00–06:00), ось що варто переглянути:  *   **Результати аналізів крові від medicalgroup:** Ці дані",
     "ts": "2026-12-12T00:02:07.494128"
-  },
-  "action_detect|2026-12-12t00_02_02_919970": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-12T00:02:02.919970"
-  },
-  "foresight|2026-12-12t00_01_56_491443": {
-    "topic": "foresight",
-    "gist": "📬 від Minebea Benefity → підтвердження замовлення бенефітів, перевірити, чи все збігається. 📬 від medicalgroup → результати аналізу крові. Треба переглянути, ос",
-    "ts": "2026-12-12T00:01:56.491443"
-  },
-  "action_detect|2026-12-12t00_01_51_900467": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-12T00:01:51.900467"
-  },
-  "action_detect|2026-12-12t00_01_40_685452": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-12T00:01:40.685452"
   }
 }
