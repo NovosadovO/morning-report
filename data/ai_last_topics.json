@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-12t09_00_28_033320": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Починаємо день правильно з повноцінного сніда",
+    "ts": "2026-12-12T09:00:28.033320"
+  },
   "selfact|2026-12-12t08_52_37_480787": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Seňa Classic strih UpCut\",     \"text\": \"Стрижка у Seňa Classic\",     \"date\": \"2026-12-12\",     \"time\": \"09:50\",",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-12T03:00:52.728508"
-  },
-  "proactive_actions|2026-12-12t03_00_20_040530": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-12\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непр",
-    "ts": "2026-12-12T03:00:20.040530"
   }
 }
