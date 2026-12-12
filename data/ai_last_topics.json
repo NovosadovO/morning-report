@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-12t17_29_20_925985": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Неоплачений рахунок\",     \"text\": \"Зверни увагу, що є неоплачений рахунок від GASTROMILA, spol. s r.o. на суму",
+    "ts": "2026-12-12T17:29:20.925985"
+  },
+  "openloop_promises|2026-12-12t17_16_04_329193": {
+    "topic": "openloop_promises",
+    "gist": "```json [   {     \"what\": \"надіслати відеофайл\",     \"to\": \"Oleg Novosadov <oleg.novosadov@nmb-minebea.com>\",     \"date\": null   } ] ```",
+    "ts": "2026-12-12T17:16:04.329193"
+  },
+  "email_ai_item|2026-12-12t17_14_55_335483": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Executive Assistant - Receptionist\\\" від Minebea AccessSolutions Europe та \\\"Junior Bu",
+    "ts": "2026-12-12T17:14:55.335483"
+  },
   "selfact|2026-12-12t17_13_23_825337": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
@@ -283,20 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення бенефітів\",",
     "ts": "2026-12-12T12:03:27.787792"
-  },
-  "selfact|2026-12-12t12_01_42_316796": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Наближається ранкова зміна\",     \"text\": \"Олеже, завтра о 05:00 починається ранкова зміна. Не забудь підготува",
-    "ts": "2026-12-12T12:01:42.316796"
-  },
-  "action_detect|2026-12-12t12_01_33_258808": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-12T12:01:33.258808"
-  },
-  "action_detect|2026-12-12t12_01_21_968159": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-12T12:01:21.968159"
   }
 }
