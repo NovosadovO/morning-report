@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:21:35.423133+00:00",
-      "category": "deadline_found",
-      "question": "Інвестиції в The Innovators Fund",
-      "answer": "2026-09-25",
-      "extra": {
-        "kind": "other"
-      }
-    },
-    {
       "ts": "2026-09-25T21:21:40.100607+00:00",
       "category": "deadline_found",
       "question": "Закінчення паркування Košice A2",
@@ -14756,6 +14747,12 @@
       "category": "event_done",
       "question": "📅 Seňa Classic strih UpCut\nПланувалась до 11:20 — виконано?",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-12T12:30:45.654889+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
