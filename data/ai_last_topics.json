@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-12t06_47_36_152629": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Підготуватися до ранкової зміни\",     \"text\": \"Олег, завтра о 05:00 починається ранкова зміна. Потрібно підг",
+    "ts": "2026-12-12T06:47:36.152629"
+  },
   "openloop_promises|2026-12-12t06_41_15_135693": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-12T00:15:57.186945"
-  },
-  "action_detect|2026-12-12t00_15_46_025659": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-12T00:15:46.025659"
   }
 }
