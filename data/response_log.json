@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T15:41:03.837389+00:00",
-      "category": "confirm",
-      "question": "gx_later: здоров'я і вага",
-      "answer": "no"
-    },
-    {
       "ts": "2026-09-25T15:41:04.195946+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14732,6 +14726,16 @@
       "answer": "Перевірити пошту від Medical Group",
       "extra": {
         "kind": "reminder",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "ts": "2026-12-12T03:00:28.873444+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reply",
         "date": "2026-12-12"
       }
     }
