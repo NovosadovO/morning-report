@@ -1,4 +1,39 @@
 {
+  "bills|2026-12-13t00_05_45_487855": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-13T00:05:45.487855"
+  },
+  "foresight_truthfix|2026-12-13t00_02_25_312377": {
+    "topic": "foresight/truthfix",
+    "gist": "Зараз 00:02, неділя, 13 грудня 2026 року, Кошице. Рання зміна ще не почалася.  Зверни увагу на результати аналізу крові від medicalgroup@medicalgroup.sk. Також ",
+    "ts": "2026-12-13T00:02:25.312377"
+  },
+  "foresight|2026-12-13t00_02_14_552972": {
+    "topic": "foresight",
+    "gist": "📬 від Minebea Benefity → підтвердження замовлення бенефітів, перевірити, чи все збігається. 📬 від medicalgroup@medicalgroup.sk → результати аналізу крові, ознай",
+    "ts": "2026-12-13T00:02:14.552972"
+  },
+  "selfact|2026-12-13t00_01_38_317186": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізів крові. Можеш переглянути їх у листуванні.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"",
+    "ts": "2026-12-13T00:01:38.317186"
+  },
+  "action_detect|2026-12-13t00_01_23_945371": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T00:01:23.945371"
+  },
+  "action_detect|2026-12-13t00_01_12_947498": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T00:01:12.947498"
+  },
+  "action_detect|2026-12-13t00_01_01_935902": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-13T00:01:01.935902"
+  },
   "proactive_actions|2026-12-13t00_00_20_176475": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-13\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
@@ -263,40 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-13\", \"action_time\": null, \"action_summary\": \"Завтра очікується с",
     "ts": "2026-12-12T19:20:40.773181"
-  },
-  "deadlines|2026-12-12t19_19_58_220245": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-12T19:19:58.220245"
-  },
-  "selfact|2026-12-12t19_19_07_716168": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"2026-12-15\"",
-    "ts": "2026-12-12T19:19:07.716168"
-  },
-  "email_ai_item|2026-12-12t19_15_13_594474": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це сповіщення від LinkedIn про вакансію Key Account Manager - Specialty Coatings (CEE) в ITW Performance Polymers, яка може зацікавити Олега, о",
-    "ts": "2026-12-12T19:15:13.594474"
-  },
-  "healthai|2026-12-12t19_05_32_687169": {
-    "topic": "healthai",
-    "gist": "⚡️ HRV 70 мс — чудовий показник відновлення, але вага 84.8 кг (остання мірка від 10.12) ще далека від цілі 75 кг.  *   Середній пульс спокою за 7 днів – 48.1 уд",
-    "ts": "2026-12-12T19:05:32.687169"
-  },
-  "calendar|2026-12-12t19_05_21_587394": {
-    "topic": "calendar",
-    "gist": "Завтра тебе чекає насичений день, Олег! ☀️ Ранкова зміна з 06:00 до 18:00 на Minebea Mitsumi вимагатиме багато енергії, тому чітке дотримання **плану харчування",
-    "ts": "2026-12-12T19:05:21.587394"
-  },
-  "selfact|2026-12-12t19_03_49_962119": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"da",
-    "ts": "2026-12-12T19:03:49.962119"
-  },
-  "healthai|2026-12-12t18_52_50_688518": {
-    "topic": "healthai",
-    "gist": "🪫 Body Battery на рівні 56, що нижче за показник кількох годин тому (76). Це означає вищий рівень виснаження. Рекомендую оцінити рівень активності до 20:00. 🏠 С",
-    "ts": "2026-12-12T18:52:50.688518"
   }
 }
