@@ -982,17 +982,18 @@
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Страхування автомобіля"
+      "Страхування автомобіля",
+      "Оплата полісу"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити статус оплати страхового полісу.",
+    "next_step": "Перевірити інформацію про оплату страхового полісу від KOOPERATIVA.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "pinged_at": ""
   },
   "garmin@registration.garmin.com": {
