@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:23:37.836726+00:00",
-      "category": "confirm",
-      "question": "gate_dl_due_done: 🔴 СЬОГОДНІ ОСТАННІЙ ДЕНЬ",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-25T21:23:47.182645+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14750,6 +14744,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_tea"
+    },
+    {
+      "ts": "2026-12-13T00:00:28.041487+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
