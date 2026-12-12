@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-12t17_13_23_825337": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
+    "ts": "2026-12-12T17:13:23.825337"
+  },
   "healthai|2026-12-12t17_05_24_919051": {
     "topic": "healthai",
     "gist": "⚡️ HRV 70 мс — це високий показник, що свідчить про добре відновлення, але твоя вага 84.8 кг (дані від 10.12) все ще на 9.8 кг вище за ціль 75 кг.",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-12T12:01:21.968159"
-  },
-  "action_detect|2026-12-12t12_01_11_006147": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-12T12:01:11.006147"
   }
 }
