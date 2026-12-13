@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:31:06.591573+00:00",
-      "category": "mood",
-      "question": "Оцінка настрою",
-      "answer": "😐 Нормально",
-      "extra": {
-        "score": 3
-      }
-    },
-    {
       "ts": "2026-09-25T21:31:20.041832+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14769,6 +14760,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Переглянути результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "ts": "2026-12-13T01:30:37.829639+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити повідомлення від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-13"
