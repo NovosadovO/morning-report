@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-13t05_13_17_365678": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, нагадую, що сьогодні, 13 грудня, у тебе ранкова зміна на заводі",
+    "ts": "2026-12-13T05:13:17.365678"
+  },
+  "action_detect|2026-12-13t05_10_14_350002": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це дашборд з інформацією про криптовалюти та особисті",
+    "ts": "2026-12-13T05:10:14.350002"
+  },
   "calendar|2026-12-13t05_06_24_094805": {
     "topic": "calendar",
     "gist": "Олеже, сьогодні розпочинаєш день з ранкової зміни на Minebea Mitsumi, яка триватиме до 18:00. Важливо пам'ятати про свої цілі: фінансову незалежність, схуднення",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-13T00:01:01.935902"
-  },
-  "proactive_actions|2026-12-13t00_00_20_176475": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-13\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
-    "ts": "2026-12-13T00:00:20.176475"
-  },
-  "selfact|2026-12-12t23_45_58_491710": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
-    "ts": "2026-12-12T23:45:58.491710"
   }
 }
