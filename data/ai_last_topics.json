@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-13t18_45_18_574935": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T18:45:18.574935"
+  },
   "selfact|2026-12-13t18_39_28_049732": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Зверніть увагу, що страховка на авто потребує перевірки. Залиш",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист запрошує на безкоштовний онлайн-вебінар \\\"Jedna appka na všetko? WEXO SuperApp a Founders Pack\\\" сьогодні, 13 грудня 2026 року, о 20:00. Н",
     "ts": "2026-12-13T14:28:33.769008"
-  },
-  "openloop_promises|2026-12-13t14_27_02_085642": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-13T14:27:02.085642"
   }
 }
