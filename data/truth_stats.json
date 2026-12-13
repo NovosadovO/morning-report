@@ -9,7 +9,7 @@
     "MSG_EVENT_SOON": {
       "checked": 264,
       "issues": 156,
-      "fixed": 76,
+      "fixed": 77,
       "cut": 5
     },
     "MSG_DEEP_ANALYSIS": {
@@ -903,6 +903,7 @@
   },
   "2026-12-13": {
     "checked": 6,
-    "issues": 5
+    "issues": 5,
+    "fixed": 1
   }
 }
