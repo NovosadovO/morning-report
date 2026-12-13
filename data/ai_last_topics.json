@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-13t08_04_32_569677": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-13T08:04:32.569677"
+  },
   "market_insight|2026-12-13t08_00_29_110662": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"<b>3.64%</b> зміна LEO-TO за 24 години значно випереджає <b>1.75%</b> BTC. Монета досягла <b>100%</b> свого 30-денного діапазону, торгуючис",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-13T03:01:28.695919"
-  },
-  "action_detect|2026-12-13t03_01_17_780381": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T03:01:17.780381"
   }
 }
