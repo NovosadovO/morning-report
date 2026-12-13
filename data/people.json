@@ -1039,13 +1039,14 @@
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Результати аналізів",
-      "Медичні дані"
+      "Результати крові"
     ],
     "my_promises": [],
-    "their_promises": [],
+    "their_promises": [
+      "Надіслати результати аналізу крові"
+    ],
     "open_question": "",
-    "next_step": "Переглянути результати аналізів крові.",
+    "next_step": "Переглянути результати аналізу крові, які надіслала Medicalgroup.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
