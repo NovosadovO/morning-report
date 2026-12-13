@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: run_ready",
-      "detail": "HRV 53.0 мс (тижнева норма 52.3 мс), сон 11.1 год, body battery 100.0",
-      "module": "healthai",
-      "ts": "2026-12-08T10:17:09"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-08",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "У календарі вказано, що 17.12 та 18.12 Олег має нічні зміни. Сьогодні 13.12, тому 17.12 ще попереду, але 18.12 вже минуло. Тому повідомляємо про останню нічну зміну.",
       "module": "selfact",
       "ts": "2026-12-13T19:27:52"
+    },
+    {
+      "kind": "hcoach",
+      "what": "weekly",
+      "detail": "Тижневий звіт по здоров'ю",
+      "module": "selfact",
+      "ts": "2026-12-13T19:30:59"
     }
   ]
 }
