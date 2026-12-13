@@ -1,4 +1,29 @@
 {
+  "healthai|2026-12-13t12_05_58_734479": {
+    "topic": "healthai",
+    "gist": "☀️ HRV 38.0 мс — це показник на відновлення, хоча за 7 днів середнє значення було 52.4 мс. Поки що зафіксовано 7.0 год сну, але тренд зростає (+0.9 год). Що дум",
+    "ts": "2026-12-13T12:05:58.734479"
+  },
+  "action_detect|2026-12-13t12_01_05_571499": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформації про Ол",
+    "ts": "2026-12-13T12:01:05.571499"
+  },
+  "action_detect|2026-12-13t12_00_54_552829": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T12:00:54.552829"
+  },
+  "action_detect|2026-12-13t12_00_43_505253": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T12:00:43.505253"
+  },
+  "action_detect|2026-12-13t12_00_32_543220": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Запропонувати Олегу поїсти під час зміни, щоб уникнут",
+    "ts": "2026-12-13T12:00:32.543220"
+  },
   "selfact|2026-12-13t11_57_20_567707": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна\",     \"text\": \"Олеже, нагадую, що сьогодні, 13 грудня, у тебе ранкова зміна о 05:00.\",     \"da",
@@ -273,30 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-13T07:20:35.973514"
-  },
-  "selfact|2026-12-13t07_17_40_591049": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Олег, переглянь їх, будь ласка.\",",
-    "ts": "2026-12-13T07:17:40.591049"
-  },
-  "email_ai_item|2026-12-13t07_14_07_183890": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Executive Assistant - Receptionist\\\" в Minebea AccessSolutions Europe та \\\"Junior Busi",
-    "ts": "2026-12-13T07:14:07.183890"
-  },
-  "healthai|2026-12-13t07_05_03_225576": {
-    "topic": "healthai",
-    "gist": "☀️ HRV 70.0 мс — показник, зафіксований 12.12, свідчить про гарне відновлення. Однак, вага 84.8 кг (остання виміряна 10.12) все ще потребує уваги, до цілі 75 кг",
-    "ts": "2026-12-13T07:05:03.225576"
-  },
-  "assistant_truthfix|2026-12-13t07_02_22_699384": {
-    "topic": "assistant/truthfix",
-    "gist": "Зміна триває, Олеже. Твій Body Battery показує 17/100, це найнижчий показник за останній тиждень.  Сьогодні заплановано «План харчування та активності» о 01:00.",
-    "ts": "2026-12-13T07:02:22.699384"
-  },
-  "assistant|2026-12-13t07_02_12_855816": {
-    "topic": "assistant",
-    "gist": "Сьогоднішня ранкова зміна вже триває, а твій Body Battery показує 17/100, що є нижчим показником, але це лише початок дня. Фокусуйся на тому, що можеш контролюв",
-    "ts": "2026-12-13T07:02:12.855816"
   }
 }
