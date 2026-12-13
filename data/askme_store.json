@@ -5136,5 +5136,30 @@
       "tag": "report"
     },
     "ts": "2026-12-13T15:01:37.368530+00:00"
+  },
+  "83ab378c00": {
+    "key": "q| well informed how long can you leave food out for",
+    "q": "▫️ Well Informed: How long can you leave food out for?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ 📰 AI-curated Daily Crypto Digest - December 13 — CryptoBehold",
+      "tag": "report"
+    },
+    "ts": "2026-12-13T15:01:45.777204+00:00"
   }
 }
