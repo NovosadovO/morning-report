@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-13t10_55_44_576762": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що 15 грудня потрібно сплатити квартиру на суму €500. Це вже було нагадано раніше, але важливо не проп",
+    "ts": "2026-12-13T10:55:44.576762"
+  },
   "selfact|2026-12-13t10_40_39_062880": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15 грудня потрібно сплатити квартиру на суму €500.\",     \"",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
     "ts": "2026-12-13T06:06:16.052473"
-  },
-  "action_detect|2026-12-13t06_01_33_197883": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T06:01:33.197883"
   }
 }
