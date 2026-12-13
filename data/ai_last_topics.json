@@ -1,4 +1,39 @@
 {
+  "selfact|2026-12-13t18_55_40_660336": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про оплату страхового полісу P",
+    "ts": "2026-12-13T18:55:40.660336"
+  },
+  "action_detect|2026-12-13t18_46_24_632725": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Легка пробіжка\",   \"action_date\": \"2020-12-15\",   \"action_time\": null,   \"action_summary\": \"Закласти 2",
+    "ts": "2026-12-13T18:46:24.632725"
+  },
+  "weekly_report|2026-12-13t18_46_14_061319": {
+    "topic": "weekly_report",
+    "gist": "Одна пробіжка за тиждень — слабке місце, через яке тренд бігу просідає. Завтра на ранковій зміні графік щільний, тому заклади 25 хвилин легкої пробіжки у вівтор",
+    "ts": "2026-12-13T18:46:14.061319"
+  },
+  "action_detect|2026-12-13t18_46_02_616543": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T18:46:02.616543"
+  },
+  "action_detect|2026-12-13t18_45_51_500199": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
+    "ts": "2026-12-13T18:45:51.500199"
+  },
+  "action_detect|2026-12-13t18_45_40_423522": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T18:45:40.423522"
+  },
+  "action_detect|2026-12-13t18_45_29_519298": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз звичок Олега та його минулих дій, без конкр",
+    "ts": "2026-12-13T18:45:29.519298"
+  },
   "action_detect|2026-12-13t18_45_18_574935": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -263,40 +298,5 @@
     "topic": "healthideas/truthfix",
     "gist": "Тренд кроків падає (-5696.4) за останні 7 днів, зараз лише 1660 кроків. Цього недостатньо для цілі.  Прогуляйся 20–30 хвилин у спокійному темпі. Це допоможе тро",
     "ts": "2026-12-13T15:01:11.593700"
-  },
-  "healthideas|2026-12-13t15_01_00_061722": {
-    "topic": "healthideas",
-    "gist": "Оцінка дня — 60. Тренд кроків падає (-5696.4) за останні 7 днів, зараз лише 1660 кроків. Це нижче норми, і варто було б це змінити.  Прогуляйся 20–30 хвилин у с",
-    "ts": "2026-12-13T15:01:00.061722"
-  },
-  "selfact|2026-12-13t14_46_57_003192": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
-    "ts": "2026-12-13T14:46:57.003192"
-  },
-  "action_detect|2026-12-13t14_34_01_341423": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T14:34:01.341423"
-  },
-  "msg_crypto_move_truthfix|2026-12-13t14_33_49_957629": {
-    "topic": "MSG_CRYPTO_MOVE/truthfix",
-    "gist": "Monero (XMR) продемонстрував значне зростання на +4.3% за останні 24 години, досягнувши позначки $343. Його тижневий приріст становить +20.7%. На тлі цього, Bit",
-    "ts": "2026-12-13T14:33:49.957629"
-  },
-  "msg_crypto_move|2026-12-13t14_33_35_976006": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "⚠️ Monero (XMR) показав вражаюче зростання на +5.4% за останні 24 години, досягнувши позначки $344.44, а його тижневий приріст становить +19.4%. Це виділяє XMR ",
-    "ts": "2026-12-13T14:33:35.976006"
-  },
-  "selfact|2026-12-13t14_31_14_465627": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
-    "ts": "2026-12-13T14:31:14.465627"
-  },
-  "email_ai_item|2026-12-13t14_28_33_769008": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист запрошує на безкоштовний онлайн-вебінар \\\"Jedna appka na všetko? WEXO SuperApp a Founders Pack\\\" сьогодні, 13 грудня 2026 року, о 20:00. Н",
-    "ts": "2026-12-13T14:28:33.769008"
   }
 }
