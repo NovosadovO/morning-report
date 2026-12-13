@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:39:19.057226+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "gx_note_9f89bf1bff"
-    },
-    {
       "ts": "2026-09-25T21:42:20.065273+00:00",
       "category": "ai_button",
       "question": "crypto",
@@ -14790,6 +14784,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-13T11:51:32.971080+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "sleep_7"
     }
   ]
 }
