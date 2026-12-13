@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-13t17_21_40_110701": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-13T17:21:40.110701"
+  },
+  "selfact|2026-12-13t17_06_30_955128": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"2",
+    "ts": "2026-12-13T17:06:30.955128"
+  },
   "healthai|2026-12-13t17_05_59_217268": {
     "topic": "healthai",
     "gist": "☀️ HRV 38.0 мс сьогодні — це прогрес для відновлення, хоч і значно менше середніх 52.4 мс за 7 днів. Сон поки що 7.0 год, але тренд тривалості зростає, що позит",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid",
     "ts": "2026-12-13T12:28:13.626813"
-  },
-  "action_detect|2026-12-13t12_16_07_349176": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T12:16:07.349176"
-  },
-  "action_detect|2026-12-13t12_15_56_434407": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T12:15:56.434407"
   }
 }
