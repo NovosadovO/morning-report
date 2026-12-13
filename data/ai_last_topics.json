@@ -1,4 +1,14 @@
 {
+  "openloop_promises|2026-12-13t05_21_49_725816": {
+    "topic": "openloop_promises",
+    "gist": "```json [   {     \"what\": \"надіслати відеофайл\",     \"to\": \"Oleg Novosadov <oleg.novosadov@nmb-minebea.com>\",     \"date\": null   } ] ```",
+    "ts": "2026-12-13T05:21:49.725816"
+  },
+  "email_ai_item|2026-12-13t05_14_01_616704": {
+    "topic": "email_ai_item",
+    "gist": "{ \"description\": \"Лист від LinkedIn сповіщає про вакансію Senior QA Automation Engineer - Consumer у компанії Kraken, яка знаходиться у Словаччині. Одержувач от",
+    "ts": "2026-12-13T05:14:01.616704"
+  },
   "selfact|2026-12-13t05_13_17_365678": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, нагадую, що сьогодні, 13 грудня, у тебе ранкова зміна на заводі",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-13T00:01:23.945371"
-  },
-  "action_detect|2026-12-13t00_01_12_947498": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T00:01:12.947498"
-  },
-  "action_detect|2026-12-13t00_01_01_935902": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-13T00:01:01.935902"
   }
 }
