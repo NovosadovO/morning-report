@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hcoach",
-      "what": "morning_plan",
-      "detail": "ранковий план здоров'я",
-      "module": "selfact",
-      "ts": "2026-12-08T07:01:24"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-13T16:26:02"
+    },
+    {
+      "kind": "notify",
+      "what": "Аналізи від Мароша Сівáка",
+      "detail": "Олеже, від Maroš Sivák <maros.sivak.sro@gmail.com> надійшли аналізи. Прикріплені документи з поплaтками та порожнє бланкове формуляр.",
+      "module": "selfact",
+      "ts": "2026-12-13T16:35:55"
     }
   ]
 }
