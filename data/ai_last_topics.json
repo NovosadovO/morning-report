@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-13t21_00_51_363503": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-13T21:00:51.363503"
+  },
   "people|2026-12-13t20_49_50_315678": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"medicalgroup@medicalgroup.sk\",     \"name\": \"Medicalgroup\",     \"relation\": \"сервіс\",     \"topics\": [       \"Результати крові\"     ],",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"2",
     "ts": "2026-12-13T17:06:30.955128"
-  },
-  "healthai|2026-12-13t17_05_59_217268": {
-    "topic": "healthai",
-    "gist": "☀️ HRV 38.0 мс сьогодні — це прогрес для відновлення, хоч і значно менше середніх 52.4 мс за 7 днів. Сон поки що 7.0 год, але тренд тривалості зростає, що позит",
-    "ts": "2026-12-13T17:05:59.217268"
   }
 }
