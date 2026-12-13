@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:32:23.804766+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_spray"
-    },
-    {
       "ts": "2026-09-25T21:39:19.057226+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14790,6 +14784,12 @@
         "kind": "reminder",
         "date": "2026-12-13"
       }
+    },
+    {
+      "ts": "2026-12-13T11:51:24.067397+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
