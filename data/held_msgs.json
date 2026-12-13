@@ -1,3 +1,43 @@
 {
-  "items": []
+  "items": [
+    {
+      "ts": "2026-12-13T21:15:54.648109",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Deutsche Telekom наймає: DevOps Engineer Professional (m/f/d) Industri»\n\n<i>«Сповіщення про вакансії в Košice            \r\nDevOps Engineer Professional (m/f/d) Industrial AI Cloud + 5,000 € Sign On Bonus (NVIDIA on Linux/Ubuntu)\r\nDeutsche Telekom\r\nKošice\r\n\r\nЦя компанія активно наймає персонал\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4501731339/?tracking...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_87166"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_87166"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_87166"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_87166"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_87166"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_87166"
+            }
+          ]
+        ]
+      }
+    }
+  ]
 }
