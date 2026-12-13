@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-13t09_00_40_025517": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-13T09:00:40.025517"
+  },
   "selfact|2026-12-13t08_51_35_035557": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
@@ -293,10 +298,5 @@
     "topic": "healthai",
     "gist": "🏃‍♂️ Ваш пульс спокою зараз 52 уд/хв, що вище за вашу норму за останні 14 днів (48 уд/хв). ⚡️ Body Battery наразі 17/100, це означає, що ваш рівень виснаження в",
     "ts": "2026-12-13T03:54:04.921804"
-  },
-  "openloop_promises|2026-12-13t03_51_31_309724": {
-    "topic": "openloop_promises",
-    "gist": "```json [   {     \"what\": \"надіслати відеофайл IMG_3926\",     \"to\": \"Oleg Novosadov <oleg.novosadov@nmb-minebea.com>\",     \"date\": null   } ] ```",
-    "ts": "2026-12-13T03:51:31.309724"
   }
 }
