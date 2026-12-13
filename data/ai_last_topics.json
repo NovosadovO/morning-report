@@ -1,4 +1,14 @@
 {
+  "deadlines|2026-12-13t07_20_35_973514": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-13T07:20:35.973514"
+  },
+  "selfact|2026-12-13t07_17_40_591049": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Олег, переглянь їх, будь ласка.\",",
+    "ts": "2026-12-13T07:17:40.591049"
+  },
   "email_ai_item|2026-12-13t07_14_07_183890": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Executive Assistant - Receptionist\\\" в Minebea AccessSolutions Europe та \\\"Junior Busi",
@@ -288,15 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-13T02:21:11.021650"
-  },
-  "selfact|2026-12-13t02_06_19_446534": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date",
-    "ts": "2026-12-13T02:06:19.446534"
-  },
-  "bills|2026-12-13t02_06_06_182336": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"PZ 6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-13T02:06:06.182336"
   }
 }
