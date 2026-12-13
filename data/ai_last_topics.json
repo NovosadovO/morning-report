@@ -1,4 +1,19 @@
 {
+  "bills|2026-12-13t16_06_36_723315": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-13T16:06:36.723315"
+  },
+  "healthai|2026-12-13t16_06_12_379356": {
+    "topic": "healthai",
+    "gist": "☀️ HRV 38.0 мс — сьогоднішній показник. 🏠 Вихідний сьогодні, а завтра — рання зміна о 06:00. ⚖️ Вага 84.8 кг (останній вимір 10.12) ще далеко від цілі 75 кг.",
+    "ts": "2026-12-13T16:06:12.379356"
+  },
+  "selfact|2026-12-13t16_05_04_936569": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-13T16:05:04.936569"
+  },
   "healthai|2026-12-13t16_02_22_311736": {
     "topic": "healthai",
     "gist": "HRV 38.0 мс сьогодні — це позитивна динаміка, яка вказує на поступове відновлення, хоча й нижче середнього за тиждень (52.4 мс). Сон поки що 7.0 год, але тренд ",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень та збереженої інформації про Ол",
     "ts": "2026-12-13T12:01:05.571499"
-  },
-  "action_detect|2026-12-13t12_00_54_552829": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T12:00:54.552829"
-  },
-  "action_detect|2026-12-13t12_00_43_505253": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T12:00:43.505253"
-  },
-  "action_detect|2026-12-13t12_00_32_543220": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Запропонувати Олегу поїсти під час зміни, щоб уникнут",
-    "ts": "2026-12-13T12:00:32.543220"
   }
 }
