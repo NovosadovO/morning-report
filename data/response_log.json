@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:31:20.041832+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_run"
-    },
-    {
       "ts": "2026-09-25T21:31:46.016703+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14770,6 +14764,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити повідомлення від KOOPERATIVA",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "ts": "2026-12-13T03:00:29.692180+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити сповіщення від KOOPERATIVA",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-13"
