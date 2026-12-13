@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-13t19_59_06_317305": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"8",
+    "ts": "2026-12-13T19:59:06.317305"
+  },
   "selfact|2026-12-13t19_43_16_635225": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-13T15:16:36.760087"
-  },
-  "action_detect|2026-12-13t15_16_25_898937": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Оплата квартири\", \"action_date\": \"2023-12-15\", \"action_time\": null, \"action_summary\": \"Оплатити квартиру до",
-    "ts": "2026-12-13T15:16:25.898937"
   }
 }
