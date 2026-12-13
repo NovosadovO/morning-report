@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-13t16_51_15_886102": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-13T16:51:15.886102"
+  },
   "selfact|2026-12-13t16_35_44_522699": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-13T12:15:45.353004"
-  },
-  "selfact|2026-12-13t12_12_33_737440": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав підтвердження замовлення від Minebea Benefity на 500.00 балів для Ticket Restaurant на карті Edenred",
-    "ts": "2026-12-13T12:12:33.737440"
   }
 }
