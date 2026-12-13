@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-07",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-07T19:46:41"
-    },
-    {
       "kind": "hcoach",
       "what": "full_report",
       "detail": "повна аналітика здоров'я",
@@ -2799,6 +2792,13 @@
       "detail": "У календарі на 15.12 зазначено: \"Сплатити квартиру; 08:00 Оплатити квартиру — €500\".",
       "module": "selfact",
       "ts": "2026-12-13T10:09:19"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-13",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-13T10:24:47"
     }
   ]
 }
