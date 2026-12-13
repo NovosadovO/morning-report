@@ -298,5 +298,10 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-12T20:01:14.119574"
+  },
+  "selfact|2026-12-13t01_20_02_975619": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Виплатити квартиру\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно сплатити за квартиру.\",     \"date",
+    "ts": "2026-12-13T01:20:02.975619"
   }
 }
