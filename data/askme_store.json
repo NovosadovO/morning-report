@@ -5186,5 +5186,30 @@
       "tag": "report"
     },
     "ts": "2026-12-13T15:16:22.506182+00:00"
+  },
+  "2e329b6934": {
+    "key": "q| well informed how long can you leave food out for",
+    "q": "▫️ Well Informed: How long can you leave food out for?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Poradce zákaznickej podpory s maďarčinou a slovenčinou  — Сповіщення про вакансії Link\n▫️ ⏰ Posledné hodiny zliav a garantované doručenie do Vian — Katka Luhanová z Katea.sk\n▫",
+      "tag": "report"
+    },
+    "ts": "2026-12-13T15:16:30.745845+00:00"
   }
 }
