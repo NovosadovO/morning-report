@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:23:59.287569+00:00",
-      "category": "confirm",
-      "question": "gate_dl_skip: 📌 ДЕДЛАЙН У ПОШТІ — ТЕРМІН",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-25T21:24:07.848163+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14761,6 +14755,15 @@
       "extra": {
         "kind": "reminder",
         "date": "2026-12-13"
+      }
+    },
+    {
+      "ts": "2026-12-13T01:20:37.007150+00:00",
+      "category": "deadline_found",
+      "question": "Обов'язкове страхування авто — наступний період",
+      "answer": "2026-12-13",
+      "extra": {
+        "kind": "insurance"
       }
     }
   ]
