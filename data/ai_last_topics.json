@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-13t10_40_39_062880": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що 15 грудня потрібно сплатити квартиру на суму €500.\",     \"",
+    "ts": "2026-12-13T10:40:39.062880"
+  },
+  "action_detect|2026-12-13t10_35_35_421271": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-13T10:35:35.421271"
+  },
   "msg_event_soon|2026-12-13t10_35_23_540030": {
     "topic": "MSG_EVENT_SOON",
     "gist": "⏰ 06:00 – ранкова зміна на Minebea Mitsumi стартувала. Ти на роботі, тому зосередься на завданнях зміни. Зверни увагу на лист від **Vercel** щодо \"Preview deplo",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-13T06:01:33.197883"
-  },
-  "action_detect|2026-12-13t06_01_22_075172": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T06:01:22.075172"
-  },
-  "action_detect|2026-12-13t06_01_11_166312": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Оле",
-    "ts": "2026-12-13T06:01:11.166312"
   }
 }
