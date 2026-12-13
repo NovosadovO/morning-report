@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-13t05_29_03_585673": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.12 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
+    "ts": "2026-12-13T05:29:03.585673"
+  },
   "openloop_promises|2026-12-13t05_21_49_725816": {
     "topic": "openloop_promises",
     "gist": "```json [   {     \"what\": \"надіслати відеофайл\",     \"to\": \"Oleg Novosadov <oleg.novosadov@nmb-minebea.com>\",     \"date\": null   } ] ```",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізів крові. Можеш переглянути їх у листуванні.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"",
     "ts": "2026-12-13T00:01:38.317186"
-  },
-  "action_detect|2026-12-13t00_01_23_945371": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T00:01:23.945371"
   }
 }
