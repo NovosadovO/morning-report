@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:24:07.848163+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dl_skip_e6d70552a6"
-    },
-    {
       "ts": "2026-09-25T21:24:07.848389+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14764,6 +14758,16 @@
       "answer": "2026-12-13",
       "extra": {
         "kind": "insurance"
+      }
+    },
+    {
+      "ts": "2026-12-13T01:30:27.553162+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту від Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
       }
     }
   ]
