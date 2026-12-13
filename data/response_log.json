@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-25T21:24:07.848389+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_4fca91c662"
-    },
-    {
       "ts": "2026-09-25T21:31:06.591573+00:00",
       "category": "mood",
       "question": "Оцінка настрою",
@@ -14765,6 +14759,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту від Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "ts": "2026-12-13T01:30:32.751869+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Переглянути результати аналізів",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-13"
