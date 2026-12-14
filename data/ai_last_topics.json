@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-14t16_55_04_674018": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що завтра, 15.12, потрібно оплатити квартиру на суму €500.\",     \"da",
+    "ts": "2026-12-14T16:55:04.674018"
+  },
+  "selfact|2026-12-14t16_38_51_745645": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Олеже, нагадую, що завтра, 15 грудня, потрібно оплатити квартиру. Сума стан",
+    "ts": "2026-12-14T16:38:51.745645"
+  },
+  "action_detect|2026-12-14t16_38_29_145510": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-14T16:38:29.145510"
+  },
   "msg_event_soon|2026-12-14t16_38_12_558814": {
     "topic": "MSG_EVENT_SOON",
     "gist": "⏰ **16:37** — ти все ще на ранковій зміні на Minebea Mitsumi, яка триває до 18:00.  **Що взяти з собою/зфокусуватись:** *   **Снасті для роботи:** Продовжуй сте",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-14T12:01:00.355983"
-  },
-  "action_detect|2026-12-14t12_00_49_404032": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T12:00:49.404032"
-  },
-  "action_detect|2026-12-14t12_00_37_780880": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T12:00:37.780880"
-  },
-  "selfact|2026-12-14t11_54_22_747043": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав підтвердження замовлення на Minebea Benefity на 500.00 балів, що було придбано 10 грудня 2026 року.\"",
-    "ts": "2026-12-14T11:54:22.747043"
   }
 }
