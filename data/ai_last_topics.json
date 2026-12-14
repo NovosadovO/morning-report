@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-14t07_29_07_561051": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Повідомлення про оплату квартири\",     \"text\": \"Нагадую, що завтра, 15 грудня, потрібно сплатити за квартиру €",
+    "ts": "2026-12-14T07:29:07.561051"
+  },
   "deadlines|2026-12-14t07_21_09_489173": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є аналізом різних сфер життя користувача, в",
     "ts": "2026-12-13T21:02:27.525675"
-  },
-  "action_detect|2026-12-13t21_02_16_370780": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інформації п",
-    "ts": "2026-12-13T21:02:16.370780"
   }
 }
