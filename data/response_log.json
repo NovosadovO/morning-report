@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-26T11:53:38.855705+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "pm_skip_e76889869f"
-    },
-    {
       "ts": "2026-09-26T12:00:02.793121+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14761,6 +14755,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Відповісти на лист про результати аналізів",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-14"
+      }
+    },
+    {
+      "ts": "2026-12-14T07:30:39.797249+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути лист від Minebea Benefity",
       "extra": {
         "kind": "reply",
         "date": "2026-12-14"
