@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-08",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
-      "ts": "2026-12-08T21:19:24"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-08",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
-      "module": "qwsync",
       "ts": "2026-12-08T21:49:16"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-14T10:06:31"
+    },
+    {
+      "kind": "notify",
+      "what": "Не забудь, що завтра, 15 грудня, потрібно сплатити за кварти",
+      "detail": "Календар на 7 днів вказує на оплату квартири завтра.",
+      "module": "selfact",
+      "ts": "2026-12-14T10:22:32"
     }
   ]
 }
