@@ -1,4 +1,14 @@
 {
+  "deadlines|2026-12-14t13_21_40_464605": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-14T13:21:40.464605"
+  },
+  "email_ai_item|2026-12-14t13_15_00_025825": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист від LinkedIn сповіщає про вакансію Senior Software Engineer - React Native - Consumer в компанії Kraken, оскільки ви раніше ств",
+    "ts": "2026-12-14T13:15:00.025825"
+  },
   "selfact|2026-12-14t13_13_08_659964": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У вас є невиконана оплата квартири на 500 євро, термін якої настав 15 грудня.\",     \"why\": \"У календарі зазначе",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано стан фінансів, бігу, здоров'я, звичок,",
     "ts": "2026-12-14T09:03:56.139085"
-  },
-  "action_detect|2026-12-14t09_03_49_574703": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-14T09:03:49.574703"
-  },
-  "action_detect|2026-12-14t09_03_37_903728": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T09:03:37.903728"
   }
 }
