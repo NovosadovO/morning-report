@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-14t13_28_58_305872": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізу крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"n",
+    "ts": "2026-12-14T13:28:58.305872"
+  },
   "deadlines|2026-12-14t13_21_40_464605": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно сплатити за квартиру на суму €500.\"",
     "ts": "2026-12-14T09:04:22.584427"
-  },
-  "action_detect|2026-12-14t09_03_56_139085": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано стан фінансів, бігу, здоров'я, звичок,",
-    "ts": "2026-12-14T09:03:56.139085"
   }
 }
