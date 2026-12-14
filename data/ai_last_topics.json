@@ -1,4 +1,19 @@
 {
+  "deadlines|2026-12-14t04_21_03_342943": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-14T04:21:03.342943"
+  },
+  "bills|2026-12-14t04_07_06_117263": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-14T04:07:06.117263"
+  },
+  "selfact|2026-12-14t04_05_27_657813": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, твоя ранкова зміна на заводі починається о 05:00. Бажаю продуктивного дня",
+    "ts": "2026-12-14T04:05:27.657813"
+  },
   "openloop_promises|2026-12-14t04_05_04_654536": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-13T18:45:40.423522"
-  },
-  "action_detect|2026-12-13t18_45_29_519298": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз звичок Олега та його минулих дій, без конкр",
-    "ts": "2026-12-13T18:45:29.519298"
-  },
-  "action_detect|2026-12-13t18_45_18_574935": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T18:45:18.574935"
-  },
-  "selfact|2026-12-13t18_39_28_049732": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Зверніть увагу, що страховка на авто потребує перевірки. Залиш",
-    "ts": "2026-12-13T18:39:28.049732"
   }
 }
