@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "habit_yes_tea",
-      "label": "✅ Так",
-      "ts": "2026-11-06T22:38:02"
-    },
-    {
-      "t": "btn",
       "data": "habit_no_cardio_np",
       "label": "❌ Ні",
       "ts": "2026-11-06T22:38:07"
@@ -7199,6 +7193,12 @@
       "data": "rx_done_d5ccf476da",
       "label": "✅ Зробив",
       "ts": "2026-12-14T07:49:06"
+    },
+    {
+      "t": "btn",
+      "data": "pa_skip_d02f057b47",
+      "label": "❌ Не треба",
+      "ts": "2026-12-14T07:49:09"
     }
   ]
 }
