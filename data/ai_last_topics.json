@@ -1,4 +1,34 @@
 {
+  "selfact|2026-12-14t12_09_54_575741": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що завтра, 15 грудня, потрібно сплатити за квартиру на суму €500.\",  ",
+    "ts": "2026-12-14T12:09:54.575741"
+  },
+  "bills|2026-12-14t12_07_55_583498": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-14T12:07:55.583498"
+  },
+  "healthai|2026-12-14t12_05_44_907274": {
+    "topic": "healthai",
+    "gist": "☀️ HRV за ніч: 56 мс, що вище за середнє за тиждень (53.6 мс) та за останні 14 днів (52.0 мс), свідчить про гарне відновлення. Незважаючи на це, вага 84.8 кг, о",
+    "ts": "2026-12-14T12:05:44.907274"
+  },
+  "action_detect|2026-12-14t12_01_11_533130": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-14T12:01:11.533130"
+  },
+  "action_detect|2026-12-14t12_01_00_355983": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-14T12:01:00.355983"
+  },
+  "action_detect|2026-12-14t12_00_49_404032": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-14T12:00:49.404032"
+  },
   "action_detect|2026-12-14t12_00_37_780880": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -268,55 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"",
     "ts": "2026-12-14T08:31:34.405008"
-  },
-  "selfact|2026-12-14t08_15_53_219778": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно сплатити за квартиру на суму €500.\"",
-    "ts": "2026-12-14T08:15:53.219778"
-  },
-  "bills|2026-12-14t08_07_30_581813": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-14T08:07:30.581813"
-  },
-  "healthai|2026-12-14t08_05_31_725541": {
-    "topic": "healthai",
-    "gist": "☀️ HRV за ніч: 56 мс, що вище за середнє за тиждень (53.6 мс) і за останні 14 днів (52.0 мс), це гарний показник відновлення. На ранковій зміні ти активно рухає",
-    "ts": "2026-12-14T08:05:31.725541"
-  },
-  "action_detect|2026-12-14t08_00_25_608696": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Сплатити квартиру\", \"action_date\": \"2020-12-15\", \"action_time\": \"01:00\", \"action_summary\": \"Сплатити квартиру 15.12",
-    "ts": "2026-12-14T08:00:25.608696"
-  },
-  "selfact|2026-12-14t08_00_02_153371": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Добрий ранок, Олеже! Сьогодні, 14 грудня, ти працюєш на ранковій зміні. Не забудь про план харчування та активн",
-    "ts": "2026-12-14T08:00:02.153371"
-  },
-  "selfact|2026-12-14t07_44_17_092403": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Олеже, нагадую, що завтра, 15 грудня, потрібно сплатити за квар",
-    "ts": "2026-12-14T07:44:17.092403"
-  },
-  "healthai|2026-12-14t12_05_44_907274": {
-    "topic": "healthai",
-    "gist": "☀️ HRV за ніч: 56 мс, що вище за середнє за тиждень (53.6 мс) та за останні 14 днів (52.0 мс), свідчить про гарне відновлення. Незважаючи на це, вага 84.8 кг, о",
-    "ts": "2026-12-14T12:05:44.907274"
-  },
-  "action_detect|2026-12-14t12_01_11_533130": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-14T12:01:11.533130"
-  },
-  "action_detect|2026-12-14t12_01_00_355983": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T12:01:00.355983"
-  },
-  "action_detect|2026-12-14t12_00_49_404032": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T12:00:49.404032"
   }
 }
