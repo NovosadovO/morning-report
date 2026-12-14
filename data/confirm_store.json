@@ -22513,7 +22513,24 @@
     "action": "calrem_skip",
     "pid": "planner_1797275831327",
     "subject": "Лікар",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 132319,
+        "kb": [
+          [
+            {
+              "text": "✅ Поставити",
+              "callback_data": "calrem_add_planner_1797275831327"
+            },
+            {
+              "text": "❌ Не треба",
+              "callback_data": "calrem_skip_planner_1797275831327"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-14T20:17:47.040096+00:00"
   }
 }
