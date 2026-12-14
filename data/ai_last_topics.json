@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-14t04_45_46_854313": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є аналізом попередніх розмов та дій",
+    "ts": "2026-12-14T04:45:46.854313"
+  },
   "selfact|2026-12-14t04_37_22_326321": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, сьогодні, 14 грудня, у тебе ранкова зміна на заводі, яка починається о 05:00. Не запізнись!\",     \"why\": ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Ставати на ваги щоранку\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Ставати на ваги щоранку і за",
     "ts": "2026-12-13T19:00:48.808300"
-  },
-  "weekly_review|2026-12-13t19_00_07_401889": {
-    "topic": "weekly_review",
-    "gist": "```json {   \"review\": \"🏁 ЯК ПРОЙШОВ ТИЖДЕНЬ (06.12 – 13.12.2026)\\n\\nПривіт, Олеже! Давай розберемо, як минув цей тиждень.\\n\\n🏃 **Біг:** Цього тижня ти зробив 1 ",
-    "ts": "2026-12-13T19:00:07.401889"
   }
 }
