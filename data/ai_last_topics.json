@@ -1,4 +1,9 @@
 {
+  "hcoach|2026-12-14t20_00_34_387755": {
+    "topic": "hcoach",
+    "gist": "Олеже, давай розберемось, що зараз відбувається з твоїм тілом та як це впливає на досягнення цілі 75 кг.  **1. Головне: стан здоров'я**  Наразі твій організм де",
+    "ts": "2026-12-14T20:00:34.387755"
+  },
   "selfact|2026-12-14t19_47_18_697320": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Також є лист з підтвердженн",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-14T15:02:09.648625"
-  },
-  "action_detect|2026-12-14t15_01_57_800453": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-14T15:01:57.800453"
   }
 }
