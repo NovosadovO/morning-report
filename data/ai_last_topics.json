@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-14t14_16_22_935787": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав результати твоїх аналізів крові. Зверни увагу на лист від medicalgroup@medicalgroup.sk.\",     \"m",
+    "ts": "2026-12-14T14:16:22.935787"
+  },
+  "bills|2026-12-14t14_08_04_203523": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-14T14:08:04.203523"
+  },
   "healthai|2026-12-14t14_06_01_647941": {
     "topic": "healthai",
     "gist": "☀️ HRV за ніч: 56 мс — чудовий показник відновлення, вищий за середнє за тиждень (53.6 мс). Поки що зафіксовано 7.0 год сну, тренд зростає (+0.6 год) за останні",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-14T09:16:40.311075"
-  },
-  "action_detect|2026-12-14t09_16_29_313278": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T09:16:29.313278"
-  },
-  "action_detect|2026-12-14t09_16_18_475666": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Сплатити квартиру\", \"action_date\": \"2023-12-15\", \"action_time\": null, \"action_summary\": \"15 грудня потрібно сплатит",
-    "ts": "2026-12-14T09:16:18.475666"
   }
 }
