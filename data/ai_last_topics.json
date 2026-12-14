@@ -1,4 +1,29 @@
 {
+  "bills|2026-12-14t06_07_19_910483": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-14T06:07:19.910483"
+  },
+  "action_detect|2026-12-14t06_01_19_611088": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про 7 непрочитаних листів та ост",
+    "ts": "2026-12-14T06:01:19.611088"
+  },
+  "action_detect|2026-12-14t06_01_07_302816": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-14T06:01:07.302816"
+  },
+  "action_detect|2026-12-14t06_00_57_221704": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-14T06:00:57.221704"
+  },
+  "proactive_actions|2026-12-14t06_00_22_633077": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, завтра 15 грудня, потрі",
+    "ts": "2026-12-14T06:00:22.633077"
+  },
   "selfact|2026-12-14t05_55_35_458399": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Початок ранкової зміни\",     \"text\": \"Олеже, зараз 05:55, а твоя ранкова зміна на заводі почалася о 05:00. Ти ",
@@ -273,35 +298,5 @@
     "topic": "bills",
     "gist": "[]",
     "ts": "2026-12-13T20:06:45.979964"
-  },
-  "healthai|2026-12-13t20_05_08_769544": {
-    "topic": "healthai",
-    "gist": "⚡️ HRV 38.0 мс сьогодні — це крок до відновлення, але значно менше за середнє за 7 днів (52.4 мс). • Тренд кроків падає (-4938.6). • Вага 84.8 кг — вимір від 10",
-    "ts": "2026-12-13T20:05:08.769544"
-  },
-  "action_detect|2026-12-13t20_01_24_372856": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про інтервальне голодування 16:8,",
-    "ts": "2026-12-13T20:01:24.372856"
-  },
-  "healthideas|2026-12-13t20_01_00_714584": {
-    "topic": "healthideas",
-    "gist": "Вага 84.8 кг зафіксована 3 дні тому, 10.12, і досі залишається стабільною, з трендом зростання +0.1 кг за тиждень. Щоб досягти цілі 75 кг, тобі потрібно скинути",
-    "ts": "2026-12-13T20:01:00.714584"
-  },
-  "action_detect|2026-12-13t20_00_54_437298": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цього тижня записів не було. Спробуй відповід",
-    "ts": "2026-12-13T20:00:54.437298"
-  },
-  "assistant|2026-12-13t20_00_49_480728": {
-    "topic": "assistant",
-    "gist": "Олеже, завтрашній день починається рано: планування о 01:00 та ранкова зміна о 06:00. Добре відпочинь сьогодні, щоб мати сили та бути готовим до всього!",
-    "ts": "2026-12-13T20:00:49.480728"
-  },
-  "proactive_actions|2026-12-14t06_00_22_633077": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, завтра 15 грудня, потрі",
-    "ts": "2026-12-14T06:00:22.633077"
   }
 }
