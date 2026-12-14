@@ -298,5 +298,25 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Олеже, нагадую, що завтра, 15 грудня, потрібно сплатити за квар",
     "ts": "2026-12-14T07:44:17.092403"
+  },
+  "healthai|2026-12-14t12_05_44_907274": {
+    "topic": "healthai",
+    "gist": "☀️ HRV за ніч: 56 мс, що вище за середнє за тиждень (53.6 мс) та за останні 14 днів (52.0 мс), свідчить про гарне відновлення. Незважаючи на це, вага 84.8 кг, о",
+    "ts": "2026-12-14T12:05:44.907274"
+  },
+  "action_detect|2026-12-14t12_01_11_533130": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-14T12:01:11.533130"
+  },
+  "action_detect|2026-12-14t12_01_00_355983": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-14T12:01:00.355983"
+  },
+  "action_detect|2026-12-14t12_00_49_404032": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-14T12:00:49.404032"
   }
 }
