@@ -1,15 +1,15 @@
 {
   "recent": [
-    "hr_avg",
     "sleep_hours",
     "stress",
     "hrv",
     "hr_avg",
-    "steps"
+    "steps",
+    "stress"
   ],
   "last": {
-    "field": "steps",
-    "day": "2026-12-13",
-    "z": -2.24
+    "field": "stress",
+    "day": "2026-12-14",
+    "z": 2.1
   }
 }
