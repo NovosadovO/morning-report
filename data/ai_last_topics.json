@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-14t07_21_09_489173": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-14T07:21:09.489173"
+  },
   "selfact|2026-12-14t07_13_23_507757": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про роботу\",     \"text\": \"Олеже, сьогодні, 14 грудня, ти працюєш на ранковій зміні.\",     \"why\": \"",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інформації п",
     "ts": "2026-12-13T21:02:16.370780"
-  },
-  "action_detect|2026-12-13t21_02_05_354265": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T21:02:05.354265"
   }
 }
