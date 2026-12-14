@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-14t09_42_22_458713": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від TREND.sk через LinkedIn містить статтю про останню пораду Воррена Баффета щодо інвестицій та аналізує, як мільйони людей, включно зі с",
+    "ts": "2026-12-14T09:42:22.458713"
+  },
   "selfact|2026-12-14t09_34_44_836025": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримано результати аналізу крові. Потрібно ознайомитись.\",     \"mail_uid\": \"86174\"   },   {     \"type\":",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-14T06:01:07.302816"
-  },
-  "action_detect|2026-12-14t06_00_57_221704": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-14T06:00:57.221704"
   }
 }
