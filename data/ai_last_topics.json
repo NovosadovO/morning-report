@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-15t00_00_55_511729": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T00:00:55.511729"
+  },
   "selfact|2026-12-14t23_56_46_292217": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що 15 грудня потрібно оплатити квартиру на суму €500.\",     \"date\"",
@@ -293,10 +298,5 @@
     "topic": "defi_digest",
     "gist": "За останні 24 години ринок DeFi демонструє значну волатильність, про що свідчить вражаюче зростання Nexus BTC на 45.4% та суттєве падіння Drift Staked SOL на 12",
     "ts": "2026-12-14T18:15:48.976500"
-  },
-  "selfact|2026-12-14t18_12_44_709016": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є неоплачений рахунок від GASTROMILA, spol. s r.o. на суму 4680.00 EUR (рахунок B2026046).\",     \"why\": ",
-    "ts": "2026-12-14T18:12:44.709016"
   }
 }
