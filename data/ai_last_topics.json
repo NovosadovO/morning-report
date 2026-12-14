@@ -1,4 +1,24 @@
 {
+  "bills|2026-12-15t00_09_38_287684": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": null,     \"currency\": null,     \"invoice_no\": \"6641172176\",     \"due\": null,     \"a",
+    "ts": "2026-12-15T00:09:38.287684"
+  },
+  "proactive_actions|2026-12-15t00_01_51_504649": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Сплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, сьогодні 15 грудня, а ц",
+    "ts": "2026-12-15T00:01:51.504649"
+  },
+  "action_detect|2026-12-15t00_01_17_474775": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збережених даних про Ол",
+    "ts": "2026-12-15T00:01:17.474775"
+  },
+  "action_detect|2026-12-15t00_01_13_511352": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T00:01:13.511352"
+  },
   "action_detect|2026-12-15t00_00_55_511729": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -278,25 +298,5 @@
     "topic": "proactive_ai",
     "gist": "Привіт! Як пройшла рання зміна? Сподіваюся, все добре. Встиг щось перекусити після роботи?",
     "ts": "2026-12-14T18:44:26.475768"
-  },
-  "selfact|2026-12-14t18_43_56_731866": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку авто\",     \"text\": \"Олеже, нагадую, що тобі потрібно перевірити стан страховк",
-    "ts": "2026-12-14T18:43:56.731866"
-  },
-  "selfact|2026-12-14t18_27_50_692940": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"8617",
-    "ts": "2026-12-14T18:27:50.692940"
-  },
-  "action_detect|2026-12-14t18_15_58_445414": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Оплатити комуналку\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Завтра висітиме комуналка",
-    "ts": "2026-12-14T18:15:58.445414"
-  },
-  "defi_digest|2026-12-14t18_15_48_976500": {
-    "topic": "defi_digest",
-    "gist": "За останні 24 години ринок DeFi демонструє значну волатильність, про що свідчить вражаюче зростання Nexus BTC на 45.4% та суттєве падіння Drift Staked SOL на 12",
-    "ts": "2026-12-14T18:15:48.976500"
   }
 }
