@@ -1,4 +1,9 @@
 {
+  "market_insight|2026-12-14t09_59_18_578972": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"<b>NEAR</b> досяг нового мінімуму за 30 днів, ціна $2.4895, що є низьким показником порівняно з діапазоном (2% від мін.). Зміна за 24 год (",
+    "ts": "2026-12-14T09:59:18.578972"
+  },
   "selfact|2026-12-14t09_50_16_226403": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові. Рекомендую переглянути їх.\",     \"mail_uid\": \"86174\"   },   {     \"type\"",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
     "ts": "2026-12-14T06:07:19.910483"
-  },
-  "action_detect|2026-12-14t06_01_19_611088": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Повідомлення про 7 непрочитаних листів та ост",
-    "ts": "2026-12-14T06:01:19.611088"
   }
 }
