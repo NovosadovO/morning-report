@@ -1042,14 +1042,13 @@
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Результати аналізів",
-      "Аналіз крові"
+      "Результати аналізів крові"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Переглянути результати аналізу крові.",
-    "ping_in_days": -1,
+    "next_step": "Переглянути результати аналізів крові.",
+    "ping_in_days": 7,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
