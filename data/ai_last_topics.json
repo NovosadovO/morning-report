@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-14t04_37_22_326321": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, сьогодні, 14 грудня, у тебе ранкова зміна на заводі, яка починається о 05:00. Не запізнись!\",     \"why\": ",
+    "ts": "2026-12-14T04:37:22.326321"
+  },
+  "action_detect|2026-12-14t04_31_41_162349": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-14T04:31:41.162349"
+  },
+  "msg_event_soon_truthfix|2026-12-14t04_31_30_649890": {
+    "topic": "MSG_EVENT_SOON/truthfix",
+    "gist": "⏰ **04:30** — попереду ранкова зміна на Minebea Mitsumi.  Зібратися з силами допоможе **одяг для роботи**, **власний обід** та **вода**.  Під час зміни зосередь",
+    "ts": "2026-12-14T04:31:30.649890"
+  },
+  "msg_event_soon|2026-12-14t04_31_20_034479": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "⏰ **04:30** — попереду ранкова зміна на Minebea Mitsumi.  Головне зараз — зібратися. З собою: **одяг для роботи**, **власний обід** (щоб не витрачати час на пош",
+    "ts": "2026-12-14T04:31:20.034479"
+  },
+  "action_detect|2026-12-14t04_30_41_925054": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити квартиру\",   \"action_date\": \"2023-12-14\",   \"action_time\": null,   \"action_summary\": \"Завтра ",
+    "ts": "2026-12-14T04:30:41.925054"
+  },
   "proactive_actions|2026-12-14t04_30_21_725193": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, завтра, 15 грудня, потр",
@@ -273,30 +298,5 @@
     "topic": "weekly_review",
     "gist": "```json {   \"review\": \"🏁 ЯК ПРОЙШОВ ТИЖДЕНЬ (06.12 – 13.12.2026)\\n\\nПривіт, Олеже! Давай розберемо, як минув цей тиждень.\\n\\n🏃 **Біг:** Цього тижня ти зробив 1 ",
     "ts": "2026-12-13T19:00:07.401889"
-  },
-  "openloop_promises|2026-12-13t18_58_13_419049": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-13T18:58:13.419049"
-  },
-  "selfact|2026-12-13t18_55_40_660336": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про оплату страхового полісу P",
-    "ts": "2026-12-13T18:55:40.660336"
-  },
-  "action_detect|2026-12-13t18_46_24_632725": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Легка пробіжка\",   \"action_date\": \"2020-12-15\",   \"action_time\": null,   \"action_summary\": \"Закласти 2",
-    "ts": "2026-12-13T18:46:24.632725"
-  },
-  "weekly_report|2026-12-13t18_46_14_061319": {
-    "topic": "weekly_report",
-    "gist": "Одна пробіжка за тиждень — слабке місце, через яке тренд бігу просідає. Завтра на ранковій зміні графік щільний, тому заклади 25 хвилин легкої пробіжки у вівтор",
-    "ts": "2026-12-13T18:46:14.061319"
-  },
-  "action_detect|2026-12-13t18_46_02_616543": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T18:46:02.616543"
   }
 }
