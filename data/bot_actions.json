@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-08",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
-      "module": "qwsync",
-      "ts": "2026-12-08T19:48:13"
-    },
-    {
       "kind": "hcoach",
       "what": "full_report",
       "detail": "повна аналітика здоров'я",
@@ -2799,6 +2792,13 @@
       "detail": "Знайдено заплановане нагадування про підтвердження Revolut, яке має відбутися 21 жовтня о 09:00.",
       "module": "selfact",
       "ts": "2026-12-14T09:19:40"
+    },
+    {
+      "kind": "notify",
+      "what": "Важливе сповіщення про стрижку",
+      "detail": "Знайдено заплановане нагадування про стрижку у Yevhenii, яка має відбутися 20 жовтня о 14:00.",
+      "module": "selfact",
+      "ts": "2026-12-14T09:19:46"
     }
   ]
 }
