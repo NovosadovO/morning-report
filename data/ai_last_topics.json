@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-14t17_05_57_099827": {
+    "topic": "healthai",
+    "gist": "☀️ HRV за ніч 56 мс — чудовий показник відновлення, вищий за середнє за тиждень (53.6 мс) та за останні 14 днів (52.0 мс), що позитивно впливає на організм. Ваш",
+    "ts": "2026-12-14T17:05:57.099827"
+  },
   "selfact|2026-12-14t16_55_04_674018": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що завтра, 15.12, потрібно оплатити квартиру на суму €500.\",     \"da",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-14T12:01:11.533130"
-  },
-  "action_detect|2026-12-14t12_01_00_355983": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T12:01:00.355983"
   }
 }
