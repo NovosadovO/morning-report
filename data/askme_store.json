@@ -5904,5 +5904,30 @@
       "tag": "report"
     },
     "ts": "2026-12-14T21:01:43.792589+00:00"
+  },
+  "d2333b6ef3": {
+    "key": "q|  is the fix back in",
+    "q": "▫️ 🟪 Is the fix back in?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ 🟪 Is the fix back in? — The Breakdown\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment f",
+      "tag": "report"
+    },
+    "ts": "2026-12-15T00:16:07.231275+00:00"
   }
 }
