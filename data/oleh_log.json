@@ -2,12 +2,6 @@
   "items": [
     {
       "t": "btn",
-      "data": "rx_close_ed03bc5aba",
-      "label": "👌 Прийняв",
-      "ts": "2026-11-06T22:40:21"
-    },
-    {
-      "t": "btn",
       "data": "rx_later_ed03bc5aba",
       "label": "⏰ Пізніше",
       "ts": "2026-11-06T22:40:22"
@@ -7199,6 +7193,12 @@
       "data": "habit_yes_vitamins",
       "label": "✅ Так",
       "ts": "2026-12-14T12:10:17"
+    },
+    {
+      "t": "btn",
+      "data": "rx_useful_db6c873e19",
+      "label": "💡 Корисно",
+      "ts": "2026-12-14T12:10:39"
     }
   ]
 }
