@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-26T18:47:14.981138+00:00",
-      "category": "deadline_found",
-      "question": "Відновлення виведення USDT на Bitget",
-      "answer": "2026-09-30",
-      "extra": {
-        "kind": "other"
-      }
-    },
-    {
       "ts": "2026-09-26T18:47:56.732205+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14771,6 +14762,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_invest"
+    },
+    {
+      "ts": "2026-12-15T00:01:55.536935+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Сплатити квартиру",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-15"
+      }
     }
   ]
 }
