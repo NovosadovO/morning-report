@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-12-14t04_30_21_725193": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, завтра, 15 грудня, потр",
+    "ts": "2026-12-14T04:30:21.725193"
+  },
+  "selfact|2026-12-14t04_21_25_328602": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олег, у тебе ранкова зміна сьогодні о 05:00. Зараз 04:21, тобі варто готуватися.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 14.1",
+    "ts": "2026-12-14T04:21:25.328602"
+  },
   "deadlines|2026-12-14t04_21_03_342943": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-13T18:46:02.616543"
-  },
-  "action_detect|2026-12-13t18_45_51_500199": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Доваленка під монітором\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотуват",
-    "ts": "2026-12-13T18:45:51.500199"
-  },
-  "action_detect|2026-12-13t18_45_40_423522": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-13T18:45:40.423522"
   }
 }
