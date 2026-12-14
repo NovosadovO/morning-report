@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-26T12:07:58.294032+00:00",
-      "category": "confirm",
-      "question": "calrem_skip: Вирішити прострочені дедлайни",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-26T12:08:02.874764+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14769,6 +14763,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_91f1246d40"
+    },
+    {
+      "ts": "2026-12-14T08:23:15.692845+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_aeae5ba2d6"
     }
   ]
 }
