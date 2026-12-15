@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-15t21_00_41_466824": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T21:00:41.466824"
+  },
+  "selfact|2026-12-15t20_57_19_732870": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Minebea Benefity\",     \"text\": \"Отримано підтвердження замовлення на Minebea Benefity на сум",
+    "ts": "2026-12-15T20:57:19.732870"
+  },
   "openloop_promises|2026-12-15t20_54_24_571568": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це інформаційний лист від LinkedIn про спільноту \\\"Technology Leadership Community\\\". У листі перераховуються теми, які обговорюються в спільно",
     "ts": "2026-12-15T15:50:19.031004"
-  },
-  "selfact|2026-12-15t15_45_43_686357": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно сплатити квартиру на суму €500.\",   ",
-    "ts": "2026-12-15T15:45:43.686357"
-  },
-  "action_detect|2026-12-15t15_37_13_276385": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Зустріч 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотув",
-    "ts": "2026-12-15T15:37:13.276385"
   }
 }
