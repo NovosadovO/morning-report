@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T04:30:20.856626+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Соляр: 7-й дім (Партнерство)",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-27"
-      }
-    },
-    {
       "ts": "2026-09-27T05:34:51.155519+00:00",
       "category": "calendar_button",
       "question": "agenda",
@@ -14780,6 +14770,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити лист про страхування",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "ts": "2026-12-15T04:30:28.061302+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Переглянути замовлення Minebea Benefity",
       "extra": {
         "kind": "reply",
         "date": "2026-12-15"
