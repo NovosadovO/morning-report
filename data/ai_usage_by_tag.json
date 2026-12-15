@@ -2094,5 +2094,119 @@
       1,
       11574
     ]
+  },
+  "2026-12-15": {
+    "action_detect": [
+      39,
+      74572
+    ],
+    "proactive_actions": [
+      5,
+      14674
+    ],
+    "bills": [
+      9,
+      25986
+    ],
+    "selfact": [
+      62,
+      492930
+    ],
+    "foresight": [
+      4,
+      42897
+    ],
+    "foresight/truthfix": [
+      1,
+      10125
+    ],
+    "openloop_promises": [
+      11,
+      14999
+    ],
+    "deadlines": [
+      5,
+      9059
+    ],
+    "MSG_CRYPTO_MOVE": [
+      2,
+      27541
+    ],
+    "MSG_CRYPTO_MOVE/truthfix": [
+      2,
+      45133
+    ],
+    "healthai": [
+      23,
+      272616
+    ],
+    "healthai/truthfix": [
+      6,
+      60847
+    ],
+    "astro_ai": [
+      4,
+      63775
+    ],
+    "astro_ai/truthfix": [
+      3,
+      32149
+    ],
+    "email_ai_item": [
+      4,
+      12203
+    ],
+    "people": [
+      3,
+      9773
+    ],
+    "calendar": [
+      2,
+      21881
+    ],
+    "calendar/truthfix": [
+      3,
+      30788
+    ],
+    "MORNING_AI": [
+      1,
+      11990
+    ],
+    "market_insight": [
+      1,
+      1653
+    ],
+    "proactive_ai": [
+      4,
+      43409
+    ],
+    "LUNCH_AI": [
+      2,
+      24339
+    ],
+    "LUNCH_AI/truthfix": [
+      1,
+      10718
+    ],
+    "themes_ai": [
+      4,
+      47249
+    ],
+    "themes_ai/truthfix": [
+      2,
+      21431
+    ],
+    "briefing": [
+      3,
+      41387
+    ],
+    "defi_digest": [
+      1,
+      10814
+    ],
+    "EVENING_AI": [
+      1,
+      11734
+    ]
   }
 }
