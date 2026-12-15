@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-15t16_06_18_755859": {
+    "topic": "healthai",
+    "gist": "🏠 Сьогодні та завтра вихідні, тож є шанс на відновлення.  Вага 84.8 кг (останній вимір 5 днів тому) все ще далека від цілі 75 кг, +9.8 кг.  Хоча середній час сн",
+    "ts": "2026-12-15T16:06:18.755859"
+  },
   "selfact|2026-12-15t16_01_06_940123": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно сплатити квартиру на суму €500. Час оплати: 08:00.\",     \"why\": \"У календа",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-15T06:01:30.402192"
-  },
-  "action_detect|2026-12-15t06_01_19_196696": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T06:01:19.196696"
   }
 }
