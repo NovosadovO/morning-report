@@ -167,6 +167,45 @@
       "kind": "MSG_FORESIGHT_CRYPTO",
       "text": "🔴▼ BNB -6.1% за 24г\n\nЗараз: 419.78 $\n24г тому: 446.87 $\n\n📊 Джерело: DefiLlama (coins.llama.fi)",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-15T09:14:37.140030",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Operations Coordinator - W Prague в W Hotels»\n\n<i>«Вітаємо, Oleh!\r\nW Hotels наймає на посаду Operations Coordinator - W Prague. Ви отримали це повідомлення, оскільки раніше створили сповіщення щодо «Операційний спеціаліст».            \r\nOperations Coordinator - W Prague\r\nW Hotels\r\nPrague\r\n\r\nЦя компанія активно наймає персонал\r\nПереглянути вакансію:...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_87378"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_87378"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_87378"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_87378"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_87378"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_87378"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
