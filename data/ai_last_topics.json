@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-15t03_15_36_339042": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно сплатити €500 за квартиру.\",     \"da",
+    "ts": "2026-12-15T03:15:36.339042"
+  },
+  "action_detect|2026-12-15t03_01_27_384261": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз пошти та збережених даних про Олега.\"}",
+    "ts": "2026-12-15T03:01:27.384261"
+  },
+  "action_detect|2026-12-15t03_01_16_349804": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T03:01:16.349804"
+  },
+  "action_detect|2026-12-15t03_01_05_431499": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План х\", \"action_date\": \"2026-12-15\", \"action_time\": null, \"action_summary\": \"Занотувати подію 'План х' на весь ден",
+    "ts": "2026-12-15T03:01:05.431499"
+  },
+  "selfact|2026-12-15t03_00_31_205138": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",  ",
+    "ts": "2026-12-15T03:00:31.205138"
+  },
   "proactive_actions|2026-12-15t03_00_19_012804": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Сплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, сьогодні 15 грудня, а це значит",
@@ -273,30 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що 15.11 потрібно оплатити квартиру на суму €500.\",     \"date\": \"202",
     "ts": "2026-12-14T21:19:54.796822"
-  },
-  "healthai|2026-12-14t21_06_17_041947": {
-    "topic": "healthai",
-    "gist": "☀️ HRV за ніч 56 мс — це показник відновлення вищий за середнє за тиждень (53.6 мс), що є добрим знаком. Водночас, вага 84.8 кг (останній вимір 4 дні тому) та з",
-    "ts": "2026-12-14T21:06:17.041947"
-  },
-  "selfact|2026-12-14t21_04_44_289492": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що завтра, 15.12, потрібно оплатити квартиру на суму €500.\", ",
-    "ts": "2026-12-14T21:04:44.289492"
-  },
-  "action_detect|2026-12-14t21_02_21_026025": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Сплатити квартиру\",   \"action_date\": \"2026-12-15\",   \"action_time\": null,   \"action_summary\": \"Потрібн",
-    "ts": "2026-12-14T21:02:21.026025"
-  },
-  "action_detect|2026-12-14t21_02_13_139660": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T21:02:13.139660"
-  },
-  "action_detect|2026-12-14t21_02_01_638283": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-14T21:02:01.638283"
   }
 }
