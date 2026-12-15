@@ -263,6 +263,45 @@
           ]
         ]
       }
+    },
+    {
+      "ts": "2026-12-15T10:26:07.966242",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Reserved</b>\n📋 Тема: «Máte už pozvánku? Svoj outfit nájdete tu!»\n\n<i>«Email Kolekcia na výnimočné príležitosti‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_87388"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_87388"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_87388"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_87388"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_87388"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_87388"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
