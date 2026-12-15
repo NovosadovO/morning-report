@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-15t14_51_55_861136": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T14:51:55.861136"
+  },
   "selfact|2026-12-15t14_42_51_904697": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Оплата квартири\",     \"text\": \"Оплатити квартиру на суму €500.\",     \"date\": \"2026-12-15\",     \"time\": \"08:00\",",
@@ -293,10 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-15T04:17:02.734366"
-  },
-  "bills|2026-12-15t04_10_01_315711": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-15T04:10:01.315711"
   }
 }
