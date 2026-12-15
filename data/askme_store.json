@@ -6181,5 +6181,30 @@
       "tag": "report"
     },
     "ts": "2026-12-15T18:02:40.053362+00:00"
+  },
+  "078c6f0211": {
+    "key": "q|  the daily bitcoins worst bear market since 2015",
+    "q": "▫️ 🔷 The Daily: Bitcoin's worst bear market since 2015?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ 💰 NV",
+      "tag": "report"
+    },
+    "ts": "2026-12-16T00:01:22.501340+00:00"
   }
 }
