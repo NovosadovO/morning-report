@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-15t06_20_52_592998": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",     \"d",
+    "ts": "2026-12-15T06:20:52.592998"
+  },
   "bills|2026-12-15t06_10_07_958351": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-15T00:16:23.785324"
-  },
-  "action_detect|2026-12-15t00_16_12_652654": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T00:16:12.652654"
   }
 }
