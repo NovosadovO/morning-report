@@ -50,6 +50,45 @@
           ]
         ]
       }
+    },
+    {
+      "ts": "2026-12-15T23:19:52.434522",
+      "kind": "offer",
+      "text": "📩 Лист від <b>GenAI Works через LinkedIn</b>\n📋 Тема: «💰 NVIDIA turned $1,000 into $46,000 since 2016. Who's next?»\n\n<i>«The Atlas\r\n\r\nАвтор: GenAI Works\r\n\r\n\r\nАвтор: GenAI Works\r\n\r\n    \r\n    \r\n    Прочитайте цю статтю на LinkedIn, щоб приєднатися до обговорення\r\nПрочитати на LinkedIn\r\nhttps://www.linkedin.com/comm/pulse/nvidia-turned-1000-46000-since-2016-whos-next-genai-works-xlbuc?lipi=urn%3Ali%3Apage%3Aemail_email_s...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_87477"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_87477"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_87477"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_87477"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_87477"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_87477"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
