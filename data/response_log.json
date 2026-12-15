@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T07:19:00.102664+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "QNT виріс на 86.7% за 24 години (зараз $185)"
-    },
-    {
       "ts": "2026-09-27T14:49:00.301086+00:00",
       "category": "day_energy",
       "question": "Як ти сьогодні",
@@ -14783,6 +14777,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-15T21:04:38.756984+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_run"
     }
   ]
 }
