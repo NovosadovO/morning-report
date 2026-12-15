@@ -298,5 +298,15 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-15T12:01:43.433222"
+  },
+  "action_detect|2026-12-15t18_00_25_692501": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не бачу даних з Garmin Connect. Перевір /гармін або ч",
+    "ts": "2026-12-15T18:00:25.692501"
+  },
+  "openloop_promises|2026-12-15t17_52_54_792026": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T17:52:54.792026"
   }
 }
