@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-15t16_01_06_940123": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно сплатити квартиру на суму €500. Час оплати: 08:00.\",     \"why\": \"У календа",
+    "ts": "2026-12-15T16:01:06.940123"
+  },
   "email_ai_item|2026-12-15t15_50_19_031004": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це інформаційний лист від LinkedIn про спільноту \\\"Technology Leadership Community\\\". У листі перераховуються теми, які обговорюються в спільно",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-15T06:01:19.196696"
-  },
-  "action_detect|2026-12-15t06_01_08_213623": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T06:01:08.213623"
   }
 }
