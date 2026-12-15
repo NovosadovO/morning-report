@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-15t20_54_24_571568": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T20:54:24.571568"
+  },
   "people|2026-12-15t20_49_57_145158": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Зустріч 'Доваленка під монітором'\", \"action_date\": \"2026-11-15\", \"action_time\": \"09:00\", \"action_summary\": \"Занотув",
     "ts": "2026-12-15T15:37:13.276385"
-  },
-  "selfact|2026-12-15t15_30_06_734055": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",  ",
-    "ts": "2026-12-15T15:30:06.734055"
   }
 }
