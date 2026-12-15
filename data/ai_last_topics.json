@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-12-15t06_00_21_704320": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Сплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, сьогодні 15 грудня, час сплатит",
+    "ts": "2026-12-15T06:00:21.704320"
+  },
+  "selfact|2026-12-15t05_50_09_642360": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно сплатити за квартиру. Сума: €500.\",     ",
+    "ts": "2026-12-15T05:50:09.642360"
+  },
   "openloop_promises|2026-12-15t05_47_46_569586": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збережених даних про Ол",
     "ts": "2026-12-15T00:01:17.474775"
-  },
-  "action_detect|2026-12-15t00_01_13_511352": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T00:01:13.511352"
-  },
-  "action_detect|2026-12-15t00_00_55_511729": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T00:00:55.511729"
   }
 }
