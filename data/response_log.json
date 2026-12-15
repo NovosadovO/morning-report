@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T04:19:12.543151+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "QNT виріс на 74.5% за 24 години (зараз $174)"
-    },
-    {
       "ts": "2026-09-27T04:30:11.745861+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14776,6 +14770,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Переглянути повідомлення від Minebea Benefity",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "ts": "2026-12-15T01:30:20.639184+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити листа про виплати Minebea Benefity",
       "extra": {
         "kind": "reply",
         "date": "2026-12-15"
