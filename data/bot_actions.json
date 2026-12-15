@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hourly",
-      "what": "щогодинний чек-ін здоров'я",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-09T18:05:27"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-09",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "У календарі на 15.12 зазначено '08:00 Оплатити квартиру — €500'. Зараз 18:21, тому це нагадування про незавершену справу.",
       "module": "selfact",
       "ts": "2026-12-15T18:21:51"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-15T19:06:43"
     }
   ]
 }
