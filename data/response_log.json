@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T05:34:51.155519+00:00",
-      "category": "calendar_button",
-      "question": "agenda",
-      "answer": "refreshed",
-      "extra": {
-        "stage": "agenda",
-        "when": "",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-27T05:34:51.366483+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14780,6 +14769,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Переглянути замовлення Minebea Benefity",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "ts": "2026-12-15T06:00:32.716656+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист про результати аналізів",
       "extra": {
         "kind": "reply",
         "date": "2026-12-15"
