@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-15t05_47_46_569586": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T05:47:46.569586"
+  },
   "selfact|2026-12-15t05_34_48_436785": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",  ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-15T00:00:55.511729"
-  },
-  "selfact|2026-12-14t23_56_46_292217": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплатити квартиру\",     \"text\": \"Нагадую, що 15 грудня потрібно оплатити квартиру на суму €500.\",     \"date\"",
-    "ts": "2026-12-14T23:56:46.292217"
   }
 }
