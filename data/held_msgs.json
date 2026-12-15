@@ -224,6 +224,45 @@
       "kind": "day_mode",
       "text": "⚡ ЯК ТИ СЬОГОДНІ?\n━━━━━━━━━━━━━━━━━━━━\n🏖 Сьогодні вільний день\n\nСкажи одним дотиком — і я перебудую план дня під твій реальний стан, а не під ідеальний.",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-15T10:26:05.735033",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Jake Bartolo через LinkedIn</b>\n📋 Тема: «The Agentic Economy: Agentic Payments and Beyond»\n\n<i>«Modern Alchemy \r\n\r\nАвтор: Jake Bartolo\r\n\r\n\r\nАвтор: Jake Bartolo\r\n\r\n    \r\n    \r\n    Прочитайте цю статтю на LinkedIn, щоб приєднатися до обговорення\r\nПрочитати на LinkedIn\r\nhttps://www.linkedin.com/comm/pulse/agentic-economy-payments-beyond-jake-bartolo-2tzbe?lipi=urn%3Ali%3Apage%3Aemail_email_series...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_87386"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_87386"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_87386"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_87386"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_87386"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_87386"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
