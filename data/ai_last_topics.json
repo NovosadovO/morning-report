@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-15t13_40_21_192233": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно сплатити квартиру на суму €5",
+    "ts": "2026-12-15T13:40:21.192233"
+  },
+  "selfact|2026-12-15t13_24_26_796769": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Нагадую, що сьогодні, 15 грудня, тобі потрібно сплатити за квартиру. Сума становить €500.\",     ",
+    "ts": "2026-12-15T13:24:26.796769"
+  },
+  "deadlines|2026-12-15t13_22_02_994939": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-15T13:22:02.994939"
+  },
   "openloop_promises|2026-12-15t13_20_59_347807": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз пошти та збережених даних про Олега.\"}",
     "ts": "2026-12-15T03:01:27.384261"
-  },
-  "action_detect|2026-12-15t03_01_16_349804": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T03:01:16.349804"
-  },
-  "action_detect|2026-12-15t03_01_05_431499": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План х\", \"action_date\": \"2026-12-15\", \"action_time\": null, \"action_summary\": \"Занотувати подію 'План х' на весь ден",
-    "ts": "2026-12-15T03:01:05.431499"
-  },
-  "selfact|2026-12-15t03_00_31_205138": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",  ",
-    "ts": "2026-12-15T03:00:31.205138"
   }
 }
