@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-15t20_06_07_792656": {
+    "topic": "healthai",
+    "gist": "🏠 Сьогодні вихідний, як і завтра, що дає можливість для відновлення, але поки що дані Garmin застарілі – вага 84.8 кг з 10.12, а сон 7.0 год з 14.12. При цьому ",
+    "ts": "2026-12-15T20:06:07.792656"
+  },
   "action_detect|2026-12-15t20_01_45_407494": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Планування бігу\", \"action_date\": \"2026-11-14\", \"action_time\": \"09:00\", \"action_summary\": \"Олег планує біг на 9:00 р",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біговий трекер, астроло",
     "ts": "2026-12-15T15:01:38.423457"
-  },
-  "action_detect|2026-12-15t15_01_27_361754": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Сплатити квартиру\",   \"action_date\": \"2023-12-15\",   \"action_time\": null,   \"action_summary\": \"Сплатит",
-    "ts": "2026-12-15T15:01:27.361754"
   }
 }
