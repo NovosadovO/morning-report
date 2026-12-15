@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-15t17_50_13_500036": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medicalgroup.sk. Рекомендую ознайомитись.\",     \"mail_uid\": \"861",
+    "ts": "2026-12-15T17:50:13.500036"
+  },
+  "action_detect|2026-12-15t17_37_48_964399": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют та рекомендації щодо управлі",
+    "ts": "2026-12-15T17:37:48.964399"
+  },
+  "msg_crypto_move_truthfix|2026-12-15t17_37_38_912170": {
+    "topic": "MSG_CRYPTO_MOVE/truthfix",
+    "gist": "⚠️ Ринок криптовалют сьогодні демонструє падіння: ZEC впав на 12.7%, DOGE на 5.7%, а NEAR на 9.64% за останні 24 години.  Загальна картина ринку виглядає тривож",
+    "ts": "2026-12-15T17:37:38.912170"
+  },
   "msg_crypto_move|2026-12-15t17_37_27_436529": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "⚠️ Ринок криптовалют сьогодні переживає значне падіння: ZEC впав на 12.1%, DOGE на 5.4%, а NEAR на 5.7% за останні 24 години. Це вимагає вашої пильної уваги та ",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-15T12:01:43.433222"
-  },
-  "action_detect|2026-12-15t12_01_32_540576": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T12:01:32.540576"
-  },
-  "selfact|2026-12-15t11_50_19_721719": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €5",
-    "ts": "2026-12-15T11:50:19.721719"
-  },
-  "openloop_promises|2026-12-15t11_50_01_794864": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-15T11:50:01.794864"
   }
 }
