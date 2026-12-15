@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-15t06_05_36_023613": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",     \"date\": \"2",
+    "ts": "2026-12-15T06:05:36.023613"
+  },
+  "action_detect|2026-12-15t06_01_30_402192": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-15T06:01:30.402192"
+  },
+  "action_detect|2026-12-15t06_01_19_196696": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T06:01:19.196696"
+  },
+  "action_detect|2026-12-15t06_01_08_213623": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T06:01:08.213623"
+  },
   "proactive_actions|2026-12-15t06_00_21_704320": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Сплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, сьогодні 15 грудня, час сплатит",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-15T00:16:01.669486"
-  },
-  "selfact|2026-12-15t00_11_40_242769": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",   ",
-    "ts": "2026-12-15T00:11:40.242769"
-  },
-  "bills|2026-12-15t00_09_38_287684": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": null,     \"currency\": null,     \"invoice_no\": \"6641172176\",     \"due\": null,     \"a",
-    "ts": "2026-12-15T00:09:38.287684"
-  },
-  "proactive_actions|2026-12-15t00_01_51_504649": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Сплатити квартиру\",     \"date\": \"2026-12-15\",     \"time\": \"\",     \"message\": \"Олеже, сьогодні 15 грудня, а ц",
-    "ts": "2026-12-15T00:01:51.504649"
-  },
-  "action_detect|2026-12-15t00_01_17_474775": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збережених даних про Ол",
-    "ts": "2026-12-15T00:01:17.474775"
   }
 }
