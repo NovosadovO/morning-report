@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-09",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-09T17:50:53"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-15T18:05:26"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, сьогодні, 15 грудня, до 18:00 потрібно сплатити кварт",
+      "detail": "У календарі на 15.12 зазначено '08:00 Оплатити квартиру — €500'. Зараз 18:21, тому це нагадування про незавершену справу.",
+      "module": "selfact",
+      "ts": "2026-12-15T18:21:51"
     }
   ]
 }
