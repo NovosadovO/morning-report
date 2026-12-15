@@ -1,4 +1,54 @@
 {
+  "healthai|2026-12-15t18_05_18_203852": {
+    "topic": "healthai",
+    "gist": "🏠 Сьогодні вихідний, і завтра також, що дає можливість для відновлення. Вага 84.8 кг була зафіксована 5 днів тому, 10 грудня. Сон за минулу добу склав 7.0 год, ",
+    "ts": "2026-12-15T18:05:18.203852"
+  },
+  "action_detect|2026-12-15t18_03_12_383711": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Автосервіс для VW Golf 7\", \"action_date\": \"2023-12-17\", \"action_time\": \"08:30\", \"action_summary\": \"Заплановано авто",
+    "ts": "2026-12-15T18:03:12.383711"
+  },
+  "action_detect|2026-12-15t18_03_01_379399": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію ",
+    "ts": "2026-12-15T18:03:01.379399"
+  },
+  "action_detect|2026-12-15t18_02_50_266858": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біговий трекер, астроло",
+    "ts": "2026-12-15T18:02:50.266858"
+  },
+  "action_detect|2026-12-15t18_02_39_255898": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2026-12-15\", \"action_time\": null, \"action_summary\": \"Занотувати пла",
+    "ts": "2026-12-15T18:02:39.255898"
+  },
+  "astro_ai_truthfix|2026-12-15t18_02_30_573119": {
+    "topic": "astro_ai/truthfix",
+    "gist": "Криптовалютний ринок демонструє падіння: ZEC впав на 11.4%, DOGE на 5.0%, а NEAR на 6.6%. Твоя позиція в AAVE знизилась на 1.9%.  Згідно з даними Garmin, останн",
+    "ts": "2026-12-15T18:02:30.573119"
+  },
+  "astro_ai|2026-12-15t18_02_27_046528": {
+    "topic": "astro_ai",
+    "gist": "Крипто-ринок демонструє значне падіння. ZEC впав на 12.7% за 24 години, DOGE на 5.7%, а NEAR на 6.6%. Твоя позиція в AAVE також знизилась на 1.9%.  Попри загаль",
+    "ts": "2026-12-15T18:02:27.046528"
+  },
+  "action_detect|2026-12-15t18_01_04_193903": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Надає рекомендації щодо вечері для тих, хто практикує",
+    "ts": "2026-12-15T18:01:04.193903"
+  },
+  "action_detect|2026-12-15t18_00_25_692501": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не бачу даних з Garmin Connect. Перевір /гармін або ч",
+    "ts": "2026-12-15T18:00:25.692501"
+  },
+  "openloop_promises|2026-12-15t17_52_54_792026": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T17:52:54.792026"
+  },
   "selfact|2026-12-15t17_50_13_500036": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medicalgroup.sk. Рекомендую ознайомитись.\",     \"mail_uid\": \"861",
@@ -248,65 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",  ",
     "ts": "2026-12-15T12:53:18.362918"
-  },
-  "people|2026-12-15t12_49_58_463206": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
-    "ts": "2026-12-15T12:49:58.463206"
-  },
-  "selfact|2026-12-15t12_37_14_617412": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно сплатити квартиру на суму €500.\",     \"d",
-    "ts": "2026-12-15T12:37:14.617412"
-  },
-  "lunch_ai_truthfix|2026-12-15t12_31_40_926170": {
-    "topic": "LUNCH_AI/truthfix",
-    "gist": "Олеже, сьогодні 15 грудня 2026 року, 12:31.  Сьогодні о 09:00 завершилася оплата квартири на суму 500 євро.  На крипторинку спостерігається загальне зниження: B",
-    "ts": "2026-12-15T12:31:40.926170"
-  },
-  "lunch_ai|2026-12-15t12_31_30_824700": {
-    "topic": "LUNCH_AI",
-    "gist": "Олеже, зараз 12:31, і, зважаючи на дані календаря, у тебе вільний час.  Сьогодні, 15 грудня 2026 року, о 09:00 завершилася оплата квартири на суму 500 євро, яка",
-    "ts": "2026-12-15T12:31:30.824700"
-  },
-  "selfact|2026-12-15t12_22_03_996674": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати твоїх аналізів крові. Можеш переглянути їх у пошті.\",     \"mail_uid\": \"86174\"   },   ",
-    "ts": "2026-12-15T12:22:03.996674"
-  },
-  "bills|2026-12-15t12_10_17_894575": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-15T12:10:17.894575"
-  },
-  "selfact|2026-12-15t12_06_52_704516": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15.12, потрібно сплатити за квартиру €500.\",     \"date\"",
-    "ts": "2026-12-15T12:06:52.704516"
-  },
-  "healthai|2026-12-15t12_06_19_547652": {
-    "topic": "healthai",
-    "gist": "💪 HRV за ніч 56 мс — це гарний показник відновлення, що вищий за середнє за тиждень (53.7 мс). 📈 Пульс спокою за останні 7 днів зріс до 47.8 уд/хв, це помітно, ",
-    "ts": "2026-12-15T12:06:19.547652"
-  },
-  "action_detect|2026-12-15t12_01_54_448198": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T12:01:54.448198"
-  },
-  "action_detect|2026-12-15t12_01_43_433222": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T12:01:43.433222"
-  },
-  "action_detect|2026-12-15t18_00_25_692501": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Не бачу даних з Garmin Connect. Перевір /гармін або ч",
-    "ts": "2026-12-15T18:00:25.692501"
-  },
-  "openloop_promises|2026-12-15t17_52_54_792026": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-15T17:52:54.792026"
   }
 }
