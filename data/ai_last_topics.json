@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-15t02_14_23_549584": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",  ",
+    "ts": "2026-12-15T02:14:23.549584"
+  },
   "bills|2026-12-15t02_09_53_510351": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Лікар\", \"action_date\": \"null\", \"action_time\": \"10:00\", \"action_summary\": \"Занотувати візит до лікаря завтра о 10:00",
     "ts": "2026-12-14T20:17:20.884009"
-  },
-  "planner|2026-12-14t20_17_09_697420": {
-    "topic": "planner",
-    "gist": "[]",
-    "ts": "2026-12-14T20:17:09.697420"
   }
 }
