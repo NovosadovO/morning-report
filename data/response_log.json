@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T04:30:11.745861+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-27"
-      }
-    },
-    {
       "ts": "2026-09-27T04:30:16.680657+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14780,6 +14770,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити листа про виплати Minebea Benefity",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "ts": "2026-12-15T03:00:27.998771+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити результати аналізів",
       "extra": {
         "kind": "reply",
         "date": "2026-12-15"
