@@ -122,6 +122,45 @@
       "kind": "MSG_FORESIGHT_CRYPTO",
       "text": "🔴▼ BNB -6.0% за 24г\n\nЗараз: 419.94 $\n24г тому: 446.97 $\n\n📊 Джерело: DefiLlama (coins.llama.fi)",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-15T09:04:20.030535",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Asteria Events</b>\n📋 Тема: «WEXO 2027 je tu: pozvánka na webinár 17. 12. o 20:00»\n\n<i>«Štvrtok 17. 12. o 20:00: parkovanie, taxi, eSIM, poistenie a roadmapa WEXO 2027.\r\n\r\nWEBINÁR · ŠTVRTOK 17. 12. · 20:00\r\n\r\nWEXO 2027 je tu\r\n\r\nJedna appka nahradí desať ďalších\r\n\r\nDobrý deň,\r\n\r\npozývame vás na online webinár, na ktorom vám ukážeme, čo prinesie WEXO v roku 2027. Parkovanie, taxi, dáta v...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_87377"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_87377"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_87377"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_87377"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_87377"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_87377"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
