@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-15t16_32_08_472994": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Новий лист від Minebea Benefity\",     \"text\": \"Олег, отримано лист від Minebea Benefity щодо замовлення №12807",
+    "ts": "2026-12-15T16:32:08.472994"
+  },
+  "openloop_promises|2026-12-15t16_22_46_287984": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T16:22:46.287984"
+  },
+  "action_detect|2026-12-15t16_22_22_712889": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T16:22:22.712889"
+  },
   "deadlines|2026-12-15t16_22_14_815113": {
     "topic": "deadlines",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "healthai",
     "gist": "Твоя енергія (body battery) за останні 7 днів становить в середньому 26.8, що нижче базового рівня, вказуючи на виснаження організму. Це пов'язано з тим, що тві",
     "ts": "2026-12-15T11:29:54.241369"
-  },
-  "action_detect|2026-12-15t11_29_01_831171": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-15T11:29:01.831171"
-  },
-  "morning_ai|2026-12-15t06_30_45_520204": {
-    "topic": "MORNING_AI",
-    "gist": "Завершено твій нічний відпочинок.  Сьогодні, 15 грудня, о 09:00 в календарі стоїть важлива подія: сплата за квартиру €500. Це також зазначено в листі як щомісяч",
-    "ts": "2026-12-15T06:30:45.520204"
-  },
-  "selfact|2026-12-15t06_20_52_592998": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, сьогодні, 15 грудня, потрібно оплатити квартиру на суму €500.\",     \"d",
-    "ts": "2026-12-15T06:20:52.592998"
   }
 }
