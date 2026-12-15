@@ -298,5 +298,20 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-15T01:21:49.802029"
+  },
+  "action_detect|2026-12-15t12_01_32_540576": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-15T12:01:32.540576"
+  },
+  "selfact|2026-12-15t11_50_19_721719": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Оплата квартири\",     \"text\": \"Олеже, нагадую, що сьогодні, 15 грудня, потрібно оплатити квартиру на суму €5",
+    "ts": "2026-12-15T11:50:19.721719"
+  },
+  "openloop_promises|2026-12-15t11_50_01_794864": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-15T11:50:01.794864"
   }
 }
