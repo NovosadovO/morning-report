@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T04:30:16.680657+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Збільшення ваги",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-27"
-      }
-    },
-    {
       "ts": "2026-09-27T04:30:20.856626+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14780,6 +14770,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Перевірити результати аналізів",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-15"
+      }
+    },
+    {
+      "ts": "2026-12-15T03:00:33.212369+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Перевірити лист про страхування",
       "extra": {
         "kind": "reply",
         "date": "2026-12-15"
