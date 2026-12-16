@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T20:14:21.513008+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Завершити приховані справи",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-27T20:14:35.696726+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14800,6 +14794,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_honey"
+    },
+    {
+      "ts": "2026-12-16T12:55:44.490974+00:00",
+      "category": "event_done",
+      "question": "📅 🍯 Мед ❌\nПланувалась до 10:30 — виконано?",
+      "answer": "no"
     }
   ]
 }
