@@ -32,6 +32,8 @@ _ALIASES = {
     "sleep_rem_min": ("sleep_rem_min", "rem_min", "remsleepmin"),
     "sleep_light_min": ("sleep_light_min", "light_min", "lightsleepmin"),
     "sleep_awake_min": ("sleep_awake_min", "awake_min", "awakesleepmin"),
+    "hr_min": ("hr_min", "min_hr", "minheartrate"),
+    "hr_max": ("hr_max", "max_hr", "maxheartrate"),
     "hr_avg": ("hr", "hr_avg", "heart_rate", "heartrate", "bpm", "пульс"),
     "calories": ("calories", "kcal", "energy", "active_energy", "калорії"),
     "distance_km": ("distance_km", "distance", "km", "дистанція"),
@@ -98,7 +100,7 @@ def normalize(payload: dict) -> dict:
         rec["sleep_total_min"] = int(round(rec["sleep_total_min"]))
         rec["sleep_hours"] = round(rec["sleep_total_min"] / 60.0, 2)
 
-    for k in ("steps", "hr_avg", "calories", "hrv", "spo2", "health_score",
+    for k in ("steps", "hr_avg", "hr_min", "hr_max", "calories", "hrv", "spo2", "health_score",
               "body_battery", "stress", "sleep_deep_min", "sleep_rem_min",
               "sleep_light_min", "sleep_awake_min"):
         if k in rec and rec[k] is not None:
@@ -112,6 +114,11 @@ def normalize(payload: dict) -> dict:
         rec.pop("steps")
     if rec.get("hr_avg") is not None and not (25 <= rec["hr_avg"] <= 230):
         rec.pop("hr_avg")
+    for k in ("hr_min", "hr_max"):
+        if rec.get(k) is not None and not (25 <= rec[k] <= 230):
+            rec.pop(k)
+    if rec.get("hr_min") is not None and rec.get("hr_max") is not None and rec["hr_min"] > rec["hr_max"]:
+        rec.pop("hr_min"); rec.pop("hr_max")
     if rec.get("sleep_total_min") is not None and not (0 <= rec["sleep_total_min"] <= 1080):
         rec.pop("sleep_total_min", None)
         rec.pop("sleep_hours", None)
@@ -160,6 +167,8 @@ def _fmt(rec: dict) -> str:
         bits.append("😴 Сон: <b>" + str(h) + "г " + str(m).zfill(2) + "хв</b>")
     if rec.get("hr_avg") is not None:
         bits.append("❤️ Пульс: <b>" + str(rec["hr_avg"]) + "</b> bpm")
+    if rec.get("hr_min") is not None and rec.get("hr_max") is not None:
+        bits.append("❤️ Пульс за день: <b>" + str(rec["hr_min"]) + "–" + str(rec["hr_max"]) + "</b> bpm")
     if rec.get("calories") is not None:
         bits.append("🔥 Калорії: <b>" + str(rec["calories"]) + "</b>")
     if rec.get("distance_km") is not None:

@@ -47,6 +47,8 @@ NIGHT_FROM, NIGHT_TO = 1, 5   # 01:00–05:00 за Кошице: без фоно
 METRICS = [
     ("hrv",            "HRV (за ніч)",      "мс",    False, 1),
     ("hr_avg",         "Пульс спокою",      "уд/хв", False, 1),
+    ("hr_min",         "Пульс мін (за день)", "уд/хв", True, 0),
+    ("hr_max",         "Пульс макс (за день)", "уд/хв", True, 0),
     ("sleep_total_min", "Сон",              "_min",  False, 1),
     ("sleep_deep_min", "Глибокий сон",      "хв",    False, 1),
     ("sleep_rem_min",  "REM",               "хв",    False, 1),

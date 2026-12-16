@@ -258,6 +258,11 @@ def _fetch_today(client, day: str) -> dict:
             payload["steps"] = stats["totalSteps"]
         if stats.get("restingHeartRate") is not None:
             payload["hr_avg"] = stats["restingHeartRate"]
+        # денний мін/макс пульс (Garmin: minHeartRate/maxHeartRate у get_stats)
+        if stats.get("minHeartRate") is not None:
+            payload["hr_min"] = stats["minHeartRate"]
+        if stats.get("maxHeartRate") is not None:
+            payload["hr_max"] = stats["maxHeartRate"]
     except Exception as e:
         print(f"[{TAG}] stats error: {e}", flush=True)
 
@@ -353,6 +358,8 @@ def _fetch_today(client, day: str) -> dict:
 FIELDS = [
     ("steps",           "👟 Кроки",          ""),
     ("hr_avg",          "❤️ Пульс спокою",   " уд/хв"),
+    ("hr_min",          "❤️ Пульс мін (за день)", " уд/хв"),
+    ("hr_max",          "❤️ Пульс макс (за день)", " уд/хв"),
     ("sleep_total_min", "😴 Сон",            "_mins"),
     ("hrv",             "💓 HRV (за ніч)",   " мс"),
     ("body_battery",    "🔋 Body Battery",   ""),
@@ -543,6 +550,22 @@ def format_run_lines(saved: list) -> str:
     return "\n".join(lines)
 
 
+def _last_vo2(day: str):
+    """(дата, значення) останнього VO2max у кеші до `day` включно, не старше 30 днів."""
+    try:
+        import storage
+        from datetime import date
+        db = storage.load("qwatch_data.json", default={}) or {}
+        d0 = date.fromisoformat(day)
+        for d in sorted((k for k in db if isinstance(db.get(k), dict) and k <= day), reverse=True):
+            v = db[d].get("vo2max")
+            if v is not None and (d0 - date.fromisoformat(d)).days <= 30:
+                return d, v
+    except Exception:
+        pass
+    return None
+
+
 def format_block(payload: dict, day: str, live: bool) -> str:
     """Текстовий блок усіх полів Garmin — навіть відсутні показуються як
     'немає даних' (Олег просив ВСІ дані, щоб було видно прогалини)."""
@@ -559,6 +582,13 @@ def format_block(payload: dict, day: str, live: bool) -> str:
     lines.append("")
     for key, label, unit in FIELDS:
         v = payload.get(key)
+        if v is None and key == "vo2max":
+            # Garmin перераховує VO2max лише після відповідного забігу — показуємо
+            # останнє відоме значення З ДАТОЮ, не як сьогоднішнє
+            last = _last_vo2(day)
+            if last:
+                lines.append(f"{label}: <b>{last[1]}</b> <i>(станом на {last[0][8:10]}.{last[0][5:7]}, Garmin перераховує лише після забігу)</i>")
+                continue
         if v is None:
             lines.append(f"{label}: <i>немає даних</i>")
             continue
