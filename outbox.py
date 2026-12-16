@@ -369,7 +369,9 @@ def check_request(url, data, json_body=None):
                 _wh.record("fresh_guard", "blocked", fg_why[:160])
             except Exception:
                 pass
-        if not why and not _is_urgent(text):
+        # Навмисне повторне нагадування (rereminder / habits): той самий зміст —
+        # це суть, а не дубль. Ліміти (2 повтори, 90/180 хв) стоять у самих модулях.
+        if not why and not _is_urgent(text) and "Ти пропустив відмітити" not in _clean(text):
             why = (_answered_reason(text, d["qs"]) or _topic_reason(text, d["sent"])
                    or _dup_reason(text, d["sent"]))
         if why:

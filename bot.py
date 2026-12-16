@@ -1897,6 +1897,12 @@ def handle_reminder_callback(callback_query):
     parts  = data.split("_", 2)
     answer = parts[1] if len(parts) > 1 else "?"
 
+    try:
+        import rereminder as _rr
+        _rr.close("reminder", parts[2] if len(parts) > 2 else "")
+    except Exception as _e_rr:
+        print(f"rereminder close error: {_e_rr}")
+
     if answer == "yes":
         reply = orig + "\n\n✅ <b>Зроблено!</b>"
     else:
@@ -1935,6 +1941,11 @@ def handle_event_done_callback(callback_query):
     except Exception:
         pass
     key    = parts[2] if len(parts) > 2 else ""
+    try:
+        import rereminder as _rr
+        _rr.close("evdone", key)
+    except Exception as _e_rr:
+        print(f"rereminder close error: {_e_rr}")
 
     if answer == "yes":
         reply = orig.split("\n")[0] + "\n✅ <b>Виконано!</b>"
@@ -2158,13 +2169,34 @@ def handle_habit_callback(callback_query):
         else:
             reply = f"❌ <b>{habit['name']}</b> — не зараховано. Завтра краще!"
 
-        api("editMessageText", {
-            "chat_id": chat_id,
-            "message_id": msg_id,
-            "text": reply,
-            "parse_mode": "HTML",
-            "reply_markup": {"inline_keyboard": []}
-        })
+        # Групове «Ти пропустив відмітити» має кнопки на кілька звичок: відмічену
+        # прибираємо, решта лишаються (інакше натискання стерло б усі).
+        rest = []
+        try:
+            rows = (callback_query["message"].get("reply_markup") or {}).get("inline_keyboard") or []
+            for row in rows:
+                cds = [b.get("callback_data", "") for b in row]
+                if any(cd in (f"habit_yes_{hab_id}", f"habit_no_{hab_id}") for cd in cds):
+                    continue
+                rest.append(row)
+        except Exception:
+            rest = []
+        if rest:
+            mark_ = "✅" if answer == "yes" else "❌"
+            api("editMessageText", {
+                "chat_id": chat_id,
+                "message_id": msg_id,
+                "text": (callback_query["message"].get("text", "") + f"\n{mark_} {habit['name']} — записано")[:4000],
+                "reply_markup": {"inline_keyboard": rest}
+            })
+        else:
+            api("editMessageText", {
+                "chat_id": chat_id,
+                "message_id": msg_id,
+                "text": reply,
+                "parse_mode": "HTML",
+                "reply_markup": {"inline_keyboard": []}
+            })
     except Exception as e:
         print(f"habit callback error: {e}")
 

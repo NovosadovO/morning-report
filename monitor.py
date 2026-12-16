@@ -8267,6 +8267,15 @@ def check_event_done():
                 resp.read()
 
             print(f"[event_done] asked: {summary} (ended {t})")
+            try:
+                import rereminder as _rr
+                _rr.track("evdone", safe_key, text, [[
+                    {"text": "✅ Виконано", "callback_data": f"evdone_yes_{safe_key}"},
+                    {"text": "❌ Не виконано", "callback_data": f"evdone_no_{safe_key}"},
+                    {"text": "⏭ Перенести",  "callback_data": f"evdone_skip_{safe_key}"},
+                ]])
+            except Exception as _e_rr:
+                print(f"rereminder track error: {_e_rr}")
             new_asked.append(key)
             # Зберігаємо і по summary+date щоб не питати навіть якщо ev_id зміниться
             if summary_date_key not in new_asked:

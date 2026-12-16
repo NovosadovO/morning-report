@@ -61,6 +61,12 @@ def _in_window(trigger_min: int, cur_min: int) -> bool:
     """True якщо вже настав час trigger_min і ми ще в межах «догнати»."""
     return trigger_min <= cur_min <= max(trigger_min + 1, min(trigger_min + CATCHUP_MIN, CATCHUP_UNTIL))
 
+# Повторні нагадування про непомічені звички (check_persistent_reminders)
+REMIND_FIRST_MIN = 90        # перше повторення — через 90 хв після питання
+REMIND_NEXT_MIN  = 180       # друге — ще через 3 год
+REMIND_MAX       = 2         # більше — ніколи (далі лише підсумок о 21:30)
+REMIND_UNTIL     = 21 * 60   # після 21:00 не нагадуємо — о 21:30 і так підсумок
+
 SLEEP_HOUR   = 8
 SLEEP_MINUTE = 0
 
@@ -819,7 +825,7 @@ def _save_persist_state(data: dict):
 
 def check_persistent_reminders():
     """
-    Нагадує кожну годину про невиконані:
+    Повторно нагадує про невиконані (звички — 90/180 хв, макс. 2 рази):
     - звички (немає ✅/❌ в habits_data)
     - planner завдання (є в planner state)
     - події календаря сьогодні (не відмічені як done)
@@ -838,48 +844,70 @@ def check_persistent_reminders():
     changed = False
 
     # ── 1. ЗВИЧКИ ─────────────────────────────────────────────────────────────
-    all_habit_ids = ["shower", "run", "water", "tea", "sauna", "spray"]
-    for hid in all_habit_ids:
-        val = today_habits.get(hid)
-        if val is True or val is False:
-            continue  # вже відмітив
-
-        # Перше питання вже відправлялось?
-        first_sent_key = f"{today}_{hid}"
-        if not sent.get(first_sent_key):
-            continue  # ще не час (перше питання не надіслано)
-
-        # Чи час нагадати? Раз на годину
-        remind_ts_key = f"persist_habit_{today}_{hid}_ts"
-        last_ts = state.get(remind_ts_key, 0)
-        now_ts = int(now.timestamp())
-        if now_ts - last_ts < 3600:
-            continue  # ще не пройшла година
-
-        # Знаходимо назву звички
-        name_map = {
-            "shower": "🚿 Холодний душ",
-            "run":    "🏃 Біг",
-            "water":  "💧 Вода (2л+)",
-            "tea":    "🍵 Трав'яний чай",
-            "sauna":  "🧖 Сауна",
-            "spray":  "💈 Спрей для волосся",
-        }
-        name = name_map.get(hid, hid)
-
-        keyboard = {"inline_keyboard": [[
-            {"text": "✅ Так", "callback_data": f"habit_yes_{hid}"},
-            {"text": "❌ Ні",  "callback_data": f"habit_no_{hid}"},
-        ]]}
-        api("sendMessage", {
-            "chat_id": TELEGRAM_CHAT,
-            "text": f"🔔 <b>Нагадування:</b> {name}\n\nЩе не відмічено — виконав сьогодні?",
-            "parse_mode": "HTML",
-            "reply_markup": keyboard,
-        })
-        state[remind_ts_key] = now_ts
+    # 16.12 (запит Олега): якщо не відповів — нагадати ще раз, але НЕ щогодини до
+    # опівночі, як було. Тепер: перше повторення через REMIND_FIRST_MIN (90 хв)
+    # після питання, друге ще через REMIND_NEXT_MIN (180 хв), далі — тільки
+    # підсумок о 21:30. Усі звички, одним повідомленням, не після REMIND_UNTIL.
+    now_ts = int(now.timestamp())
+    cur_min = now.hour * 60 + now.minute
+    due = []
+    # чистимо лічильники минулих днів, щоб файл не ріс
+    for k_old in [k for k in state if k.startswith("persist_") and today not in k]:
+        state.pop(k_old, None)
         changed = True
-        print(f"[persist] habit reminder sent: {hid}")
+    if cur_min <= REMIND_UNTIL:
+        names = {"shower": "🚿 Холодний душ"}
+        for h in HABITS:
+            names[h["id"]] = f"{h['emoji']} {h['name']}"
+        for hid, name in names.items():
+            val = today_habits.get(hid)
+            if val is True or val is False:
+                continue  # вже відмітив
+            if not sent.get(f"{today}_{hid}"):
+                continue  # перше питання ще не надсилалось
+            t0_key = f"persist_habit_{today}_{hid}_t0"
+            n_key = f"persist_habit_{today}_{hid}_n"
+            ts_key = f"persist_habit_{today}_{hid}_ts"
+            if not state.get(t0_key):
+                # перший раз бачимо питання без відповіді — відлік від цього моменту
+                state[t0_key] = now_ts
+                state[ts_key] = now_ts
+                changed = True
+                continue
+            n = state.get(n_key, 0)
+            if n >= REMIND_MAX:
+                continue
+            wait = REMIND_FIRST_MIN if n == 0 else REMIND_NEXT_MIN
+            if now_ts - state.get(ts_key, now_ts) < wait * 60:
+                continue
+            due.append((hid, name))
+
+    if due:
+        quiet_on = False
+        try:
+            import quiet as _q
+            quiet_on = _q.blocked("msg")
+        except Exception:
+            pass
+        if not quiet_on:
+            rows = []
+            for hid, name in due:
+                rows.append([
+                    {"text": f"✅ {name}", "callback_data": f"habit_yes_{hid}"},
+                    {"text": "❌ Ні", "callback_data": f"habit_no_{hid}"},
+                ])
+            lines = "\n".join(f"• {name}" for _, name in due)
+            api("sendMessage", {
+                "chat_id": TELEGRAM_CHAT,
+                "text": f"⏰ <b>Ти пропустив відмітити:</b>\n\n{lines}\n\n<i>Зробив чи ні?</i>",
+                "parse_mode": "HTML",
+                "reply_markup": {"inline_keyboard": rows},
+            })
+            for hid, _ in due:
+                state[f"persist_habit_{today}_{hid}_n"] = state.get(f"persist_habit_{today}_{hid}_n", 0) + 1
+                state[f"persist_habit_{today}_{hid}_ts"] = now_ts
+            changed = True
+            print(f"[persist] habit re-reminder sent: {[h for h, _ in due]}")
 
     # ── 2. PLANNER ЗАВДАННЯ ───────────────────────────────────────────────────
     try:

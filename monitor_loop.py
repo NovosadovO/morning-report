@@ -569,6 +569,14 @@ def run_reminders_watcher():
             urllib.request.urlopen(req, timeout=10)
         except Exception as e:
             print(f"tg_send error: {e}")
+            return False
+        # Повторне нагадування, якщо не відповість (90 хв / 180 хв, макс. 2 рази)
+        try:
+            import rereminder as _rr
+            _rr.track("reminder", safe_id, text, keyboard)
+        except Exception as _e_rr:
+            print(f"rereminder track error: {_e_rr}", flush=True)
+        return True
 
     def gh_get():
         url = "https://api.github.com/repos/NovosadovO/morning-report/contents/data/reminders.json"
@@ -654,6 +662,11 @@ def run_reminders_watcher():
                 gh_save(reminders, sha)
         except Exception as e:
             print(f"Reminders watcher error: {e}", flush=True)
+        try:
+            import rereminder as _rr_t
+            _rr_t.tick()
+        except Exception as e:
+            print(f"rereminder tick error: {e}", flush=True)
         time.sleep(60)
 
 
