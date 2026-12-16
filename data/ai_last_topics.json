@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-16t13_55_01_934054": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про вітаміни\",     \"text\": \"Олеже, сьогодні ти мав прийняти вітаміни о 08:00, але це вже минуло. Н",
+    "ts": "2026-12-16T13:55:01.934054"
+  },
   "selfact|2026-12-16t13_39_44_020552": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"86174\"   }",
@@ -293,10 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-16T09:02:05.683378"
-  },
-  "action_detect|2026-12-16t09_02_05_244000": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-16T09:02:05.244000"
   }
 }
