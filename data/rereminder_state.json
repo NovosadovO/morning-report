@@ -109,6 +109,28 @@
       "t0": 1797454311,
       "last": 1797454311,
       "n": 0
+    },
+    "evdone:done_o9l3k1590fkt0crvdif7aujsbk_2026-12-16": {
+      "text": "📅 <b>🍵 Трав'яний чай ✅</b>\nПланувалась до 19:40 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_o9l3k1590fkt0crvdif7aujsbk_2026-12-16"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_o9l3k1590fkt0crvdif7aujsbk_2026-12-16"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_o9l3k1590fkt0crvdif7aujsbk_2026-12-16"
+          }
+        ]
+      ],
+      "t0": 1797454314,
+      "last": 1797454314,
+      "n": 0
     }
   }
 }
