@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-16t16_05_26_529117": {
+    "topic": "healthai",
+    "gist": "☀️ На ранковій зміні, Олег, і до 18:00 ще працюватимеш. Твій HRV сьогодні 34 мс — це на 16.1 мс менше за середнє за тиждень (50.1 мс), що може вказувати на пере",
+    "ts": "2026-12-16T16:05:26.529117"
+  },
+  "selfact|2026-12-16t16_01_51_497041": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Олег, варто переглянути.\",     \"m",
+    "ts": "2026-12-16T16:01:51.497041"
+  },
   "market_insight|2026-12-16t16_01_08_275206": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"<b>NEAR</b> досяг нового мінімуму за 30 днів на рівні <b>$2.1701</b>, що нижче за попередній мінімум. Падіння <b>-5.92%</b> за 24 години та",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-16T12:02:04.312081"
-  },
-  "action_detect|2026-12-16t12_01_53_081348": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-16T12:01:53.081348"
-  },
-  "action_detect|2026-12-16t12_01_42_064739": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-16T12:01:42.064739"
   }
 }
