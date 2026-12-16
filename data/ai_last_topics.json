@@ -298,5 +298,20 @@
     "topic": "foresight/truthfix",
     "gist": "📬 від Minebea Benefity — підтвердження замовлення, перевірити деталі. 📬 від medicalgroup — результати аналізу крові, потрібно ознайомитися. 📬 від KOOPERATIVA — ",
     "ts": "2026-12-16T04:02:20.612136"
+  },
+  "action_detect|2026-12-16t09_01_06_632085": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є освітнім матеріалом про кореляцію активів",
+    "ts": "2026-12-16T09:01:06.632085"
+  },
+  "action_detect|2026-12-16t08_57_24_667590": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення від AI-асистента, який поясню",
+    "ts": "2026-12-16T08:57:24.667590"
+  },
+  "context_ask_ai|2026-12-16t08_57_15_156794": {
+    "topic": "context_ask_ai",
+    "gist": "Олеже, я – мовна модель, і в мене немає прямого доступу до зовнішніх пристроїв чи сервісів, таких як Garmin Connect. Я не можу \"підключатися\" до них, щоб отриму",
+    "ts": "2026-12-16T08:57:15.156794"
   }
 }
