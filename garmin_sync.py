@@ -58,12 +58,24 @@ SYNC_EVERY_MIN = 180
 # спроби підряд → одне попередження (кулдаун 6 год, щоб не спамити).
 _CONSEC_FAILS = [0]
 _LAST_FAIL_ALERT = [0.0]
+_LAST_ERROR = [""]          # текст останньої помилки логіну (для алерта)
+_LOGIN_BACKOFF = {"fails": 0, "until": 0.0}
+_ACTIVE = {"client": None, "json": None}   # клієнт + токени на момент логіну
+# пауза після невдалого ЛОГІНУ ПАРОЛЕМ: не довбемо Garmin (це лише гірше —
+# rate-limit/блок IP). 15 хв → 1 год → 3 год → 6 год.
+_BACKOFF_STEPS = [15 * 60, 3600, 3 * 3600, 6 * 3600]
+
+
+def _short_err(e) -> str:
+    msg = f"{type(e).__name__}: {e}"
+    return msg.replace("\n", " ")[:300]
 
 
 def _note_client_result(ok: bool):
     import time as _time
     if ok:
         _CONSEC_FAILS[0] = 0
+        _LAST_ERROR[0] = ""
         return
     _CONSEC_FAILS[0] += 1
     if _CONSEC_FAILS[0] < 2:
@@ -77,10 +89,14 @@ def _note_client_result(ok: bool):
         chat = os.environ.get("TELEGRAM_CHAT_ID", "") or os.environ.get("TELEGRAM_CHAT", "")
         if not token or not chat:
             return
+        err = _LAST_ERROR[0] or "причина невідома"
         text = (f"🔴 <b>Garmin Connect відвалився</b>\n\n"
-                f"{_CONSEC_FAILS[0]} невдалих спроб підряд підключитись — дані "
-                f"здоров'я і пробіжки не оновлюються. Схоже сесія/токен протух "
-                f"або пароль змінився. Перевір GARMIN_EMAIL/GARMIN_PASSWORD.")
+                f"{_CONSEC_FAILS[0]} невдалих спроб підряд — дані здоров'я і "
+                f"пробіжки не оновлюються.\n"
+                f"Остання помилка: <code>{err}</code>\n\n"
+                f"Зазвичай це протухла сесія. Лікування: запусти на своєму "
+                f"компʼютері garmin_login_local.py і встав результат у змінну "
+                f"GARMIN_TOKENS на Railway.")
         body = _json.dumps({"chat_id": chat, "text": text, "parse_mode": "HTML"}).encode()
         req = _ur.Request(f"https://api.telegram.org/bot{token}/sendMessage",
                            data=body, headers={"Content-Type": "application/json"})
@@ -89,13 +105,44 @@ def _note_client_result(ok: bool):
         print(f"[{TAG}] fail-alert send error: {e}", flush=True)
 
 
+def _persist_active():
+    """Після роботи з API бібліотека могла оновити токени — зберегти їх."""
+    c = _ACTIVE.get("client")
+    if c is not None:
+        _persist_session(c, _ACTIVE.get("json"))
+        try:
+            _ACTIVE["json"] = c.client.dumps()
+        except Exception:
+            pass
+
+
 def _get_client():
     client = _get_client_inner()
     _note_client_result(client is not None)
     return client
 
 
+def _persist_session(client, old_json):
+    """Зберегти токени в кеш, якщо вони змінились (напр. після авто-refresh).
+    Раніше зберігалось лише після логіну паролем — refresh-токен ротується,
+    тож після рестарту/редеплою старий кеш був мертвий."""
+    try:
+        dumped = client.client.dumps()
+    except Exception as e:
+        print(f"[{TAG}] не зміг зняти токени (не критично): {e}", flush=True)
+        return
+    if not dumped or dumped == old_json:
+        return
+    try:
+        import storage
+        storage.save("garmin_session.json", {"tokenstore": dumped})
+        print(f"[{TAG}] сесія оновлена в кеші", flush=True)
+    except Exception as e:
+        print(f"[{TAG}] не зберіг сесію (не критично): {e}", flush=True)
+
+
 def _get_client_inner():
+    import time as _time
     try:
         import garminconnect
     except Exception as e:
@@ -105,35 +152,55 @@ def _get_client_inner():
     import storage
     email = os.environ.get("GARMIN_EMAIL", "").strip()
     password = os.environ.get("GARMIN_PASSWORD", "").strip()
-    if not email or not password:
-        print(f"[{TAG}] GARMIN_EMAIL/GARMIN_PASSWORD не задані — пропускаю", flush=True)
-        return None
+    env_tokens = os.environ.get("GARMIN_TOKENS", "").strip()
 
     cache = storage.load("garmin_session.json", default={}) or {}
     token_json = cache.get("tokenstore") if isinstance(cache, dict) else None
 
-    if token_json:
+    # 1) кеш, 2) GARMIN_TOKENS з env, 3) пароль. Токени не потребують пароля.
+    errs = []
+    for label, tj in (("кеш", token_json), ("GARMIN_TOKENS", env_tokens)):
+        if not tj:
+            continue
         try:
             client = garminconnect.Garmin()
-            client.login(tokenstore=token_json)
+            client.login(tokenstore=tj)
+            _persist_session(client, token_json)
+            _ACTIVE.update(client=client, json=token_json)
+            _LOGIN_BACKOFF.update(fails=0, until=0.0)
             return client
         except Exception as e:
-            print(f"[{TAG}] кеш-сесія не підійшла ({e}) — логінюсь паролем", flush=True)
+            errs.append(f"{label}: {_short_err(e)}")
+            print(f"[{TAG}] {label}-сесія не підійшла ({e})", flush=True)
+
+    if not email or not password:
+        _LAST_ERROR[0] = "; ".join(errs) or "GARMIN_EMAIL/GARMIN_PASSWORD не задані"
+        print(f"[{TAG}] немає робочих токенів і GARMIN_EMAIL/GARMIN_PASSWORD — пропускаю", flush=True)
+        return None
+
+    now = _time.time()
+    if now < _LOGIN_BACKOFF["until"]:
+        mins = int((_LOGIN_BACKOFF["until"] - now) / 60) + 1
+        print(f"[{TAG}] логін паролем на паузі ще ~{mins} хв (після невдач)", flush=True)
+        if not _LAST_ERROR[0]:
+            _LAST_ERROR[0] = "; ".join(errs) or "логін на паузі після невдач"
+        return None
 
     try:
         client = garminconnect.Garmin(email, password)
         client.login()
     except Exception as e:
         print(f"[{TAG}] логін провалився: {e}", flush=True)
+        errs.append(f"пароль: {_short_err(e)}")
+        _LAST_ERROR[0] = "; ".join(errs)
+        n = _LOGIN_BACKOFF["fails"]
+        _LOGIN_BACKOFF["fails"] = n + 1
+        _LOGIN_BACKOFF["until"] = now + _BACKOFF_STEPS[min(n, len(_BACKOFF_STEPS) - 1)]
         return None
 
-    try:
-        dumped = client.client.dumps()
-        storage.save("garmin_session.json", {"tokenstore": dumped})
-        print(f"[{TAG}] нова сесія збережена в кеш", flush=True)
-    except Exception as e:
-        print(f"[{TAG}] не зберіг нову сесію (не критично): {e}", flush=True)
-
+    _LOGIN_BACKOFF.update(fails=0, until=0.0)
+    _persist_session(client, token_json)
+    _ACTIVE.update(client=client, json=token_json)
     return client
 
 
@@ -511,6 +578,13 @@ def backfill(client, today: str = None, days: int = 14, max_days: int = 3) -> li
 
 
 def fetch_live(day: str = None, do_backfill: bool = True) -> dict:
+    try:
+        return _fetch_live_impl(day, do_backfill)
+    finally:
+        _persist_active()
+
+
+def _fetch_live_impl(day: str = None, do_backfill: bool = True) -> dict:
     """Живий запит до Garmin Connect (не кеш) — для команди /гармін.
     Повертає {'ok', 'record', 'text'} або {'ok': False, 'error': ...}."""
     day = day or _local_day()
@@ -545,6 +619,13 @@ def fetch_live(day: str = None, do_backfill: bool = True) -> dict:
 
 
 def sync_once() -> bool:
+    try:
+        return _sync_once_impl()
+    finally:
+        _persist_active()
+
+
+def _sync_once_impl() -> bool:
     """Один прохід (фоновий, кожні SYNC_EVERY_MIN хв): тягне сьогоднішні дані
     з Garmin Connect, мерджить у qwatch_data.json. Повертає True якщо хоч
     щось нове збережено."""
