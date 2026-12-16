@@ -1,0 +1,26 @@
+{
+  "items": {
+    "evdone:done_l5n08350m7rrqale6ur66vhjk8_2026-12-16": {
+      "text": "📅 <b>🍯 Мед ❌</b>\nПланувалась до 10:30 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_l5n08350m7rrqale6ur66vhjk8_2026-12-16"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_l5n08350m7rrqale6ur66vhjk8_2026-12-16"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_l5n08350m7rrqale6ur66vhjk8_2026-12-16"
+          }
+        ]
+      ],
+      "t0": 1797423721,
+      "last": 1797423721,
+      "n": 0
+    }
+  }
+}
