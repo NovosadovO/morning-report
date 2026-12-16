@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-16t21_01_24_286295": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-16T21:01:24.286295"
+  },
   "selfact|2026-12-16t20_57_39_540532": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату автостраховки\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан ст",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn запрошує до обговорення в групі \\\"Information Technology (IT) Professionals\\\". Група охоплює широкий спектр тем, пов'язаних ",
     "ts": "2026-12-16T15:50:14.866357"
-  },
-  "selfact|2026-12-16t15_45_30_746634": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку авто\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні д",
-    "ts": "2026-12-16T15:45:30.746634"
   }
 }
