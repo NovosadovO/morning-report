@@ -2746,5 +2746,23 @@
     "date": "2026-12-16",
     "source": "qwatch_auto",
     "saved_at": "2026-12-16 10:02"
+  },
+  "2026-12-15": {
+    "steps": 16231,
+    "sleep_total_min": 447,
+    "sleep_deep_min": 62,
+    "sleep_rem_min": 79,
+    "sleep_light_min": 306,
+    "sleep_awake_min": 9,
+    "hr_avg": 46,
+    "hrv": 52,
+    "spo2": 97,
+    "body_battery": 7,
+    "stress": 31,
+    "vo2max": 43.8,
+    "sleep_hours": 7.45,
+    "date": "2026-12-15",
+    "source": "qwatch_auto",
+    "saved_at": "2026-12-16 10:02"
   }
 }
