@@ -1059,16 +1059,16 @@
   },
   "minebea@edenredbenefity.sk": {
     "name": "Minebea Benefity",
-    "relation": "робота",
+    "relation": "сервіс",
     "vip": true,
     "topics": [
-      "Замовлення бенефітів",
-      "Квитки на харчування"
+      "Замовлення квитків",
+      "Пільги"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити статус замовлення бенефітів.",
+    "next_step": "Переглянути деталі замовлення квитків.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
