@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T20:02:04.861787+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "fu_skip_ade66e8c48"
-    },
-    {
       "ts": "2026-09-27T20:02:04.862241+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14800,6 +14794,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_548a8ff141"
+    },
+    {
+      "ts": "2026-12-16T12:21:09.520372+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_nuts"
     }
   ]
 }
