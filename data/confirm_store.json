@@ -22607,7 +22607,24 @@
     "action": "calrem_skip",
     "pid": "botsend_1797408424324",
     "subject": "Переглянути список оплат",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 132636,
+        "kb": [
+          [
+            {
+              "text": "✅ Поставити",
+              "callback_data": "calrem_add_botsend_1797408424324"
+            },
+            {
+              "text": "❌ Не треба",
+              "callback_data": "calrem_skip_botsend_1797408424324"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-16T09:07:26.995787+00:00"
   }
 }
