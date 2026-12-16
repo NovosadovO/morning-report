@@ -314,6 +314,10 @@ def get_activities(days: int = 30) -> list:
     for key, a in db.items():
         if not isinstance(a, dict):
             continue
+        # 16.12 (Олег): усі дані — ТІЛЬКИ з Garmin Connect. Ручні/AI-розпізнані записи
+        # (source manual*) лишаються у файлі, але в звіти й AI не потрапляють.
+        if a.get("source") != "garmin":
+            continue
         try:
             dt = datetime.fromisoformat(a.get("start_date_local", key).replace("Z", ""))
         except Exception:

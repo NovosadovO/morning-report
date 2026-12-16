@@ -7413,13 +7413,14 @@ def process_update(update):
                 _is_running = False
 
             if _is_running:
+                # 16.12 (Олег): усі дані — тільки з Garmin Connect. Текст про пробіжку
+                # більше НЕ перетворюється на запис (AI міг неточно розібрати дату/дистанцію).
                 try:
-                    from running import parse_and_save as _run_save, send_confirmation as _run_confirm
-                    _run_record = _run_save(text)
-                    _run_confirm(_run_record)
+                    send(chat_id, "🏃 Біг я беру тільки з Garmin Connect, зі слів не записую. "
+                                  "Відкрий застосунок Garmin Connect, щоб годинник синхронізувався, "
+                                  "і напиши /гармін — пробіжка з'явиться з реальними цифрами.")
                 except Exception as _run_err:
-                    print(f"[Running] parse error: {_run_err}", flush=True)
-                    send(chat_id, f"⚠️ Помилка запису пробіжки: {_run_err}")
+                    print(f"[Running] reply error: {_run_err}", flush=True)
                 if _st.get("mode") == "awaiting_shopping":
                     _cs()
                 return
