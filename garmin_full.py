@@ -680,6 +680,13 @@ def facts_text(today: str = None, db: dict = None, with_trends: bool = True) -> 
             today = local_today()
         y = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
         L = []
+        try:
+            import garmin_fresh, storage
+            sl = garmin_fresh.sync_line(storage.load_health() or {})
+            L.append("СИНК ГОДИННИКА: " + sl.replace("⌚ ", "") +
+                     " Числа бери рівно як у даних, НЕ округлюй.")
+        except Exception as e:
+            _log(f"sync_line: {e}")
         tr, yr = db.get(today) or {}, db.get(y) or {}
         L += day_lines(tr, f"сьогодні ({_dm(today)})")
         L += day_lines(yr, f"вчора ({_dm(y)})")

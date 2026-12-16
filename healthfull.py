@@ -163,7 +163,13 @@ def render(db, today, ai) -> list:
     if not nb:
         return [head + "\n\nУ Garmin поки немає розширених даних (вода, готовність, навантаження). "
                        "Вони підтягнуться при найближчому синку — спробуй за кілька хвилин."]
-    parts = [head, "", nb]
+    parts = [head]
+    try:
+        import garmin_fresh, storage
+        parts.append("<i>" + _esc(garmin_fresh.sync_line(storage.load_health() or {})) + "</i>")
+    except Exception:
+        pass
+    parts += ["", nb]
     if not ai:
         parts.append("\n⚠️ AI зараз не відповів (або відповідь не пройшла перевірку фактів) — лише цифри з Garmin.")
         return ["\n".join(parts)]

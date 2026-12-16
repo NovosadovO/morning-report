@@ -124,6 +124,10 @@ def _trend_word(cur, prev, direction):
     return f" {arrow}{abs(ch):.0f}%{mark}"
 
 
+SYNC_LINE = ""
+SYNC_AT = ""   # «HH:MM» останнього синку годинника; ставиться в compose()
+
+
 def metric_row(label, get, today, nd, unit, cum, direction):
     """-> рядок (2 рядки тексту) або '' якщо даних немає."""
     f = lambda v: GF._fmt(v, nd) + (f" {unit}" if unit else "")
@@ -141,7 +145,8 @@ def metric_row(label, get, today, nd, unit, cum, direction):
     if yv is not None:
         head.append(f"вчора {f(yv)}")
     if tv is not None:
-        head.append(f"сьогодні {f(tv)}" + (" (день не закінчено)" if cum else ""))
+        head.append(f"сьогодні {f(tv)}" + (" (день не закінчено; станом на " + SYNC_AT + ")" if cum and SYNC_AT else
+                                            " (день не закінчено)" if cum else ""))
     if not head:
         ld, lv = pts[0]
         head.append(f"останній запис {GF._dm(ld)}: {f(lv)}")
@@ -334,6 +339,7 @@ def sections_text(secs) -> str:
 _RULES = """СУВОРО: використовуй ТІЛЬКИ числа й факти з даних нижче. Нічого не вигадуй: самопочуття, настрій, причини, діагнози, ліки, харчування.
 Кореляція — не причина: пиши «схоже на звʼязок». Чого не видно — «з даних не видно».
 Дані «сьогодні» неповні (день не закінчений): кроки, вода, калорії, стрес за сьогодні НЕ вважай «мало». Вода — лише те, що Олег вніс у Garmin; не внесено ≠ не пив.
+Усі числа бери з даних РІВНО як є: НЕ округлюй (13710 — не «13 тисяч»), не оцінюй «приблизно». Якщо в даних є рядок про синк годинника — «сьогодні» лише до того часу, реально більше.
 Усі числа бери з даних. Для нових цілей (хвилини, км) використовуй орієнтир сесії з розділу «Біг» або числа з даних.
 Графік змін береш ТІЛЬКИ з рядка ГРАФІК; часів виходу на роботу не вигадуй.
 Мова українська, прості слова, терміни Garmin тлумач коротко. Без привітань і кліше."""
@@ -401,7 +407,7 @@ def _list(data, key, mx, lim, prompt):
 
 
 def facts(db, base, today, secs) -> str:
-    parts = [sections_text(secs)]
+    parts = [SYNC_LINE.replace("⌚ ", "СИНК ГОДИННИКА: ") if SYNC_LINE else "", sections_text(secs)]
     sc = schedule_line(today)
     if sc:
         parts.append("ГРАФІК (з календаря, 7 днів): " + sc)
@@ -471,7 +477,8 @@ def _pack(blocks, limit=3700) -> list:
 
 
 def render(secs, an, pl, today) -> list:
-    blocks = [f"📚 <b>Розширений розбір здоров'я</b> · {GF._dm(today)}\n<i>Усе з Garmin Connect. Порівняння: останні 7 днів проти попередніх 7. 🟢 краще · 🔴 гірше</i>"]
+    blocks = [f"📚 <b>Розширений розбір здоров'я</b> · {GF._dm(today)}\n<i>Усе з Garmin Connect. Порівняння: останні 7 днів проти попередніх 7. 🟢 краще · 🔴 гірше</i>"
+              + (("\n" + SYNC_LINE) if SYNC_LINE else "")]
     if an.get("verdict"):
         blocks.append("📌 <b>Загальна картина</b>\n" + _esc(an["verdict"]))
     titles = {"Сон": "sleep", "Відновлення": "recovery", "Стрес і енергія": "stress_energy",
@@ -521,6 +528,15 @@ def compose(today=None):
     db = GF.load()
     base = base_db()
     today = today or GF.local_today()
+    global SYNC_AT, SYNC_LINE
+    SYNC_AT, SYNC_LINE = "", ""
+    try:
+        import garmin_fresh as GFR
+        t = GFR.device_sync_dt(base)
+        SYNC_AT = t.strftime("%H:%M") if t else ""
+        SYNC_LINE = GFR.sync_line(base)
+    except Exception as e:
+        _log("sync_line: " + str(e))
     secs = build_sections(db, base, today) if (db or base) else []
     if not secs:
         return ([f"📚 <b>Розширений розбір</b> · {GF._dm(today)}\n\nУ Garmin поки немає даних для розбору. "

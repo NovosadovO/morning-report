@@ -83,7 +83,15 @@ def detect(record: dict, health: dict, state: dict, today: str, new_runs=None,
         prev = last.get("steps", 0)
         crossed = [m for m in STEP_MILESTONES if prev < m <= steps]
         if crossed:
-            news.append(f"👟 Кроки: <b>{steps:,}</b> — пройдено поріг {crossed[-1]:,}".replace(",", " "))
+            line = f"👟 Кроки: <b>{steps:,}</b> — пройдено поріг {crossed[-1]:,}".replace(",", " ")
+            try:
+                import garmin_fresh
+                note = garmin_fresh.partial_note({today: record})
+                if note:
+                    line += "\n<i>" + note + "</i>"
+            except Exception:
+                pass
+            news.append(line)
     bb, prev_bb = record.get("body_battery"), last.get("body_battery")
     if bb is not None and prev_bb is not None and abs(bb - prev_bb) >= BB_JUMP:
         arrow = "🔋↑" if bb > prev_bb else "🪫↓"

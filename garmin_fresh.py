@@ -107,6 +107,64 @@ def sync_age_min(db=None):
     return max(0, int((_local_now() - best).total_seconds() // 60))
 
 
+def device_sync_dt(db=None):
+    """Коли ГОДИННИК востаннє віддав дані в Garmin Connect (місцевий час) — з поля
+    device_sync_at, яке пише garmin_sync. None, якщо Garmin цього не повідомив.
+    ВАЖЛИВО: sync_age_min() міряє, коли БОТ зберіг запис, а не коли синкнувся годинник;
+    16.12 бот «оновлював» кеш кожні 30 хв, а кроки стояли 3 год на 13 710 (на годиннику 17 942)."""
+    db = db if db is not None else _db()
+    best = None
+    for day in sorted(db)[-3:]:
+        e = db.get(day)
+        if isinstance(e, dict):
+            t = _parse_saved(e.get("device_sync_at"))
+            if t and (best is None or t > best):
+                best = t
+    return best
+
+
+def device_age_min(db=None):
+    t = device_sync_dt(db)
+    if not t:
+        return None
+    return max(0, int((_local_now() - t).total_seconds() // 60))
+
+
+DEVICE_STALE_MIN = 45     # годинник не синкався довше — «сьогодні»-лічильники занижені
+
+
+def _ago(m):
+    if m < 60:
+        return "%d хв" % m
+    h, mm = divmod(m, 60)
+    return "%d год %02d хв" % (h, mm) if mm else "%d год" % h
+
+
+def partial_note(db=None, html=False):
+    """Короткий підпис для лічильників поточної доби (кроки, Body Battery, стрес).
+    '' якщо годинник синкався щойно; чесне «невідомо» якщо Garmin не дав часу."""
+    t = device_sync_dt(db)
+    if t is None:
+        return "час синку годинника Garmin не повідомив — значення може бути заниженим"
+    age = max(0, int((_local_now() - t).total_seconds() // 60))
+    if age < DEVICE_STALE_MIN:
+        return ""
+    return ("станом на " + t.strftime("%H:%M") + " (годинник востаннє синкався " + _ago(age)
+            + " тому; реально може бути більше — відкрий Garmin Connect, щоб синхронізувати)")
+
+
+def sync_line(db=None):
+    """Один рядок для звітів: коли годинник востаннє віддав дані (завжди, не лише коли старий)."""
+    t = device_sync_dt(db)
+    if t is None:
+        return "⌚ Час останньої синхронізації годинника Garmin не повідомив — «сьогодні» може бути занижене."
+    age = max(0, int((_local_now() - t).total_seconds() // 60))
+    warn = ""
+    if age >= DEVICE_STALE_MIN:
+        warn = " ⚠️ «Сьогодні» (кроки, Body Battery, стрес) — лише до цього часу; відкрий Garmin Connect, щоб синхронізувати."
+    return "⌚ Годинник востаннє віддав дані в Garmin о " + t.strftime("%H:%M") + " (" + _ago(age) + " тому)." + warn
+
+
 # ─── ЖИВИЙ ЗАПИТ ─────────────────────────────────────────────────────────────
 
 def _live_call():
@@ -227,6 +285,18 @@ def block():
             + ". Зараз " + _local_now().strftime("%d.%m %H:%M") + " (Кошице).")
     if age is not None and age > 6 * 60:
         head += " ⚠️ СИНК СТАРИЙ — прямо скажи, що живих даних зараз нема."
+    dage = device_age_min()
+    dsync = device_sync_dt()
+    if dsync is None:
+        head += (" ГОДИННИК: час його останньої синхронізації з Garmin Connect невідомий — "
+                 "кроки/Body Battery/стрес за сьогодні можуть бути занижені, скажи про це.")
+    elif dage >= DEVICE_STALE_MIN:
+        head += (" ⚠️ ГОДИННИК не синхронізувався " + _ago(dage) + " (останній синк о "
+                 + dsync.strftime("%H:%M") + "): кроки/Body Battery/стрес за сьогодні — ЛИШЕ станом на цей час, "
+                 "реально більше. Подавай їх як «станом на " + dsync.strftime("%H:%M") + "» і не роби висновків «мало рухався».")
+    else:
+        head += " Годинник синкався " + _ago(dage) + " тому."
+    head += " ЧИСЛА НЕ ОКРУГЛЮЙ і не змінюй: пиши рівно як у даних (13710, а не «13 тисяч»)."
     fresh, stale = [], []
     for key, label, unit, partial, max_age in METRICS:
         m = snap.get(key)

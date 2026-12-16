@@ -204,8 +204,53 @@ def _get_client_inner():
     return client
 
 
+def _parse_garmin_ts(v):
+    """Garmin віддає час або як ISO-рядок GMT ('2026-12-16T13:30:12.0'), або як мс-епоху.
+    Повертає naive datetime в UTC або None."""
+    from datetime import datetime, timezone
+    try:
+        if v is None or v == "":
+            return None
+        if isinstance(v, (int, float)) or (isinstance(v, str) and v.strip().isdigit()):
+            x = float(v)
+            if x > 1e11:
+                x /= 1000.0
+            return datetime.fromtimestamp(x, timezone.utc).replace(tzinfo=None)
+        s = str(v).strip().replace("Z", "")[:19].replace(" ", "T")
+        return datetime.strptime(s, "%Y-%m-%dT%H:%M:%S")
+    except Exception:
+        return None
+
+
+def device_sync_local(client, stats: dict = None):
+    """РЕАЛЬНИЙ момент, коли годинник востаннє віддав дані в Garmin Connect (місцевий час,
+    'YYYY-MM-DD HH:MM'), або None, якщо Garmin його не повідомив. Кроки/стрес/Body Battery
+    у хмарі актуальні лише до цього моменту — раніше бот цього не знав і подавав
+    3-годинні кроки як поточні (16.12: у хмарі 13 710, на годиннику 17 942)."""
+    cands = []
+    for k in ("lastSyncTimestampGMT", "wellnessEndTimeGmt"):
+        t = _parse_garmin_ts((stats or {}).get(k))
+        if t:
+            cands.append(t)
+    try:
+        d = client.get_device_last_used() or {}
+        t = _parse_garmin_ts(d.get("lastUsedDeviceUploadTime"))
+        if t:
+            cands.append(t)
+    except Exception as e:
+        print(f"[{TAG}] device_last_used error: {e}", flush=True)
+    if not cands:
+        return None
+    best = max(cands)
+    from datetime import datetime, timezone, timedelta
+    if best > datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(minutes=5):
+        return None  # з майбутнього — не довіряємо
+    return (best + local_offset(best)).strftime("%Y-%m-%d %H:%M")
+
+
 def _fetch_today(client, day: str) -> dict:
     payload = {"date": day}
+    stats = {}
 
     try:
         stats = client.get_stats(day) or {}
@@ -292,6 +337,13 @@ def _fetch_today(client, day: str) -> dict:
             payload["weight_kg"] = round(grams / 1000.0, 1)
     except Exception as e:
         print(f"[{TAG}] weight error: {e}", flush=True)
+
+    try:
+        ds = device_sync_local(client, stats)
+        if ds:
+            payload["device_sync_at"] = ds
+    except Exception as e:
+        print(f"[{TAG}] device_sync error: {e}", flush=True)
 
     return payload
 
@@ -497,7 +549,14 @@ def format_block(payload: dict, day: str, live: bool) -> str:
     from datetime import datetime, timezone, timedelta
     now = (datetime.now(timezone.utc) + local_offset()).strftime("%d.%m.%Y %H:%M")
     tag = "⚡ живий запит до Garmin саме зараз" if live else "з кешу (фоновий синк кожні 3г)"
-    lines = [f"⌚ <b>Garmin Connect — {day}</b>", f"<i>{tag}, {now}</i>", ""]
+    lines = [f"⌚ <b>Garmin Connect — {day}</b>", f"<i>{tag}, {now}</i>"]
+    try:
+        import garmin_fresh
+        t = payload.get("device_sync_at")
+        lines.append("<i>" + garmin_fresh.sync_line({day: {"device_sync_at": t}} if t else {}) + "</i>")
+    except Exception:
+        pass
+    lines.append("")
     for key, label, unit in FIELDS:
         v = payload.get(key)
         if v is None:

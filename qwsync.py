@@ -133,6 +133,9 @@ def normalize(payload: dict) -> dict:
         m = re.match(r"^(\d{2})\.(\d{2})\.(\d{4})$", str(d or "").strip())
         ds = (m.group(3) + "-" + m.group(2) + "-" + m.group(1)) if m else _today()
     rec["date"] = ds
+    dsa = str(payload.get("device_sync_at") or "").strip()[:16]
+    if re.match(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$", dsa):
+        rec["device_sync_at"] = dsa      # коли ГОДИННИК реально віддав дані (не коли ми їх зберегли)
     rec["source"] = "qwatch_auto"
     rec["saved_at"] = _nowstr()
     return rec
@@ -222,13 +225,13 @@ def save(payload: dict, notify: bool = True) -> dict:
         storage.save("qwatch_data.json", db)
         mirror_weight(db)
         print("[" + TAG + "] збережено " + rec["date"] + ": "
-              + ", ".join(k for k in rec if k not in ("date", "source", "saved_at")),
+              + ", ".join(k for k in rec if k not in ("date", "source", "saved_at", "device_sync_at")),
               flush=True)
     except Exception as e:
         print("[" + TAG + "] storage error: " + str(e), flush=True)
         return {"ok": False, "error": str(e)}
 
-    fields = [k for k in rec if k not in ("date", "source", "saved_at", "sleep_hours")]
+    fields = [k for k in rec if k not in ("date", "source", "saved_at", "sleep_hours", "device_sync_at")]
 
     if notify:
         try:

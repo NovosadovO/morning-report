@@ -73,8 +73,16 @@ def _numbers(text):
     return out
 
 
-def _num_supported(v, pool):
-    """Чи є число v у даних (з допуском на округлення й прості похідні)."""
+# слова, за яких AI законно РАХУЄ (різниця, сума, середнє) — лише тоді дозволяємо похідні числа
+_CALC_RE = re.compile(r"різниц|приріст|мінус|плюс|разом|загалом|всього|сума|середн\w*[^.\d]{0,15}\d|"
+                      r"на\s+\d|ще\s+\d|залиш|лишил|бракує|до цілі|до норми|[+−\-–]\s*\d|\d\s*%", re.I)
+
+
+def _num_supported(v, pool, derived=True):
+    """Чи є число v у даних (з допуском на округлення й прості похідні).
+    derived=False — лише число з даних (з округленням до 0.5%), без арифметики пар:
+    для здоров'я-чисел без слів «більше/менше/різниця…» (16.12: AI написав «13 000 кроків»
+    при даних 13 710 — похідні числа з сотень чисел промпту пропускали майже будь-що)."""
     if v in pool:
         return True
     for p in pool:
@@ -83,6 +91,8 @@ def _num_supported(v, pool):
         # округлення: 83.05 → 83, 12194 → 12.2к, 7.17 → 7.2
         if abs(p - v) <= max(0.05, abs(p) * 0.005):
             return True
+        if not derived:
+            continue
         # відсоток від числа з даних, різниця, ділення на 60/1000/24
         for k in (60.0, 1000.0, 24.0, 7.0, 30.0):
             if abs(p / k - v) <= max(0.05, abs(p / k) * 0.01):
@@ -92,6 +102,8 @@ def _num_supported(v, pool):
         # хвилини → «5 год 59 хв»: 359 → 5 і 59
         if p >= 60 and float(p).is_integer() and (abs(p % 60 - v) < 1e-9 or abs(p // 60 - v) < 1e-9):
             return True
+    if not derived:
+        return False
     # різниці й суми пар (AI законно рахує «мінус 2.4 кг», «на 3 дні більше»)
     for a in pool:
         for b in pool:
@@ -107,7 +119,9 @@ def _num_supported(v, pool):
 _HEALTH_RE = re.compile(r"вага|ваг[иуі]|пульс|чсс|hrv|варіабельн|крок|стрес|body\s*battery|"
                         r"батаре|калор|ккал|spo2|сатурац|кисн|сон\b|сну\b|спав|виспав|"
                         r"глибок|rem|vo2", re.I)
-_MEASURED_RE = re.compile(r"(?<![\w/])(\d+(?:[.,]\d+)?)\s*(кг|уд\.?|bpm|кроків|кроки|крок|ккал|мс|ms|%)(?!\w)", re.I)
+_MEASURED_RE = re.compile(r"(?<![\w/])(\d{1,3}(?:[  ]\d{3})+|\d+(?:[.,]\d+)?)\s*(кг|уд\.?|bpm|кроків|кроки|крок|ккал|мс|ms|%)(?!\w)", re.I)
+# «13 тис. кроків», «13к кроків», «близько 13 тисяч кроків» — округлення, якого в даних нема
+_THOUS_RE = re.compile(r"(?<![\w/])(\d+(?:[.,]\d+)?)\s*(?:тис\.?|тисяч\w*|к|k)\s*(кроків|кроки|крок|ккал)(?!\w)", re.I)
 
 
 _TIMEUNIT_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(год|хв|г\b|д\b|дн|день|тиж|міс|рок|сек|с\b)", re.I)
@@ -125,14 +139,20 @@ def _health_bad_nums(s, pool, small=None):
     if not _HEALTH_RE.search(s or ""):
         return []
     bad = []
+    derived = bool(_CALC_RE.search(s))
+    for m in _THOUS_RE.finditer(s):
+        v = _norm_num(m.group(1))
+        if v is not None and not _num_supported(v * 1000.0, pool, derived=False):
+            bad.append(m.group(0).strip())
     for m in _MEASURED_RE.finditer(s):
         v = _norm_num(m.group(1))
         if v is None:
             continue
         if v < 10 and small is not None:
-            if not any(abs(p - v) <= max(0.05, abs(p) * 0.005) for p in small):
+            if not any(abs(p - v) <= max(0.05, abs(p) * 0.005) for p in small) \
+                    and not (derived and _num_supported(v, small, derived=True)):
                 bad.append(m.group(1) + " " + m.group(2))
-        elif not _num_supported(v, pool):
+        elif not _num_supported(v, pool, derived=derived):
             bad.append(m.group(1) + " " + m.group(2))
     return bad
 
@@ -208,7 +228,7 @@ def audit(prompt, answer, tag="gem"):
                 continue
             if re.search(r"\d{1,2}[:.]\d{2}", s):
                 continue
-            if not _num_supported(v, pool):
+            if not _num_supported(v, pool, derived=(not _HEALTH_RE.search(s)) or bool(_CALC_RE.search(s))):
                 bad_nums.append(m.group(1))
     _sp = _small_pool(prompt)
     for s in _sentences(answer):
