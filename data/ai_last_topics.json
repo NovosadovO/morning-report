@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-16t19_35_51_836634": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-16T19:35:51.836634"
+  },
   "selfact|2026-12-16t19_25_31_868017": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нагадування про вітаміни\",     \"text\": \"Олеже, не забудь сьогодні випити вітаміни.\",     \"date\": \"2026-12-16",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано стан справ за різними сферами життя, н",
     "ts": "2026-12-16T15:02:09.173389"
-  },
-  "action_detect|2026-12-16t15_01_58_032049": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-16T15:01:58.032049"
   }
 }
