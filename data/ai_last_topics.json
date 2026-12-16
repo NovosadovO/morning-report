@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-16t04_44_01_598086": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про авто\",     \"text\": \"Привіт, Олеже! Надійшло сповіщення від KOOPERATIVA щодо обов'язково",
+    "ts": "2026-12-16T04:44:01.598086"
+  },
+  "action_detect|2026-12-16t04_38_38_132254": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст є аналізом ринку криптовалют, де Litecoin (",
+    "ts": "2026-12-16T04:38:38.132254"
+  },
   "msg_crypto_move|2026-12-16t04_38_18_902045": {
     "topic": "MSG_CRYPTO_MOVE",
     "gist": "📈 LTC продемонстрував значне зростання на 7.2% за останні 24 години, вибиваючись із загальної тенденції ринку.  За останню добу крипторинок демонструє змішану д",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біговий трекер, астроло",
     "ts": "2026-12-15T18:02:50.266858"
-  },
-  "action_detect|2026-12-15t18_02_39_255898": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"План харчування та активності\", \"action_date\": \"2026-12-15\", \"action_time\": null, \"action_summary\": \"Занотувати пла",
-    "ts": "2026-12-15T18:02:39.255898"
-  },
-  "astro_ai_truthfix|2026-12-15t18_02_30_573119": {
-    "topic": "astro_ai/truthfix",
-    "gist": "Криптовалютний ринок демонструє падіння: ZEC впав на 11.4%, DOGE на 5.0%, а NEAR на 6.6%. Твоя позиція в AAVE знизилась на 1.9%.  Згідно з даними Garmin, останн",
-    "ts": "2026-12-15T18:02:30.573119"
   }
 }
