@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-16t11_33_59_883215": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Підтвердження замовлення Minebea Benefity\",     \"text\": \"Олеже, підтверджено твоє замовлення на Minebea Benefi",
+    "ts": "2026-12-16T11:33:59.883215"
+  },
   "email_ai_item|2026-12-16t11_14_18_112138": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: 'Receptionist KSC' від DHL Express та 'HR Specialist / Personalreferent' від Holcim Latinoamérica, об",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити електронну пошту\",     \"date\": \"2026-12-16\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є кіль",
     "ts": "2026-12-16T07:30:20.952559"
-  },
-  "deadlines|2026-12-16t07_22_26_076714": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-16T07:22:26.076714"
   }
 }
