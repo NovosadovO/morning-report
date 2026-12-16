@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:05:25.558333+00:00",
-      "category": "confirm",
-      "question": "calrem_skip: Прогулянка перед нічною зміною",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-27T16:05:31.250092+00:00",
       "category": "confirm",
       "question": "calrem_skip: Перевірити напрямок дій та підписки",
@@ -14780,6 +14774,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-16T04:30:25.783447+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Початок ранкової зміни",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-16"
+      }
     }
   ]
 }
