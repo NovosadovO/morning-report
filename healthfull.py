@@ -195,7 +195,8 @@ def render(db, today, ai) -> list:
 def keyboard():
     return [[{"text": "📅 День", "callback_data": "hrp_day"}, {"text": "🗒 Тиждень", "callback_data": "hrp_week"}],
             [{"text": "🔄 Оновити", "callback_data": "hrp_full"},
-             {"text": "🧠 Глибокий (тиждень)", "callback_data": "hrp_deep_week"}]]
+             {"text": "🧠 Глибокий (тиждень)", "callback_data": "hrp_deep_week"}],
+            [{"text": "📚 Розширений розбір + план", "callback_data": "hrp_ext"}]]
 
 
 def send_full(sender=None) -> bool:

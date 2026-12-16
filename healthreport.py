@@ -1180,6 +1180,7 @@ def keyboard(period, chart_btn=False):
     kb.append([{"text": "🧠 Глибокий AI-розбір", "callback_data": "hrp_deep_" + period},
                {"text": "🗓 Дні тижня", "callback_data": "hrp_wd_" + period}])
     kb.append([{"text": "🔬 Усі дані Garmin (вода, готовність, навантаження)", "callback_data": "hrp_full"}])
+    kb.append([{"text": "📚 Розширений розбір + план", "callback_data": "hrp_ext"}])
     return kb
 
 
@@ -1391,6 +1392,9 @@ def handle(data):
     if (data or "") == "hrp_full":
         import healthfull
         return healthfull.handle(data)
+    if (data or "") == "hrp_ext":
+        import healthext
+        return healthext.handle(data)
     m = re.match(r"^hrp_(day|week|month|year)$", data or "")
     if m:
         ok = send_report(m.group(1), chart_btn=(m.group(1) == "day"))
