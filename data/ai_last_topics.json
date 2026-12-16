@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-16t11_50_00_493551": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: Результати аналізу крові\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup@medi",
+    "ts": "2026-12-16T11:50:00.493551"
+  },
   "selfact|2026-12-16t11_33_59_883215": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Підтвердження замовлення Minebea Benefity\",     \"text\": \"Олеже, підтверджено твоє замовлення на Minebea Benefi",
@@ -293,10 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-16T07:30:56.207090"
-  },
-  "proactive_actions|2026-12-16t07_30_20_952559": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити електронну пошту\",     \"date\": \"2026-12-16\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є кіль",
-    "ts": "2026-12-16T07:30:20.952559"
   }
 }
