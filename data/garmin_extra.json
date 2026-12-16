@@ -192,7 +192,7 @@
     "bb_change_sleep": 33,
     "run_impact": 12420,
     "run_tolerance": 20288,
-    "_at": "2026-12-16T09:32:59"
+    "_at": "2026-12-16T09:33:59"
   },
   "2026-12-15": {
     "water_ml": 1700,
@@ -1004,6 +1004,608 @@
     "run_impact": 12190,
     "run_tolerance": 20180,
     "_at": "2026-12-16T09:33:07",
+    "_final": true
+  },
+  "2026-12-11": {
+    "water_ml": 2050,
+    "water_goal_ml": 3000,
+    "water_act_ml": 0,
+    "kcal_total": 2281,
+    "kcal_active": 110,
+    "kcal_bmr": 2171,
+    "dist_km": 7.65,
+    "steps_goal": 15510,
+    "min_high_active": 17,
+    "min_active": 53,
+    "min_sedentary": 934,
+    "min_sleeping": 435,
+    "int_mod": 0,
+    "int_vig": 0,
+    "int_goal": 150,
+    "floors_up": 2,
+    "floors_down": 1,
+    "floors_goal": 10,
+    "hr_min": 46,
+    "hr_max": 111,
+    "hr_rest": 50,
+    "hr_rest_7d": 48,
+    "stress_avg": 29,
+    "stress_max": 98,
+    "stress_rest_min": 578,
+    "stress_low_min": 391,
+    "stress_med_min": 88,
+    "stress_high_min": 40,
+    "stress_q": "BALANCED",
+    "bb_charged": 61,
+    "bb_drained": 35,
+    "bb_high": 56,
+    "bb_low": 8,
+    "bb_wake": 55,
+    "bb_sleep": 47,
+    "spo2_avg": 96,
+    "spo2_low": 86,
+    "resp_wake": 14,
+    "bb_events": [
+      {
+        "t": "NAP",
+        "i": 7,
+        "m": 126
+      },
+      {
+        "t": "SLEEP",
+        "i": 7,
+        "m": 358
+      },
+      {
+        "t": "RECOVERY",
+        "i": 2,
+        "m": 105
+      },
+      {
+        "t": "STRESS",
+        "i": -8,
+        "m": 45
+      }
+    ],
+    "resp_sleep": 12,
+    "resp_low": 7,
+    "resp_high": 22,
+    "im_week_mod": 7,
+    "im_week_vig": 73,
+    "im_week_total": 153,
+    "im_week_goal": 150,
+    "ready_last": {
+      "score": 50,
+      "level": "MODERATE",
+      "fb": "BOOSTED_BY_NAPPING",
+      "sleep_score": 71,
+      "recovery_min": 2168,
+      "acute_load": 138,
+      "hrv_week": 52,
+      "ts": "2026-12-11T20:33",
+      "f_sleep": [
+        56,
+        "MODERATE"
+      ],
+      "f_recovery": [
+        41,
+        "MODERATE"
+      ],
+      "f_acwr": [
+        98,
+        "GOOD"
+      ],
+      "f_stress": [
+        78,
+        "GOOD"
+      ],
+      "f_hrv": [
+        100,
+        "VERY_GOOD"
+      ],
+      "f_sleep_hist": [
+        60,
+        "MODERATE"
+      ]
+    },
+    "ready_morning": {
+      "score": 43,
+      "level": "LOW",
+      "fb": "IMPROVED_BY_NAPPING",
+      "sleep_score": 71,
+      "recovery_min": 2534,
+      "acute_load": 138,
+      "hrv_week": 52,
+      "ts": "2026-12-11T14:28",
+      "f_sleep": [
+        56,
+        "MODERATE"
+      ],
+      "f_recovery": [
+        35,
+        "POOR"
+      ],
+      "f_acwr": [
+        98,
+        "GOOD"
+      ],
+      "f_stress": [
+        78,
+        "GOOD"
+      ],
+      "f_hrv": [
+        100,
+        "VERY_GOOD"
+      ],
+      "f_sleep_hist": [
+        60,
+        "MODERATE"
+      ]
+    },
+    "ts_phrase": "MAINTAINING_2",
+    "acwr_pct": 33,
+    "acwr_status": "OPTIMAL",
+    "load_acute": 138,
+    "load_chronic": 164,
+    "load_chronic_min": 131,
+    "load_chronic_max": 246,
+    "acwr": 0.8,
+    "load_balance": {
+      "low": 16,
+      "low_min": 95,
+      "low_max": 260,
+      "high": 706,
+      "high_min": 205,
+      "high_max": 369,
+      "ana": 0,
+      "ana_min": 0,
+      "ana_max": 164,
+      "fb": "AEROBIC_LOW_SHORTAGE"
+    },
+    "vo2max": 43.6,
+    "endurance": 5073,
+    "endurance_cls": "початковий",
+    "hill": 21,
+    "hill_strength": 12,
+    "hill_endurance": 5,
+    "race": {
+      "5k": 1635,
+      "10k": 3568,
+      "half": 8140,
+      "full": 18362
+    },
+    "fit_age": 33.9,
+    "fit_age_real": 37,
+    "fit_age_best": 31.5,
+    "bmi": 26.8,
+    "bmi_target": 21.2,
+    "vig_min_avg": 67.1,
+    "vig_min_target": 75,
+    "hrv_status": "BALANCED",
+    "hrv_week": 52,
+    "hrv_night": 60,
+    "hrv_5min_high": 118,
+    "hrv_base_low": 46,
+    "hrv_base_high": 65,
+    "sleep_score": 71,
+    "sleep_score_q": "FAIR",
+    "sleep_rem_pct": 19,
+    "sleep_rem_q": "FAIR",
+    "sleep_deep_pct": 23,
+    "sleep_deep_q": "EXCELLENT",
+    "sleep_light_pct": 58,
+    "sleep_light_q": "EXCELLENT",
+    "sleep_stress_q": "FAIR",
+    "sleep_restless_q": "FAIR",
+    "sleep_awake_cnt": 2,
+    "sleep_stress": 23,
+    "sleep_hr": 55,
+    "sleep_resp": 12,
+    "sleep_need_min": 530,
+    "sleep_need_next_min": 420,
+    "sleep_align": "IRREGULAR",
+    "sleep_fb": "POSITIVE_DEEP",
+    "restless_cnt": 33,
+    "skin_temp_dev": -0.3,
+    "hrv_overnight": 60,
+    "bb_change_sleep": 7,
+    "run_impact": 12190,
+    "run_tolerance": 20180,
+    "_at": "2026-12-16T09:34:02",
+    "_final": true
+  },
+  "2026-12-10": {
+    "water_ml": 2600,
+    "water_goal_ml": 3000,
+    "water_act_ml": 0,
+    "kcal_total": 2462,
+    "kcal_active": 291,
+    "kcal_bmr": 2171,
+    "dist_km": 15.14,
+    "steps_goal": 15150,
+    "min_high_active": 24,
+    "min_active": 120,
+    "min_sedentary": 944,
+    "min_sleeping": 351,
+    "int_mod": 0,
+    "int_vig": 0,
+    "int_goal": 150,
+    "floors_up": 5,
+    "floors_down": 5,
+    "floors_goal": 10,
+    "hr_min": 47,
+    "hr_max": 118,
+    "hr_rest": 50,
+    "hr_rest_7d": 47,
+    "stress_avg": 36,
+    "stress_max": 89,
+    "stress_rest_min": 260,
+    "stress_low_min": 343,
+    "stress_med_min": 133,
+    "stress_high_min": 32,
+    "stress_q": "STRESSFUL",
+    "bb_charged": 39,
+    "bb_drained": 46,
+    "bb_high": 47,
+    "bb_low": 8,
+    "bb_wake": 47,
+    "bb_sleep": 39,
+    "spo2_avg": 96,
+    "spo2_low": 88,
+    "resp_wake": 15,
+    "bb_events": [
+      {
+        "t": "SLEEP",
+        "i": 39,
+        "m": 351
+      }
+    ],
+    "resp_sleep": 13,
+    "resp_low": 8,
+    "resp_high": 22,
+    "im_week_mod": 7,
+    "im_week_vig": 73,
+    "im_week_total": 153,
+    "im_week_goal": 150,
+    "ready_last": {
+      "score": 3,
+      "level": "POOR",
+      "fb": "LET_YOUR_BODY_RECOVER",
+      "sleep_score": 64,
+      "recovery_min": 4039,
+      "acute_load": 158,
+      "hrv_week": 53,
+      "ts": "2026-12-10T14:44",
+      "f_sleep": [
+        46,
+        "MODERATE"
+      ],
+      "f_recovery": [
+        14,
+        "POOR"
+      ],
+      "f_acwr": [
+        94,
+        "GOOD"
+      ],
+      "f_stress": [
+        74,
+        "GOOD"
+      ],
+      "f_hrv": [
+        100,
+        "VERY_GOOD"
+      ],
+      "f_sleep_hist": [
+        90,
+        "VERY_GOOD"
+      ]
+    },
+    "ready_morning": {
+      "score": 3,
+      "level": "POOR",
+      "fb": "LET_YOUR_BODY_RECOVER",
+      "sleep_score": 64,
+      "recovery_min": 4039,
+      "acute_load": 158,
+      "hrv_week": 53,
+      "ts": "2026-12-10T14:44",
+      "f_sleep": [
+        46,
+        "MODERATE"
+      ],
+      "f_recovery": [
+        14,
+        "POOR"
+      ],
+      "f_acwr": [
+        94,
+        "GOOD"
+      ],
+      "f_stress": [
+        74,
+        "GOOD"
+      ],
+      "f_hrv": [
+        100,
+        "VERY_GOOD"
+      ],
+      "f_sleep_hist": [
+        90,
+        "VERY_GOOD"
+      ]
+    },
+    "ts_phrase": "MAINTAINING_2",
+    "acwr_pct": 38,
+    "acwr_status": "OPTIMAL",
+    "load_acute": 158,
+    "load_chronic": 172,
+    "load_chronic_min": 138,
+    "load_chronic_max": 258,
+    "acwr": 0.9,
+    "load_balance": {
+      "low": 16,
+      "low_min": 95,
+      "low_max": 260,
+      "high": 706,
+      "high_min": 205,
+      "high_max": 369,
+      "ana": 0,
+      "ana_min": 0,
+      "ana_max": 164,
+      "fb": "AEROBIC_LOW_SHORTAGE"
+    },
+    "vo2max": 43.6,
+    "endurance": 5074,
+    "endurance_cls": "початковий",
+    "hill": 21,
+    "hill_strength": 12,
+    "hill_endurance": 5,
+    "race": {
+      "5k": 1635,
+      "10k": 3568,
+      "half": 8140,
+      "full": 18362
+    },
+    "fit_age": 33.9,
+    "fit_age_real": 37,
+    "fit_age_best": 31.5,
+    "bmi": 26.9,
+    "bmi_target": 21.2,
+    "vig_min_avg": 67.1,
+    "vig_min_target": 75,
+    "hrv_status": "BALANCED",
+    "hrv_week": 53,
+    "hrv_night": 41,
+    "hrv_5min_high": 66,
+    "hrv_base_low": 46,
+    "hrv_base_high": 64,
+    "sleep_score": 64,
+    "sleep_score_q": "FAIR",
+    "sleep_rem_pct": 7,
+    "sleep_rem_q": "POOR",
+    "sleep_deep_pct": 17,
+    "sleep_deep_q": "GOOD",
+    "sleep_light_pct": 76,
+    "sleep_light_q": "FAIR",
+    "sleep_stress_q": "FAIR",
+    "sleep_restless_q": "FAIR",
+    "sleep_awake_cnt": 2,
+    "sleep_stress": 23,
+    "sleep_hr": 58,
+    "sleep_resp": 13,
+    "sleep_need_min": 430,
+    "sleep_need_next_min": 530,
+    "sleep_align": "IRREGULAR",
+    "sleep_fb": "NEGATIVE_NOT_ENOUGH_REM",
+    "restless_cnt": 32,
+    "skin_temp_dev": 0.1,
+    "hrv_overnight": 41,
+    "bb_change_sleep": 39,
+    "run_impact": 12190,
+    "run_tolerance": 20180,
+    "_at": "2026-12-16T09:34:04",
+    "_final": true
+  },
+  "2026-12-09": {
+    "water_ml": 1750,
+    "water_goal_ml": 3000,
+    "water_act_ml": 0,
+    "kcal_total": 2362,
+    "kcal_active": 193,
+    "kcal_bmr": 2169,
+    "dist_km": 8.35,
+    "steps_goal": 15690,
+    "min_high_active": 16,
+    "min_active": 65,
+    "min_sedentary": 826,
+    "min_sleeping": 533,
+    "int_mod": 0,
+    "int_vig": 0,
+    "int_goal": 150,
+    "floors_up": 1,
+    "floors_down": 1,
+    "floors_goal": 10,
+    "hr_min": 45,
+    "hr_max": 114,
+    "hr_rest": 49,
+    "hr_rest_7d": 47,
+    "stress_avg": 28,
+    "stress_max": 94,
+    "stress_rest_min": 624,
+    "stress_low_min": 318,
+    "stress_med_min": 100,
+    "stress_high_min": 39,
+    "stress_q": "BALANCED",
+    "bb_charged": 65,
+    "bb_drained": 64,
+    "bb_high": 86,
+    "bb_low": 24,
+    "bb_wake": 86,
+    "bb_sleep": 62,
+    "spo2_avg": 96,
+    "spo2_low": 91,
+    "resp_wake": 14,
+    "bb_events": [
+      {
+        "t": "SLEEP",
+        "i": 61,
+        "m": 533
+      },
+      {
+        "t": "RECOVERY",
+        "i": 2,
+        "m": 34
+      }
+    ],
+    "resp_sleep": 11,
+    "resp_low": 8,
+    "resp_high": 22,
+    "im_week_mod": 7,
+    "im_week_vig": 73,
+    "im_week_total": 153,
+    "im_week_goal": 150,
+    "ready_last": {
+      "score": 20,
+      "level": "POOR",
+      "fb": "LET_YOUR_BODY_RECOVER",
+      "sleep_score": 92,
+      "recovery_min": 4378,
+      "acute_load": 203,
+      "hrv_week": 53,
+      "ts": "2026-12-09T09:03",
+      "f_sleep": [
+        92,
+        "VERY_GOOD"
+      ],
+      "f_recovery": [
+        10,
+        "POOR"
+      ],
+      "f_acwr": [
+        84,
+        "GOOD"
+      ],
+      "f_stress": [
+        77,
+        "GOOD"
+      ],
+      "f_hrv": [
+        100,
+        "VERY_GOOD"
+      ],
+      "f_sleep_hist": [
+        85,
+        "GOOD"
+      ]
+    },
+    "ready_morning": {
+      "score": 20,
+      "level": "POOR",
+      "fb": "LET_YOUR_BODY_RECOVER",
+      "sleep_score": 92,
+      "recovery_min": 4378,
+      "acute_load": 203,
+      "hrv_week": 53,
+      "ts": "2026-12-09T09:03",
+      "f_sleep": [
+        92,
+        "VERY_GOOD"
+      ],
+      "f_recovery": [
+        10,
+        "POOR"
+      ],
+      "f_acwr": [
+        84,
+        "GOOD"
+      ],
+      "f_stress": [
+        77,
+        "GOOD"
+      ],
+      "f_hrv": [
+        100,
+        "VERY_GOOD"
+      ],
+      "f_sleep_hist": [
+        85,
+        "GOOD"
+      ]
+    },
+    "ts_phrase": "PRODUCTIVE_2",
+    "acwr_pct": 47,
+    "acwr_status": "OPTIMAL",
+    "load_acute": 203,
+    "load_chronic": 175,
+    "load_chronic_min": 140,
+    "load_chronic_max": 262,
+    "acwr": 1.1,
+    "load_balance": {
+      "low": 16,
+      "low_min": 95,
+      "low_max": 260,
+      "high": 706,
+      "high_min": 205,
+      "high_max": 369,
+      "ana": 0,
+      "ana_min": 0,
+      "ana_max": 164,
+      "fb": "AEROBIC_LOW_SHORTAGE"
+    },
+    "vo2max": 43.6,
+    "endurance": 5079,
+    "endurance_cls": "початковий",
+    "hill": 21,
+    "hill_strength": 11,
+    "hill_endurance": 5,
+    "race": {
+      "5k": 1635,
+      "10k": 3568,
+      "half": 8140,
+      "full": 18362
+    },
+    "fit_age": 34.0,
+    "fit_age_real": 37,
+    "fit_age_best": 31.5,
+    "bmi": 26.9,
+    "bmi_target": 21.2,
+    "vig_min_avg": 67.1,
+    "vig_min_target": 75,
+    "hrv_status": "BALANCED",
+    "hrv_week": 53,
+    "hrv_night": 57,
+    "hrv_5min_high": 98,
+    "hrv_base_low": 46,
+    "hrv_base_high": 64,
+    "sleep_score": 92,
+    "sleep_score_q": "EXCELLENT",
+    "sleep_rem_pct": 26,
+    "sleep_rem_q": "EXCELLENT",
+    "sleep_deep_pct": 14,
+    "sleep_deep_q": "FAIR",
+    "sleep_light_pct": 60,
+    "sleep_light_q": "GOOD",
+    "sleep_stress_q": "EXCELLENT",
+    "sleep_restless_q": "GOOD",
+    "sleep_awake_cnt": 1,
+    "sleep_stress": 16,
+    "sleep_hr": 53,
+    "sleep_spo2": 97,
+    "sleep_spo2_low": 91,
+    "sleep_resp": 11,
+    "sleep_need_min": 430,
+    "sleep_need_next_min": 430,
+    "breath_disrupt": "NONE",
+    "sleep_align": "IRREGULAR",
+    "sleep_fb": "POSITIVE_OPTIMAL_STRUCTURE",
+    "restless_cnt": 50,
+    "skin_temp_dev": -0.1,
+    "hrv_overnight": 57,
+    "bb_change_sleep": 61,
+    "run_impact": 12190,
+    "run_tolerance": 20180,
+    "_at": "2026-12-16T09:34:06",
     "_final": true
   }
 }
