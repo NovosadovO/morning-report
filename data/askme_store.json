@@ -6375,5 +6375,28 @@
       "kind": "note"
     },
     "ts": "2026-12-16T06:33:59.087676+00:00"
+  },
+  "496b3ebce2": {
+    "key": "note|олег замовив 50 одиниць ticket restaurant на карті edenred н",
+    "q": "📝 Хочу записати нотатку:\n\n« Олег замовив 50 одиниць Ticket Restaurant на карті Edenred н »\n\nОлег замовив 50 одиниць Ticket Restaurant на карті Edenred на суму 500.00 балів.\n\nПоставити?",
+    "kind": "write",
+    "opts": [
+      [
+        "save",
+        "💾 Так, запиши"
+      ],
+      [
+        "no",
+        "🚫 Не треба"
+      ]
+    ],
+    "meta": {
+      "summary": "Олег замовив 50 одиниць Ticket Restaurant на карті Edenred н",
+      "desc": "Олег замовив 50 одиниць Ticket Restaurant на карті Edenred на суму 500.00 балів.",
+      "minutes": 30,
+      "calendar": true,
+      "kind": "note"
+    },
+    "ts": "2026-12-16T07:21:00.129079+00:00"
   }
 }
