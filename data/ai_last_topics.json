@@ -1,4 +1,14 @@
 {
+  "people|2026-12-16t04_50_00_062237": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення бенефітів\",",
+    "ts": "2026-12-16T04:50:00.062237"
+  },
+  "action_detect|2026-12-16t04_46_06_918983": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізуй цей текст (повідомлення/аналіз від AI-аси",
+    "ts": "2026-12-16T04:46:06.918983"
+  },
   "selfact|2026-12-16t04_44_01_598086": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про авто\",     \"text\": \"Привіт, Олеже! Надійшло сповіщення від KOOPERATIVA щодо обов'язково",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Автосервіс для VW Golf 7\", \"action_date\": \"2023-12-17\", \"action_time\": \"08:30\", \"action_summary\": \"Заплановано авто",
     "ts": "2026-12-15T18:03:12.383711"
-  },
-  "action_detect|2026-12-15t18_03_01_379399": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз повідомлень, що містить інформацію ",
-    "ts": "2026-12-15T18:03:01.379399"
-  },
-  "action_detect|2026-12-15t18_02_50_266858": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біговий трекер, астроло",
-    "ts": "2026-12-15T18:02:50.266858"
   }
 }
