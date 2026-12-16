@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:06:12.719362+00:00",
-      "category": "confirm",
-      "question": "calrem_skip: ",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-27T16:06:18.493856+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14800,6 +14794,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити замовлення в Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "ts": "2026-12-16T07:30:29.331460+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити електронну пошту",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-16"
