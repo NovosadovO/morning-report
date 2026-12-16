@@ -1028,6 +1028,8 @@ def keyboard(a):
            {"text": "Далі ▶", "callback_data": cb(period, off + 1)}],
           [{"text": "🧠 Глибокий розбір", "callback_data": f"asr_deep_{period}_{off}"},
            {"text": "🗺 Карта на дату", "callback_data": "asr_map_" + _map_date(a).strftime("%Y%m%d")}]]
+    if period == "day":
+        kb.append([{"text": "🎯 Усі аспекти дня — обрати для AI", "callback_data": "asa_open_" + a["start"].strftime("%Y%m%d")}])
     ms = []
     seen = set()
     for x in a.get("top", []):

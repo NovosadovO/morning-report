@@ -577,6 +577,30 @@ def backfill(client, today: str = None, days: int = 14, max_days: int = 3) -> li
         return []
 
 
+def _full_update(client, day: str, force: bool = False):
+    """Розширені метрики Garmin (вода, готовність, навантаження…) -> garmin_extra.json."""
+    try:
+        import garmin_full
+        garmin_full.update(client, day, force=force)
+    except Exception as e:
+        print(f"[{TAG}] garmin_full error: {e}", flush=True)
+
+
+def refresh_extra(force: bool = True) -> list:
+    """Лише розширені метрики (без запису в qwatch_data/пробіжок). -> список дат."""
+    try:
+        client = _get_client()
+        if client is None:
+            return []
+        import garmin_full
+        return garmin_full.update(client, _local_day(), force=force)
+    except Exception as e:
+        print(f"[{TAG}] refresh_extra error: {e}", flush=True)
+        return []
+    finally:
+        _persist_active()
+
+
 def fetch_live(day: str = None, do_backfill: bool = True) -> dict:
     try:
         return _fetch_live_impl(day, do_backfill)
@@ -605,6 +629,7 @@ def _fetch_live_impl(day: str = None, do_backfill: bool = True) -> dict:
     text = format_block(record, day, live=True)
 
     bf = backfill(client, day) if do_backfill else []
+    _full_update(client, day, force=True)
 
     new_runs = []
     try:
@@ -644,6 +669,7 @@ def _sync_once_impl() -> bool:
         import qwsync
         res = qwsync.save(payload, notify=False)
         backfill(client, today)
+        _full_update(client, today)
         if res.get("ok"):
             print(f"[{TAG}] збережено {today}: {', '.join(fields)}", flush=True)
         else:

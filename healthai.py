@@ -517,6 +517,17 @@ def facts_block(a: dict) -> str:
     return "\n".join(rows)
 
 
+def _ext(limit: int = 4500) -> str:
+    """Розширені дані Garmin (вода, готовність, навантаження…) для AI-промптів.
+    Окремо від facts_block, щоб не роздувати звіти, що друкують facts_block."""
+    try:
+        import garmin_full
+        t = garmin_full.facts_text()
+        return ("\n\n" + t[:limit]) if t else ""
+    except Exception:
+        return ""
+
+
 # ─── AI ──────────────────────────────────────────────────────────────────────
 
 _STYLE = (
@@ -547,7 +558,7 @@ _STYLE = (
 def ai_analysis(a: dict) -> str:
     ctx = (facts_block(a) + "\n" + _shift_state() + "\n"
            + "Зміна сьогодні: " + _SHIFT_UA.get(a.get("shift_today"), "—")
-           + " | завтра: " + _SHIFT_UA.get(a.get("shift_tomorrow"), "—"))
+           + " | завтра: " + _SHIFT_UA.get(a.get("shift_tomorrow"), "—") + _ext())
     prompt = (f"{_STYLE}\n\nДАНІ:\n{ctx}\n\n"
               "Дай глибокий персональний аналіз 400-600 слів (не список, суцільним "
               "текстом кількома абзацами): 1) що зараз реально відбувається з "
@@ -562,7 +573,7 @@ def ai_analysis(a: dict) -> str:
 def ai_recommendations(a: dict) -> str:
     ctx = (facts_block(a) + "\n" + _shift_state() + "\n"
            + "Зміна сьогодні: " + _SHIFT_UA.get(a.get("shift_today"), "—")
-           + " | завтра: " + _SHIFT_UA.get(a.get("shift_tomorrow"), "—"))
+           + " | завтра: " + _SHIFT_UA.get(a.get("shift_tomorrow"), "—") + _ext())
     prompt = (f"{_STYLE}\n\nДАНІ:\n{ctx}\n\n"
               "Дай КОНКРЕТНІ дії на найближчі 24-48 годин — СТІЛЬКИ, скільки реально "
               "випливає з цих даних (не обмежуй себе трьома пунктами: якщо є 6-7 "
@@ -767,7 +778,7 @@ def tracker_report(send: bool = True) -> str:
 def weekly_report(send: bool = True) -> str:
     """Глибокий тижневий розбір — неділя ввечері."""
     a = analytics(30)
-    prompt = (f"{_STYLE}\n\nДАНІ ЗА 30 ДНІВ:\n{facts_block(a)}\n\n"
+    prompt = (f"{_STYLE}\n\nДАНІ ЗА 30 ДНІВ:\n{facts_block(a)}{_ext()}\n\n"
               "Зроби тижневий розбір: 1) що змінилось за тиждень у числах, "
               "2) головна причина, 3) що працює і треба лишити, 4) що прибрати, "
               "5) конкретна ціль на наступний тиждень із числом. Розділи заголовками.")
@@ -1299,7 +1310,7 @@ def recovery_precheck(send: bool = True, force: bool = False) -> bool:
     emoji = "🔴" if rs["level"] == "weak" else "🟡"
     header = f"{emoji} <b>Скор відновлення перед нічною</b>"
     reasons_text = "\n".join(f"• {r}" for r in rs["reasons"]) or "• помітних сигналів немає, але варто бути уважним"
-    prompt = (f"{_STYLE}\n\nДАНІ:\n{facts_block(a)}\n\n"
+    prompt = (f"{_STYLE}\n\nДАНІ:\n{facts_block(a)}{_ext(2500)}\n\n"
               f"СКОР ВІДНОВЛЕННЯ ПЕРЕД НІЧНОЮ ЗМІНОЮ: {rs['level']} (бали {rs['risk']})\n"
               f"ПРИЧИНИ:\n{reasons_text}\n\n"
               "Напиши Олегу коротко (3-4 речення): що ЦЕ означає для сьогоднішньої нічної "

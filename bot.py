@@ -2463,6 +2463,7 @@ HELP_TEXT = """
 /листи — останні email
 /астро — астрологічний прогноз
 /звіт_астро — астро-звіти кнопками (День / 7 днів / Місяць / Рік)
+/астро_аспекти [завтра|дд.мм] — УСІ аспекти дня списком: познач кнопками, які з них трактує AI (під твою натальну карту)
 /астро_день, /астро_тиждень, /астро_місяць, /астро_рік — головні аспекти періоду, трактування, рекомендації, графік (+ кнопки: ◀▶, Глибокий розбір, Карта на дату). Місячний звіт сам приходить 1–3 числа, річний — 1–3 січня
 /dd — DeFi дайджест 24h (зміни TVL, DEX, yields, stables)
 /defiall — ПОВНИЙ DeFi-огляд: TVL, chains, RWA, liquid staking, restaking, lending, DEX, yields, стейблкоіни
@@ -2502,6 +2503,7 @@ HELP_TEXT = """
 /здоров'я тиждень — тижневий health звіт
 /здоров'я місяць — місячний health звіт
 /звіт_здоровя — Garmin-звіти з трендами, змінами, плюсами/мінусами і рекомендаціями (кнопки День/Місяць/Рік)
+/здоров_все (або /вода) — AI-розбір по ВСІХ даних Garmin: вода, готовність, навантаження, сон, стрес, SpO2…
 /здоров_день, /здоров_тиждень, /здоров_місяць, /здоров_рік — той самий звіт одразу за обраний період (+ кнопки: Графік, Порівняння, Глибокий AI-розбір, Дні тижня, індекс відновлення)
 /здоров_авто — вмикати/вимикати щоденний авто-звіт (місячний і річний приходять самі)
 Напиши просто число (напр. 82.5) — записати вагу вручну (Garmin має пріоритет, якщо є його дані за день)
@@ -4258,6 +4260,19 @@ def handle_command(chat_id, text):
     # ─── РЕЖИМ ТИШІ (ТІЛЬКИ ВРУЧНУ, авто-вихід о 04:00) ──────────────────────
     # Олег: «тиша працює тільки коли я введу /тиша, а о 04:00 бот сам
     # відновлюється». Ніякої автоматики за графіком змін.
+    elif text.lower().strip() in ["/здоров_все", "/здоров'я_все", "/вода", "/garmin_full"]:
+        # Повний AI-розбір по ВСІХ даних Garmin (вода, готовність, навантаження, сон…) — healthfull.py
+        def _run_hfull():
+            try:
+                import healthfull as _hf
+                send(chat_id, "⏳ Збираю всі дані Garmin…")
+                if not _hf.send_full():
+                    send(chat_id, "⚠️ Не вдалось надіслати розбір (див. логи healthfull).")
+            except Exception as _e_hf:
+                send(chat_id, f"⚠️ Помилка: {str(_e_hf)[:300]}")
+        import threading as _th_hf
+        _th_hf.Thread(target=_run_hfull, daemon=True, name="healthfull").start()
+
     elif text.lower().strip() in ["/здоров_день", "/здоров_місяць", "/здоров_рік", "/здоров_міс",
                                   "/здоров_тиждень", "/здоров_тиж",
                                   "/звіт_здоровя", "/звіт_здоров'я", "/garmin_report", "/здоров_авто"]:
@@ -4287,6 +4302,24 @@ def handle_command(chat_id, text):
                 send(chat_id, f"⚠️ Помилка Garmin-звіту: {str(_e_hr)[:300]}")
         import threading as _th_hr
         _th_hr.Thread(target=_run_hrep, daemon=True, name="healthreport").start()
+
+    elif text.lower().strip().split(" ")[0] in ["/астро_аспекти", "/аспекти"]:
+        # Усі аспекти дня + вибір кнопками, які з них трактує AI (astroaspects.py)
+        _t_asp = text.lower().strip().partition(" ")[2]
+
+        def _run_asp():
+            try:
+                import astroaspects as _aa
+                _d = _aa.parse_date(_t_asp)
+                if _d is None:
+                    send(chat_id, "Не зрозумів дату. Приклади: /астро_аспекти, /астро_аспекти завтра, /астро_аспекти 20.12")
+                    return
+                if not _aa.send_list(_d):
+                    send(chat_id, "⚠️ Не вдалось скласти список аспектів (див. логи astroaspects).")
+            except Exception as _e_asp:
+                send(chat_id, f"⚠️ Помилка аспектів дня: {str(_e_asp)[:300]}")
+        import threading as _th_asp
+        _th_asp.Thread(target=_run_asp, daemon=True, name="astroaspects").start()
 
     elif text.lower().strip() in ["/астро_день", "/астро_тиждень", "/астро_тиж", "/астро_місяць", "/астро_міс",
                                   "/астро_рік", "/звіт_астро"]:
@@ -6357,6 +6390,23 @@ def _route_callback(cb, confirmed: bool = False):
             _th_arcb.Thread(target=_run_arcb, daemon=True, name="astroreport-cb").start()
         except Exception as _e_arcb:
             send(chat_id, f"⚠️ Астро-звіт: {str(_e_arcb)[:200]}")
+        return
+    if data.startswith("asa_"):
+        # Список аспектів дня: перемикачі ☐/✅ редагують клавіатуру на місці, «Трактувати» шле розбір
+        import threading as _th_asacb
+
+        def _run_asacb():
+            try:
+                import astroaspects as _aa_cb
+                _r = _aa_cb.handle(data)
+                if _r.get("kb") is not None:
+                    api("editMessageReplyMarkup", {"chat_id": chat_id, "message_id": cb["message"]["message_id"],
+                                                    "reply_markup": {"inline_keyboard": _r["kb"]}})
+                elif not _r.get("ok"):
+                    send(chat_id, "⚠️ " + str(_r.get("text", ""))[:200])
+            except Exception as _e:
+                send(chat_id, f"⚠️ Аспекти дня: {str(_e)[:200]}")
+        _th_asacb.Thread(target=_run_asacb, daemon=True, name="astroaspects-cb").start()
         return
     if data.startswith("hrp_"):
         try:
