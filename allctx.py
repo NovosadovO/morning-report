@@ -34,7 +34,7 @@ import time
 TAG = "allctx"
 MARK = "⁣ALLCTX⁣"
 CACHE_TTL = 480          # 8 хв: щоб не палити API на кожному виклику
-MAX_CHARS = 4400         # стеля блоку, щоб не рвати промпт
+MAX_CHARS = 6000         # стеля блоку, щоб не рвати промпт
                           # (20.09: +600 після розширення _src_calendar до
                           # 1500 симв. — щоб хвостові джерела (react/truth)
                           # не витіснялись повністю з бюджету)
@@ -128,8 +128,10 @@ def _src_habits():
 
 
 def _src_emails():
-    import context
-    return _cut(context._get_recent_emails_context(), 900)
+    # 16.12: старе джерело (context._get_recent_emails_context) завжди давало
+    # «пошта: недоступна» — див. mailctx.py
+    import mailctx
+    return _cut(mailctx.block(), 1100)
 
 
 def _src_crypto():
@@ -215,6 +217,34 @@ SOURCES = [
 
 def collect(keys=None):
     """Повертає (текст, статус). Статус: ok / empty / error:<причина>."""
+    rows, status = collect_rows(keys)
+    return ("\n\n".join(rows), status)
+
+
+MIN_ROW = 260   # менше цього джерело не стискаємо
+
+
+def fit_rows(rows, limit):
+    """Вкладає джерела в бюджет СПРАВЕДЛИВО: стискаємо найдовші, а не відрізаємо
+    хвіст. Раніше текст різався по MAX_CHARS з кінця — і коли календар+здоров'я
+    з'їдали бюджет, пошта, дедлайни, гроші, відкриті цикли й нотатки зникали
+    з усіх AI-запитів взагалі."""
+    rows = list(rows)
+    sep = 2
+    guard = 0
+    while sum(len(r) for r in rows) + sep * (len(rows) - 1) > limit and guard < 400:
+        guard += 1
+        i = max(range(len(rows)), key=lambda k: len(rows[k]))
+        r = rows[i]
+        if len(r) <= MIN_ROW:
+            break
+        over = sum(len(x) for x in rows) + sep * (len(rows) - 1) - limit
+        new_len = max(MIN_ROW, len(r) - max(over, 40))
+        rows[i] = r[:new_len - 1].rstrip() + "…"
+    return rows
+
+
+def collect_rows(keys=None):
     rows, status = [], {}
     for key, label, fn in SOURCES:
         if keys and key not in keys:
@@ -234,16 +264,18 @@ def collect(keys=None):
         else:
             status[key] = "ok(" + str(ms) + "ms)"
             rows.append(label + ":\n" + str(txt))
-    return ("\n\n".join(rows), status)
+    return rows, status
 
 
 def snapshot(force=False):
     now = time.time()
     if not force and _CACHE["text"] and now - _CACHE["at"] < CACHE_TTL:
         return _CACHE["text"]
-    text, status = collect()
-    if len(text) > MAX_CHARS:
-        text = text[:MAX_CHARS] + "\n…(зріз обрізано по стелі)"
+    rows, status = collect_rows()
+    rows = fit_rows(rows, MAX_CHARS)
+    text = "\n\n".join(rows)
+    if len(text) > MAX_CHARS + 400:
+        text = text[:MAX_CHARS + 400] + "\n…(зріз обрізано по стелі)"
     _CACHE.update({"at": now, "text": text, "status": status})
     ok = sum(1 for v in status.values() if v.startswith("ok"))
     _log("зріз оновлено: " + str(ok) + "/" + str(len(status)) + " джерел, "

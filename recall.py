@@ -117,10 +117,19 @@ def block(max_chars: int = MAX_CHARS) -> str:
     fresh = items[-VERBATIM:]
     older = items[:-VERBATIM]
 
-    parts = ["ВСЕ, ЩО ОЛЕГ ПИСАВ І НАТИСКАВ (дослівно, найновіше внизу):"]
-    for r in fresh:
-        parts.append("• " + _line(r))
+    head = "ВСЕ, ЩО ОЛЕГ ПИСАВ І НАТИСКАВ (дослівно, найновіше внизу):"
+    parts = [head]
+    fl = ["• " + _line(r) for r in fresh]
+    # Бюджет: «свіже» має лишатись цілим, а обрізатись має СТАРЕ. Раніше весь блок
+    # різався з початку ([:max_chars]) — і найновіші повідомлення випадали першими.
+    budget = max(400, int(max_chars * 0.75))
+    while len(fl) > 3 and sum(len(x) + 1 for x in fl) > budget:
+        fl.pop(0)
+    if len(fl) < len(fresh):
+        parts.append("(показано останні " + str(len(fl)) + " із " + str(len(fresh)) + ")")
+    parts.extend(fl)
 
+    older_line = ""
     if older:
         cut = K.now().replace(tzinfo=None) - timedelta(days=OLDER_DAYS)
         texts = []
@@ -133,21 +142,28 @@ def block(max_chars: int = MAX_CHARS) -> str:
             if len(texts) >= 60:
                 break
         if texts:
-            parts.append("РАНІШЕ ВІН ТАКОЖ КАЗАВ: " + " | ".join(reversed(texts)))
+            older_line = "РАНІШЕ ВІН ТАКОЖ КАЗАВ: " + " | ".join(reversed(texts))
 
+    tail = []
     try:
         import dismissed as _D
         muted = [v.get("title") or v.get("key") for v in _D._load().values()
                  if str(v.get("kind")) == "mailreply" and str(v.get("key", "")).count("@") == 1]
         muted = sorted({str(m) for m in muted if m})[:15]
         if muted:
-            parts.append("ВІН ВІДМОВИВСЯ ВІД НАГАДУВАНЬ ПРО ЛИСТИ ВІД: " + ", ".join(muted))
+            tail.append("ВІН ВІДМОВИВСЯ ВІД НАГАДУВАНЬ ПРО ЛИСТИ ВІД: " + ", ".join(muted))
     except Exception:
         pass
+    tail.append("Спирайся на це: посилайся на його слова, не питай те, "
+                "на що він уже відповів, не пропонуй те, що він уже відкинув.")
 
-    parts.append("Спирайся на це: посилайся на його слова, не питай те, "
-                 "на що він уже відповів, не пропонуй те, що він уже відкинув.")
-    return ("\n\n━━━ ПОВНА ПАМ'ЯТЬ ПЕРЕПИСКИ ━━━\n" + "\n".join(parts))[:max_chars]
+    pre = "\n\n━━━ ПОВНА ПАМ'ЯТЬ ПЕРЕПИСКИ ━━━\n"
+    fixed = len(pre) + sum(len(x) + 1 for x in parts) + sum(len(x) + 1 for x in tail)
+    room = max_chars - fixed
+    if older_line and room > 120:
+        # стискається лише зведене СТАРЕ; свіже й висновок лишаються цілими
+        parts.append(older_line if len(older_line) <= room else older_line[:room - 1] + "…")
+    return pre + "\n".join(parts + tail)
 
 
 def report(limit: int = 30) -> str:

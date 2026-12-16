@@ -167,6 +167,59 @@ def _has_date(s):
                           r"|\d+\s*(дн|дні|днів|тижн|міс|рок|год|хв)", s, re.I))
 
 
+# ─── ДЕНЬ ТИЖНЯ ↔ ДАТА (календарна арифметика — детермінована) ────────────────
+_WD_NAMES = ["понеділок", "вівторок", "середа", "четвер", "п'ятниця", "субота", "неділя"]
+_WD_PAT = (r"(понеділ\w*|вівтор\w*|середа|середу|середи|середі|четвер\w*|"
+           r"п[’'`ʼ]?ятниц\w*|субот\w*|неділ\w*|\bпн\b|\bвт\b|\bср\b|\bчт\b|\bпт\b|\bсб\b|\bнд\b)")
+_WD_DATE = (r"(\d{1,2})[.\-/](\d{1,2})(?:[.\-/](\d{2,4}))?")
+_WD_RE1 = re.compile(_WD_PAT + r"[\s,(–—-]{1,6}" + _WD_DATE, re.I)
+_WD_RE2 = re.compile(_WD_DATE + r"[\s,(–—-]{1,6}" + _WD_PAT, re.I)
+
+
+def _wd_index(w):
+    w = w.lower().replace("’", "'").replace("ʼ", "'").replace("`", "'")
+    for i, st in enumerate(("понеділ", "вівтор", "серед", "четвер", "п'ятниц|пятниц", "субот", "неділ")):
+        if any(w.startswith(x) for x in st.split("|")):
+            return i
+    return {"пн": 0, "вт": 1, "ср": 2, "чт": 3, "пт": 4, "сб": 5, "нд": 6}.get(w)
+
+
+def _weekday_issues(answer, today=None):
+    """Знаходить «у п'ятницю 21.11», де 21.11 насправді субота. -> [рядки претензій]."""
+    from datetime import date, timedelta
+    out = []
+    if today is None:
+        try:
+            today = _K().now().date()
+        except Exception:
+            today = date.today()
+    for rx, order in ((_WD_RE1, "wd_first"), (_WD_RE2, "date_first")):
+        for m in rx.finditer(answer or ""):
+            g = m.groups()
+            if order == "wd_first":
+                w, dd, mm, yy = g
+            else:
+                dd, mm, yy, w = g
+            wi = _wd_index(w)
+            try:
+                dd, mm = int(dd), int(mm)
+                if wi is None or not (1 <= mm <= 12):
+                    continue
+                if yy:
+                    y = int(yy) + (2000 if len(yy) == 2 else 0)
+                else:
+                    y = today.year
+                d = date(y, mm, dd)
+                if not yy and d < today - timedelta(days=40):
+                    d = date(y + 1, mm, dd)
+            except Exception:
+                continue
+            if d.weekday() != wi:
+                out.append("день тижня не збігається з датою: «" + m.group(0).strip()[:40] + "» — "
+                           + d.strftime("%d.%m.%Y") + " це " + _WD_NAMES[d.weekday()])
+    return out[:3]
+
+
 # ─── ЗМІНА: не брехати про стан поточної зміни ───────────────────────────────
 _END_RE = re.compile(r"(завершил|закінчил|скінчил|відпрацював|відробив|позаду)", re.I)
 _PAST_RE = re.compile(r"(щойно з|щойно після|після (?:ранкової|ранньої|нічної|цієї) зміни,? (?:ти|тож|час))", re.I)
@@ -260,6 +313,12 @@ def audit(prompt, answer, tag="gem"):
             issues.append("зміна ТРИВАЄ зараз (Олег на роботі), а текст каже інакше: «"
                           + s.strip()[:90] + "»")
             break
+
+    # 3c. день тижня не збігається з датою (календар)
+    try:
+        issues.extend(_weekday_issues(answer))
+    except Exception as e:
+        _log("weekday check: " + str(e)[:80])
 
     # 4. вигадані посилання
     for m in re.finditer(r"https?://[^\s<>\)\"]+", answer):

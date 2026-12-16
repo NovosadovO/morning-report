@@ -997,7 +997,7 @@ def recent_past_text(hours: int = 6, limit: int = 6) -> str:
             continue
         ago_min = int((n - e["end"]).total_seconds() // 60)
         ago = f"{ago_min} хв тому" if ago_min < 90 else f"{ago_min // 60} год тому"
-        out.append(f"{e['start'].strftime('%d.%m %H:%M')}–{e['end'].strftime('%H:%M')} "
+        out.append(f"{_WD[e['start'].weekday()]} {e['start'].strftime('%d.%m %H:%M')}–{e['end'].strftime('%H:%M')} "
                    f"{e['title']} (завершилась {ago})")
         if len(out) >= limit:
             break
@@ -1021,14 +1021,14 @@ def ai_context_text(past_hours: int = 6, ahead_days: int = 31, limit: int = 30) 
         if e["routine"] or e["shift"] or e["start"] < n:
             continue
         when = "весь день" if e["allday"] else e["start"].strftime("%H:%M")
-        line = f"{e['start'].strftime('%d.%m')} {when} {e['title']}"
+        line = f"{_WD[e['start'].weekday()]} {e['start'].strftime('%d.%m')} {when} {e['title']}"
         if e["start"] <= week_dt:
             near.append(line)
         elif e["start"] <= month_dt:
             far.append(line)
         if len(near) + len(far) >= limit:
             break
-    parts = []
+    parts = ["КАЛЕНДАР ПЕРЕВІРЕНО " + n.strftime("%d.%m %H:%M") + " (дні тижня вказані — не вираховуй самостійно)"]
     if past:
         parts.append("ЩОЙНО МИНУЛО: " + past)
     parts.append("НАЙБЛИЖЧІ 7 ДНІВ: " + ("; ".join(near) if near else "нічого реального"))

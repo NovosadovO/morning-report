@@ -657,22 +657,14 @@ def _get_strava_context():
 
 
 def _get_recent_emails_context() -> str:
-    """Повертає короткий текст з останніх непрочитаних листів для AI."""
+    """Непрочитані листи (заголовки) для AI. Раніше робило get_emails()[:5], а
+    get_emails() повертає dict — тож завжди було «пошта: недоступна»."""
     try:
-        import sys
         sys.path.insert(0, os.path.dirname(__file__))
-        from monitor import get_emails
-        emails = get_emails()
-        if not emails:
-            return "непрочитані листи: немає"
-        items = []
-        for e in emails[:5]:
-            subj = e.get("subject", "")[:60]
-            sender = e.get("sender_name", e.get("sender", ""))[:30]
-            items.append(f"· {sender}: {subj}")
-        return "непрочитані листи:\n" + "\n".join(items)
-    except Exception as _e:
-        return f"пошта: недоступна"
+        import mailctx
+        return mailctx.block()
+    except Exception:
+        return "пошта: недоступна"
 
 
 def _get_crypto_context():
