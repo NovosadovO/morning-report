@@ -245,5 +245,29 @@
     "ground_contact_ms": 280.5,
     "vert_osc_cm": 8.62,
     "avg_power": 329.0
+  },
+  "garmin_25406153665": {
+    "type": "Run",
+    "distance": 10018.3701171875,
+    "moving_time": 3640.4729919433594,
+    "start_date_local": "2026-12-15T18:24:51",
+    "start_date": "2026-12-15T18:24:51",
+    "average_heartrate": 159.0,
+    "total_elevation_gain": 13.0,
+    "name": "Kosice Running",
+    "notes": "авто з Garmin Connect",
+    "source": "garmin",
+    "saved_at": "2026-12-16 10:03",
+    "max_hr": 173.0,
+    "aerobic_te": 5.0,
+    "average_cadence": 159.453,
+    "calories": 803.0,
+    "training_load": 221.784,
+    "vo2max": 44.0,
+    "average_speed": 2.745,
+    "stride_m": 103.65,
+    "ground_contact_ms": 284.4,
+    "vert_osc_cm": 9.18,
+    "avg_power": 328.0
   }
 }
