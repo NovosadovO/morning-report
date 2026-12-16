@@ -1,4 +1,9 @@
 {
+  "market_insight|2026-12-16t08_00_16_996721": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"<b>7.78%</b> зростання LTC за 24 години помітно сильніше за <b>+0.38%</b> BTC, вказуючи на можливий самостійний рух монети. Це може бути си",
+    "ts": "2026-12-16T08:00:16.996721"
+  },
   "selfact|2026-12-16t07_52_48_258665": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Наступна зміна\",     \"text\": \"Олеже, твоя наступна зміна починається о 07:30. Автосервіс — LE066BI, VW Golf 7.",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-15T21:02:02.159840"
-  },
-  "action_detect|2026-12-15t21_01_51_305009": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплата квартири\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Перевірити стан рахунку та провести ",
-    "ts": "2026-12-15T21:01:51.305009"
   }
 }
