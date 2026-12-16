@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:30:24.636392+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Нові квартири у Кошице",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-27"
-      }
-    },
-    {
       "ts": "2026-09-27T16:30:28.871120+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14808,6 +14798,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити лист від Minebea Benefity",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "ts": "2026-12-16T07:30:39.800191+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити результати аналізів",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-16"
