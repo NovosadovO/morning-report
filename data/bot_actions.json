@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-10",
-      "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-10T11:51:05"
-    },
-    {
       "kind": "idea",
       "what": "ідея здоров'я: steps_done",
       "detail": "Сьогодні 9054 кроків при цілі 8000",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-16T16:45:51"
+    },
+    {
+      "kind": "notify",
+      "what": "Сповіщення про оплату пошти PZ",
+      "detail": "Отримано лист від KOOPERATIVA з анонсом оплати страхового полісу.",
+      "module": "selfact",
+      "ts": "2026-12-16T17:04:39"
     }
   ]
 }
