@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:06:18.493856+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_06a94d7032"
-    },
-    {
       "ts": "2026-09-27T16:30:24.636392+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14804,6 +14798,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити електронну пошту",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "ts": "2026-12-16T07:30:34.669135+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити лист від Minebea Benefity",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-16"
