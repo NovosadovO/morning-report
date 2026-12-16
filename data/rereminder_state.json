@@ -1,3 +1,26 @@
 {
-  "items": {}
+  "items": {
+    "evdone:done_dqn7ur6hghd23c0go9iq3hnib0_2026-12-16": {
+      "text": "📅 <b>🏋️ Кардіо без телефону ❌</b>\nПланувалась до 19:40 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_dqn7ur6hghd23c0go9iq3hnib0_2026-12-16"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_dqn7ur6hghd23c0go9iq3hnib0_2026-12-16"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_dqn7ur6hghd23c0go9iq3hnib0_2026-12-16"
+          }
+        ]
+      ],
+      "t0": 1797453092,
+      "last": 1797453092,
+      "n": 0
+    }
+  }
 }
