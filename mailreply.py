@@ -13,10 +13,18 @@ mailreply — «ЛЮДИНА ПИТАЄ, А ТИ НЕ ВІДПОВІВ».
   • НЕ є підтвердженням оплати (paidfacts),
   • і в «Надіслані» нема жодного листа цій людині після нього,
 — шле одну картку «ще без відповіді» (макс 3 рази, не частіше за 12 год).
-Кнопки «✅ Відповів» / «⏭ Не треба» гасять нагадування назавжди.
+Кнопки (набір залежить від того, про що лист):
+  ✅/💳/📅/📎/👍 «зроблено» (лист закрито), ⏭ «Не треба» (лист закрито),
+  ⏰ «Через 3 год» / 🌙 «Завтра» (відкласти), 🔕 «Не нагадувати від цього відправника».
+ПАМ'ЯТЬ (15.12: Олег тиснув «Не треба», а розсилка Linas приходила новим листом =
+новим uid і картка поверталась): рішення тримається за ВІДПРАВНИКОМ, а не за листом.
+  • 🔕 → відправник заглушений назавжди (dismissed, kind «mailreply»);
+  • 2 «Не треба» на одного відправника → заглушується сам;
+  • 2 картки від відправника без жодної реакції → третьої нема;
+  • розсилки (List-Unsubscribe, substack/beehiiv…, «X from Y», «Newsletter») листом людини не вважаються.
 Нічого не вигадує: показує лише фрагмент самого листа.
 
-Callback-префікси: mr_done_ / mr_no_
+Callback-префікси: mr_done_ / mr_no_ / mr_s3_ / mr_sd_ / mr_mute_
 """
 import re
 from datetime import datetime, timedelta
@@ -35,6 +43,10 @@ REPEAT_GAP_H = 12
 MAX_REMINDS = 3
 MAX_AGE_DAYS = 3
 MAX_CARDS_PER_RUN = 2
+MY_EMAIL = "novosadovoleg@gmail.com"
+IGNORED_LIMIT = 2      # стільки карток від відправника без реакції — і далі мовчимо
+DECLINE_LIMIT = 2      # стільки «Не треба» на відправника — і він заглушується сам
+KIND = "mailreply"     # kind у dismissed (ключ = адреса відправника)
 
 _store = K.PayloadStore(STORE_FILE)
 
@@ -74,9 +86,41 @@ def split_sender(sender: str):
     return name, addr
 
 
+_BULK_DOMAIN = re.compile(
+    r"(substack|beehiiv|mailchimp|mcsv|sendgrid|mailgun|hubspot|convertkit|"
+    r"ghost\.io|mailerlite|sendinblue|brevo|klaviyo|campaign-?monitor|"
+    r"@(mail|email|em|e|news|updates?|info|go|link|m|send|mg|bounce)\.|"
+    r"linkedin\.com|medium\.com|resend\.)", re.I)
+_BULK_NAME = re.compile(
+    r"(newsletter|digest|\bdaily\b|\bweekly\b|\bnews\b|\bteam\b|\bakcie\b|"
+    r"\bfrom\b|вакансі|сповіщен|розсилк|\bbot\b|\bthe [a-z]+\b)", re.I)
+
+
+def is_bulk_sender(sender: str) -> bool:
+    """Розсилка / автомат за адресою й назвою відправника."""
+    name, addr = split_sender(sender)
+    low = str(sender or "").lower()
+    return bool(_BULK_DOMAIN.search(low) or _BULK_NAME.search(name))
+
+
+def is_bulk_headers(msg) -> bool:
+    """Заголовки розсилки: List-Unsubscribe / List-Id / Precedence: bulk|list|junk."""
+    try:
+        if msg.get("List-Unsubscribe") or msg.get("List-Id"):
+            return True
+        if re.search(r"bulk|list|junk", str(msg.get("Precedence", "")), re.I):
+            return True
+        a = str(msg.get("Auto-Submitted", "")).strip().lower()
+        return bool(a and a != "no")
+    except Exception:
+        return False
+
+
 def is_person(sender: str) -> bool:
     name, addr = split_sender(sender)
     if not addr or _AUTO_ADDR.search(addr):
+        return False
+    if addr == MY_EMAIL or is_bulk_sender(sender):
         return False
     if re.search(r"\d", name) or not _PERSON_NAME.match(name):
         return False
@@ -120,7 +164,7 @@ def _fetch():
             _, md = mail.uid("fetch", u.encode(), "(BODY.PEEK[])")
             msg = _email.message_from_bytes(md[0][1])
             sender = _m._imap_decode_header(msg.get("From", ""))
-            if not is_person(sender):
+            if not is_person(sender) or is_bulk_headers(msg):
                 continue
             try:
                 dt = parsedate_to_datetime(msg.get("Date", ""))
@@ -182,6 +226,36 @@ def _clip(body: str) -> str:
     return t[:260] + ("…" if len(t) > 260 else "")
 
 
+_KINDS = [
+    ("pay", re.compile(r"faktúr|faktur|invoice|rachun|рахунок|оплат|platb|zaplat|uhrad|payment|\bpay\b|splatn", re.I),
+     "💳 Сплатив/відповів"),
+    ("meet", re.compile(r"meeting|call\b|stretnut|zustr|зустріч|дзвін|hovor|kedy|when|termín|termin|čas\b|o котр|час\b|schôdz|appointment", re.I),
+     "📅 Домовився"),
+    ("docs", re.compile(r"prílohu|priloh|attach|send me|pošlite|poslite|pošli|надішли|пришли|фото|документ|doklad|scan|скан|адрес|address|údaje|udaje", re.I),
+     "📎 Надіслав"),
+    ("confirm", re.compile(r"potvrď|potvrd|confirm|підтверд|súhlas|suhlas|agree|згод", re.I),
+     "👍 Підтвердив"),
+]
+
+
+def classify(subject: str, body: str):
+    """-> (kind, ярлик кнопки «зроблено») за темою й початком листа (без цитат)."""
+    txt = str(subject or "") + " " + _QUOTE.sub("", _plain(body))[:1200]
+    for kind, rx, label in _KINDS:
+        if rx.search(txt):
+            return kind, label
+    return "other", "✅ Відповів"
+
+
+def keyboard(pid: str, kind_label: str, name: str):
+    nm = (name or "відправника")[:18]
+    return [[{"text": kind_label, "callback_data": f"mr_done_{pid}"},
+             {"text": "⏭ Не треба", "callback_data": f"mr_no_{pid}"}],
+            [{"text": "⏰ Через 3 год", "callback_data": f"mr_s3_{pid}"},
+             {"text": "🌙 Завтра зранку", "callback_data": f"mr_sd_{pid}"}],
+            [{"text": f"🔕 Не нагадувати від {nm}", "callback_data": f"mr_mute_{pid}"}]]
+
+
 def _card(c, n) -> bool:
     name, addr = split_sender(c["sender"])
     age = ""
@@ -193,13 +267,47 @@ def _card(c, n) -> bool:
              f"📋 {K.esc(str(c['subject'])[:80])}", "",
              f"<i>«{K.esc(_clip(c['body']))}»</i>", "",
              "У «Надісланих» відповіді цій людині нема."]
-    pid = _store.put({"uid": c["uid"]})
-    kb = [[{"text": "✅ Відповів", "callback_data": f"mr_done_{pid}"},
-           {"text": "⏭ Не треба", "callback_data": f"mr_no_{pid}"}]]
-    if K.send_card("\n".join(lines), kb, tag=TAG):
+    _, label = classify(c["subject"], c["body"])
+    pid = _store.put({"uid": c["uid"], "addr": addr, "name": name})
+    if K.send_card("\n".join(lines), keyboard(pid, label, name), tag=TAG):
         return True
     _store.drop(pid)
     return False
+
+
+# ─── ПАМ'ЯТЬ ПРО ВІДПРАВНИКІВ ───────────────────────────────────────────────
+
+def sender_muted(addr: str) -> bool:
+    if not addr:
+        return False
+    try:
+        import dismissed
+        return bool(dismissed.is_muted(KIND, key=addr))
+    except Exception as e:
+        K.log(TAG, f"muted check: {e}")
+        return False
+
+
+def mute_sender(addr: str, name: str = "") -> None:
+    if not addr:
+        return
+    try:
+        import dismissed
+        dismissed.mute(KIND, key=addr, note=("лист: " + (name or addr))[:100])
+    except Exception as e:
+        K.log(TAG, f"mute: {e}")
+
+
+def _addr_of(rec) -> str:
+    return (rec.get("addr") or split_sender(rec.get("sender", ""))[1] or "").lower()
+
+
+def _count(st: dict, addr: str, states, days: int = 0) -> int:
+    """Скільки записів цього відправника у стані states (days>0 — лише з карткою за останні days діб)."""
+    cut = (K.now().replace(tzinfo=None) - timedelta(days=days)).isoformat() if days else ""
+    return sum(1 for r in st.values()
+               if isinstance(r, dict) and _addr_of(r) == addr and r.get("state") in states
+               and (not cut or str(r.get("last") or "") >= cut))
 
 
 # ─── ГОЛОВНИЙ ПРОХІД ────────────────────────────────────────────────────────
@@ -237,6 +345,14 @@ def run(force=False, fetched=None) -> int:
         if not needs_reply(c["sender"], c["subject"], c["body"]):
             continue
         _, addr = split_sender(c["sender"])
+        addr = addr.lower()
+        if sender_muted(addr):
+            continue
+        if _count(st, addr, ("declined",)) >= DECLINE_LIMIT:
+            mute_sender(addr, c["sender"])
+            continue
+        if _count(st, addr, ("open",), days=7) >= IGNORED_LIMIT and rec.get("state") != "open":
+            continue          # дві картки від нього лишились без реакції — третю не шлемо
         dt = c.get("dt")
         replied = sent_to.get(addr)
         if replied and (not dt or replied >= dt):
@@ -249,13 +365,16 @@ def run(force=False, fetched=None) -> int:
         if int(rec.get("n") or 0) >= MAX_REMINDS:
             continue
         try:
-            if rec.get("last") and (now - datetime.fromisoformat(rec["last"])) < timedelta(hours=REPEAT_GAP_H):
+            if rec.get("snooze"):
+                if now < datetime.fromisoformat(rec["snooze"]):
+                    continue
+            elif rec.get("last") and (now - datetime.fromisoformat(rec["last"])) < timedelta(hours=REPEAT_GAP_H):
                 continue
         except Exception:
             pass
         if _card(c, int(rec.get("n") or 0) + 1):
             K.update_key(STATE_FILE, uid, {"state": "open", "n": int(rec.get("n") or 0) + 1,
-                                           "last": now.isoformat(),
+                                           "last": now.isoformat(), "addr": addr,
                                            "sender": c["sender"][:80],
                                            "subject": str(c["subject"])[:80]})
             sent += 1
@@ -264,16 +383,41 @@ def run(force=False, fetched=None) -> int:
 
 # ─── CALLBACK ───────────────────────────────────────────────────────────────
 
+def _tomorrow_9(now):
+    t = (now + timedelta(days=1)).replace(hour=9, minute=0, second=0, microsecond=0)
+    return t
+
+
 def handle(data: str, cb=None) -> dict:
+    now = K.now().replace(tzinfo=None)
+    extra, mute = {}, False
     if data.startswith("mr_done_"):
         pid, new, txt = data[len("mr_done_"):], "done", "Ок, більше не нагадую про цей лист"
     elif data.startswith("mr_no_"):
         pid, new, txt = data[len("mr_no_"):], "declined", "Ок, відповідь не потрібна"
+    elif data.startswith("mr_mute_"):
+        pid, new, txt, mute = data[len("mr_mute_"):], "declined", "🔕 Більше не нагадую про листи від цього відправника", True
+    elif data.startswith("mr_s3_"):
+        pid, new, txt = data[len("mr_s3_"):], "open", "⏰ Нагадаю через 3 години"
+        extra = {"snooze": (now + timedelta(hours=3)).isoformat(), "last": now.isoformat()}
+    elif data.startswith("mr_sd_"):
+        pid, new, txt = data[len("mr_sd_"):], "open", "🌙 Нагадаю завтра зранку"
+        extra = {"snooze": _tomorrow_9(now).isoformat(), "last": now.isoformat()}
     else:
         return {"text": "?", "alert": False}
     payload = _store.get(pid) or {}
     uid = payload.get("uid")
+    addr = str(payload.get("addr") or "").lower()
     if uid:
-        rec = _state().get(str(uid)) or {}
-        K.update_key(STATE_FILE, str(uid), {**rec, "state": new})
+        st = _state()
+        rec = st.get(str(uid)) or {}
+        K.update_key(STATE_FILE, str(uid), {**rec, **extra, "state": new, "addr": addr or rec.get("addr", "")})
+        if new == "declined" and not mute and addr:
+            st = _state()
+            if _count(st, addr, ("declined",)) >= DECLINE_LIMIT:
+                mute = True
+                txt = "Ок. Ти вдруге відмовився від листів цього відправника — більше їх не нагадую"
+    if mute:
+        mute_sender(addr, payload.get("name") or "")
+    # відкладений лист лишається «open», але клавіатуру прибираємо — картка вже оброблена
     return {"text": txt, "alert": False, "keyboard": []}

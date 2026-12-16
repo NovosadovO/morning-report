@@ -22,10 +22,10 @@ import ai_kit as K
 TAG = "recall"
 LOG_FILE = "oleh_log.json"
 
-KEEP = 1200          # скільки записів тримаємо (усе життя переписки в межах розумного)
-VERBATIM = 25        # скільки останніх — дослівно в промпт
-OLDER_DAYS = 30      # глибина зведеної частини
-MAX_CHARS = 2600     # ліміт блоку в промпті
+KEEP = 2400          # скільки записів тримаємо (усе життя переписки в межах розумного)
+VERBATIM = 40        # скільки останніх — дослівно в промпт
+OLDER_DAYS = 60      # глибина зведеної частини
+MAX_CHARS = 4500     # ліміт блоку в промпті
 
 
 def _log(m):
@@ -130,10 +130,20 @@ def block(max_chars: int = MAX_CHARS) -> str:
                 break
             if r.get("t") in ("msg", "ans"):
                 texts.append(_clean(r.get("text"), 90))
-            if len(texts) >= 30:
+            if len(texts) >= 60:
                 break
         if texts:
             parts.append("РАНІШЕ ВІН ТАКОЖ КАЗАВ: " + " | ".join(reversed(texts)))
+
+    try:
+        import dismissed as _D
+        muted = [v.get("title") or v.get("key") for v in _D._load().values()
+                 if str(v.get("kind")) == "mailreply" and str(v.get("key", "")).count("@") == 1]
+        muted = sorted({str(m) for m in muted if m})[:15]
+        if muted:
+            parts.append("ВІН ВІДМОВИВСЯ ВІД НАГАДУВАНЬ ПРО ЛИСТИ ВІД: " + ", ".join(muted))
+    except Exception:
+        pass
 
     parts.append("Спирайся на це: посилайся на його слова, не питай те, "
                  "на що він уже відповів, не пропонуй те, що він уже відкинув.")

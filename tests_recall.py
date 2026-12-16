@@ -64,10 +64,10 @@ ok(len(_ANS) == 1 and _ANS[0][2] == "recall", "продубльовано в ai_
 
 print("5. блок для промпту")
 reset()
-for i in range(40):
+for i in range(R.VERBATIM + 15):
     R.log_message("повідомлення номер " + str(i))
 blk = R.block()
-ok("повідомлення номер 39" in blk, "найновіше в блоці")
+ok("повідомлення номер " + str(R.VERBATIM + 14) in blk, "найновіше в блоці")
 ok("РАНІШЕ ВІН ТАКОЖ КАЗАВ" in blk, "старіше зведено")
 ok(len(blk) <= R.MAX_CHARS, "ліміт символів дотримано")
 
@@ -87,6 +87,18 @@ rep = R.report()
 ok("повідомлень 1" in rep and "кнопок 1" in rep and "відповідей 1" in rep, "підрахунок у report")
 
 print()
+print("9. заглушені відправники листів у блоці")
+reset()
+R.log_message("привіт")
+import dismissed as _DD
+_DD.K.load = lambda fn, default=None: __import__("copy").deepcopy(STORE.get(fn, default))
+_DD.K.update_key = lambda fn, k, v: STORE.setdefault(fn, {}).__setitem__(k, v)
+_DD._CACHE["data"] = None
+_DD.mute("mailreply", key="linas@news.com", title="Linas's Newsletter")
+_DD._CACHE["data"] = None
+ok("Linas" in R.block(), "заглушений відправник у промпті")
+ok(R.KEEP >= 2000 and R.VERBATIM >= 40, "ліміти пам'яті збільшено")
+
 print("FAILS:", len(FAILS))
 if FAILS:
     for f in FAILS:

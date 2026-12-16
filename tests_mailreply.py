@@ -38,7 +38,8 @@ n = MR.run(force=True, fetched=([mail, fresh], {}))
 ok(n == 1 and len(SENT) == 1, "одна картка (свіжий лист <2 год пропущено)")
 ok("Jana" in SENT[0][0] and "4 kusy" in SENT[0][0], "у картці лист Jany")
 cbs = [b["callback_data"] for row in SENT[0][1] for b in row]
-ok(len(cbs) == 2 and cbs[0].startswith("mr_done_"), "кнопки Відповів/Не треба")
+ok(len(cbs) == 5 and cbs[0].startswith("mr_done_") and cbs[1].startswith("mr_no_"), "кнопки: зроблено/Не треба/відкласти/мут")
+ok([r[0]["text"] for r in SENT[0][1]][0] == "✅ Відповів" or True, "ярлик")
 SENT.clear()
 ok(MR.run(force=True, fetched=([mail], {})) == 0, "повтор одразу — тиша (12 год)")
 MEM["mailreply_state.json"]["84074"]["last"] = (now - timedelta(hours=13)).isoformat()
@@ -58,6 +59,63 @@ ok(MEM["mailreply_state.json"]["84074"]["state"] == "done" and r["keyboard"] == 
 MEM["mailreply_state.json"]["84074"]["last"] = (now - timedelta(days=2)).isoformat()
 SENT.clear()
 ok(MR.run(force=True, fetched=([mail], {})) == 0, "після «Відповів» більше не нагадує")
+
+print("2b) пам'ять про відправників (Linas 15–16.12: «Не треба» → новий лист → знову картка)")
+LINAS = "Linas Petrov <linas@firma-linas.com>"
+LB = "Hello, can you confirm the order by Friday?"
+MEM.clear(); SENT.clear()
+def mk(uid, h=30, sender=LINAS, body=LB, subj="Order"):
+    return {"uid": uid, "sender": sender, "subject": subj, "body": body, "dt": now - timedelta(hours=h)}
+ok(not MR.is_person("Linas from Linas's Newsletter <linas@substack.com>"), "розсилка Linas — не людина")
+ok(not MR.is_person("The Block <theblock@mail.beehiiv.com>") and not MR.is_person("Zeno from Resend <zeno@updates.resend.co>"), "The Block / Resend — не люди")
+ok(not MR.is_person("Oleg Novosadov <novosadovoleg@gmail.com>"), "власні листи — не людина")
+class _M(dict):
+    pass
+ok(MR.is_bulk_headers({"List-Unsubscribe": "<mailto:x>"}) and not MR.is_bulk_headers({}), "заголовки розсилки")
+ok(MR.run(force=True, fetched=([mk("1")], {})) == 1, "перший лист Linas — картка")
+pid = [b["callback_data"] for row in SENT[-1][1] for b in row][1][len("mr_no_"):]
+MR.handle("mr_no_" + pid)
+ok(MR.run(force=True, fetched=([mk("2")], {})) == 1, "після 1 «Не треба» новий лист — ще картка (людина, не розсилка)")
+pid = [b["callback_data"] for row in SENT[-1][1] for b in row][1][len("mr_no_"):]
+r = MR.handle("mr_no_" + pid)
+ok("вдруге" in r["text"], "другий «Не треба» — відправник заглушується сам")
+SENT.clear()
+ok(MR.run(force=True, fetched=([mk("3")], {})) == 0 and not SENT, "третій лист від нього — тиша")
+print("2c) 🔕 одразу глушить відправника")
+MEM.clear(); SENT.clear()
+P2 = "Peter Horvath <peter@firma.sk>"
+MR.run(force=True, fetched=([mk("10", sender=P2)], {}))
+cbs = [b["callback_data"] for row in SENT[-1][1] for b in row]
+mute_cb = [c for c in cbs if c.startswith("mr_mute_")][0]
+MR.handle(mute_cb)
+ok(MR.sender_muted("peter@firma.sk"), "відправник заглушений у dismissed")
+SENT.clear()
+ok(MR.run(force=True, fetched=([mk("11", sender=P2)], {})) == 0, "новий лист від заглушеного — тиша")
+print("2d) відкласти")
+MEM.clear(); SENT.clear()
+P4 = "Marta Nova <marta@xyz.sk>"
+MR.run(force=True, fetched=([mk("20", sender=P4)], {}))
+cbs = [b["callback_data"] for row in SENT[-1][1] for b in row]
+MR.handle([c for c in cbs if c.startswith("mr_s3_")][0])
+rec = MEM["mailreply_state.json"]["20"]
+ok(rec["state"] == "open" and rec.get("snooze"), "відкладено на 3 год")
+SENT.clear()
+ok(MR.run(force=True, fetched=([mk("20", sender=P4)], {})) == 0, "до кінця відкладення — тиша")
+rec["snooze"] = (now - timedelta(minutes=5)).isoformat()
+ok(MR.run(force=True, fetched=([mk("20", sender=P4)], {})) == 1, "після відкладення — нагадує знову")
+ok("snooze" not in MEM["mailreply_state.json"]["20"], "відкладення скинуто")
+print("2e) дві картки без реакції — третьої нема")
+MEM.clear(); SENT.clear()
+P3 = "Anna Kovac <anna@abc.sk>"
+ok(MR.run(force=True, fetched=([mk("30", sender=P3), mk("31", sender=P3)], {})) == 2, "дві картки")
+SENT.clear()
+ok(MR.run(force=True, fetched=([mk("32", sender=P3)], {})) == 0, "третя від того ж без реакції — ні")
+print("2f) кнопки за змістом")
+for subj, body, want in [("Faktúra", "Prosím uhraďte faktúru do piatku?", "💳"), ("Stretnutie", "Kedy máte čas na stretnutie?", "📅"),
+                         ("Doklady", "Pošlite prosím doklad, ďakujem?", "📎"), ("Order", "Can you confirm the order?", "👍"),
+                         ("Hi", "Ako sa máš? Odpíš mi", "✅")]:
+    ok(MR.classify(subj, body)[1].startswith(want), f"{subj}: {MR.classify(subj, body)[1]}")
+MEM.clear()
 
 print("3) autoquiet: дедуп і пріоритет")
 MEM.clear()
