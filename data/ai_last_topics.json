@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-16t08_06_18_035972": {
+    "topic": "healthai",
+    "gist": "☀️ Ранок ранньої зміни. Наразі дані Garmin застарілі: вага 84.8 кг – останні виміри 6 днів тому, сон 7.0 год – 2 дні тому. Завтра вихідний, що дає можливість дл",
+    "ts": "2026-12-16T08:06:18.035972"
+  },
   "market_insight|2026-12-16t08_00_16_996721": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"<b>7.78%</b> зростання LTC за 24 години помітно сильніше за <b>+0.38%</b> BTC, вказуючи на можливий самостійний рух монети. Це може бути си",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-15T21:02:15.308451"
-  },
-  "action_detect|2026-12-15t21_02_02_159840": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-15T21:02:02.159840"
   }
 }
