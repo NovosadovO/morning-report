@@ -1,4 +1,9 @@
 {
+  "market_insight|2026-12-16t16_01_08_275206": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"<b>NEAR</b> досяг нового мінімуму за 30 днів на рівні <b>$2.1701</b>, що нижче за попередній мінімум. Падіння <b>-5.92%</b> за 24 години та",
+    "ts": "2026-12-16T16:01:08.275206"
+  },
   "email_ai_item|2026-12-16t15_50_14_866357": {
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn запрошує до обговорення в групі \\\"Information Technology (IT) Professionals\\\". Група охоплює широкий спектр тем, пов'язаних ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-16T12:01:42.064739"
-  },
-  "healthideas|2026-12-16t12_01_35_758313": {
-    "topic": "healthideas",
-    "gist": "HRV 34.0 мс, що значно нижче за середнє за тиждень (50.1 мс), вказує на знижене відновлення, як і попередила система Health Alert. Незважаючи на це, ти досягнув",
-    "ts": "2026-12-16T12:01:35.758313"
   }
 }
