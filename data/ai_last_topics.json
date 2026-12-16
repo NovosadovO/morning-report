@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-16t20_10_45_209125": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-16T20:10:45.209125"
+  },
   "healthai|2026-12-16t20_05_45_063893": {
     "topic": "healthai",
     "gist": "💪 HRV 34 мс — це значно нижче за тижневе середнє (50.1 мс), свідчить про накопичену втому. 🗓 Завтра вихідний, тож є можливість для відновлення. 🎯 Наближаєшся до",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Автосервіс\", \"action_date\": \"2023-12-17\", \"action_time\": \"08:30\", \"action_summary\": \"Відвідати автосервіс д",
     "ts": "2026-12-16T15:17:24.942267"
-  },
-  "action_detect|2026-12-16t15_17_13_785391": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-16T15:17:13.785391"
   }
 }
