@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:06:04.954770+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_1c5aa80856"
-    },
-    {
       "ts": "2026-09-27T16:06:12.719362+00:00",
       "category": "confirm",
       "question": "calrem_skip: ",
@@ -14796,6 +14790,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Оплатити страховку",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "ts": "2026-12-16T06:00:47.308585+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити замовлення в Minebea Benefity",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-16"
