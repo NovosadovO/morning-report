@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T20:01:53.323758+00:00",
-      "category": "confirm",
-      "question": "gate_fu_skip: 📭 ЧЕКАЄШ ВІДПОВІДЬ 3 дн.",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-27T20:02:04.861787+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14800,6 +14794,12 @@
       "category": "confirm",
       "question": "calrem_skip: Переглянути список оплат",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-16T09:08:14.420597+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_548a8ff141"
     }
   ]
 }
