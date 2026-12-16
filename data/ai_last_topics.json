@@ -1,4 +1,34 @@
 {
+  "bills|2026-12-16t06_10_55_505603": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": null,     \"currency\": null,     \"invoice_no\": \"PZ 6641172176\",     \"due\": null,    ",
+    "ts": "2026-12-16T06:10:55.505603"
+  },
+  "selfact|2026-12-16t06_02_18_915688": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, отримав твої результати аналізів крові. Можеш ознайомитись.\", ",
+    "ts": "2026-12-16T06:02:18.915688"
+  },
+  "action_detect|2026-12-16t06_01_20_662644": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-16T06:01:20.662644"
+  },
+  "action_detect|2026-12-16t06_01_09_603547": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-16T06:01:09.603547"
+  },
+  "action_detect|2026-12-16t06_00_58_557166": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-16T06:00:58.557166"
+  },
+  "proactive_actions|2026-12-16t06_00_20_908564": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-16\",     \"time\": \"\",     \"message\": \"Олеже, є новий л",
+    "ts": "2026-12-16T06:00:20.908564"
+  },
   "openloop_promises|2026-12-16t06_00_08_749093": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -268,35 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про оплату квартири\",     \"text\": \"Олеже, сьогодні, 15 грудня, до 18:00 потрібно сплатити за кварт",
     "ts": "2026-12-15T19:24:54.161491"
-  },
-  "action_detect|2026-12-15t19_24_27_485058": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-16\", \"action_time\": null, \"action_summary\": \"Дізнатися погоду на завтра,",
-    "ts": "2026-12-15T19:24:27.485058"
-  },
-  "proactive_ai|2026-12-15t19_23_59_085438": {
-    "topic": "proactive_ai",
-    "gist": "Як минув твій вільний вечір, Олеже? Чи встиг сьогодні відзначити звички, чи, можливо, зважитись? Поки що даних про твої звички за сьогодні немає.",
-    "ts": "2026-12-15T19:23:59.085438"
-  },
-  "openloop_promises|2026-12-15t19_23_11_833299": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-15T19:23:11.833299"
-  },
-  "deadlines|2026-12-15t19_22_20_229004": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-15T19:22:20.229004"
-  },
-  "email_ai_item|2026-12-15t19_14_51_109577": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від LinkedIn містить сповіщення про вакансії від Deutsche Telekom IT Solutions Slovakia для посади Engineering Manager - Delive",
-    "ts": "2026-12-15T19:14:51.109577"
-  },
-  "calendar_truthfix|2026-12-15t19_10_31_575921": {
-    "topic": "calendar/truthfix",
-    "gist": "Олеже, завтра, 16 грудня, у тебе вільний день. Це чудова нагода приділити увагу власним цілям.  Зважаючи на те, що останні дані про твою вагу 84.8 кг були 5 дні",
-    "ts": "2026-12-15T19:10:31.575921"
   }
 }
