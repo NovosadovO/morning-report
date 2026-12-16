@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-12-16t07_30_20_952559": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити електронну пошту\",     \"date\": \"2026-12-16\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є кіль",
+    "ts": "2026-12-16T07:30:20.952559"
+  },
+  "deadlines|2026-12-16t07_22_26_076714": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-16T07:22:26.076714"
+  },
   "selfact|2026-12-16t07_20_53_925889": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Рання зміна на заводі\",     \"text\": \"Олег, сьогодні твоя ранкова зміна на заводі.\",     \"date\": \"2026-12-16\",  ",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Minebea Benefity\",     \"text\": \"Отримано підтвердження замовлення на Minebea Benefity на сум",
     "ts": "2026-12-15T20:57:19.732870"
-  },
-  "openloop_promises|2026-12-15t20_54_24_571568": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-15T20:54:24.571568"
-  },
-  "people|2026-12-15t20_49_57_145158": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
-    "ts": "2026-12-15T20:49:57.145158"
   }
 }
