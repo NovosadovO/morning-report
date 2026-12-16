@@ -44,7 +44,22 @@ HABITS = [
     {"id": "vitamins",  "name": "Вітаміни",             "emoji": "💊", "hour": 9,  "minute": 0},
     {"id": "invest",    "name": "Навчання інвестиціям", "emoji": "📈", "hour": 20, "minute": 30},
     {"id": "cardio_np", "name": "Кардіо без телефону",  "emoji": "🏋️", "hour": 19, "minute": 10},
+    # 16.12 запит Олега: +2 звички, нагадування о 10:00
+    {"id": "nuts",      "name": "Горіхи",               "emoji": "🥜", "hour": 10, "minute": 0},
+    {"id": "honey",     "name": "Мед",                  "emoji": "🍯", "hour": 10, "minute": 0},
 ]
+
+# Скільки хвилин після призначеного часу питання ще можна «догнати».
+# Було вікно 1 хв: якщо о 19:10 тривав деплой/рестарт — питання пропадало до
+# завтра без жодного сліду. Тепер, коли процес піднявся, питання приходить
+# із запізненням (але не пізніше CATCHUP_UNTIL — вночі не будимо).
+CATCHUP_MIN   = 90
+CATCHUP_UNTIL = 22 * 60
+
+
+def _in_window(trigger_min: int, cur_min: int) -> bool:
+    """True якщо вже настав час trigger_min і ми ще в межах «догнати»."""
+    return trigger_min <= cur_min <= max(trigger_min + 1, min(trigger_min + CATCHUP_MIN, CATCHUP_UNTIL))
 
 SLEEP_HOUR   = 8
 SLEEP_MINUTE = 0
@@ -124,7 +139,7 @@ def check_shower_reminder():
     else:
         trigger = 10 * 60       # 10:00
 
-    if trigger <= cur_min <= trigger + 4:  # вікно 4 хвилини щоб не пропустити
+    if _in_window(trigger, cur_min):  # з «доганянням» після рестарту
         if not try_acquire_reminder_lock(remind_key):
             print(f"[habits] skip duplicate shower reminder (lock exists)", flush=True)
             sent[remind_key] = True
@@ -365,6 +380,18 @@ HABIT_MESSAGES = {
         "книга з інвестування чи аналізу ринку.\n\n"
         "<i>Приділив час навчанню сьогодні?</i>"
     ),
+    "nuts": (
+        "━━━━━━━━━━━━━━━━━━━━━━\n"
+        "🥜 <b>ГОРІХИ</b>\n"
+        "━━━━━━━━━━━━━━━━━━━━━━\n\n"
+        "<i>З'їв горіхи сьогодні?</i>"
+    ),
+    "honey": (
+        "━━━━━━━━━━━━━━━━━━━━━━\n"
+        "🍯 <b>МЕД</b>\n"
+        "━━━━━━━━━━━━━━━━━━━━━━\n\n"
+        "<i>З'їв мед сьогодні?</i>"
+    ),
     "cardio_np": (
         "━━━━━━━━━━━━━━━━━━━━━━\n"
         "🏋️ <b>КАРДІО БЕЗ ТЕЛЕФОНУ</b>\n"
@@ -452,9 +479,11 @@ def handle_callback(callback_query):
     if not data.startswith("habit_"):
         return
 
-    parts  = data.split("_")  # habit_yes_shower
+    parts  = data.split("_", 2)  # habit_yes_shower; id може містити "_" (cardio_np)
+    if len(parts) < 3:
+        return
     answer = parts[1]          # yes / no
-    hab_id = parts[2]          # shower / run / water
+    hab_id = parts[2]          # shower / run / water / cardio_np
 
     habit = next((h for h in HABITS if h["id"] == hab_id), None)
     if not habit:
@@ -591,7 +620,7 @@ def run():
                 sent[key] = True  # щоб більше не перевіряти цю звичку сьогодні
                 continue
             h_trigger = h["hour"] * 60 + h["minute"]
-            if h_trigger <= cur_min_abs <= h_trigger + 1:  # вікно 1 хв (60 сек loop)
+            if _in_window(h_trigger, cur_min_abs):  # з «доганянням» після рестарту
                 # Атомарний lock між процесами — захист від дублювання при redeploy
                 if not try_acquire_reminder_lock(key):
                     print(f"[habits] skip duplicate reminder (lock exists): {key}", flush=True)
@@ -606,7 +635,7 @@ def run():
         # сну за ніч (запит Олега 12.10: не питати те, відповідь на що вже
         # відома — тепер і для сну, не лише для бігу).
         sleep_key = f"{today}_sleep_q"
-        if not sent.get(sleep_key) and now.hour == SLEEP_HOUR and now.minute == SLEEP_MINUTE:
+        if not sent.get(sleep_key) and _in_window(SLEEP_HOUR * 60 + SLEEP_MINUTE, cur_min_abs):
             if today_answers.get("sleep") is not None:
                 sent[sleep_key] = True  # вже є відповідь (ручна чи автозаповнена раніше)
             else:
@@ -633,7 +662,7 @@ def run():
         run_key_done = f"{today}_run"
         run_remind_key = f"{today}_run_remind"
         if (not sent.get(run_remind_key) and
-                now.hour == 17 and now.minute == 30 and
+                _in_window(17 * 60 + 30, cur_min_abs) and
                 load_data().get(today, {}).get("run") is not True):
             if try_acquire_reminder_lock(run_remind_key):
                 # Зберігаємо ПЕРЕД надсиланням
@@ -678,7 +707,7 @@ def run():
 
         # Нагадування про невиконані звички — о 21:30
         undone_key = f"{today}_undone_remind"
-        if not load_sent_fresh().get(undone_key) and now.hour == 21 and now.minute == 30:
+        if _in_window(21 * 60 + 30, cur_min_abs) and not load_sent_fresh().get(undone_key):
             if try_acquire_reminder_lock(undone_key):
                 db_today = load_data().get(today, {})
                 all_habits = [{"id": "shower", "name": "Холодний душ", "emoji": "🚿"}] + HABITS  # spray вже в HABITS

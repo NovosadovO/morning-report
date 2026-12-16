@@ -2088,9 +2088,11 @@ def handle_habit_callback(callback_query):
     if not data.startswith("habit_"):
         return False
 
-    parts  = data.split("_")   # habit_yes_shower або habit_toggle_shower
+    parts  = data.split("_", 2)   # habit_yes_shower або habit_toggle_cardio_np
+    if len(parts) < 3:
+        return False
     action = parts[1]           # yes / no / toggle
-    hab_id = parts[2]           # shower / run / water
+    hab_id = parts[2]           # shower / run / water / cardio_np
 
     # habit_toggle_ — з команди /звички (перемикає стан)
     if action == "toggle":
