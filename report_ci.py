@@ -122,7 +122,9 @@ def fetch_yf(symbols):
 STOCK_SYMBOLS  = ['NVDA','AAPL','MSFT','AMZN','META','GOOG','TSLA','AVGO','JPM','BRK-B']
 STOCK_NAMES    = {'NVDA':'NVIDIA','AAPL':'Apple','MSFT':'Microsoft','AMZN':'Amazon',
                   'META':'Meta','GOOG':'Alphabet','TSLA':'Tesla','AVGO':'Broadcom',
-                  'JPM':'JPMorgan','BRK-B':'Berkshire'}
+                  'JPM':'JPMorgan','BRK-B':'Berkshire','GOOGL':'Alphabet','LLY':'Eli Lilly','WMT':'Walmart',
+                  'V':'Visa','ORCL':'Oracle','MA':'Mastercard','XOM':'Exxon','NFLX':'Netflix',
+                  'COST':'Costco','JNJ':'J&J','PLTR':'Palantir'}
 ETF_SYMBOLS    = ['IBIT','ETHA','GAVA','BAVA']
 ETF_NAMES      = {'IBIT':'BlackRock Bitcoin ETF','ETHA':'BlackRock Ethereum ETF',
                   'GAVA':'Grayscale Avalanche ETF','BAVA':'Bitwise Avalanche ETF'}
@@ -642,6 +644,13 @@ def main():
     log(f"  Got {len(crypto20)} coins")
 
     log("Fetching stocks...")
+    try:  # ТОП-10 акцій за капіталізацією (universe.py), статичний список — fallback
+        import universe
+        _top = universe.stocks()
+        if len(_top) >= 10:
+            STOCK_SYMBOLS[:] = _top
+    except Exception as _eu:
+        log(f"  universe.stocks fallback: {_eu}")
     stocks_data = fetch_yf(STOCK_SYMBOLS)
 
     log("Fetching ETFs...")

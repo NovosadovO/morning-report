@@ -87,15 +87,16 @@ class LifeOSTracker:
     
     def check_finance(self) -> Tuple[str, bool]:
         """
-        💹 ФІНАНСИ: крипто (BTC/ETH/AVAX/ONDO), портфель, витрати
+        💹 ФІНАНСИ: крипто (ТОП-20 + власні), портфель, витрати
         """
         crypto = self.finance.get("prices", {})
         
         alerts = []
         
         # Чек крипто
-        for coin in ["BTC", "ETH", "AVAX", "ONDO"]:
-            change = crypto.get(f"{coin}_24h_change", 0)
+        _coins_seen = [k[:-len("_24h_change")] for k in crypto if isinstance(k, str) and k.endswith("_24h_change")]
+        for coin in (_coins_seen or ["BTC", "ETH", "AVAX", "ONDO"]):
+            change = crypto.get(f"{coin}_24h_change", 0) or 0
             if abs(change) > 5:
                 direction = "📈" if change > 0 else "📉"
                 alerts.append(f"{direction} {coin}: {change:+.1f}%")

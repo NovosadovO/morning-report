@@ -546,7 +546,7 @@ def send_proactive_message(telegram_send_func):
 
 def check_crypto_urgency():
     """
-    КРИПТО-ALERT: BTC/ETH/AVAX/ONDO ±5% за останні 2 години
+    КРИПТО-ALERT: будь-яка монета з ТОП-20 ±5% за добу
     Повертає: {"alert": True/False, "coins": [...], "analysis": "..."}
     """
     try:

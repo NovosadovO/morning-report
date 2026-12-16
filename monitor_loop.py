@@ -1803,7 +1803,7 @@ def _run_evening_charts_watcher_DISABLED():
                 try:
                     chart = mon.generate_crypto_trend_chart(30)
                     if chart:
-                        _send_photo(chart, "📈 Крипто тренд 30д | BTC ETH AVAX ONDO")
+                        _send_photo(chart, mon._crypto_chart_caption(30))
                         time.sleep(1)
                 except Exception as e:
                     print(f"[evening_charts] crypto error: {e}")

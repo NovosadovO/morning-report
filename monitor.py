@@ -74,8 +74,21 @@ def _coins():
         print(f"_coins() error, falling back to static list: {e}")
         return _STATIC_COINS_FALLBACK
 
-# Алерти >5% ТІЛЬКИ для монет Олега
-ALERT_COINS = {"BTC", "ETH", "AVAX", "ONDO"}
+def _all_coins():
+    """Крипто-вселенна для звітів/алертів: ТОП-20 + власні монети Олега (AVAX, ONDO).
+    Запит Олега 16.12.2026: не прив'язуватись до BTC/ETH/AVAX/ONDO. Див. universe.py."""
+    try:
+        import universe
+        m = universe.crypto()
+        if m:
+            return m
+    except Exception as e:
+        print(f"_all_coins() error: {e}")
+    return _coins()
+
+
+# Алерти >5% — для всієї вселенної (ТОП-20 + власні). Лишено для сумісності.
+ALERT_COINS = None  # None = усі монети з _all_coins()
 
 # ─── EMAIL CLASSIFICATION ─────────────────────────────────────────────────────
 # Рівні: SPAM (викинути) → PROMO (показати в "Інші") → REAL (основні)
@@ -703,7 +716,7 @@ def save_json_file(path, data):
 
 def get_prices():
     # Джерело — DefiLlama (Олег попросив), CoinGecko лише fallback усередині llama_prices.
-    data = llama_prices.to_simple_price_shape(_coins(), periods=("24h",))
+    data = llama_prices.to_simple_price_shape(_all_coins(), periods=("24h",))
 
     # Fallback на Kraken якщо і DefiLlama, і CoinGecko-fallback не відповіли
     if not data:
@@ -716,7 +729,7 @@ def get_prices():
     now_prices = {}
     lines = []
 
-    for symbol, cg_id in _coins().items():
+    for symbol, cg_id in _all_coins().items():
         price    = data.get(cg_id, {}).get("usd")
         change24 = data.get(cg_id, {}).get("usd_24h_change")
         if price is None:
@@ -749,7 +762,7 @@ def get_prices():
         _now_ts = int(time.time())
         _hist = storage.load_price_history()  # {cg_id: [[ts, price], ...]}
         _cutoff = _now_ts - 30 * 86400
-        for _sym, _cg_id in _coins().items():
+        for _sym, _cg_id in _all_coins().items():
             _price = now_prices.get(_cg_id, {}).get("price")
             if _price is None:
                 continue
@@ -816,11 +829,17 @@ def _yahoo_quote(sym: str) -> tuple[float | None, float | None]:
 def _fetch_etf_rows(tickers: list) -> list:
     """Завантажує ціни для списку тікерів, повертає рядки."""
     rows = []
+    try:
+        import universe
+        _batch = universe.day_quotes([t[1] for t in tickers])
+    except Exception as _eb:
+        print(f"[etf prices] batch error: {_eb}")
+        _batch = {}
     for name, sym, icon in tickers:
         # Escape HTML-спецсимволів в назві (S&P500 → S&amp;P500)
         name_h = name.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
         try:
-            price, pct = _yahoo_quote(sym)
+            price, pct = _batch.get(sym) or _yahoo_quote(sym)
             if price is not None:
                 if pct is not None:
                     arrow = "🟢" if pct > 0 else "🔴"
@@ -852,40 +871,19 @@ def _fetch_etf_rows(tickers: list) -> list:
     return rows
 
 
-# 5 тікерів для двогодинного звіту
-_ETF_TICKERS_SHORT = [
-    ("IBIT",   "IBIT",    "🟠"),
-    ("ETHA",   "ETHA",    "🔷"),
-    ("VAVA",   "VAVA.DE", "🏔️"),
-    ("GAVA",   "GAVA",    "🟣"),
-    ("QQQ",    "QQQ",     "💻"),
-]
+# Двогодинний звіт: індекси + ТОП-10 акцій + ETF (universe.py; запит Олега 16.12.2026).
+def _etf_tickers_short():
+    try:
+        import universe
+        return universe.index_rows() + universe.stock_rows() + universe.etf_rows()
+    except Exception as e:
+        print(f"_etf_tickers_short error: {e}")
+        return [("IBIT", "IBIT", "🟠"), ("ETHA", "ETHA", "🔷"), ("QQQ", "QQQ", "💻"),
+                ("SPY", "SPY", "📊"), ("S&P500", "^GSPC", "📈"), ("NVDA", "NVDA", "🟩")]
 
-# Повний список для тижневого/місячного звіту
-_ETF_TICKERS_FULL = [
-    # ETF
-    ("IBIT",   "IBIT",    "🟠"),
-    ("ETHA",   "ETHA",    "🔷"),
-    ("VAVA",   "VAVA.DE", "🏔️"),
-    ("GAVA",   "GAVA",    "🟣"),
-    ("QQQ",    "QQQ",     "💻"),
-    ("SPY",    "SPY",     "📊"),
-    # Індекси
-    ("S&P500", "^GSPC",   "📈"),
-    ("NASDAQ", "^IXIC",   "📉"),
-    ("DOW",    "^DJI",    "🏦"),
-    # Акції
-    ("NVDA",   "NVDA",    "🟩"),
-    ("AAPL",   "AAPL",    "🍎"),
-    ("MSFT",   "MSFT",    "🪟"),
-    ("TSLA",   "TSLA",    "⚡"),
-    ("AMZN",   "AMZN",    "📦"),
-    ("GOOGL",  "GOOGL",   "🔍"),
-    ("META",   "META",    "👁️"),
-    ("BRK-B",  "BRK-B",   "💼"),
-    ("JPM",    "JPM",     "🏛️"),
-    ("COIN",   "COIN",    "🪙"),
-]
+# Тижневий/місячний звіт — той самий склад + COIN.
+def _etf_tickers_full():
+    return _etf_tickers_short() + [("COIN", "COIN", "🪙")]
 
 
 def _get_etf_prices(full: bool = False) -> str:
@@ -893,11 +891,12 @@ def _get_etf_prices(full: bool = False) -> str:
     full=False → 5 тікерів (двогодинний звіт)
     full=True  → повний список (тижневий/місячний)
     """
-    tickers = _ETF_TICKERS_FULL if full else _ETF_TICKERS_SHORT
+    tickers = _etf_tickers_full() if full else _etf_tickers_short()
     rows = _fetch_etf_rows(tickers)
     if rows:
         return "📊 <b>ETF / ІНДЕКСИ / АКЦІЇ</b>\n" + "\n".join(rows)
     return ""
+
 
 
 def _get_prices_kraken():
@@ -3929,8 +3928,8 @@ def _format_prices_visual(prices_text, cal_events_text=""):
 
     # Витягуємо монети
     coins = []
-    for coin in ["BTC", "ETH", "AVAX", "ONDO"]:
-        row_m = _re.search(r"[^\n]*" + coin + r"[^\n]*", prices_text)
+    for coin in _all_coins().keys():
+        row_m = _re.search(r"[^\n]*<b>" + _re.escape(coin) + r"</b>[^\n]*", prices_text)
         if not row_m: continue
         row = row_m.group(0)
         price_m = _re.search(r"\$([\d,]+(?:\.\d+)?)", row)
@@ -3955,9 +3954,40 @@ def _format_prices_visual(prices_text, cal_events_text=""):
     return f"{header}\n{body}{tip_line}"
 
 
+_LAST_CHART_SYMS = ["BTC", "ETH"]
+
+
+def _pick_chart_coins(hist: dict, cutoff: float, n: int = 4) -> list:
+    """[(sym, cg_id)] для графіка: BTC, ETH + найбільші рухи за період серед вселенної."""
+    coins = _all_coins()
+    chosen = [(s_, coins[s_]) for s_ in ("BTC", "ETH") if s_ in coins]
+    movers = []
+    for sym, cid in coins.items():
+        if sym in ("BTC", "ETH"):
+            continue
+        pts = sorted(p for p in (hist.get(cid) or []) if p[0] >= cutoff)
+        if len(pts) >= 2 and pts[0][1]:
+            movers.append((abs(pts[-1][1] - pts[0][1]) / pts[0][1], sym, cid))
+    movers.sort(reverse=True)
+    for _, sym, cid in movers[: max(0, n - len(chosen))]:
+        chosen.append((sym, cid))
+    # якщо історії ще мало — добиваємо власними монетами, щоб панелей було 4
+    for sym in ("AVAX", "ONDO", "SOL", "BNB", "XRP"):
+        if len(chosen) >= n:
+            break
+        if sym in coins and all(sym != c[0] for c in chosen):
+            chosen.append((sym, coins[sym]))
+    return chosen[:n]
+
+
+def _crypto_chart_caption(days: int = 30) -> str:
+    return f"📈 Тренд {days}д | " + " ".join(_LAST_CHART_SYMS) + " (BTC, ETH + найбільші рухи ТОП-20)"
+
+
 def generate_crypto_trend_chart(days: int = 30) -> bytes | None:
     """
-    Генерує PNG з лінійними графіками цін BTC/ETH/AVAX/ONDO за N днів.
+    Генерує PNG з лінійними графіками цін за N днів: BTC, ETH + 2 найбільші рухи серед
+    крипто ТОП-20 (+ AVAX/ONDO Олега).
     Темна тема, 2×2, великі шрифти, чіткі дати і числа.
     """
     try:
@@ -3970,12 +4000,12 @@ def generate_crypto_trend_chart(days: int = 30) -> bytes | None:
         from datetime import datetime as dt
         import io, time as _t
 
-        COINS_MAP = [
-            ("BTC", "bitcoin",      "#00FF00"),  # Зелений
-            ("ETH", "ethereum",     "#00FF00"),  # Зелений
-            ("AVAX","avalanche-2",  "#00FF00"),  # Зелений
-            ("ONDO","ondo-finance", "#00FF00"),  # Зелений
-        ]
+        hist   = storage.load_price_history()
+        cutoff = _t.time() - days * 86400
+        # Не 4 фіксовані монети: BTC, ETH + 2 найбільших рухи за період серед ТОП-20 (+ власні).
+        COINS_MAP = [(sym, cid, "#00FF00") for sym, cid in _pick_chart_coins(hist, cutoff)]
+        global _LAST_CHART_SYMS
+        _LAST_CHART_SYMS = [c[0] for c in COINS_MAP]
         BG    = "#0A0E27"        # Темна тема — глибокий синій
         PANEL = "#0F1629"        # Панель — трохи світліший темний синій
         GRID  = "#1A2847"        # Сітка — блакитний відтінок
@@ -3987,9 +4017,6 @@ def generate_crypto_trend_chart(days: int = 30) -> bytes | None:
         import sys as _dsys
         print(f"[CHART-CRYPTO] LOADED from: {__file__}", file=_dsys.stderr, flush=True)
         print(f"[CHART-CRYPTO] Using colors: BG={BG}, TEXT={TEXT}, GREEN=#00FF00", file=_dsys.stderr, flush=True)
-
-        hist   = storage.load_price_history()
-        cutoff = _t.time() - days * 86400
 
         fig, axes = plt.subplots(2, 2, figsize=(20, 13))
         fig.patch.set_facecolor(BG)
@@ -4080,7 +4107,7 @@ def generate_crypto_trend_chart(days: int = 30) -> bytes | None:
 
         from datetime import datetime as _dtnow
         _now_label = (_dtnow.utcnow()).strftime("%d.%m.%Y %H:%M UTC")
-        fig.suptitle(f"BTC / ETH / AVAX / ONDO  ·  {days}d  ·  {_now_label}",
+        fig.suptitle(f"{' / '.join(_LAST_CHART_SYMS)}  ·  {days}d  ·  {_now_label}",
                      color=TEXT, fontsize=17, fontweight="bold", y=0.96)
 
         buf = io.BytesIO()
@@ -4801,7 +4828,7 @@ def _get_crypto_ai_analysis(crypto_alert: dict, gemini_key: str = None) -> str:
         )
         
         prompt = (
-            f"Олег інвестує у крипто (BTC, ETH, AVAX, ONDO). Сталась раптова зміна:\n\n{coins_desc}\n\n"
+            f"Олег інвестує у крипто (стежить за ТОП-20, у портфелі зокрема AVAX, ONDO). Сталась раптова зміна:\n\n{coins_desc}\n\n"
             f"Дай КОРОТКО (100-150 слів, українська):\n"
             f"1. Чому це сталось? (вона на ринку, мікро-новини, обсяги?)\n"
             f"2. Це купівля чи продаж? (рекомендація дії)\n"
@@ -5755,8 +5782,8 @@ def main():
 
             _crypto_block = _section_header("💰", f"КРИПТО  ·  {_mkt}") + "\n"
 
-            for _coin in ["BTC", "ETH", "AVAX", "ONDO"]:
-                _row_m = _re_rep.search(r"[^\n]*\b" + _coin + r"\b[^\n]*", prices_text)
+            for _coin in _all_coins().keys():
+                _row_m = _re_rep.search(r"[^\n]*<b>" + _re_rep.escape(_coin) + r"</b>[^\n]*", prices_text)
                 if not _row_m: continue
                 _row = _row_m.group(0)
                 _pr_m  = _re_rep.search(r"\$([\d,]+(?:\.\d+)?)", _row)
@@ -5782,7 +5809,7 @@ def main():
                 try:
                     _cchart = generate_crypto_trend_chart(30)
                     if _cchart:
-                        parts.append({"photo": _cchart, "caption": "📈 Тренд 30д | BTC ETH AVAX ONDO"})
+                        parts.append({"photo": _cchart, "caption": _crypto_chart_caption(30)})
                 except Exception as _e_cc:
                     print(f"crypto chart error: {_e_cc}")
 
@@ -5977,7 +6004,7 @@ def main():
 
     # ── Блок 8: ПОРТФЕЛЬ — ВИДАЛЕНО ────────────────────────────────────────────
 
-    # ── Крипто-тренд графік — щовечора о 20:xx (BTC/ETH/AVAX/ONDO/SOL за 30 днів) ──
+    # ── Крипто-тренд графік — щовечора о 20:xx (BTC, ETH + найбільші рухи ТОП-20 за 30 днів) ──
     if now_local.hour == 20 and now_local.minute < 30:
         try:
             print(f"[charts] generating crypto trend chart...", flush=True)
@@ -7612,7 +7639,7 @@ def check_proactive_insights():
 CRYPTO_ALERT_FILE = os.path.join(_DATA_DIR, "monitor_crypto_alert.json")
 
 def check_crypto_price_alert():
-    """Шле сповіщення якщо BTC/ETH/AVAX/ONDO змінились >5% за ~1 годину.
+    """Шле сповіщення якщо БУДЬ-ЯКА монета з ТОП-20 (+ AVAX/ONDO Олега) змінилась >5% за ~1 годину.
     Логіка: зберігаємо snapshot цін в GitHub storage кожні 15хв,
     порівнюємо з snapshot що був ~60хв тому.
 
@@ -7623,7 +7650,7 @@ def check_crypto_price_alert():
     now_str = (datetime.now(timezone.utc) + local_offset()).strftime("%Y-%m-%d %H")
 
     # ── Завантажуємо поточні ціни ────────────────────────────────────────────
-    data = llama_prices.to_simple_price_shape(_coins(), periods=())
+    data = llama_prices.to_simple_price_shape(_all_coins(), periods=())
     if not data:
         # Fallback на Kraken
         data = _get_prices_kraken()
@@ -7632,7 +7659,7 @@ def check_crypto_price_alert():
 
     # ── Поточні ціни ─────────────────────────────────────────────────────────
     current = {}
-    for symbol, cg_id in _coins().items():
+    for symbol, cg_id in _all_coins().items():
         price = data.get(cg_id, {}).get("usd") if isinstance(data.get(cg_id), dict) else None
         if price:
             current[cg_id] = price
@@ -7647,9 +7674,9 @@ def check_crypto_price_alert():
     alerts = []
     alert_key_prefix = f"alerted_{now_str}"
 
-    for symbol, cg_id in _coins().items():
-        # Алерти ТІЛЬКИ для монет Олега: BTC/ETH/AVAX/ONDO
-        if symbol not in ALERT_COINS:
+    for symbol, cg_id in _all_coins().items():
+        # Алерти для всієї вселенної (ALERT_COINS=None → усі)
+        if ALERT_COINS is not None and symbol not in ALERT_COINS:
             # Все одно зберігаємо snapshot для майбутнього використання
             price = current.get(cg_id)
             if price:
@@ -7690,10 +7717,10 @@ def check_crypto_price_alert():
                 arrow = "🚀" if pct > 0 else "💥"
                 sign  = "+" if pct > 0 else ""
                 age_h = (now_ts - [ts for ts, _ in pts if _ == ref_price][0] if [(ts, p) for ts, p in pts if p == ref_price] else now_ts - now_ts + 3600) / 3600
-                alerts.append(
+                alerts.append((abs(pct),
                     f"{arrow} <b>{symbol}</b> {sign}{pct:.1f}% за ~1г\n"
                     f"   Зараз: <code>${price:,.2f}</code>  Було: <code>${ref_price:,.2f}</code>"
-                )
+                ))
                 if "_alerts_sent" not in snapshots:
                     snapshots["_alerts_sent"] = {}
                 snapshots["_alerts_sent"][alert_key] = True
@@ -7716,26 +7743,32 @@ def check_crypto_price_alert():
     storage.save("crypto_price_snapshots.json", snapshots)
 
     if alerts:
-        msg = "⚡ <b>Крипто алерт!</b>\n\n" + "\n\n".join(alerts)
+        alerts.sort(key=lambda a: -a[0])  # найбільший рух — першим
+        msg = "⚡ <b>Крипто алерт!</b>\n\n" + "\n\n".join(a[1] for a in alerts)
         send_telegram(msg)
         print(f"Crypto price alert sent: {len(alerts)} coins")
 
 
 # ─── ETF PRICE ALERT ──────────────────────────────────────────────────────────
 
-ETF_ALERT_TICKERS = [
-    ("IBIT",  "IBIT"),
-    ("ETHA",  "ETHA"),
-    ("VAVA",  "VAVA.DE"),
-    ("GAVA",  "GAVA"),
-    ("QQQ",   "QQQ"),
-    ("SPY",   "SPY"),
-    ("S&P500","^GSPC"),
-    ("NVDA",  "NVDA"),
-    ("AAPL",  "AAPL"),
-    ("TSLA",  "TSLA"),
-    ("COIN",  "COIN"),
+# Раніше тут був фіксований список з 11 тікерів. Тепер (запит Олега 16.12.2026) —
+# індекси + ТОП-10 акцій США за капіталізацією + ETF (universe.py).
+_ETF_ALERT_FALLBACK = [
+    ("S&P500", "^GSPC"), ("NVDA", "NVDA"), ("AAPL", "AAPL"), ("MSFT", "MSFT"),
+    ("IBIT", "IBIT"), ("ETHA", "ETHA"), ("QQQ", "QQQ"), ("SPY", "SPY"),
 ]
+
+def _etf_alert_tickers():
+    try:
+        import universe
+        t = universe.alert_tickers()
+        if t:
+            return t
+    except Exception as e:
+        print(f"_etf_alert_tickers error: {e}")
+    return _ETF_ALERT_FALLBACK
+
+ETF_ALERT_TICKERS = _etf_alert_tickers  # callable; використовуйте ETF_ALERT_TICKERS()
 ETF_ALERT_THRESHOLD = 3.0  # % зміна за ~1г для алерту
 
 def check_etf_price_alert():
@@ -7746,7 +7779,7 @@ def check_etf_price_alert():
     порівняння цифр, жодного Gemini-виклику.
     """
     try:
-        import yfinance as yf
+        import yfinance as yf  # noqa: F401
     except ImportError:
         return
 
@@ -7761,14 +7794,16 @@ def check_etf_price_alert():
         return  # ринок закритий
 
     # ── Поточні ціни ─────────────────────────────────────────────────────────
+    tickers = ETF_ALERT_TICKERS()
     current = {}
-    for name, sym in ETF_ALERT_TICKERS:
-        try:
-            h = yf.Ticker(sym).history(period="1d", interval="5m")
-            if len(h) > 0:
-                current[name] = float(h["Close"].iloc[-1])
-        except Exception:
-            pass
+    try:
+        import universe
+        _lp = universe.last_prices([sym for _, sym in tickers])
+        for name, sym in tickers:
+            if _lp.get(sym):
+                current[name] = float(_lp[sym])
+    except Exception as e:
+        print(f"[etf alert] prices error: {e}")
 
     if not current:
         return
@@ -7777,7 +7812,7 @@ def check_etf_price_alert():
     snaps = storage.load("etf_price_snapshots.json", default={})
     alerts = []
 
-    for name, sym in ETF_ALERT_TICKERS:
+    for name, sym in tickers:
         price = current.get(name)
         if not price:
             continue
@@ -7805,10 +7840,11 @@ def check_etf_price_alert():
             if abs(pct) >= ETF_ALERT_THRESHOLD and not already_sent:
                 arrow = "🚀" if pct > 0 else "💥"
                 sign  = "+" if pct > 0 else ""
-                alerts.append(
-                    f"{arrow} <b>{name}</b> {sign}{pct:.1f}% за ~1г\n"
+                _nm = name.replace("&", "&amp;")
+                alerts.append((abs(pct),
+                    f"{arrow} <b>{_nm}</b> {sign}{pct:.1f}% за ~1г\n"
                     f"   Зараз: <code>${price:,.2f}</code>  Було: <code>${ref_price:,.2f}</code>"
-                )
+                ))
                 if "_alerts_sent" not in snaps:
                     snaps["_alerts_sent"] = {}
                 snaps["_alerts_sent"][alert_key] = True
@@ -7830,7 +7866,8 @@ def check_etf_price_alert():
     storage.save("etf_price_snapshots.json", snaps)
 
     if alerts:
-        msg = "📊 <b>ETF алерт!</b>\n\n" + "\n\n".join(alerts)
+        alerts.sort(key=lambda a: -a[0])
+        msg = "📊 <b>Акції / ETF алерт!</b>\n\n" + "\n\n".join(a[1] for a in alerts)
         send_telegram(msg)
         print(f"ETF price alert sent: {len(alerts)} tickers")
 
@@ -8793,7 +8830,7 @@ def check_health_data_reminder():
 
 
 def check_crypto_weekly_summary():
-    """Щонеділі о 19:00: % зміна BTC/ETH/AVAX/ONDO за тиждень + AI коментар."""
+    """Щонеділі о 19:00: % зміна крипто ТОП-20 (+AVAX/ONDO) за тиждень + AI коментар."""
     now_local = datetime.now(timezone.utc) + local_offset()
     if not (now_local.weekday() == 6 and now_local.hour == 19 and now_local.minute < 5):
         return
@@ -8804,14 +8841,14 @@ def check_crypto_weekly_summary():
         return
 
     try:
-        data = llama_prices.to_markets_shape(_coins(), periods=("24h", "7d"))
+        data = llama_prices.to_markets_shape(_all_coins(), periods=("24h", "7d"))
         if not data:
             return
 
-        # symbol order from _coins() dict
+        # symbol order from _all_coins() dict
         lines = []
         summary_parts = []
-        for symbol, cg_id in _coins().items():
+        for symbol, cg_id in _all_coins().items():
             coin = data.get(cg_id, {})
             price = coin.get("current_price")
             ch7d  = coin.get("price_change_percentage_7d_in_currency")
@@ -12089,7 +12126,7 @@ def check_invest_coach():
                 f"Напиши:\n"
                 f"1. Розширене пояснення (3-4 речення) — конкретно і зрозуміло для початківця\n"
                 f"2. Реальний приклад з цифрами (1-2 речення)\n"
-                f"3. Як це стосується Олега особисто (BTC/ETH/AVAX/ONDO або ETF) — 1-2 речення\n"
+                f"3. Як це стосується Олега особисто (крипто ТОП-20, акції ТОП-10, ETF, зокрема AVAX/ONDO) — 1-2 речення\n"
                 f"4. Одне конкретне питання для перевірки розуміння (починай з «Питання:»)\n\n"
                 f"БЕЗ вступів. Тільки 4 пункти. Мова: українська."
             )

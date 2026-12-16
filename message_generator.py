@@ -1010,7 +1010,10 @@ def _generate_message(trigger_type: str, trigger_data, location: str, idle_hours
 
         if crypto:
             crypto_lines = []
-            for sym in ["BTC", "ETH", "AVAX", "ONDO", "SOL"]:
+            _movers = sorted(
+                (k for k, v in crypto.items() if k not in ("BTC", "ETH") and isinstance(v, dict) and v.get("change_24h") is not None),
+                key=lambda k: -abs(crypto[k]["change_24h"]))[:4]
+            for sym in ["BTC", "ETH"] + _movers:
                 d = crypto.get(sym)
                 if d:
                     arrow = "📈" if d["change_24h"] > 0 else "📉"
