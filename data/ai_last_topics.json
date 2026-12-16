@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-16t20_26_46_771299": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові. Рекомендую ознайомитись.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",   ",
+    "ts": "2026-12-16T20:26:46.771299"
+  },
+  "selfact|2026-12-16t20_11_19_201252": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшли результати аналізів крові. Можеш ознайомитись.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"",
+    "ts": "2026-12-16T20:11:19.201252"
+  },
   "deadlines|2026-12-16t20_10_45_209125": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-16T15:17:46.799113"
-  },
-  "action_detect|2026-12-16t15_17_35_750689": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-16T15:17:35.750689"
-  },
-  "action_detect|2026-12-16t15_17_24_942267": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Автосервіс\", \"action_date\": \"2023-12-17\", \"action_time\": \"08:30\", \"action_summary\": \"Відвідати автосервіс д",
-    "ts": "2026-12-16T15:17:24.942267"
   }
 }
