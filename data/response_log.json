@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:49:16.671475+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "QNT виріс на 53.5% за 24 години (зараз $168); весь сектор RWA втратив 30.9% за 24 години (капіталізація $52.28B)"
-    },
-    {
       "ts": "2026-09-27T18:00:22.943554+00:00",
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
@@ -14804,6 +14798,12 @@
       "category": "confirm",
       "question": "calrem_skip: Проаналізувати LTC",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-16T08:56:50.955985+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_3dee202a37"
     }
   ]
 }
