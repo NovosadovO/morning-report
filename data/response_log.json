@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T20:14:36.531276+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_7aca601c47"
-    },
-    {
       "ts": "2026-09-27T21:30:30.155207+00:00",
       "category": "mood",
       "question": "Оцінка настрою",
@@ -14800,6 +14794,12 @@
       "category": "event_done",
       "question": "📅 🥜 Горіхи ❌\nПланувалась до 10:30 — виконано?",
       "answer": "no"
+    },
+    {
+      "ts": "2026-12-16T20:30:03.352210+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
