@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T16:30:34.721738+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Вага 84.1 кг",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-27"
-      }
-    },
-    {
       "ts": "2026-09-27T16:49:16.671475+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14808,6 +14798,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "sleep_6"
+    },
+    {
+      "ts": "2026-12-16T08:56:44.242396+00:00",
+      "category": "confirm",
+      "question": "calrem_skip: Проаналізувати LTC",
+      "answer": "yes"
     }
   ]
 }
