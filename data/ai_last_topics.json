@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-16t13_39_44_020552": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"86174\"   }",
+    "ts": "2026-12-16T13:39:44.020552"
+  },
+  "deadlines|2026-12-16t13_36_50_760981": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-16T13:36:50.760981"
+  },
   "openloop_promises|2026-12-16t13_34_20_082680": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-16T09:02:05.244000"
-  },
-  "action_detect|2026-12-16t09_01_54_119059": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Синхронізувати Garmin\",   \"action_date\": \"2023-12-16\",   \"action_time\": \"18:00\",   \"action_summary\": \"",
-    "ts": "2026-12-16T09:01:54.119059"
-  },
-  "briefing_truthfix|2026-12-16t09_01_48_866919": {
-    "topic": "briefing/truthfix",
-    "gist": "16 грудня, дані Garmin за останню добу відсутні, оскільки остання синхронізація була 39 годин тому.  На криптовалютному ринку BTC зріс на 1.20%, ETH — на 0.58%.",
-    "ts": "2026-12-16T09:01:48.866919"
   }
 }
