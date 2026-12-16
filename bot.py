@@ -4811,7 +4811,14 @@ def handle_command(chat_id, text):
             api("sendChatAction", {"chat_id": chat_id, "action": "typing"})
             from context import ask_ai
             answer = ask_ai(text, include_calendar=True)
-            send(chat_id, answer)
+            # Авто-«що ти міг пропустити» (без AI, лише реальні дані) — під відповіддю
+            _missed_tail = ""
+            try:
+                import missed as _missed
+                _missed_tail = _missed.footer(text)
+            except Exception as _e_ms:
+                print(f"missed footer error: {_e_ms}")
+            send(chat_id, answer + _missed_tail)
             _maybe_voice_reply(chat_id, answer)
         except Exception as e:
             send(chat_id, f"⚠️ AI помилка: {e}")
