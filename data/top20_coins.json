@@ -1,5 +1,5 @@
 {
-  "ts": 1797420439.260383,
+  "ts": 1797507007.0624614,
   "id_map": {
     "BTC": "bitcoin",
     "ETH": "ethereum",
@@ -13,13 +13,13 @@
     "LEO": "leo-token",
     "DOGE": "dogecoin",
     "XMR": "monero",
-    "WBT": "whitebit",
     "LINK": "chainlink",
+    "WBT": "whitebit",
     "ADA": "cardano",
     "XLM": "stellar",
     "BCH": "bitcoin-cash",
     "LTC": "litecoin",
-    "CC": "canton-network",
-    "NEAR": "near"
+    "NEAR": "near",
+    "CC": "canton-network"
   }
 }
