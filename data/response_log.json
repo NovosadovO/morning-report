@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:14:15.950005+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_note_9c5ae7c709"
-    },
-    {
-      "ts": "2026-09-28T00:14:21.941897+00:00",
-      "category": "calendar_button",
-      "question": "Соляр — 12-й дім: Завершення й відновлення",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t3d",
-        "when": "00:00–00:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-28T00:14:22.280675+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14807,6 +14790,18 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_2ab7e81dbe"
+    },
+    {
+      "ts": "2026-12-17T08:49:01.302855+00:00",
+      "category": "event_done",
+      "question": "⏰ Ти пропустив відмітити:\n\n📅 🚿 Холодний душ ✅\nПланувалась до 09:30 — виконано?",
+      "answer": "yes"
+    },
+    {
+      "ts": "2026-12-17T08:49:18.977616+00:00",
+      "category": "confirm",
+      "question": "gate_cal_skip: Автосервіс — LE066BI, VW Golf 7",
+      "answer": "yes"
     }
   ]
 }
