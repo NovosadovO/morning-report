@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:14:22.280675+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_3103e7b7b8"
-    },
-    {
       "ts": "2026-09-28T00:15:03.284055+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Соляр — 8-й дім: Трансформація й спільні ресурси",
@@ -14802,6 +14796,12 @@
       "category": "confirm",
       "question": "gate_cal_skip: Автосервіс — LE066BI, VW Golf 7",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-17T08:49:39.699492+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_bc506dc90e"
     }
   ]
 }
