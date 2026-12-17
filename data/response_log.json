@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:15:03.284055+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Соляр — 8-й дім: Трансформація й спільні ресурси",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-28T00:15:20.338601+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14802,6 +14796,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_bc506dc90e"
+    },
+    {
+      "ts": "2026-12-17T08:49:44.893569+00:00",
+      "category": "confirm",
+      "question": "calrem_skip: ",
+      "answer": "yes"
     }
   ]
 }
