@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-17t18_00_28_440985": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендації щодо вечері для тих, хто прак",
+    "ts": "2026-12-17T18:00:28.440985"
+  },
   "selfact|2026-12-17t17_52_44_372075": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid",
@@ -293,10 +298,5 @@
     "topic": "healthai",
     "gist": "⚡️ Твоя вага 84.8 кг, як свідчать дані від 10 грудня (7 днів тому), все ще далека від цілі 75 кг (+9.8 кг), хоча тренд показує незначне падіння (-0.2). На тлі ц",
     "ts": "2026-12-17T13:05:16.509704"
-  },
-  "action_detect|2026-12-17t13_00_29_829403": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить рекомендації щодо здорового х",
-    "ts": "2026-12-17T13:00:29.829403"
   }
 }
