@@ -3183,6 +3183,29 @@
     "bb_change_sleep": 66,
     "run_impact": 12420,
     "run_tolerance": 20288,
-    "_at": "2026-12-17T22:34:07"
+    "_at": "2026-12-17T23:04:42",
+    "_final": true
+  },
+  "2026-12-18": {
+    "water_goal_ml": 3000,
+    "im_week_mod": 3,
+    "im_week_vig": 61,
+    "im_week_total": 125,
+    "im_week_goal": 150,
+    "race": {
+      "5k": 1640,
+      "10k": 3578,
+      "half": 8152,
+      "full": 18398
+    },
+    "fit_age": 33.9,
+    "fit_age_real": 37,
+    "fit_age_best": 31.5,
+    "bmi": 26.7,
+    "bmi_target": 21.2,
+    "vig_min_avg": 66.8,
+    "vig_min_target": 75,
+    "sleep_need_min": 450,
+    "_at": "2026-12-17T23:04:40"
   }
 }
