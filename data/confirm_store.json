@@ -22657,7 +22657,24 @@
     "action": "calrem_skip",
     "pid": "event_soon_1797492679",
     "subject": "Брифінг перед автосервісом",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 132879,
+        "kb": [
+          [
+            {
+              "text": "✅ Поставити",
+              "callback_data": "calrem_add_event_soon_1797492679"
+            },
+            {
+              "text": "❌ Не треба",
+              "callback_data": "calrem_skip_event_soon_1797492679"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-17T08:47:13.532263+00:00"
   }
 }
