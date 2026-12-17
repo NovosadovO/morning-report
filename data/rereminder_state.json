@@ -43,6 +43,28 @@
       "t0": 1797512624,
       "last": 1797512624,
       "n": 0
+    },
+    "evdone:done_32hrue9culaseneosc2ir4hcio_2026-12-17": {
+      "text": "📅 <b>🍯 Мед ❌</b>\nПланувалась до 10:30 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_32hrue9culaseneosc2ir4hcio_2026-12-17"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_32hrue9culaseneosc2ir4hcio_2026-12-17"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_32hrue9culaseneosc2ir4hcio_2026-12-17"
+          }
+        ]
+      ],
+      "t0": 1797512626,
+      "last": 1797512626,
+      "n": 0
     }
   },
   "last_any": 1797509841
