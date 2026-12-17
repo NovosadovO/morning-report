@@ -1132,6 +1132,30 @@ def _upcoming_events_text() -> str:
     return ", ".join(out[:6]) if out else "нічого конкретного не видно"
 
 
+WEIGHT_NUDGE_FILE = "hourly_weight_nudge.json"
+
+
+def _weight_stale_repeat(tip: str, a: dict) -> bool:
+    """True, якщо чек-ін знову про ВАГУ, яка не оновлювалась сьогодні, і про неї
+    вже писали за останні 24 год. Інакше запам'ятовує (якщо це такий чек-ін)."""
+    t = (tip or "").lower()
+    if not (re.search(r"\bваг[аиуі]\b|\bваз", t) and "кг" in t):
+        return False
+    wm = (a or {}).get("weight") or {}
+    if wm.get("last_day") == _now().strftime("%Y-%m-%d"):
+        return False                       # свіжа вага — це нова інформація
+    import durable
+    st = durable.load(WEIGHT_NUDGE_FILE) or {}
+    try:
+        last = datetime.fromisoformat(st.get("ts", ""))
+        if (_now() - last).total_seconds() < 24 * 3600:
+            return True
+    except Exception:
+        pass
+    durable.save(WEIGHT_NUDGE_FILE, {"ts": _now().isoformat()})
+    return False
+
+
 def hourly_checkin(send: bool = True) -> str:
     """
     Один чек-ін протягом активного часу (викликається з tick() щогодини).
@@ -1185,6 +1209,14 @@ def hourly_checkin(send: bool = True) -> str:
                 return ""
     except Exception as _e_fg:
         K.log(TAG, "fresh_guard: " + str(_e_fg))
+    # Стара вага (не сьогоднішня) щогодини «знаходилась» як відхилення: 4 однакові
+    # за змістом повідомлення за ранок. Про незмінну стару вагу — не частіше раз на добу.
+    try:
+        if send and _weight_stale_repeat(tip, a):
+            K.log(TAG, "hourly: про стару вагу вже писав сьогодні — мовчу")
+            return ""
+    except Exception as _e_w:
+        K.log(TAG, "weight repeat guard: " + str(_e_w))
     text = tip
     if send:
         # Якщо AI поставив тут ЖИВЕ питання ("а скільки годин ти спав?") —
