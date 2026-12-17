@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:15:20.338601+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_ebf28e1f4d"
-    },
-    {
       "ts": "2026-09-28T00:17:13.566944+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Запланувати сауну",
@@ -14802,6 +14796,12 @@
       "category": "confirm",
       "question": "calrem_skip: ",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-17T08:49:50.623642+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_505819fe1a"
     }
   ]
 }
