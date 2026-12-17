@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:44:16.042435+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "QNT виріс на 79.8% за 24 години (зараз $255)"
-    },
-    {
       "ts": "2026-09-28T01:30:11.469097+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14802,6 +14796,12 @@
       "category": "confirm",
       "question": "gate_fu_skip: 📭 ЧЕКАЄШ ВІДПОВІДЬ 6 дн.",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-17T09:33:47.308709+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "fu_skip_41b5dc8478"
     }
   ]
 }
