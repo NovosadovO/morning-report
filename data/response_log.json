@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T04:30:18.804936+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Ознайомитись з новинами Avalanche Summit",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-09-28"
-      }
-    },
-    {
       "ts": "2026-09-28T05:14:30.029438+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14786,6 +14776,12 @@
       "category": "event_done",
       "question": "⏰ Ти пропустив відмітити:\n\n📅 💊 Вітаміни ✅\nПланувалась до 09:30 — виконано?",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-17T13:02:54.865970+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_honey"
     }
   ]
 }
