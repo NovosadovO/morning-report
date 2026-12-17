@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T05:14:30.029438+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "ONDO (твоя позиція) виріс на 5.5% за 24 години (зараз $0.56443)"
-    },
-    {
       "ts": "2026-09-28T06:44:33.371573+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14782,6 +14776,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_honey"
+    },
+    {
+      "ts": "2026-12-17T13:02:59.152044+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_nuts"
     }
   ]
 }
