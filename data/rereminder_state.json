@@ -21,6 +21,28 @@
       "t0": 1797498074,
       "last": 1797505323,
       "n": 1
+    },
+    "evdone:done_3tgm6522930s1lsmhmsujdli18_2026-12-17": {
+      "text": "📅 <b>🚿 Холодний душ ✅</b>\nПланувалась до 09:30 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_3tgm6522930s1lsmhmsujdli18_2026-12-17"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_3tgm6522930s1lsmhmsujdli18_2026-12-17"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_3tgm6522930s1lsmhmsujdli18_2026-12-17"
+          }
+        ]
+      ],
+      "t0": 1797512624,
+      "last": 1797512624,
+      "n": 0
     }
   },
   "last_any": 1797509841
