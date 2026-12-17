@@ -1,4 +1,19 @@
 {
+  "healthai|2026-12-17t12_05_59_556233": {
+    "topic": "healthai",
+    "gist": "✨ Вага 84.8 кг, зафіксована 10 грудня, все ще показує +9.8 кг до твоєї цілі 75 кг, хоча тренд іде вниз (-0.2). За минулий тиждень, судячи зі сплеску енергії (bo",
+    "ts": "2026-12-17T12:05:59.556233"
+  },
+  "action_detect|2026-12-17t12_02_04_666097": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-17T12:02:04.666097"
+  },
+  "action_detect|2026-12-17t12_01_53_432086": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-17T12:01:53.432086"
+  },
   "action_detect|2026-12-17t12_01_42_400278": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -283,20 +298,5 @@
     "topic": "calendar",
     "gist": "На сьогодні заплановано автосервіс для твого VW Golf 7, LE066BI, о 08:30. 🚗 Пам'ятай, що сьогодні у тебе вільний день, тому є чудова нагода попіклуватися про ма",
     "ts": "2026-12-17T07:49:12.722709"
-  },
-  "selfact|2026-12-17t07_46_33_636966": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про автосервіс\",     \"text\": \"Олеже, сьогодні о 07:30 у тебе запланований автосервіс для LE066BI, ",
-    "ts": "2026-12-17T07:46:33.636966"
-  },
-  "openloop_promises|2026-12-17t07_40_24_059826": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-17T07:40:24.059826"
-  },
-  "selfact|2026-12-17t07_31_19_998987": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні о 07:30 у тебе автосервіс для LE066BI, VW Golf 7. Зараз 07:31, тож ти вже пропустив цей запис. Тре",
-    "ts": "2026-12-17T07:31:19.998987"
   }
 }
