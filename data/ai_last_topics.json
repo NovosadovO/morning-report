@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-17t12_01_42_400278": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-17T12:01:42.400278"
+  },
+  "selfact|2026-12-17t11_56_16_366523": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-17T11:56:16.366523"
+  },
   "deadlines|2026-12-17t11_52_44_675600": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні о 07:30 у тебе автосервіс для LE066BI, VW Golf 7. Зараз 07:31, тож ти вже пропустив цей запис. Тре",
     "ts": "2026-12-17T07:31:19.998987"
-  },
-  "proactive_actions|2026-12-17t07_30_21_030502": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Автосервіс\",     \"date\": \"2026-12-17\",     \"time\": \"08:30\",     \"message\": \"Олеже, сьогодні о 08:30 у тебе запис в а",
-    "ts": "2026-12-17T07:30:21.030502"
-  },
-  "selfact|2026-12-17t07_15_20_837791": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Автосервіс\",     \"text\": \"Поїздка на автосервіс для LE066BI, VW Golf 7.\",     \"date\": \"2026-12-17\",     \"time\":",
-    "ts": "2026-12-17T07:15:20.837791"
   }
 }
