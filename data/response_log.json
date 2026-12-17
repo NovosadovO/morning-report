@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:17:30.749033+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_592513a0de"
-    },
-    {
       "ts": "2026-09-28T00:44:16.042435+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14802,6 +14796,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "sleep_8"
+    },
+    {
+      "ts": "2026-12-17T09:33:33.148083+00:00",
+      "category": "confirm",
+      "question": "gate_fu_skip: 📭 ЧЕКАЄШ ВІДПОВІДЬ 6 дн.",
+      "answer": "yes"
     }
   ]
 }
