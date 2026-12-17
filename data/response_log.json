@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-27T23:16:11.114957+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_b74f018f68"
-    },
-    {
       "ts": "2026-09-27T23:25:05.083471+00:00",
       "category": "calendar_button",
       "question": "Соляр — 8-й дім: Трансформація й спільні ресурси",
@@ -14800,6 +14794,16 @@
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
       "answer": "Переглянути лист від Minebea Benefity",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "ts": "2026-12-17T06:00:27.474458+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповідь на лист про результати аналізів",
       "extra": {
         "kind": "reply",
         "date": "2026-12-17"
