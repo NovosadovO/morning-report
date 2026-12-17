@@ -1,4 +1,19 @@
 {
+  "healthideas|2026-12-17t09_14_51_931320": {
+    "topic": "healthideas",
+    "gist": "Твій сон поки що становить 9.7 год, але тренд падає (-0.4). При цьому стабільність сну дуже нерівна, розкид ±1.85 год. На відміну від попередніх тижнів (середнє",
+    "ts": "2026-12-17T09:14:51.931320"
+  },
+  "email_ai_item|2026-12-17t09_13_09_963830": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від Nike з темою \\\"Caitlin 1 'Purple Venom'\\\" містить лише технічні дані шрифтів, без жодної інформації про продукт чи дію. Жодних ключови",
+    "ts": "2026-12-17T09:13:09.963830"
+  },
+  "openloop_promises|2026-12-17t09_11_07_731076": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-17T09:11:07.731076"
+  },
   "action_detect|2026-12-17t09_10_34_660356": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Автосервіс\",     \"text\": \"Нагадування про автосервіс для LE066BI, VW Golf 7.\",     \"date\": \"2026-12-17\",     \"t",
     "ts": "2026-12-17T05:40:11.359514"
-  },
-  "deadlines|2026-12-17t05_30_34_907872": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-17T05:30:34.907872"
-  },
-  "people|2026-12-17t05_29_54_018662": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
-    "ts": "2026-12-17T05:29:54.018662"
-  },
-  "selfact|2026-12-17t05_23_54_101510": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Автосервіс\",     \"text\": \"Нагадую, що сьогодні о 07:30 у тебе автосервіс для LE066BI, VW Golf 7.\",     \"date",
-    "ts": "2026-12-17T05:23:54.101510"
   }
 }
