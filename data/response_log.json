@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:17:13.566944+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Запланувати сауну",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-09-28T00:17:30.749033+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14802,6 +14796,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_505819fe1a"
+    },
+    {
+      "ts": "2026-12-17T08:50:13.811438+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "sleep_8"
     }
   ]
 }
