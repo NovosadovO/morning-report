@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-10",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-10T21:21:44"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-10",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-10T21:51:28"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "🚶 Кроки за тиждень у середньому 12205 — ціль 8000 досягнута",
       "module": "healthai",
       "ts": "2026-12-17T04:02:03"
+    },
+    {
+      "kind": "notify",
+      "what": "сповіщення про здоров'я: sleep_good",
+      "detail": "😴 Сон за тиждень у середньому 7.5 год — стабільно добре",
+      "module": "healthai",
+      "ts": "2026-12-17T04:02:14"
     }
   ]
 }
