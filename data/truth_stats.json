@@ -268,7 +268,8 @@
     },
     "gate": {
       "checked": 6,
-      "issues": 1
+      "issues": 1,
+      "fixed": 1
     }
   },
   "last": [
@@ -931,6 +932,6 @@
   "2026-12-17": {
     "checked": 70,
     "issues": 16,
-    "fixed": 6
+    "fixed": 7
   }
 }
