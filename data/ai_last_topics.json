@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-17t23_01_59_758203": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-17T23:01:59.758203"
+  },
+  "selfact|2026-12-17t22_47_37_836256": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізів крові. Варто переглянути.\",     \"mail_uid\": \"86174\"   },   {     \"type\": ",
+    "ts": "2026-12-17T22:47:37.836256"
+  },
   "openloop_promises|2026-12-17t22_46_08_973726": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "astro_ai",
     "gist": "Сьогодні, 17 грудня 2026 року, на тебе впливають одразу кілька нових астрологічних тенденцій, що стосуються емоційної сфери та комунікацій.  **Перша чверть Міся",
     "ts": "2026-12-17T18:01:26.814048"
-  },
-  "action_detect|2026-12-17t18_00_40_291071": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кількість кроків, ці",
-    "ts": "2026-12-17T18:00:40.291071"
-  },
-  "action_detect|2026-12-17t18_00_28_440985": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендації щодо вечері для тих, хто прак",
-    "ts": "2026-12-17T18:00:28.440985"
   }
 }
