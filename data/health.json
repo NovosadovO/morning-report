@@ -1618,15 +1618,108 @@
     "saved_at": "2026-12-08 05:16"
   },
   "2026-12-08": {
-    "steps": 12441,
+    "steps": 17323,
     "sleep_hours": 11.1,
+    "weight_kg": 85.0,
     "hr_avg": 50,
     "hrv": 53,
     "spo2": 97,
-    "stress": 18,
-    "body_battery": 62,
+    "stress": 32,
+    "body_battery": 25,
     "vo2max": 43.6,
-    "saved_at": "2026-12-08 13:18",
+    "saved_at": "2026-12-09 05:19"
+  },
+  "2026-12-09": {
+    "steps": 10250,
+    "sleep_hours": 8.8,
+    "weight_kg": 84.6,
+    "hr_avg": 49,
+    "hrv": 57,
+    "spo2": 96,
+    "stress": 28,
+    "body_battery": 26,
+    "saved_at": "2026-12-10 02:20"
+  },
+  "2026-12-10": {
+    "steps": 18694,
+    "sleep_hours": 5.4,
+    "weight_kg": 84.8,
+    "hr_avg": 50,
+    "hrv": 41,
+    "spo2": 96,
+    "stress": 36,
+    "body_battery": 19,
+    "saved_at": "2026-12-11 02:22"
+  },
+  "2026-12-11": {
+    "steps": 9441,
+    "sleep_hours": 5.7,
+    "hr_avg": 50,
+    "hrv": 60,
+    "spo2": 96,
+    "stress": 29,
+    "body_battery": 36,
+    "saved_at": "2026-12-12 02:24"
+  },
+  "2026-12-12": {
+    "steps": 3445,
+    "sleep_hours": 11.1,
+    "hr_avg": 44,
+    "hrv": 70,
+    "spo2": 97,
+    "stress": 29,
+    "body_battery": 23,
+    "saved_at": "2026-12-13 00:53"
+  },
+  "2026-12-13": {
+    "steps": 7788,
+    "sleep_hours": 7.0,
+    "hr_avg": 49,
+    "hrv": 38,
+    "spo2": 97,
+    "stress": 35,
+    "body_battery": 24,
+    "saved_at": "2026-12-14 06:55"
+  },
+  "2026-12-14": {
+    "steps": 16251,
+    "sleep_hours": 7.0,
+    "hr_avg": 45,
+    "hrv": 56,
+    "spo2": 97,
+    "stress": 26,
+    "body_battery": 33,
+    "saved_at": "2026-12-14 17:57"
+  },
+  "2026-12-16": {
+    "steps": 20168,
+    "sleep_hours": 6.6,
+    "hr_avg": 49,
+    "hrv": 34,
+    "spo2": 98,
+    "stress": 35,
+    "body_battery": 7,
+    "saved_at": "2026-12-17 06:32"
+  },
+  "2026-12-15": {
+    "steps": 16231,
+    "sleep_hours": 7.5,
+    "hr_avg": 46,
+    "hrv": 52,
+    "spo2": 97,
+    "stress": 31,
+    "body_battery": 7,
+    "vo2max": 43.8,
+    "saved_at": "2026-12-16 10:02"
+  },
+  "2026-12-17": {
+    "steps": 6,
+    "sleep_hours": 9.7,
+    "hr_avg": 47,
+    "hrv": 41,
+    "stress": 18,
+    "body_battery": 73,
+    "saved_at": "2026-12-17 08:33",
     "sleep_quality": "3",
     "sleep_quality_label": "😊 Добре"
   }
