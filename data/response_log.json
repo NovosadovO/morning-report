@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T01:30:15.757847+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Соляр - 8-й дім: Трансформація й спільні ресурси",
-      "extra": {
-        "kind": "note",
-        "date": "2026-09-29"
-      }
-    },
-    {
       "ts": "2026-09-28T02:14:24.164417+00:00",
       "category": "rwa_move",
       "question": "RWA",
@@ -14798,6 +14788,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_dc09fccbad"
+    },
+    {
+      "ts": "2026-12-17T10:43:55.554522+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
