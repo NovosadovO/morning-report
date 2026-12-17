@@ -252,7 +252,7 @@ def run(force: bool = False) -> int:
             continue
         prompt = (f"{H._STYLE}\n\nДАНІ:\n{H.facts_block(a)}\n{H._shift_state()}\n\n"
                   f"ПРИВІД: {fact}\nБАЗОВА ПОРАДА: {action}\n\n"
-                  "Перепиши порадою для Олега у 2-3 речення: чому саме це випливає "
+                  "Перепиши порадою для Олега у 3-5 речень: чому саме це випливає "
                   "з цих чисел і ОДНА конкретна дія. Використовуй ЛИШЕ числа з ДАНИХ. "
                   "Без вступів, без нових чисел.")
         ai = (K.gemini_text(prompt, max_tokens=300, temperature=0.6, tag=TAG) or "").strip()

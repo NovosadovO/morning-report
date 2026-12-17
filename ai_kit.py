@@ -327,6 +327,18 @@ def _gem_call(prompt: str, max_tokens: int, temperature: float, tag: str):
     except Exception as e:
         log(tag, f"no _gem_post: {e}")
         return ""
+    # Здоров'я/астро: глибший, щоразу інший опис лише з реальних даних
+    # (narrative.py; запит Олега 16.12). Збій модуля не ламає виклик.
+    _dom = None
+    try:
+        import narrative as _nv
+        _dom = _nv.domain_of(tag)
+        if _dom:
+            prompt = prompt + _nv.directive(_dom)
+            max_tokens = _nv.boost(max_tokens, _dom)
+    except Exception as _e:
+        _dom = None
+        log(tag, "narrative skip: " + str(_e))
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -339,7 +351,13 @@ def _gem_call(prompt: str, max_tokens: int, temperature: float, tag: str):
            f"gemini-2.5-flash:generateContent?key={GEMINI_KEY}")
     try:
         resp = _gem_post(url, body, timeout=90, tag=tag, max_retries=3)
-        return resp["candidates"][0]["content"]["parts"][0]["text"].strip()
+        _out = resp["candidates"][0]["content"]["parts"][0]["text"].strip()
+        if _dom and _out:
+            try:
+                _nv.remember(_dom, _out)
+            except Exception:
+                pass
+        return _out
     except Exception as e:
         log(tag, f"gemini error: {e}")
         return ""

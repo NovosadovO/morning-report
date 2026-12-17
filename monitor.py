@@ -4723,7 +4723,7 @@ def _get_astro_ai_analysis(astro_text: str, gemini_key: str, shift_hint: str = "
 {life_block if life_block else "(дані недоступні — не вигадуй подій)"}
 
 ━━━━━━━━━━━━━━━━━━ ЗАВДАННЯ ━━━━━━━━━━━━━━━━━━
-Напиши 250-400 слів УКРАЇНСЬКОЮ. Тільки про СЬОГОДНІ. Розбирай насамперед блок
+Напиши 350-550 слів УКРАЇНСЬКОЮ. Тільки про СЬОГОДНІ. Розбирай насамперед блок
 «НОВЕ/ЗМІНИЛОСЬ»; те, що в «ВЖЕ РОЗБИРАЛИ», не розписуй (не більше одного речення,
 і лише якщо справді важливо). Не перелічуй усі транзити — обери 2-3 найвпливовіші.
 • Для кожного: планета → дім → сфера життя; що з цим робити САМЕ ЗАРАЗ.
@@ -4739,6 +4739,11 @@ def _get_astro_ai_analysis(astro_text: str, gemini_key: str, shift_hint: str = "
 - ПРАВДА ПРО ЧАС: «щойно», «нещодавно», «вперше» лише якщо у блоці ФАКТИЧНИХ ДАТ ≤7 днів. Не вигадуй давність.
 - Без даних — не вигадуй.
 """
+    try:
+        import narrative as _nv_a
+        prompt += _nv_a.directive("astro")
+    except Exception as _e_nv:
+        print(f"[astro_ai] narrative skipped: {_e_nv}", flush=True)
     # Генеруємо AI-аналіз через Gemini. _gem_post вже робить внутрішній
     # retry+model-fallback (2.5-flash->2.0-flash->2.5-flash-lite), тому зовнішній
     # цикл attempts тут був зайвим дублюванням - прибрано, лишається 1 виклик
@@ -4777,6 +4782,11 @@ def _get_astro_ai_analysis(astro_text: str, gemini_key: str, shift_hint: str = "
         text = parts[0].get("text", "").strip()
         if text:
             print(f"[astro_ai] SUCCESS — {len(text)} chars", flush=True)
+            try:
+                import narrative as _nv_b
+                _nv_b.remember("astro", text)
+            except Exception:
+                pass
             try:
                 import astro_delta as _ad2
                 if transit_raw_ad:
