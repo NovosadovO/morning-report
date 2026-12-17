@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-17t22_15_50_490013": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medical Group\",     \"text\": \"Олеже, отримав від Medical Group результати твоїх аналізів кров",
+    "ts": "2026-12-17T22:15:50.490013"
+  },
   "healthai|2026-12-17t22_05_50_770861": {
     "topic": "healthai",
     "gist": "⛤ HRV 41.0 мс — це показник, що нижчий за середнє за 7 днів (50.1 мс) та 14 днів (51.7 мс), що свідчить про накопичену втому. Завтра на тебе чекає нічна зміна (",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надано дві вакансії: \\\"Specialist, Business Operations (Crypto)\\\" від Bitpanda та \\\"Senior A",
     "ts": "2026-12-17T17:14:37.061947"
-  },
-  "people|2026-12-17t17_08_11_207513": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
-    "ts": "2026-12-17T17:08:11.207513"
   }
 }
