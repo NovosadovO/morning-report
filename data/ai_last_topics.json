@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-17t09_51_13_651882": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олег, надійшло сповіщення від KOOPERATIVA щодо обов'язкового страхув",
+    "ts": "2026-12-17T09:51:13.651882"
+  },
+  "selfact|2026-12-17t09_35_29_173464": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Автосервіс\",     \"text\": \"Нагадую про автосервіс для LE066BI, VW Golf 7.\",     \"date\": \"2026-12-17\",     \"ti",
+    "ts": "2026-12-17T09:35:29.173464"
+  },
   "healthai|2026-12-17t09_32_51_173513": {
     "topic": "healthai",
     "gist": "🔥 Oleg, твоє HRV за ніч становить **41 мс**, що нижче за твою 14-денну норму (52 мс). Це показник відновлення. 😴 Твій сон тривав **9 год 41 хв**, включаючи **87",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T06:01:11.220859"
-  },
-  "action_detect|2026-12-17t06_01_00_312499": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-17T06:01:00.312499"
-  },
-  "proactive_actions|2026-12-17t06_00_19_350253": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Автосервіс LE066BI, VW Golf 7\",     \"date\": \"2026-12-17\",     \"time\": \"08:30\",     \"message\": \"Олеже, сьогод",
-    "ts": "2026-12-17T06:00:19.350253"
   }
 }
