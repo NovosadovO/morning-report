@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-17t19_41_46_371318": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізу крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"t",
+    "ts": "2026-12-17T19:41:46.371318"
+  },
   "selfact|2026-12-17t19_25_47_856603": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: Сповіщення про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада тобі потрібно перевірити стан ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T15:02:12.330633"
-  },
-  "action_detect|2026-12-17t15_02_01_465775": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про показники здоров'я, погоду та трафік у Ко",
-    "ts": "2026-12-17T15:02:01.465775"
   }
 }
