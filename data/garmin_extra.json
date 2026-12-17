@@ -2996,7 +2996,9 @@
     "_final": true
   },
   "2026-12-17": {
+    "water_ml": 700,
     "water_goal_ml": 3000,
+    "water_act_ml": 0,
     "kcal_total": 979,
     "kcal_active": 22,
     "kcal_bmr": 957,
@@ -3181,6 +3183,6 @@
     "bb_change_sleep": 66,
     "run_impact": 12420,
     "run_tolerance": 20288,
-    "_at": "2026-12-17T10:24:44"
+    "_at": "2026-12-17T10:54:51"
   }
 }
