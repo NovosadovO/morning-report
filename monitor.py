@@ -7308,6 +7308,16 @@ def _get_calendar_events_text() -> str:
                 if "T" in start_v:
                     dt = datetime.fromisoformat(start_v.replace("Z", "+00:00")).astimezone(tz_local)
                     when = dt.strftime("%H:%M")
+                    # 17.12: подія, що вже минула, мусить бути ЯВНО позначена —
+                    # інакше AI видавав сьогоднішній автосервіс 08:30 за «завтра».
+                    try:
+                        _end_v = (ev.get("end") or {}).get("dateTime")
+                        _end_dt = (datetime.fromisoformat(_end_v.replace("Z", "+00:00"))
+                                   if _end_v else dt + timedelta(hours=1))
+                        if _end_dt <= now:
+                            when += " (ВЖЕ МИНУЛО сьогодні)"
+                    except Exception:
+                        pass
                 else:
                     when = "весь день"
             except Exception:
@@ -7401,6 +7411,13 @@ def _ai_personal_message(situation: str, context: dict = None, max_tokens: int =
     cal_events = _get_calendar_events_text()
     if cal_events:
         ctx_parts.append(f"Календар сьогодні: {cal_events}")
+    # Явні факти про завтра/минуле (17.12) — щоб AI не переносив події між днями
+    if not (context and "ФАКТИ ПРО ЗАВТРА" in context):
+        try:
+            import tomorrow as _tmw0
+            ctx_parts.append("ФАКТИ ПРО ЗАВТРА: " + _tmw0.facts_text())
+        except Exception:
+            pass
 
     # НЕПРОЧИТАНІ ЛИСТИ — завжди читаємо
     try:
@@ -7432,6 +7449,9 @@ def _ai_personal_message(situation: str, context: dict = None, max_tokens: int =
         "Стиль: як близький друг — по-українськи, без шаблонних фраз. "
         "Враховуй ПОДІЇ КАЛЕНДАРЯ — якщо є заплановане, пов'яжи пораду з цим. "
         "Якщо нічого не заплановано — підкажи що зробити виходячи з цілей. "
+        "ПРАВДА: профіль вище — не розклад. Про конкретну зміну (рання/нічна) на певний день "
+        "пиши ЛИШЕ якщо вона є в даних нижче. Події з позначкою «ВЖЕ МИНУЛО» не переноси на "
+        "завтра. Подію називай на той день, який вказано в даних; не вигадуй і не зсувай дні. "
     )
 
     prompt = (
@@ -7462,6 +7482,16 @@ def _ai_personal_message(situation: str, context: dict = None, max_tokens: int =
         # Якщо текст обривається — спробуємо ще раз з більшим ліком
         if text and not text[-1] in ".!?»":
             text += "."
+        # Перевірка на правду (17.12): раніше цей виклик ішов повз truth
+        try:
+            import truth as _truth
+            text = _truth.verify(prompt, text, "personal_msg") or text
+            import tomorrow as _tmw1
+            text, _cut1 = _tmw1.strip_lies(text)   # жорсткий фільтр: неправда про «завтра» не йде
+            if _cut1:
+                print(f"_ai_personal_message: прибрано {_cut1} реч. про «завтра», що суперечать календарю", flush=True)
+        except Exception as _tv:
+            print(f"_ai_personal_message truth error: {_tv}")
         return text
     except Exception as e:
         print(f"_ai_personal_message error: {e}")
@@ -8529,25 +8559,24 @@ def check_day_summary():
         extra_ctx = {
             "Звички сьогодні": f"{done_count}/{total_h}"
         }
+        # ПРАВДА ПРО «ЗАВТРА» (17.12): раніше тут був NameError (get_shift_from_calendar
+        # не імпортовано) і get_calendar() (HTML-рядок) оброблявся як список — AI не
+        # отримував нічого про завтра і вигадував події/зміну. Тепер — реальні факти.
         try:
-            shift_s = get_shift_from_calendar()
-            tom_shift = shift_s.get("tomorrow", "free")
-            extra_ctx["Зміна завтра"] = tom_shift
-        except Exception: pass
-        try:
-            cal_events = get_calendar()
-            if cal_events:
-                # Беремо тільки завтрашні події
-                tom_str = (now_local + timedelta(days=1)).strftime("%Y-%m-%d")
-                tom_events = [e for e in cal_events if e.get("date","").startswith(tom_str)]
-                if tom_events:
-                    extra_ctx["Події завтра"] = "; ".join(e.get("summary","?") for e in tom_events[:3])
-        except Exception: pass
+            import tomorrow as _tmw
+            extra_ctx["ФАКТИ ПРО ЗАВТРА"] = _tmw.facts_text()
+        except Exception as _te:
+            print(f"day summary tomorrow facts error: {_te}")
+            extra_ctx["ФАКТИ ПРО ЗАВТРА"] = ("даних про завтра немає — про події та зміну "
+                                             "завтра нічого не стверджуй")
 
         ai_text = _ai_personal_message(
             f"Вечір {day_name}а, Олег закінчує день. "
             f"Зроби короткий підсумок дня на основі реальних даних (2-3 речення): "
             f"оціни звички, прогрес по вазі, і дай одну конкретну пораду на завтра. "
+            f"Про завтра згадуй ТІЛЬКИ те, що є в блоці «ФАКТИ ПРО ЗАВТРА». Події, які вже "
+            f"відбулись сьогодні, — це минуле, НЕ «завтра». Якщо завтра подій чи зміни немає — "
+            f"так і є, нічого не вигадуй. "
             f"Без загальних фраз, тільки факти і конкретика.",
             extra_ctx,
             max_tokens=200

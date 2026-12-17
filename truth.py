@@ -320,6 +320,14 @@ def audit(prompt, answer, tag="gem"):
     except Exception as e:
         _log("weekday check: " + str(e)[:80])
 
+    # 3d. «завтра»: подія з іншого дня / зміна, якої нема в календарі
+    if "завтра" in a_low or "завтрашн" in a_low:
+        try:
+            import tomorrow as _tm
+            issues.extend(_tm.tomorrow_issues(answer))
+        except Exception as e:
+            _log("tomorrow check: " + str(e)[:80])
+
     # 4. вигадані посилання
     for m in re.finditer(r"https?://[^\s<>\)\"]+", answer):
         if m.group(0)[:40] not in (prompt or ""):
@@ -410,6 +418,14 @@ def sanitize(prompt, answer):
         if _shift_lie(s, _w):
             cut += 1          # брехня про зміну ріжеться без ліміту
             continue
+        if "завтра" in s.lower():
+            try:
+                import tomorrow as _tm
+                if _tm.tomorrow_issues(s):
+                    cut += 1  # подія не того дня / вигадана зміна — ріжеться без ліміту
+                    continue
+            except Exception:
+                pass
         for m in _NUM_RE.finditer(s):
             v = _norm_num(m.group(1))
             if v is None or (v < 10 and float(v).is_integer()):
