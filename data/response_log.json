@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T20:15:06.970412+00:00",
-      "category": "rwa_move",
-      "question": "RWA",
-      "answer": "LINK виріс на 8.1% за 24 години (зараз $15.290); QNT виріс на 34.2% за 24 години (зараз $246); ONDO (твоя позиція) впав "
-    },
-    {
       "ts": "2026-09-28T21:44:10.744176+00:00",
       "category": "mood",
       "question": "Оцінка настрою",
@@ -14780,6 +14774,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-17T21:40:21.221649+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_tea"
     }
   ]
 }
