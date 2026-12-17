@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T00:14:03.791577+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_note_a8ccd2a90a"
-    },
-    {
       "ts": "2026-09-28T00:14:15.950005+00:00",
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
@@ -14807,6 +14801,12 @@
       "category": "confirm",
       "question": "calrem_skip: Брифінг перед автосервісом",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-17T08:47:44.397076+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_2ab7e81dbe"
     }
   ]
 }
