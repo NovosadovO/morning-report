@@ -8204,6 +8204,33 @@ def check_weekly_plan():
 
 EVENT_DONE_FILE = os.path.join(_DATA_DIR, "monitor_event_done.json")
 
+_EV_MARKS = "✅❌☑✔✖❎⭕"
+
+
+def _ev_mark(summary):
+    """'yes'/'no' якщо в назві події вже стоїть відмітка ✅/❌ (її поставив Олег або
+    система звичок) — тобто статус ВЖЕ ВІДОМИЙ і питати «виконано?» не треба."""
+    t = (summary or "").strip()
+    if any(ch in t for ch in "✅☑✔"):
+        return "yes"
+    if any(ch in t for ch in "❌✖❎"):
+        return "no"
+    return None
+
+
+def _ev_norm(summary):
+    """Назва без відміток ✅/❌ — щоб «🧖 Сауна» і «🧖 Сауна ❌» були ОДНІЄЮ подією
+    (інакше після відмітки назва змінюється, ключ дедупа не збігається і бот питає знову)."""
+    t = (summary or "")
+    for ch in _EV_MARKS + "\ufe0f":
+        t = t.replace(ch, "")
+    import re as _re
+    t = _re.sub(r"<[^>]+>", "", t)
+    t = _re.sub(r"^[^\w\u0400-\u04ff]+", "", " ".join(t.split()).strip())
+    t = _re.sub(r"[^\w\u0400-\u04ff)\]]+$", "", t)
+    return t.strip().lower()
+
+
 def check_event_done():
     """Кожні 5 хвилин: питає 'Виконано?' для ВСІХ подій що закінчились сьогодні
     і ще не отримали відповідь. Стійко до перезавантажень — dedup по event_id."""
@@ -8285,9 +8312,29 @@ def check_event_done():
             if key in asked:
                 continue
 
+            # Статус ВЖЕ відомий з назви (✅/❌) — не питаємо, а зберігаємо для звітів.
+            _mk = _ev_mark(summary)
+            if _mk:
+                if key not in new_asked:
+                    new_asked.append(key)
+                _sk = f"asked_{_ev_norm(summary)}_{today_str}"
+                if _sk not in new_asked:
+                    new_asked.append(_sk)
+                try:
+                    import storage as _st_ev
+                    _res = _st_ev.load("monitor_event_results.json", default={}) or {}
+                    if key not in _res:
+                        _res[key] = _mk
+                        _st_ev.save("monitor_event_results.json", _res)
+                except Exception as _e_ev:
+                    print(f"[event_done] results save error: {_e_ev}")
+                save_json_file(EVENT_DONE_FILE, new_asked[-500:])
+                print(f"[event_done] статус з назви ({_mk}): {summary} — не питаю, збережено")
+                continue
+
             # Dedup по summary+date — головний захист від повторів
             # (recurring events можуть мати різний ev_id при кожному запиті!)
-            summary_key = summary.strip().lower()
+            summary_key = _ev_norm(summary)
             summary_date_key = f"asked_{summary_key}_{today_str}"
             if summary_date_key in asked:
                 # Вже питали про цю назву сьогодні — пропускаємо і додаємо key щоб не питати знову

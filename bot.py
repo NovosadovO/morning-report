@@ -1991,10 +1991,10 @@ def handle_event_done_callback(callback_query):
             today_str = now_local.strftime("%Y-%m-%d")
             # Витягуємо summary з тексту повідомлення (перший рядок без emoji і тегів)
             first_line = orig.split("\n")[0] if orig else ""
-            clean = _re.sub(r'<[^>]+>', '', first_line).strip()
-            clean = _re.sub(r'^[^\w\u0400-\u04ff]+', '', clean).strip()
+            from monitor import _ev_norm as _evn
+            clean = _evn(first_line)
             if clean:
-                summary_date_key = f"asked_{clean.lower()}_{today_str}"
+                summary_date_key = f"asked_{clean}_{today_str}"
                 if summary_date_key not in done_list:
                     done_list.append(summary_date_key)
         except Exception:
