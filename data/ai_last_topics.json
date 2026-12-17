@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-17t16_44_27_526270": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-17T16:44:27.526270"
+  },
   "selfact|2026-12-17t16_35_28_881355": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові. Потрібно переглянути.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",   ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T12:01:53.432086"
-  },
-  "action_detect|2026-12-17t12_01_42_400278": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-17T12:01:42.400278"
   }
 }
