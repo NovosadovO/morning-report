@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-17t04_30_21_349132": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Автосервіс LE066BI, VW Golf 7\",     \"date\": \"2026-12-17\",     \"time\": \"08:30\",     \"message\": \"Олеже, сьогод",
+    "ts": "2026-12-17T04:30:21.349132"
+  },
   "selfact|2026-12-17t04_20_35_974083": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про автосервіс\",     \"text\": \"Олег, сьогодні о 07:30 у тебе заплановано автосервіс для LE066BI, VW",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Автосервіс для гольфа\",   \"action_date\": \"2026-11-21\",   \"action_time\": \"08:30\",   \"action_summary\": \"",
     "ts": "2026-12-16T18:16:11.063160"
-  },
-  "defi_digest|2026-12-16t18_15_42_748817": {
-    "topic": "defi_digest",
-    "gist": "За останні 24 години ринок DeFi демонструє значну волатильність, з вражаючим падінням Nexus BTC (-46.5%) та меншими втратами у Maple і Venus Core Pool, тоді як ",
-    "ts": "2026-12-16T18:15:42.748817"
   }
 }
