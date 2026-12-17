@@ -6695,5 +6695,30 @@
       "tag": "report"
     },
     "ts": "2026-12-17T21:01:38.109207+00:00"
+  },
+  "bb049a4255": {
+    "key": "q| skontrolovali ste si zostatok",
+    "q": "▫️ Skontrolovali ste si zostatok?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ If AI takes all the jobs, what will people do all day? — Robert Guest at The Economis\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for",
+      "tag": "report"
+    },
+    "ts": "2026-12-17T21:01:46.753345+00:00"
   }
 }
