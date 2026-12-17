@@ -65,6 +65,28 @@
       "t0": 1797512626,
       "last": 1797512626,
       "n": 0
+    },
+    "evdone:done_eaucm2g3p284jckj1gm8gdvabs_2026-12-17": {
+      "text": "📅 <b>🥜 Горіхи ❌</b>\nПланувалась до 10:30 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_eaucm2g3p284jckj1gm8gdvabs_2026-12-17"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_eaucm2g3p284jckj1gm8gdvabs_2026-12-17"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_eaucm2g3p284jckj1gm8gdvabs_2026-12-17"
+          }
+        ]
+      ],
+      "t0": 1797512629,
+      "last": 1797512629,
+      "n": 0
     }
   },
   "last_any": 1797509841
