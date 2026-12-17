@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-17t15_49_33_686794": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid",
+    "ts": "2026-12-17T15:49:33.686794"
+  },
   "action_detect|2026-12-17t15_39_36_902487": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"PZ 6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Повідомл",
     "ts": "2026-12-17T10:47:07.530672"
-  },
-  "openloop_promises|2026-12-17t10_42_06_916635": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-17T10:42:06.916635"
   }
 }
