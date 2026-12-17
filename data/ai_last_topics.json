@@ -1,4 +1,14 @@
 {
+  "calendar|2026-12-17t06_18_56_680441": {
+    "topic": "calendar",
+    "gist": "Твоя машинка — VW Golf 7, LE066BI — сьогодні прямує на сервіс. Добре, що цей день у тебе вільний, тож можна без поспіху зайнятись автомобілем. 🚗 Думаю, це гарна",
+    "ts": "2026-12-17T06:18:56.680441"
+  },
+  "selfact|2026-12-17t06_11_16_281658": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Автосервіс\",     \"text\": \"Поїздка на автосервіс для LE066BI, VW Golf 7.\",     \"date\": \"2026-12-17\",     \"time\":",
+    "ts": "2026-12-17T06:11:16.281658"
+  },
   "openloop_promises|2026-12-17t06_09_46_259137": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Sales Manager\\\" в CORWYN та \\\"Sales Representative CZ/SK\\\" в Freudenberg Home and Clea",
     "ts": "2026-12-16T19:56:32.875011"
-  },
-  "selfact|2026-12-16t19_56_09_915859": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid",
-    "ts": "2026-12-16T19:56:09.915859"
-  },
-  "selfact|2026-12-16t19_40_59_781440": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, отримано сповіщення від KOOPERATIVA щодо обов'язковог",
-    "ts": "2026-12-16T19:40:59.781440"
   }
 }
