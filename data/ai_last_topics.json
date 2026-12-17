@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-17t16_35_28_881355": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові. Потрібно переглянути.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",   ",
+    "ts": "2026-12-17T16:35:28.881355"
+  },
   "selfact|2026-12-17t16_20_07_227755": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку авто\",     \"text\": \"Перевір стан страховки на твоє авто LE066BI. Залишилось 4 дні до ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T12:01:42.400278"
-  },
-  "selfact|2026-12-17t11_56_16_366523": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
-    "ts": "2026-12-17T11:56:16.366523"
   }
 }
