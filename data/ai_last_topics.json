@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-17t23_18_29_777294": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Надійшов результат аналізу крові. Потрібно переглянути.\",     \"mail_uid\": \"86174\",     \"why\": \"О",
+    "ts": "2026-12-17T23:18:29.777294"
+  },
   "email_ai_item|2026-12-17t23_14_12_783176": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансії від SimaPro. Олег отримав це повідомлення, оскільки раніше створив сповіщення щодо вакансій «",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T18:02:13.069549"
-  },
-  "action_detect|2026-12-17t18_02_02_516353": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-17T18:02:02.516353"
   }
 }
