@@ -6,6 +6,10 @@ DeFi & RWA звіт — надсилається 2 рази на день: 07:00
 
 from tzclock import local_offset, local_tz
 import os, json, time, urllib.request, urllib.parse, urllib.error
+try:
+    import aigate as _aigate; _aigate.install()
+except Exception as _e:
+    print('[aigate] не ввімкнено:', _e)
 from datetime import datetime, timezone, timedelta
 
 try:

@@ -19,6 +19,11 @@ import sys
 import threading
 import signal
 import os
+try:
+    import aigate as _aigate; _aigate.install()  # ворота правди для всіх Gemini-відповідей
+except Exception as _e:
+    print('[aigate] не ввімкнено:', _e)
+
 from datetime import datetime, timezone, timedelta
 
 # Єдиний фільтр проактивних повідомлень (дублі по змісту, вже закриті питання)

@@ -23,6 +23,11 @@ import re
 import json
 import uuid
 import urllib.request
+try:
+    import aigate as _aigate; _aigate.install()  # ворота правди для всіх Gemini-відповідей
+except Exception as _e:
+    print('[aigate] не ввімкнено:', _e)
+
 from datetime import datetime, timezone, timedelta
 
 _DIR = os.path.dirname(os.path.abspath(__file__))

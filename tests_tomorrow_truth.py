@@ -81,6 +81,19 @@ cw._raw_events = lambda hours_ahead=192, hours_back=4: None
 check("недоступний: явний блок", "НЕДОСТУПНИЙ" in T.facts_text(NOW))
 check("недоступний: не перевіряємо", T.tomorrow_issues(bad, NOW) == [])
 
+# 8b. «сьогодні/вчора/післязавтра» + подія з іншого дня
+cw._raw_events = lambda hours_ahead=192, hours_back=4: EVS
+i1 = T.tomorrow_issues("Сьогодні зустріч з лікарем о 14:00.", NOW)
+check("сьогодні лікар, а він 19.12 — флаг", any("19.12" in i for i in i1))
+check("сьогодні автосервіс — правда", T.tomorrow_issues("Сьогодні вранці був автосервіс.", NOW) == [])
+check("післязавтра лікар — правда", T.tomorrow_issues("Післязавтра зустріч з лікарем.", NOW) == [])
+i2 = T.tomorrow_issues("Післязавтра автосервіс.", NOW)
+check("післязавтра автосервіс — флаг", len(i2) >= 1)
+check("вчора лікар — флаг", len(T.tomorrow_issues("Вчора була зустріч з лікарем.", NOW)) >= 1)
+check("загальний текст без подій не чіпаємо", T.tomorrow_issues("Сьогодні гарний день, вода 2 літри.", NOW) == [])
+cl, ct = T.strip_lies("Сьогодні зустріч з лікарем. Вода 2 літри.", NOW)
+check("strip_lies сьогодні/лікар", ct == 1 and "Вода" in cl and "лікар" not in cl)
+
 # 9. інтеграція: _ai_personal_message не пропускає брехню про «завтра»
 import json, io
 os.environ["GEMINI_API_KEY"] = "k"

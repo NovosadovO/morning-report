@@ -321,7 +321,7 @@ def audit(prompt, answer, tag="gem"):
         _log("weekday check: " + str(e)[:80])
 
     # 3d. «завтра»: подія з іншого дня / зміна, якої нема в календарі
-    if "завтра" in a_low or "завтрашн" in a_low:
+    if any(w in a_low for w in ("завтра", "завтрашн", "сьогодні", "вчора", "післязавтра")):
         try:
             import tomorrow as _tm
             issues.extend(_tm.tomorrow_issues(answer))
@@ -418,7 +418,7 @@ def sanitize(prompt, answer):
         if _shift_lie(s, _w):
             cut += 1          # брехня про зміну ріжеться без ліміту
             continue
-        if "завтра" in s.lower():
+        if any(w in s.lower() for w in ("завтра", "завтрашн", "сьогодні", "вчора")):
             try:
                 import tomorrow as _tm
                 if _tm.tomorrow_issues(s):

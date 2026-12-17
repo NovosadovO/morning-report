@@ -19,6 +19,11 @@ import uuid
 import urllib.request
 import urllib.error
 try:
+    import aigate as _aigate; _aigate.install()  # ворота правди для всіх Gemini-відповідей
+except Exception as _e:
+    print('[aigate] не ввімкнено:', _e)
+
+try:
     import outbox as _outbox_boot
     _outbox_boot.install()
 except Exception as _e_obb:

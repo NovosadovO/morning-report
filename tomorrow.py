@@ -125,6 +125,38 @@ def _stems(title):
             if not w.isdigit()}
 
 
+_DAYWORDS = (
+    (re.compile(r"(?<![а-яіїєґ])сьогодні(?![а-яіїєґ])", re.I), 0, "сьогодні"),
+    (re.compile(r"(?<![а-яіїєґ])вчора(?![а-яіїєґ])", re.I), -1, "вчора"),
+    (re.compile(r"(?<![а-яіїєґ])післязавтра(?![а-яіїєґ])", re.I), 2, "післязавтра"),
+)
+_ANYDAY_RE = re.compile(r"(завтра|завтрашн|сьогодні|вчора|післязавтра)", re.I)
+
+
+def _stem_hits(title, sl):
+    st = _stems(title)
+    if not st:
+        return False
+    hit = sum(1 for x in st if x in sl)
+    return hit >= max(1, (len(st) + 1) // 2)
+
+
+def _other_day_issue(s, f):
+    """«сьогодні/вчора/післязавтра» + подія, яка за календарем в інший день."""
+    found = [(delta, w) for rx, delta, w in _DAYWORDS if rx.search(s)]
+    if len(found) != 1 or _TOM_RE.search(s):
+        return None
+    delta, word = found[0]
+    claimed = f["today"] + timedelta(days=delta)
+    sl = s.lower()
+    named = [e for e in f["all"] if not e["routine"] and not e["shift"] and _stem_hits(e["title"], sl)]
+    if not named or any(e["start"].date() == claimed for e in named):
+        return None
+    e = named[0]
+    return (f"подія «{e['title'][:40]}» у календарі {e['start'].strftime('%d.%m')} "
+            f"({_WD[e['start'].weekday()]}), а не {word} ({claimed.strftime('%d.%m')}): «{s.strip()[:80]}»")
+
+
 _TODAYISH = re.compile(r"(сьогодні|сьогоднішн|вчора|зараз|цієї ночі|цієї зміни|сьогодні вночі)", re.I)
 
 
@@ -134,7 +166,7 @@ def _scan(answer, now=None):
     сьогодні/вчора/зараз (так було в реальному випадку: «Завтра п'ятниця… Вночі на
     зміну…» — друге речення без слова «завтра», але теж про завтра)."""
     sents = [x for x in _SENT_SPLIT.split(answer or "") if x and x.strip()]
-    if not sents or not _TOM_RE.search(answer):
+    if not sents or not _ANYDAY_RE.search(answer):
         return sents, []
     try:
         f = facts(now)
@@ -152,6 +184,11 @@ def _scan(answer, now=None):
              if not e["routine"] and not e["shift"] and e["start"].date() != tom]
     prev_tom = False
     for i, s in enumerate(sents):
+        _od = _other_day_issue(s, f)
+        if _od:
+            found.append((i, _od))
+            prev_tom = False
+            continue
         explicit = bool(_TOM_RE.search(s))
         about_tom = explicit or (prev_tom and not _TODAYISH.search(s))
         prev_tom = about_tom
@@ -196,7 +233,7 @@ def _scan(answer, now=None):
 def tomorrow_issues(answer, now=None):
     """Претензії до речень про «завтра». Порожній список = суперечностей з календарем
     не знайдено (або календар недоступний — тоді не перевіряємо)."""
-    if not answer or not _TOM_RE.search(answer):
+    if not answer or not _ANYDAY_RE.search(answer):
         return []
     return [m for _, m in _scan(answer, now)[1]][:4]
 
@@ -204,7 +241,7 @@ def tomorrow_issues(answer, now=None):
 def strip_lies(answer, now=None):
     """Прибирає речення про «завтра», що суперечать календарю.
     Повертає (текст, скільки прибрано). Без ліміту довжини: краще коротше, ніж неправда."""
-    if not answer or not _TOM_RE.search(answer):
+    if not answer or not _ANYDAY_RE.search(answer):
         return answer, 0
     sents, found = _scan(answer, now)
     bad = {i for i, _ in found}

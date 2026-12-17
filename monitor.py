@@ -14,6 +14,11 @@ import email.header
 import urllib.request
 import urllib.error
 import urllib.parse
+try:
+    import aigate as _aigate; _aigate.install()  # ворота правди для всіх Gemini-відповідей
+except Exception as _e:
+    print('[aigate] не ввімкнено:', _e)
+
 import time
 from datetime import datetime, timezone, timedelta
 import storage
