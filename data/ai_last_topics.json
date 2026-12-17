@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-17t17_52_44_372075": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid",
+    "ts": "2026-12-17T17:52:44.372075"
+  },
   "selfact|2026-12-17t17_37_25_191014": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Варто переглянути їх.\",     \"mail_uid\": ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить рекомендації щодо здорового х",
     "ts": "2026-12-17T13:00:29.829403"
-  },
-  "selfact|2026-12-17t12_57_36_731847": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Автосервіс\",     \"text\": \"Потрібно відвезти VW Golf 7 (LE066BI) на автосервіс.\",     \"date\": \"2026-12-17\",     ",
-    "ts": "2026-12-17T12:57:36.731847"
   }
 }
