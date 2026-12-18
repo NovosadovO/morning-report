@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-19t00_54_13_312799": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-19T00:54:13.312799"
+  },
+  "selfact|2026-12-19t00_50_30_498581": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, сьогодні о 17:00 починається нічна зміна.\",     \"date\": \"2026-12-19\",     \"time\": ",
+    "ts": "2026-12-19T00:50:30.498581"
+  },
   "people|2026-12-19t00_49_26_902667": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\"     ",
@@ -288,15 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Твоя нічна зміна триває, а ми вже проаналізували ключові моменти.  💰 ФІНАНСИ З сімома простроченими рахунками, фінансова ситуація невизначена.  🏃 БІГ Останнє тр",
     "ts": "2026-12-18T21:01:25.719169"
-  },
-  "action_detect|2026-12-18t21_00_47_620936": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-18T21:00:47.620936"
-  },
-  "openloop_promises|2026-12-18t21_00_41_856839": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-18T21:00:41.856839"
   }
 }
