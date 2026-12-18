@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T05:00:47.920570+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_low_71f6ca8565"
-    },
-    {
       "ts": "2026-10-02T18:36:31.159483+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14800,6 +14794,12 @@
     },
     {
       "ts": "2026-12-19T00:53:36.961232+00:00",
+      "category": "confirm",
+      "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
+      "answer": "yes"
+    },
+    {
+      "ts": "2026-12-19T00:53:43.642295+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
       "answer": "yes"
