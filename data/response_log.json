@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T23:36:17.164623+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_0b7bc0e9de"
-    },
-    {
       "ts": "2026-10-01T15:48:05.461562+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14797,6 +14791,12 @@
       "extra": {
         "score": 4
       }
+    },
+    {
+      "ts": "2026-12-18T23:37:05.742636+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "gx_mute_6bbc7832eb"
     }
   ]
 }
