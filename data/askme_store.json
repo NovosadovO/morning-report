@@ -6841,5 +6841,30 @@
       "tag": "report"
     },
     "ts": "2026-12-18T18:01:32.661397+00:00"
+  },
+  "b77c4c2ff0": {
+    "key": "q| if ai takes all the jobs what will people do all day",
+    "q": "▫️ If AI takes all the jobs, what will people do all day?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ If AI takes all the jobs, what will people do all day? — The Economist через LinkedIn\n▫️ Preview deployment failed for",
+      "tag": "report"
+    },
+    "ts": "2026-12-18T18:01:49.440776+00:00"
   }
 }
