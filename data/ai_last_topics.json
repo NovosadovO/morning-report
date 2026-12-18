@@ -1,4 +1,14 @@
 {
+  "openloop_promises|2026-12-18t19_29_19_467169": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-18T19:29:19.467169"
+  },
+  "selfact|2026-12-18t19_22_57_257303": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, отримано повідомлення від KOOPERATIVA щодо страховки PZ 66411",
+    "ts": "2026-12-18T19:22:57.257303"
+  },
   "action_detect|2026-12-18t19_20_22_099238": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-19\", \"action_time\": null, \"action_summary\": \"Завтра очікується мряка з 6",
@@ -288,15 +298,5 @@
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
     "ts": "2026-12-18T13:48:11.352127"
-  },
-  "action_detect|2026-12-18t13_38_57_185197": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"На ринку криптовалют спостерігається загальне зниженн",
-    "ts": "2026-12-18T13:38:57.185197"
-  },
-  "msg_crypto_move|2026-12-18t13_38_47_137234": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "На ринку криптовалют спостерігається загальне зниження. Bitcoin (BTC) втратив 2.9% за добу, досягнувши $44,446. Ethereum (ETH) знизився на 0.3%, до $1,437. BNB ",
-    "ts": "2026-12-18T13:38:47.137234"
   }
 }
