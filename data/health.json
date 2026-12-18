@@ -1713,13 +1713,24 @@
     "saved_at": "2026-12-16 10:02"
   },
   "2026-12-17": {
-    "steps": 6,
+    "steps": 9135,
     "sleep_hours": 9.7,
     "hr_avg": 47,
     "hrv": 41,
-    "stress": 18,
-    "body_battery": 73,
-    "saved_at": "2026-12-17 08:33",
+    "spo2": 97,
+    "stress": 28,
+    "body_battery": 25,
+    "saved_at": "2026-12-18 01:03"
+  },
+  "2026-12-18": {
+    "steps": 62,
+    "sleep_hours": 9.5,
+    "hr_avg": 47,
+    "hrv": 49,
+    "spo2": 97,
+    "stress": 16,
+    "body_battery": 87,
+    "saved_at": "2026-12-18 08:34",
     "sleep_quality": "3",
     "sleep_quality_label": "😊 Добре"
   }
