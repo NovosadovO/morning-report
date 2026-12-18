@@ -303,5 +303,10 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нічна зміна\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе нічна зміна.\",     \"date\": \"2026-12-18\",     \"time\": \"17:0",
     "ts": "2026-12-18T08:54:21.766949"
+  },
+  "action_detect|2026-12-18t09_00_30_746755": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це інформація про концепцію FIRE (Financial Independe",
+    "ts": "2026-12-18T09:00:30.746755"
   }
 }
