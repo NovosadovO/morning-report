@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-12",
       "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-12T05:55:23"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-12",
-      "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-12T06:26:01"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "HRV 41.0 мс — нижче за тижневе середнє 48.5 мс",
       "module": "healthai",
       "ts": "2026-12-18T08:00:45"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-18",
+      "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-18T08:04:30"
     }
   ]
 }
