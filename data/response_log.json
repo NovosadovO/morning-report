@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T19:36:27.321927+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_run"
-    },
-    {
       "ts": "2026-10-02T19:36:32.075483+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14798,6 +14792,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_617c11a05c"
+    },
+    {
+      "ts": "2026-12-19T00:54:46.368688+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_dfd2de6a05"
     }
   ]
 }
