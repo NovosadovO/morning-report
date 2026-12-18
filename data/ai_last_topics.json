@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-18t13_04_48_366428": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до 4 листопада",
+    "ts": "2026-12-18T13:04:48.366428"
+  },
+  "selfact|2026-12-18t12_48_48_483579": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_ui",
+    "ts": "2026-12-18T12:48:48.483579"
+  },
   "deadlines|2026-12-18t12_48_36_640555": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Закінчення терміну дії знижки на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": null, \"action_su",
     "ts": "2026-12-18T09:02:46.011463"
-  },
-  "action_detect|2026-12-18t09_02_34_924544": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-18T09:02:34.924544"
-  },
-  "action_detect|2026-12-18t09_02_23_813582": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-18T09:02:23.813582"
   }
 }
