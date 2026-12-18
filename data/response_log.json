@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T05:00:36.663743+00:00",
-      "category": "day_energy",
-      "question": "Як ти сьогодні",
-      "answer": "Втома",
-      "extra": {
-        "shift": "early"
-      }
-    },
-    {
       "ts": "2026-10-02T05:00:47.920570+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14806,6 +14797,12 @@
         "kind": "reminder",
         "date": "2026-12-19"
       }
+    },
+    {
+      "ts": "2026-12-19T00:53:36.961232+00:00",
+      "category": "confirm",
+      "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
+      "answer": "yes"
     }
   ]
 }
