@@ -1,4 +1,14 @@
 {
+  "gate_truthfix|2026-12-18t06_31_17_797338": {
+    "topic": "gate/truthfix",
+    "gist": "Твоя машинка — VW Golf 7, LE066BI — сьогодні прямує на сервіс.  Сьогодні в тебе нічна зміна. Інших подій у календарі не заплановано.  Криптовалютний ринок демон",
+    "ts": "2026-12-18T06:31:17.797338"
+  },
+  "openloop_promises|2026-12-18t06_18_38_173566": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-18T06:18:38.173566"
+  },
   "selfact|2026-12-18t06_16_01_801549": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, нагадую, що сьогодні в тебе нічна зміна на заводі, яка розпочнеться о 17:00. Враховуючи, що зараз 06:15,",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-18T00:16:57.983913"
-  },
-  "action_detect|2026-12-18t00_16_46_876244": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-18T00:16:46.876244"
-  },
-  "action_detect|2026-12-18t00_16_35_855697": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-18T00:16:35.855697"
   }
 }
