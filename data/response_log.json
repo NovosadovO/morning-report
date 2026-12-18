@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-29T15:43:51.160684+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_34f6b98a2a"
-    },
-    {
       "ts": "2026-09-29T16:31:12.903891+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14786,6 +14780,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити листа про страхування",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "ts": "2026-12-18T03:00:43.098631+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Переглянути лист про бенефіти",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-18"
