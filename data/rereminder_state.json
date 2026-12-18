@@ -1,27 +1,4 @@
 {
-  "items": {
-    "evdone:done_uk45lji3evcobba72ntp51u7b0_2026-12-17": {
-      "text": "📅 <b>🍵 Трав'яний чай ✅</b>\nПланувалась до 19:40 — виконано?",
-      "kb": [
-        [
-          {
-            "text": "✅ Виконано",
-            "callback_data": "evdone_yes_done_uk45lji3evcobba72ntp51u7b0_2026-12-17"
-          },
-          {
-            "text": "❌ Не виконано",
-            "callback_data": "evdone_no_done_uk45lji3evcobba72ntp51u7b0_2026-12-17"
-          },
-          {
-            "text": "⏭ Перенести",
-            "callback_data": "evdone_skip_done_uk45lji3evcobba72ntp51u7b0_2026-12-17"
-          }
-        ]
-      ],
-      "t0": 1797543778,
-      "last": 1797580264,
-      "n": 1
-    }
-  },
-  "last_any": 1797590473
+  "items": {},
+  "last_any": 1797591078
 }
