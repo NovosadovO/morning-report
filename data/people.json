@@ -1061,14 +1061,14 @@
     "relation": "робота",
     "vip": true,
     "topics": [
-      "Замовлення квитків",
-      "Пільги"
+      "Замовлення пільг",
+      "Квитанція про покупку"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити статус замовлення квитків.",
-    "ping_in_days": 7,
+    "next_step": "Перевірити деталі замовлення пільг.",
+    "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
