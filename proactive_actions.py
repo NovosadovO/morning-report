@@ -101,6 +101,83 @@ def _already_offered(kind: str, title: str, date: str) -> bool:
         return False
 
 
+_STOPW = {
+    "заплатити", "оплатити", "сплатити", "сплата", "оплата", "платіж",
+    "нагадування", "нагадати", "перевірити", "відповісти", "відповідь",
+    "лист", "листа", "листі", "пошту", "про", "для", "від", "що", "щоб",
+    "потрібно", "треба", "check", "pay", "reply", "remind", "email",
+    "mail", "the", "and",
+}
+ANSWERED_DAYS = 30
+
+
+def _title_words(title: str) -> set:
+    """Значущі слова назви (основи по 5 букв): «Заплатити/Оплатити/Сплата
+    страхування KOOPERATIVA» -> {страх, koope}. AI щоразу формулює назву
+    по-різному, тому точний ключ дубль не ловив."""
+    out = set()
+    for w in re.findall(r"[a-zа-яіїєґ0-9]+", (title or "").lower()):
+        if len(w) < 4 or w in _STOPW:
+            continue
+        out.add(w[:5])
+    return out
+
+
+def _similar_offered(kind: str, title: str, date: str) -> str:
+    """Чи вже пропонували/відповідали на те саме іншими словами.
+    Повертає причину або ''. Дати обидві є і різні -> це інша подія."""
+    try:
+        mine = _title_words(title)
+        if not mine:
+            return ""
+        data = _st().load(SENT_FILE, default={}) or {}
+        now = _now().replace(tzinfo=None)
+        for key, ts in data.items():
+            if not isinstance(ts, str):
+                continue
+            parts = key.split("|")
+            if len(parts) < 3 or parts[0] == "uid":
+                continue
+            k, t, d = parts[0], parts[1], parts[2]
+            if date and d and d != date:
+                continue
+            try:
+                age = (now - datetime.fromisoformat(ts).replace(tzinfo=None)).days
+            except Exception:
+                continue
+            lim = ANSWERED_DAYS if k.startswith("ans_") else DEDUP_DAYS
+            if age >= lim:
+                continue
+            theirs = _title_words(t.replace("_", " "))
+            if not theirs:
+                continue
+            inter = len(mine & theirs)
+            if inter >= min(2, len(mine), len(theirs)) and \
+                    inter / min(len(mine), len(theirs)) >= 0.6:
+                return ("вже " + ("була відповідь" if k.startswith("ans_")
+                                  else "пропонував") + ": " + t[:40])
+    except Exception:
+        return ""
+    return ""
+
+
+def _mark_answered(p: dict):
+    """Олег натиснув кнопку — ця тема більше не пропонується (30 днів)."""
+    try:
+        if not p or not p.get("title"):
+            return
+        _st().update_key(SENT_FILE,
+                         _sent_key("ans_" + str(p.get("kind") or ""),
+                                   p.get("title"), p.get("date") or ""),
+                         _now().isoformat())
+        uid = str(p.get("email_uid") or "")
+        if uid:
+            _st().update_key(SENT_FILE, _sent_key("uid", uid, ""),
+                             _now().isoformat())
+    except Exception as e:
+        _log(f"mark_answered error: {e}")
+
+
 def _mark_offered(kind: str, title: str, date: str):
     try:
         _st().update_key(SENT_FILE, _sent_key(kind, title, date), _now().isoformat())
@@ -379,6 +456,13 @@ def offer(item: dict) -> bool:
     if _already_offered(kind, title, date):
         _log(f"skip duplicate: {kind}|{title[:40]}")
         return False
+    if email_uid and _already_offered("uid", email_uid, ""):
+        _log(f"skip duplicate (лист uid={email_uid}): {title[:40]}")
+        return False
+    _why = _similar_offered(kind, title, date)
+    if _why:
+        _log(f"skip duplicate ({_why}): {kind}|{title[:40]}")
+        return False
 
     pid = uuid.uuid4().hex[:10]
     _save_payload(pid, {
@@ -421,6 +505,8 @@ def offer(item: dict) -> bool:
     ok = _send_card(text, kb)
     if ok:
         _mark_offered(kind, title, date)
+        if email_uid:
+            _mark_offered("uid", email_uid, "")
         _log(f"✅ offered {kind}: {title[:50]}")
         try:
             import response_log
@@ -534,6 +620,7 @@ def do_calendar(pid: str) -> dict:
             description=(p.get("message") or "")[:600] + "\n\n— створено AI-асистентом",
         )
         if res.get("ok"):
+            _mark_answered(p)
             drop_payload(pid)
             return {"ok": True, "title": p["title"], "date": date, "time": tm or "09:00"}
         return {"ok": False, "error": res.get("error", "calendar_error")}
@@ -558,6 +645,7 @@ def do_reminder(pid: str) -> dict:
             description=(p.get("message") or "")[:600] + "\n\n— нагадування від AI-асистента",
         )
         if res.get("ok"):
+            _mark_answered(p)
             drop_payload(pid)
             return {"ok": True, "title": p["title"], "date": date, "time": tm}
         return {"ok": False, "error": res.get("error", "calendar_error")}
@@ -575,6 +663,7 @@ def do_note(pid: str) -> dict:
         if p.get("date"):
             txt = f"{txt} ({p['date']})"
         ai_notes.add_note(txt, source="proactive_offer")
+        _mark_answered(p)
         drop_payload(pid)
         return {"ok": True, "text": txt}
     except Exception as e:
@@ -583,6 +672,7 @@ def do_note(pid: str) -> dict:
 
 def do_skip(pid: str) -> dict:
     p = get_payload(pid) or {}
+    _mark_answered(p)
     drop_payload(pid)
     return {"ok": True, "title": p.get("title", "")}
 
