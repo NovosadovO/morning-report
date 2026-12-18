@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-18t01_47_20_301554": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-18T01:47:20.301554"
+  },
   "selfact|2026-12-18t01_37_35_122690": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"event\",     \"title\": \"Нічна зміна на заводі\",     \"text\": \"Олег, твоя нічна зміна на заводі починається о 17:00.\",     \"date\": \"2026-12-18\", ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-17T21:01:55.801120"
-  },
-  "action_detect|2026-12-17t21_01_44_684647": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-17T21:01:44.684647"
   }
 }
