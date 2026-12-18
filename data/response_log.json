@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-28T21:44:53.911623+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_spray"
-    },
-    {
       "ts": "2026-09-29T02:39:26.028678+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14779,6 +14773,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити лист від Maroš Sivák",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "ts": "2026-12-18T01:30:25.513469+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити лист про страхування",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-18"
