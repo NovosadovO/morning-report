@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T16:38:28.658897+00:00",
-      "category": "event_done",
-      "question": "📅 📄 Підписка Apple — закінчення терміну дії\nПланувалась до 10:45 — виконано?",
-      "answer": "skip"
-    },
-    {
       "ts": "2026-09-30T19:44:31.061266+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14804,6 +14798,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2026-12-18T16:52:44.156563+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
     }
   ]
 }
