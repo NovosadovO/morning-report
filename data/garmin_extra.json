@@ -3389,10 +3389,10 @@
     "im_week_total": 125,
     "im_week_goal": 150,
     "race": {
-      "5k": 1645,
-      "10k": 3589,
-      "half": 8164,
-      "full": 18433
+      "5k": 1656,
+      "10k": 3607,
+      "half": 8191,
+      "full": 18512
     },
     "fit_age": 33.9,
     "fit_age_real": 37,
@@ -3402,6 +3402,8 @@
     "vig_min_avg": 66.8,
     "vig_min_target": 75,
     "sleep_need_min": 430,
-    "_at": "2026-12-18T23:22:19"
+    "run_impact": 12420,
+    "run_tolerance": 20288,
+    "_at": "2026-12-18T23:42:49"
   }
 }
