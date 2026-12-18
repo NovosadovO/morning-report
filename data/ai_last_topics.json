@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про нічну зміну\",     \"text\": \"Олеже, сьогодні в тебе нічна зміна, яка розпочнеться о 17:00. Не забудь взя",
     "ts": "2026-12-18T18:35:26.111551"
+  },
+  "action_detect|2026-12-18t21_49_07_068564": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-18T21:49:07.068564"
   }
 }
