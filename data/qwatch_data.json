@@ -2787,5 +2787,17 @@
     "hrv": 41,
     "sleep_hours": 9.68,
     "spo2": 97
+  },
+  "2026-12-18": {
+    "hr_min": 50,
+    "hr_max": 63,
+    "hr_avg": 51,
+    "spo2": 98,
+    "body_battery": 40,
+    "stress": 22,
+    "date": "2026-12-18",
+    "device_sync_at": "2026-12-18 01:28",
+    "source": "qwatch_auto",
+    "saved_at": "2026-12-18 04:04"
   }
 }
