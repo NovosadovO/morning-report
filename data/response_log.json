@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T00:45:04.282401+00:00",
-      "category": "calendar_button",
-      "question": "Соляр — 9-й дім: Сенси й подорожі",
-      "answer": "done",
-      "extra": {
-        "stage": "after",
-        "when": "00:00–00:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-30T00:45:04.658468+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14806,6 +14795,15 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_1dca23b54b"
+    },
+    {
+      "ts": "2026-12-18T16:52:35.097317+00:00",
+      "category": "day_energy",
+      "question": "Як ти сьогодні",
+      "answer": "Норма",
+      "extra": {
+        "shift": "night"
+      }
     }
   ]
 }
