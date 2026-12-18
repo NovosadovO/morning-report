@@ -1,4 +1,44 @@
 {
+  "selfact|2026-12-18t18_04_51_449441": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав результати аналізу крові. Рекомендую переглянути їх.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"",
+    "ts": "2026-12-18T18:04:51.449441"
+  },
+  "action_detect|2026-12-18t18_02_13_621793": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-18T18:02:13.621793"
+  },
+  "action_detect|2026-12-18t18_02_02_661812": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-18T18:02:02.661812"
+  },
+  "action_detect|2026-12-18t18_01_51_557812": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-18T18:01:51.557812"
+  },
+  "action_detect|2026-12-18t18_01_40_515811": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-18T18:01:40.515811"
+  },
+  "astro_ai_truthfix|2026-12-18t18_01_24_067544": {
+    "topic": "astro_ai/truthfix",
+    "gist": "Сьогодні, 18 грудня 2026 року, твій день позначений внутрішнім конфліктом. **Сонце в опозиції до натального Місяця** (орб 0.4°) створює напругу між бажаннями та",
+    "ts": "2026-12-18T18:01:24.067544"
+  },
+  "astro_ai|2026-12-18t18_01_14_356200": {
+    "topic": "astro_ai",
+    "gist": "Сьогодні, 18 грудня 2026 року, в тебе активується низка астрологічних подій, що накладають відбиток на твої емоційні та комунікаційні сфери. Зокрема, **Сонце в ",
+    "ts": "2026-12-18T18:01:14.356200"
+  },
+  "gate_truthfix|2026-12-18t18_01_10_672264": {
+    "topic": "gate/truthfix",
+    "gist": "Сьогодні, 18 грудня 2026 року, ти на нічній зміні. Оцінка дня — 80.  Наближається твоя нічна зміна о 17:00.  Ти отримав результати аналізів крові.  Середнє за 7",
+    "ts": "2026-12-18T18:01:10.672264"
+  },
   "openloop_promises|2026-12-18t17_59_13_342754": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -258,45 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-18T12:01:37.898643"
-  },
-  "action_detect|2026-12-18t12_01_26_882584": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-18T12:01:26.882584"
-  },
-  "selfact|2026-12-18t12_01_23_531220": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про нічну зміну\",     \"text\": \"Олеже, сьогодні, 18 грудня, у тебе нічна зміна о 17:00. Не забудь п",
-    "ts": "2026-12-18T12:01:23.531220"
-  },
-  "selfact|2026-12-18t11_45_28_285296": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від KOOPERATIVA\",     \"text\": \"Отримано лист від KOOPERATIVA щодо сплати страхового полісу PZ 6641172176",
-    "ts": "2026-12-18T11:45:28.285296"
-  },
-  "selfact|2026-12-18t11_29_45_767980": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Прийшли результати аналізу крові. Можеш ознайомитись.\",     \"mail_uid\"",
-    "ts": "2026-12-18T11:29:45.767980"
-  },
-  "email_ai_item|2026-12-18t11_27_59_081771": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Specialista operations finančních trhů\\\" від Pluso a.s. та \\\"Cloud Operation Specialis",
-    "ts": "2026-12-18T11:27:59.081771"
-  },
-  "bills|2026-12-18t11_18_14_418138": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-18T11:18:14.418138"
-  },
-  "selfact|2026-12-18t11_14_33_159265": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Переглянь їх, будь ласка.\",     \"m",
-    "ts": "2026-12-18T11:14:33.159265"
-  },
-  "email_ai_item|2026-12-18t11_11_29_666714": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від Dr. Max інформує про безкоштовну доставку при замовленні через мобільний додаток. Для отримання знижки потрібно ввести пром",
-    "ts": "2026-12-18T11:11:29.666714"
   }
 }
