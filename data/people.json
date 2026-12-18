@@ -1062,18 +1062,18 @@
     "relation": "робота",
     "vip": true,
     "topics": [
-      "Замовлення пільг",
-      "Квитки на харчування"
+      "Замовлення квитків",
+      "Пільги"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити деталі замовлення пільг від Minebea Benefity.",
-    "ping_in_days": -1,
+    "next_step": "Перевірити статус замовлення квитків.",
+    "ping_in_days": 7,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2026-12-17",
+    "updated": "2026-12-18",
     "pinged_at": ""
   }
 }
