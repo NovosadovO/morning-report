@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T18:36:52.422756+00:00",
-      "category": "calendar_button",
-      "question": "Нагадування: попрацювати над DEX-ботом",
-      "answer": "noted",
-      "extra": {
-        "stage": "t24h",
-        "when": "18:30–18:45",
-        "note": "Нагадай коли я буду вихідний (подія: Нагадування: попрацювати над DEX-ботом)"
-      }
-    },
-    {
       "ts": "2026-10-02T19:36:13.362413+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14803,6 +14792,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_ce6fc6ad61"
+    },
+    {
+      "ts": "2026-12-19T00:53:58.666641+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_7048d78256"
     }
   ]
 }
