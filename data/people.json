@@ -983,14 +983,14 @@
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Страхування авто",
-      "Оплата полісу"
+      "Страхування автомобіля",
+      "Оплата страхового полісу"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
     "next_step": "Перевірити статус оплати страхового полісу.",
-    "ping_in_days": 7,
+    "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
