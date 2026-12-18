@@ -1,27 +1,5 @@
 {
   "items": {
-    "evdone:done_b40oanv6fchol19um8vvt752k8_2026-12-17": {
-      "text": "📅 <b>💧 Вода (2л+) ✅</b>\nПланувалась до 19:40 — виконано?",
-      "kb": [
-        [
-          {
-            "text": "✅ Виконано",
-            "callback_data": "evdone_yes_done_b40oanv6fchol19um8vvt752k8_2026-12-17"
-          },
-          {
-            "text": "❌ Не виконано",
-            "callback_data": "evdone_no_done_b40oanv6fchol19um8vvt752k8_2026-12-17"
-          },
-          {
-            "text": "⏭ Перенести",
-            "callback_data": "evdone_skip_done_b40oanv6fchol19um8vvt752k8_2026-12-17"
-          }
-        ]
-      ],
-      "t0": 1797543772,
-      "last": 1797579055,
-      "n": 1
-    },
     "evdone:done_o27oid0lqt6i3e66tpj7o8k5rc_2026-12-17": {
       "text": "📅 <b>🏃 Біг ❌</b>\nПланувалась до 19:40 — виконано?",
       "kb": [
@@ -67,5 +45,5 @@
       "n": 1
     }
   },
-  "last_any": 1797589260
+  "last_any": 1797589866
 }
