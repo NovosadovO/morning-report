@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T23:36:15.664414+00:00",
-      "category": "calendar_button",
-      "question": "Соляр — 12-й дім: Завершення й відновлення",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t24h",
-        "when": "00:00–00:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-30T23:36:16.005127+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14804,6 +14793,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_water"
+    },
+    {
+      "ts": "2026-12-18T20:34:20.105881+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
