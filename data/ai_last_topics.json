@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-18t01_53_10_630326": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе нічна зміна сьогодні о 17:00. Після неї буде ранкова зміна 21.12 о 05:00 та 22.12 о 05:00.\",     \"why\": ",
+    "ts": "2026-12-18T01:53:10.630326"
+  },
   "openloop_promises|2026-12-18t01_47_20_301554": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T21:02:06.726297"
-  },
-  "action_detect|2026-12-17t21_01_55_801120": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-17T21:01:55.801120"
   }
 }
