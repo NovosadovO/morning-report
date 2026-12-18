@@ -2789,15 +2789,23 @@
     "spo2": 97
   },
   "2026-12-18": {
-    "hr_min": 50,
-    "hr_max": 63,
-    "hr_avg": 51,
-    "spo2": 98,
-    "body_battery": 40,
-    "stress": 22,
+    "hr_min": 44,
+    "hr_max": 70,
+    "hr_avg": 47,
+    "spo2": 97,
+    "body_battery": 87,
+    "stress": 16,
     "date": "2026-12-18",
-    "device_sync_at": "2026-12-18 01:28",
+    "device_sync_at": "2026-12-18 08:32",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-18 08:04"
+    "saved_at": "2026-12-18 08:34",
+    "steps": 62,
+    "sleep_total_min": 570,
+    "sleep_deep_min": 50,
+    "sleep_rem_min": 152,
+    "sleep_light_min": 369,
+    "sleep_awake_min": 9,
+    "hrv": 49,
+    "sleep_hours": 9.5
   }
 }
