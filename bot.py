@@ -2270,6 +2270,14 @@ USE_WEBHOOK = os.environ.get("USE_WEBHOOK", "").strip() in ("1", "true", "yes", 
 
 _GH_DATA_BRANCH = "data"  # окрема гілка для lock/offset — не тригерить Railway
 
+_GH_AUTH_FAIL = False
+
+
+def _set_gh_auth_fail(v):
+    global _GH_AUTH_FAIL
+    _GH_AUTH_FAIL = bool(v)
+
+
 def _gh_read(url):
     """Читає файл з GitHub гілки data. Повертає (data_dict, sha) або ({}, None)."""
     import base64 as _b64
@@ -2282,7 +2290,12 @@ def _gh_read(url):
         with urllib.request.urlopen(req, timeout=8) as r:
             d = json.loads(r.read())
             content = json.loads(_b64.b64decode(d["content"]))
+            _set_gh_auth_fail(False)
             return content, d["sha"]
+    except urllib.error.HTTPError as e:
+        # 401 = токен недійсний: lock-файл прочитати неможливо взагалі.
+        _set_gh_auth_fail(e.code == 401)
+        return {}, None
     except Exception:
         return {}, None
 
@@ -2329,6 +2342,17 @@ def _try_become_leader():
     global _is_leader
     lock, sha = _gh_read(_GH_LOCK_URL)
     now_ts = time.time()
+
+    # GitHub-токен недійсний (401): lock прочитати/записати неможливо, і
+    # бот ЦИКЛІЧНО падав («Could not become leader in 180s — exiting»
+    # кожні ~3.5 хв). Lock лише захищає від двох інстансів; без доступу
+    # до нього краще працювати, ніж перезапускатись. Це запасний вихід —
+    # справжнє виправлення: новий GITHUB_TOKEN у Railway.
+    if _GH_AUTH_FAIL:
+        print("[Leader] ⚠️ GitHub 401 (токен недійсний) — lock недоступний, "
+              "працюю як лідер без lock. Онови GITHUB_TOKEN у Railway.", flush=True)
+        _is_leader = True
+        return True
 
     # Перевіряємо чи є живий лідер (не старший 30с)
     existing_id = lock.get("instance", "")
@@ -2421,6 +2445,8 @@ def _heartbeat_leader():
         time.sleep(45)
         try:
             lock, sha = _gh_read(_GH_LOCK_URL)
+            if _GH_AUTH_FAIL:
+                continue  # токен недійсний — lock недоступний, не знімаємо лідерство
             if lock.get("instance") != _INSTANCE_ID:
                 print(f"[Leader] Lock taken by {lock.get('instance')} — stepping down", flush=True)
                 _is_leader = False
