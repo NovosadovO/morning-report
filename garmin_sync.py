@@ -732,6 +732,65 @@ def _fetch_live_impl(day: str = None, do_backfill: bool = True) -> dict:
     return {"ok": True, "record": record, "text": text, "new_runs": new_runs, "backfilled": bf}
 
 
+def _weights_from_resp(resp) -> dict:
+    """{день: кг} з відповіді Garmin get_weigh_ins (range). Лише реальні записи Garmin."""
+    out = {}
+    if not isinstance(resp, dict):
+        return out
+
+    def put(day, grams):
+        try:
+            day = str(day)[:10]
+            kg = round(float(grams) / 1000.0, 1)
+            if len(day) == 10 and 35 <= kg <= 250:
+                out[day] = kg
+        except Exception:
+            pass
+
+    for s_ in resp.get("dailyWeightSummaries") or []:
+        lw = (s_ or {}).get("latestWeight") or {}
+        g = lw.get("weight")
+        if not g:
+            allm = (s_ or {}).get("allWeightMetrics") or []
+            if allm:
+                g = (allm[-1] or {}).get("weight")
+        put((s_ or {}).get("summaryDate") or lw.get("calendarDate"), g)
+    for e in resp.get("dateWeightList") or []:
+        put((e or {}).get("calendarDate"), (e or {}).get("weight"))
+    return out
+
+
+def sync_weights(client, today: str = None, days: int = 30) -> list:
+    """Вага — ТІЛЬКИ Garmin Connect. Раніше вага бралась лише за «сьогодні» (dayview),
+    тож запис, доданий із запізненням чи за іншу дату, не потрапляв ніколи і бот
+    казав «вага від 10.12». Тепер щосинку один запит за ДІАПАЗОН (days днів) —
+    підбираємо будь-які записи Garmin, яких ще нема або які змінились.
+    Повертає список днів, що оновлено."""
+    from datetime import datetime, timedelta
+    done = []
+    try:
+        import storage, qwsync
+        today = today or _local_day()
+        t1 = datetime.strptime(today, "%Y-%m-%d")
+        start = (t1 - timedelta(days=days)).strftime("%Y-%m-%d")
+        resp = client.get_weigh_ins(start, today)
+        found = _weights_from_resp(resp)
+        db = storage.load("qwatch_data.json", default={}) or {}
+        for d, kg in sorted(found.items()):
+            rec = db.get(d) if isinstance(db.get(d), dict) else {}
+            old = rec.get("weight_kg")
+            if old is not None and abs(float(old) - kg) < 0.05:
+                continue
+            qwsync.save({"date": d, "weight_kg": kg}, notify=False)
+            done.append(d)
+        last = max(found) if found else None
+        print(f"[{TAG}] вага Garmin: записів за {days} дн. = {len(found)}, останній = {last}"
+              + (f"; оновлено {', '.join(done)}" if done else ""), flush=True)
+    except Exception as e:
+        print(f"[{TAG}] sync_weights error: {e}", flush=True)
+    return done
+
+
 def sync_once() -> bool:
     try:
         return _sync_once_impl()
@@ -759,6 +818,7 @@ def _sync_once_impl() -> bool:
         res = qwsync.save(payload, notify=False)
         backfill(client, today)
         _full_update(client, today)
+        sync_weights(client, today)
         if res.get("ok"):
             print(f"[{TAG}] збережено {today}: {', '.join(fields)}", flush=True)
         else:
