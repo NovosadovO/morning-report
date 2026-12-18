@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T00:45:04.658468+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_done_b0f5eafa00"
-    },
-    {
       "ts": "2026-09-30T16:38:28.658897+00:00",
       "category": "event_done",
       "question": "📅 📄 Підписка Apple — закінчення терміну дії\nПланувалась до 10:45 — виконано?",
@@ -14804,6 +14798,12 @@
       "extra": {
         "shift": "night"
       }
+    },
+    {
+      "ts": "2026-12-18T16:52:38.457598+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
