@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-01T15:48:05.461562+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "pm_skip_5aa4876658"
-    },
-    {
       "ts": "2026-10-01T21:12:30.913446+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14797,6 +14791,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "gx_mute_6bbc7832eb"
+    },
+    {
+      "ts": "2026-12-18T23:37:18.385885+00:00",
+      "category": "confirm",
+      "question": "gx_mute: календар",
+      "answer": "no"
     }
   ]
 }
