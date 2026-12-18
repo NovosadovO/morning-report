@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-11",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-11T23:53:28"
-    },
-    {
       "kind": "notify",
       "what": "сповіщення про здоров'я: energy_low",
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 27.5 — нижче за 30, організм виснажений",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-18T06:00:11"
+    },
+    {
+      "kind": "notify",
+      "what": "Налаштування Socios.com",
+      "detail": "У розділі 'ДЕДЛАЙНИ' є запис: 'socios_com_зміна_способу_входу|2026-08-27' з deadline: '2026-08-27' та action: 'Переконатися, що обліковий запис Socios.com налаштований на вхід за допомогою Passkey, і перевірити еле...'.",
+      "module": "selfact",
+      "ts": "2026-12-18T06:00:56"
     }
   ]
 }
