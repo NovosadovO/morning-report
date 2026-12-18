@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-29T20:27:12.810030+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-09-29T20:27:13.050247+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14806,6 +14800,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "sleep_8"
+    },
+    {
+      "ts": "2026-12-18T09:42:00.346660+00:00",
+      "category": "confirm",
+      "question": "gate_cal_skip: Закінчення терміну дії знижки на проживання в Ждіарі",
+      "answer": "yes"
     }
   ]
 }
