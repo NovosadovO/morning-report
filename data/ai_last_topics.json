@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-18t01_37_35_122690": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"event\",     \"title\": \"Нічна зміна на заводі\",     \"text\": \"Олег, твоя нічна зміна на заводі починається о 17:00.\",     \"date\": \"2026-12-18\", ",
+    "ts": "2026-12-18T01:37:35.122690"
+  },
   "proactive_actions|2026-12-18t01_30_17_509924": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-18\",     \"time\": \"\",     \"message\": \"Олеже, у т",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-17T21:01:44.684647"
-  },
-  "action_detect|2026-12-17t21_01_33_801428": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Нічна зміна\", \"action_date\": \"2023-12-18\", \"action_time\": \"18:00\", \"action_summary\": \"Заплановано нічну зміну завтр",
-    "ts": "2026-12-17T21:01:33.801428"
   }
 }
