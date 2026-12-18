@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T21:56:38.169765+00:00",
-      "category": "calendar_button",
-      "question": "Соляр — 11-й дім: Друзі й плани",
-      "answer": "remembered",
-      "extra": {
-        "stage": "t2h",
-        "when": "00:00–00:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-09-30T21:56:38.543688+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14804,6 +14793,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "dm_ok_cd211a1077"
+    },
+    {
+      "ts": "2026-12-18T16:53:59.863533+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
