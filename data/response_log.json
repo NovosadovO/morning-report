@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-30T23:36:16.005127+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ok_a5c630b722"
-    },
-    {
       "ts": "2026-09-30T23:36:16.811855+00:00",
       "category": "calendar_button",
       "question": "Соляр — 11-й дім: Друзі й плани",
@@ -14796,6 +14790,12 @@
     },
     {
       "ts": "2026-12-18T20:34:20.105881+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-18T20:34:22.312303+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
