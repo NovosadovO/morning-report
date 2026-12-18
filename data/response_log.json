@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-29T02:39:26.028678+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "pm_skip_03f677384e"
-    },
-    {
       "ts": "2026-09-29T15:43:50.784459+00:00",
       "category": "calendar_button",
       "question": "Нагадування: попрацювати над DEX-ботом",
@@ -14783,6 +14777,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити лист про страхування",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "ts": "2026-12-18T03:00:25.581354+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити результати аналізів",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-18"
