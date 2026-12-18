@@ -269,7 +269,7 @@
     "gate": {
       "checked": 150,
       "issues": 58,
-      "fixed": 35,
+      "fixed": 36,
       "cut": 9
     },
     "personal_msg": {
@@ -949,6 +949,7 @@
   },
   "2026-12-19": {
     "checked": 1,
-    "issues": 1
+    "issues": 1,
+    "fixed": 1
   }
 }
