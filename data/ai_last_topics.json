@@ -1,4 +1,9 @@
 {
+  "people|2026-12-18t02_01_15_938742": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення квитків\",  ",
+    "ts": "2026-12-18T02:01:15.938742"
+  },
   "selfact|2026-12-18t01_53_10_630326": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе нічна зміна сьогодні о 17:00. Після неї буде ранкова зміна 21.12 о 05:00 та 22.12 о 05:00.\",     \"why\": ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити рахунок\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Внеси оплату по одному з 7 простроч",
     "ts": "2026-12-17T21:02:17.726030"
-  },
-  "action_detect|2026-12-17t21_02_06_726297": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-17T21:02:06.726297"
   }
 }
