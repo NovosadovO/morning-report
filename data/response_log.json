@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T18:36:31.159483+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_note_9350599595"
-    },
-    {
       "ts": "2026-10-02T18:36:52.422756+00:00",
       "category": "calendar_button",
       "question": "Нагадування: попрацювати над DEX-ботом",
@@ -14803,6 +14797,12 @@
       "category": "confirm",
       "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-19T00:53:58.666103+00:00",
+      "category": "proactive_action",
+      "question": "Кнопка пропозиції",
+      "answer": "pa_skip_ce6fc6ad61"
     }
   ]
 }
