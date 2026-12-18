@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-18t11_27_59_081771": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Specialista operations finančních trhů\\\" від Pluso a.s. та \\\"Cloud Operation Specialis",
+    "ts": "2026-12-18T11:27:59.081771"
+  },
   "bills|2026-12-18t11_18_14_418138": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-18T08:03:10.672365"
-  },
-  "healthideas|2026-12-18t08_00_38_615850": {
-    "topic": "healthideas",
-    "gist": "HRV 41.0 мс, що нижче за середнє за 7 днів (48.5 мс), вказує на можливу втому, враховуючи, що завтра у вас вихідний. Вага 84.8 кг, останні дані за 2026-12-10, п",
-    "ts": "2026-12-18T08:00:38.615850"
   }
 }
