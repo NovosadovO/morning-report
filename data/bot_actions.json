@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "garmin_periodic",
-      "what": "Garmin: що нового + AI",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-12T05:25:31"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-12",
       "detail": "автосинк з годинника: hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-18T07:34:24"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: recovery_easy",
+      "detail": "HRV 41.0 мс — нижче за тижневе середнє 48.5 мс",
+      "module": "healthai",
+      "ts": "2026-12-18T08:00:45"
     }
   ]
 }
