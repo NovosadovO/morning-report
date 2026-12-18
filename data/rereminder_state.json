@@ -1,27 +1,5 @@
 {
   "items": {
-    "evdone:done_42ml7f6i1o9fre6a2mr0cs9bks_2026-12-17": {
-      "text": "📅 <b>🧖 Сауна ❌</b>\nПланувалась до 19:40 — виконано?",
-      "kb": [
-        [
-          {
-            "text": "✅ Виконано",
-            "callback_data": "evdone_yes_done_42ml7f6i1o9fre6a2mr0cs9bks_2026-12-17"
-          },
-          {
-            "text": "❌ Не виконано",
-            "callback_data": "evdone_no_done_42ml7f6i1o9fre6a2mr0cs9bks_2026-12-17"
-          },
-          {
-            "text": "⏭ Перенести",
-            "callback_data": "evdone_skip_done_42ml7f6i1o9fre6a2mr0cs9bks_2026-12-17"
-          }
-        ]
-      ],
-      "t0": 1797543763,
-      "last": 1797577239,
-      "n": 1
-    },
     "evdone:done_6ruhrgk57jup06024rug8015as_2026-12-17": {
       "text": "📅 <b>💈 Спрей для волосся ✅</b>\nПланувалась до 19:40 — виконано?",
       "kb": [
@@ -133,5 +111,5 @@
       "n": 1
     }
   },
-  "last_any": 1797580264
+  "last_any": 1797588050
 }
