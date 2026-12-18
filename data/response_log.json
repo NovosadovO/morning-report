@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-09-29T20:27:00.539861+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_sauna"
-    },
-    {
       "ts": "2026-09-29T20:27:12.810030+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14806,6 +14800,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-18T09:01:10.333221+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "sleep_8"
     }
   ]
 }
