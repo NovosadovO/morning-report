@@ -1,4 +1,14 @@
 {
+  "market_insight|2026-12-19t08_01_07_753965": {
+    "topic": "market_insight",
+    "gist": "```json {   \"text\": \"<b>+6.93%</b> за 24 години у ADA є сильнішим, ніж <b>+4.87%</b> у BTC, що вказує на можливий самостійний рух монети. Це поки що не значний ",
+    "ts": "2026-12-19T08:01:07.753965"
+  },
+  "selfact|2026-12-19t07_54_09_679022": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від \\\"Notifikácie KOOPERATIVA\\\" щодо авто LE066BI. Можливо, це стосується страховки.\",     \"mail_uid\": \"8",
+    "ts": "2026-12-19T07:54:09.679022"
+  },
   "deadlines|2026-12-19t07_50_14_129364": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-19T03:01:00.605820"
-  },
-  "action_detect|2026-12-19t03_00_49_507434": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-19T03:00:49.507434"
-  },
-  "selfact|2026-12-19t02_56_07_782404": {
-    "topic": "selfact",
-    "gist": "[{\"type\": \"note\", \"text\": \"Олег отримав підтвердження замовлення на Minebea Benefity (uid=86685) на 500.00 балів для Ticket Restaurant на карті Edenred.\", \"mail",
-    "ts": "2026-12-19T02:56:07.782404"
   }
 }
