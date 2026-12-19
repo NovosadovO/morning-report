@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Важливе сповіщення про страховку",
-      "detail": "Заплановане нагадування від 2026-11-04 10:00:00 про перевірку страховки авто.",
-      "module": "selfact",
-      "ts": "2026-12-13T09:38:20"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-13",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Вага 84.3 кг (-0.4 кг за період), до цілі 75 кг — 9.3 кг",
       "module": "healthai",
       "ts": "2026-12-19T16:02:14"
+    },
+    {
+      "kind": "hourly",
+      "what": "щогодинний чек-ін здоров'я",
+      "detail": "",
+      "module": "healthai",
+      "ts": "2026-12-19T16:06:24"
     }
   ]
 }
