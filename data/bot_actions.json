@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hourly",
-      "what": "щогодинний чек-ін здоров'я",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-12T23:05:43"
-    },
-    {
       "kind": "notify",
       "what": "Важливе сповіщення з LinkedIn",
       "detail": "Ви отримали сповіщення про вакансію 'Senior Enterprise Sales Manager, Stores' в Bolt. Можливо, це цікава пропозиція.",
@@ -2799,6 +2792,13 @@
       "detail": "Нічна зміна щойно закінчилась",
       "module": "healthai",
       "ts": "2026-12-19T07:30:39"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-19",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-19T07:53:35"
     }
   ]
 }
