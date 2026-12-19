@@ -1,4 +1,9 @@
 {
+  "gate_truthfix|2026-12-19t02_53_37_663458": {
+    "topic": "gate/truthfix",
+    "gist": "Схоже, сьогодні, 18 грудня 2026 року, ти на нічній зміні.  Надходять сповіщення: *   Важливе сповіщення про страховку від KOOPERATIVA. *   Лист про результати а",
+    "ts": "2026-12-19T02:53:37.663458"
+  },
   "selfact|2026-12-19t02_40_24_998891": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кін",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові. Перегляньте лист від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86",
     "ts": "2026-12-18T21:59:42.667047"
-  },
-  "action_detect|2026-12-18t21_49_07_068564": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-18T21:49:07.068564"
   }
 }
