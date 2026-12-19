@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-19t13_05_19_828239": {
+    "topic": "healthai",
+    "gist": "🌙 Після нічної зміни ти вдома, час для відновлення. Вага 84.8 кг (дані від 10.12) вище за ціль на 9.8 кг, але тренд падає (-0.3 кг за 14 днів). Сьогоднішня енер",
+    "ts": "2026-12-19T13:05:19.828239"
+  },
   "action_detect|2026-12-19t13_00_31_656601": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендація щодо обіду з порадами щодо ск",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-19T09:02:56.993334"
-  },
-  "action_detect|2026-12-19t09_02_46_299433": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-29\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є",
-    "ts": "2026-12-19T09:02:46.299433"
   }
 }
