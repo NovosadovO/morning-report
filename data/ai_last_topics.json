@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-19t13_00_31_656601": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендація щодо обіду з порадами щодо ск",
+    "ts": "2026-12-19T13:00:31.656601"
+  },
   "selfact|2026-12-19t12_50_47_836877": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізів крові. Можеш переглянути їх у листі від medicalgroup@medicalgroup.sk.\",     \"mail_",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-29\", \"action_time\": \"09:00\", \"action_summary\": \"У Олега є",
     "ts": "2026-12-19T09:02:46.299433"
-  },
-  "action_detect|2026-12-19t09_02_35_386807": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-19T09:02:35.386807"
   }
 }
