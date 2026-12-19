@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-19t01_37_30_242702": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Важливо: Отримано лист від KOOPERATIVA щодо страховки PZ 6641172176 (EČV LE066BI). Потрібно перевірити деталі.\",     \"m",
+    "ts": "2026-12-19T01:37:30.242702"
+  },
+  "openloop_promises|2026-12-19t01_33_06_967826": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-19T01:33:06.967826"
+  },
+  "action_detect|2026-12-19t01_31_56_374293": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз ринку криптовалют, який не містить конкретн",
+    "ts": "2026-12-19T01:31:56.374293"
+  },
+  "msg_crypto_move|2026-12-19t01_31_40_271117": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "📈 Ринок криптовалют демонструє активне відновлення: ETH, HYPE, DOGE, LINK та NEAR показали зростання від 5.0% до 6.2% за останні 24 години.  На тлі поточної ніч",
+    "ts": "2026-12-19T01:31:40.271117"
+  },
   "gate_truthfix|2026-12-19t01_31_29_328145": {
     "topic": "gate/truthfix",
     "gist": "На ринку криптовалют спостерігається значне зростання. Ethereum (ETH) показав приріст у +4.7% за добу, досягнувши позначки $1,520, а за тиждень його показник ст",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплатити рахунки\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Приділи 15 хвилин, щоб розібратися ",
     "ts": "2026-12-18T21:02:43.309155"
-  },
-  "action_detect|2026-12-18t21_02_32_146491": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-18T21:02:32.146491"
-  },
-  "action_detect|2026-12-18t21_02_21_279500": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-18T21:02:21.279500"
-  },
-  "action_detect|2026-12-18t21_02_10_259413": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Нічна зміна\", \"action_date\": \"2026-12-18\", \"action_time\": \"18:00\", \"action_summary\": \"Початок нічної зміни о 18:00.",
-    "ts": "2026-12-18T21:02:10.259413"
-  },
-  "action_detect|2026-12-18t21_01_59_294441": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про нічну зміну, стан здоров'я, погоду, трафі",
-    "ts": "2026-12-18T21:01:59.294441"
   }
 }
