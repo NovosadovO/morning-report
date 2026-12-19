@@ -298,5 +298,15 @@
     "topic": "healthai",
     "gist": "Нічна зміна триває, Олег. Показники енергії (body battery) за тиждень у середньому 21.6 — це нижче за 30, що свідчить про виснаження організму. Водночас, тренд ",
     "ts": "2026-12-19T03:54:38.774578"
+  },
+  "action_detect|2026-12-19t09_00_32_262802": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це інформаційний текст про ETF (Exchange Traded Fund)",
+    "ts": "2026-12-19T09:00:32.262802"
+  },
+  "action_detect|2026-12-19t09_00_14_321211": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення про сніданок та енергію на ранок, а т",
+    "ts": "2026-12-19T09:00:14.321211"
   }
 }
