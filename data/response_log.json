@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T19:36:34.412577+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_sauna"
-    },
-    {
       "ts": "2026-10-02T19:36:39.514394+00:00",
       "category": "calendar_button",
       "question": "Перечитати матеріал про Ava Labs і Miku",
@@ -14798,6 +14792,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-19T14:49:43.326565+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
