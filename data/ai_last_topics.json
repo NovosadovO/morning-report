@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-19t09_42_50_379378": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу на лист від medicalgroup@medicalgroup.sk. Це результати твоїх аналізів крові.\",     \"why\": \"Свіжий",
+    "ts": "2026-12-19T09:42:50.379378"
+  },
   "selfact|2026-12-19t09_27_12_197682": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"w",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан страхо",
     "ts": "2026-12-19T06:03:13.808907"
-  },
-  "action_detect|2026-12-19t06_01_29_341912": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-19T06:01:29.341912"
   }
 }
