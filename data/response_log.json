@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T20:26:30.321599+00:00",
-      "category": "calendar_button",
-      "question": "Перечитати матеріал про Ava Labs і Miku",
-      "answer": "moved",
-      "extra": {
-        "stage": "after",
-        "when": "20:00–20:10",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-10-02T20:26:30.692134+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14785,6 +14774,12 @@
     },
     {
       "ts": "2026-12-19T20:47:57.278596+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-19T20:48:05.162013+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
