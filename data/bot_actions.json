@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: recovery_easy",
-      "detail": "HRV 38.0 мс — нижче за тижневе середнє 52.4 мс",
-      "module": "healthai",
-      "ts": "2026-12-13T09:25:32"
-    },
-    {
       "kind": "notify",
       "what": "Важливе сповіщення про страховку",
       "detail": "Заплановане нагадування від 2026-11-04 10:00:00 про перевірку страховки авто.",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-19T15:54:19"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: weight_move",
+      "detail": "Вага 84.3 кг (-0.4 кг за період), до цілі 75 кг — 9.3 кг",
+      "module": "healthai",
+      "ts": "2026-12-19T16:02:14"
     }
   ]
 }
