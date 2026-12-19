@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-19t08_13_55_397062": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливо: Сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, отримав сповіщення від KOOPERATIVA щодо обов'язкового страху",
+    "ts": "2026-12-19T08:13:55.397062"
+  },
   "healthai|2026-12-19t08_06_09_558813": {
     "topic": "healthai",
     "gist": "💪 Вага 84.8 кг — це ще +9.8 кг до цілі 75 кг, і тренд поки що падає, хоч і незначно.  *   Вага 84.8 кг (останній вимір від 2026-12-10) *   Ціль: 75 кг",
@@ -293,10 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-19T03:03:36.661227"
-  },
-  "action_detect|2026-12-19t03_01_11_464864": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-19T03:01:11.464864"
   }
 }
