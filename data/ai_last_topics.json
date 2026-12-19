@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Добрий ранок, Олеже! Сьогодні, 19 грудня, у тебе вільний день. Наступна зміна — ранкова, 21 грудня о 05:00.\",  ",
     "ts": "2026-12-19T07:38:24.305026"
+  },
+  "action_detect|2026-12-19t12_01_16_642055": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-19T12:01:16.642055"
   }
 }
