@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-19t06_51_11_952477": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Початок ранньої зміни\",     \"text\": \"Олеже, твоя рання зміна на заводі починається о 05:00. Не запізнись!\", ",
+    "ts": "2026-12-19T06:51:11.952477"
+  },
   "bills|2026-12-19t06_36_11_272669": {
     "topic": "bills",
     "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Повідомленн",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна на заводі\",     \"text\": \"Олеже, нагадую, що завтра, 21 грудня, о 05:00 починається рання зміна",
     "ts": "2026-12-19T01:05:41.528885"
-  },
-  "action_detect|2026-12-19t00_54_13_312799": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-19T00:54:13.312799"
   }
 }
