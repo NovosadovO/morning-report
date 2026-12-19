@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Олеже, нагадую, що 15 грудня потрібно сплатити квартиру на с",
-      "detail": "У календарі на 15.12 зазначено: \"Сплатити квартиру; 08:00 Оплатити квартиру — €500\".",
-      "module": "selfact",
-      "ts": "2026-12-13T10:09:19"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-13",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-19T16:54:30"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: steps_done",
+      "detail": "Сьогодні 8109 кроків при цілі 8000",
+      "module": "healthai",
+      "ts": "2026-12-19T17:03:21"
     }
   ]
 }
