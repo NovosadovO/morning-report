@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T20:26:30.692134+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_moved_ff34093524"
-    },
-    {
       "ts": "2026-10-03T04:59:28.985168+00:00",
       "category": "day_energy",
       "question": "Як ти сьогодні",
@@ -14783,6 +14777,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-19T20:48:15.513209+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_sauna"
     }
   ]
 }
