@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-02T20:26:13.681706+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_moved_e32910b141"
-    },
-    {
       "ts": "2026-10-02T20:26:30.321599+00:00",
       "category": "calendar_button",
       "question": "Перечитати матеріал про Ava Labs і Miku",
@@ -14788,6 +14782,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_shower"
+    },
+    {
+      "ts": "2026-12-19T20:47:57.278596+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
