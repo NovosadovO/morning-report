@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-19t19_22_09_229590": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-20\", \"action_time\": null, \"action_summary\": \"Завтра очікується мряка з і",
+    "ts": "2026-12-19T19:22:09.229590"
+  },
   "email_ai_item|2026-12-19t19_15_49_944474": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансії, зокрема \\\"Director, EU Revenue Operations\\\" від PayPal та \\\"Head of Delivery (Business Banki",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-19T15:02:30.056813"
-  },
-  "briefing_truthfix|2026-12-19t15_02_24_150144": {
-    "topic": "briefing/truthfix",
-    "gist": "📈 Ринок криптовалют демонструє активне відновлення. BTC досяг $47,280 (+7.3% за 7 днів), а ETH — $1,562 (+9.6% за 24 години). Ти реагуєш на ці новини, натискаюч",
-    "ts": "2026-12-19T15:02:24.150144"
   }
 }
