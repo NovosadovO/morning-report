@@ -1,4 +1,29 @@
 {
+  "healthai|2026-12-19t12_05_53_107281": {
+    "topic": "healthai",
+    "gist": "🌙 Хоча попереду вихідний, завтрашній день, 20.12, у календарі порожній. Зважаючи на те, що вага 84.8 кг (дані від 10.12) все ще вище цілі на 9.8 кг, і твій пуль",
+    "ts": "2026-12-19T12:05:53.107281"
+  },
+  "selfact|2026-12-19t12_04_30_686277": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається ранкова зміна о 05:00 21.12. Перевір, чи все готово.\",     \"why\": \"Наявність запланованої ранкової",
+    "ts": "2026-12-19T12:04:30.686277"
+  },
+  "action_detect|2026-12-19t12_01_38_659776": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-19T12:01:38.659776"
+  },
+  "action_detect|2026-12-19t12_01_27_709666": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-19T12:01:27.709666"
+  },
+  "action_detect|2026-12-19t12_01_16_642055": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-19T12:01:16.642055"
+  },
   "selfact|2026-12-19t11_49_17_248754": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізу крові.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",     \"text\": \"Над",
@@ -273,35 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливо: Сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, отримав сповіщення від KOOPERATIVA щодо обов'язкового страху",
     "ts": "2026-12-19T08:13:55.397062"
-  },
-  "healthai|2026-12-19t08_06_09_558813": {
-    "topic": "healthai",
-    "gist": "💪 Вага 84.8 кг — це ще +9.8 кг до цілі 75 кг, і тренд поки що падає, хоч і незначно.  *   Вага 84.8 кг (останній вимір від 2026-12-10) *   Ціль: 75 кг",
-    "ts": "2026-12-19T08:06:09.558813"
-  },
-  "market_insight|2026-12-19t08_01_07_753965": {
-    "topic": "market_insight",
-    "gist": "```json {   \"text\": \"<b>+6.93%</b> за 24 години у ADA є сильнішим, ніж <b>+4.87%</b> у BTC, що вказує на можливий самостійний рух монети. Це поки що не значний ",
-    "ts": "2026-12-19T08:01:07.753965"
-  },
-  "selfact|2026-12-19t07_54_09_679022": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від \\\"Notifikácie KOOPERATIVA\\\" щодо авто LE066BI. Можливо, це стосується страховки.\",     \"mail_uid\": \"8",
-    "ts": "2026-12-19T07:54:09.679022"
-  },
-  "deadlines|2026-12-19t07_50_14_129364": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-19T07:50:14.129364"
-  },
-  "selfact|2026-12-19t07_38_24_305026": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Добрий ранок, Олеже! Сьогодні, 19 грудня, у тебе вільний день. Наступна зміна — ранкова, 21 грудня о 05:00.\",  ",
-    "ts": "2026-12-19T07:38:24.305026"
-  },
-  "action_detect|2026-12-19t12_01_16_642055": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-19T12:01:16.642055"
   }
 }
