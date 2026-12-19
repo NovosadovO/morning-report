@@ -8123,6 +8123,18 @@
       "data": "habit_yes_sauna",
       "label": "✅ 🧖 Сауна",
       "ts": "2026-12-19T20:48:13"
+    },
+    {
+      "t": "btn",
+      "data": "habit_no_sauna",
+      "label": "❌",
+      "ts": "2026-12-19T20:48:15"
+    },
+    {
+      "t": "btn",
+      "data": "habit_yes_spray",
+      "label": "✅ 💈 Спрей для волосся",
+      "ts": "2026-12-19T20:48:16"
     }
   ]
 }
