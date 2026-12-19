@@ -298,5 +298,20 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові. Перегляньте лист від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86",
     "ts": "2026-12-18T21:59:42.667047"
+  },
+  "action_detect|2026-12-19t03_00_49_507434": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-19T03:00:49.507434"
+  },
+  "selfact|2026-12-19t02_56_07_782404": {
+    "topic": "selfact",
+    "gist": "[{\"type\": \"note\", \"text\": \"Олег отримав підтвердження замовлення на Minebea Benefity (uid=86685) на 500.00 балів для Ticket Restaurant на карті Edenred.\", \"mail",
+    "ts": "2026-12-19T02:56:07.782404"
+  },
+  "astro_ai|2026-12-19t02_53_47_715322": {
+    "topic": "astro_ai",
+    "gist": "Схоже, сьогодні, 19 грудня 2026 року, глибока ніч у Кошице, ти на своїй робочій зміні, і час, як завжди, вимагає уваги до деталей. **Нещодавній поворот: Марс у ",
+    "ts": "2026-12-19T02:53:47.715322"
   }
 }
