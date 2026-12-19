@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Ви отримали підтвердження замовлення від Minebea Benefity на",
-      "detail": "Ви отримали підтвердження замовлення від Minebea Benefity на суму 500.00 балів.",
-      "module": "selfact",
-      "ts": "2026-12-12T20:54:08"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-19T05:22:49"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-19",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-19T05:52:28"
     }
   ]
 }
