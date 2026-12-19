@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-13",
-      "detail": "автосинк з годинника: steps, hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-13T06:54:25"
-    },
-    {
       "kind": "hcoach",
       "what": "morning_plan",
       "detail": "ранковий план здоров'я",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-19T12:23:49"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-19",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-19T12:53:50"
     }
   ]
 }
