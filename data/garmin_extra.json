@@ -3393,8 +3393,8 @@
     "steps_goal": 14140,
     "min_high_active": 6,
     "min_active": 50,
-    "min_sedentary": 506,
-    "min_sleeping": 0,
+    "min_sedentary": 355,
+    "min_sleeping": 151,
     "int_mod": 0,
     "int_vig": 0,
     "int_goal": 150,
@@ -3425,20 +3425,20 @@
     "im_week_total": 125,
     "im_week_goal": 150,
     "ready_last": {
-      "score": 38,
-      "level": "LOW",
-      "fb": "LISTEN_TO_YOUR_BODY",
-      "recovery_min": 2272,
+      "score": 55,
+      "level": "MODERATE",
+      "fb": "BOOSTED_BY_NAPPING",
+      "recovery_min": 1742,
       "acute_load": 169,
       "hrv_week": 44,
-      "ts": "2026-12-19T03:58",
+      "ts": "2026-12-19T10:09",
       "f_sleep": [
         0,
         "NONE"
       ],
       "f_recovery": [
-        39,
-        "POOR"
+        53,
+        "MODERATE"
       ],
       "f_acwr": [
         93,
@@ -3534,10 +3534,11 @@
     "hrv_base_low": 47,
     "hrv_base_high": 65,
     "sleep_need_min": 430,
-    "sleep_need_next_min": 470,
+    "sleep_need_next_min": 420,
+    "nap_min": 151,
     "sleep_align": "IRREGULAR",
     "run_impact": 12420,
     "run_tolerance": 20288,
-    "_at": "2026-12-19T08:53:32"
+    "_at": "2026-12-19T09:24:01"
   }
 }
