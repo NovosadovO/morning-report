@@ -264,7 +264,8 @@
       "cut": 1
     },
     "healthreport": {
-      "checked": 74
+      "checked": 74,
+      "issues": 1
     },
     "gate": {
       "checked": 229,
@@ -949,7 +950,7 @@
   },
   "2026-12-19": {
     "checked": 124,
-    "issues": 37,
+    "issues": 38,
     "fixed": 19,
     "cut": 8
   }
