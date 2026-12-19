@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-19t07_22_53_213671": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про зміни на заводі\",     \"text\": \"Олеже, пам'ятай, що 21 та 22 грудня у тебе ранкові зміни о 05:0",
+    "ts": "2026-12-19T07:22:53.213671"
+  },
   "email_ai_item|2026-12-19t07_15_15_119973": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Partnerships Manager\\\" в CryptoProcessing by Coinspaid та \\\"Sales Manager\\\" в BettingJ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист про результати аналізу крові. Можеш переглянути його.\",     \"mail_uid\": \"86174\"   },   {     \"typ",
     "ts": "2026-12-19T02:24:28.915477"
-  },
-  "selfact|2026-12-19t02_08_55_976157": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримали сповіщення від KOOPERATIVA щодо оплати обов'язковог",
-    "ts": "2026-12-19T02:08:55.976157"
   }
 }
