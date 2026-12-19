@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-19t08_06_09_558813": {
+    "topic": "healthai",
+    "gist": "💪 Вага 84.8 кг — це ще +9.8 кг до цілі 75 кг, і тренд поки що падає, хоч і незначно.  *   Вага 84.8 кг (останній вимір від 2026-12-10) *   Ціль: 75 кг",
+    "ts": "2026-12-19T08:06:09.558813"
+  },
   "market_insight|2026-12-19t08_01_07_753965": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"<b>+6.93%</b> за 24 години у ADA є сильнішим, ніж <b>+4.87%</b> у BTC, що вказує на можливий самостійний рух монети. Це поки що не значний ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-19T03:01:11.464864"
-  },
-  "action_detect|2026-12-19t03_01_00_605820": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-19T03:01:00.605820"
   }
 }
