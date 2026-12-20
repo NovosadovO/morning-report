@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-20t16_10_43_681953": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-20T16:10:43.681953"
+  },
   "healthai|2026-12-20t16_06_32_657109": {
     "topic": "healthai",
     "gist": "💪 Незважаючи на те, що ти виконав 10093 кроки, твої показники HRV (37.0 мс) та енергії (35.0) падають. Зважаючи на це, а також на те, що сон поки що становить 6",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-20T12:01:33.979203"
-  },
-  "action_detect|2026-12-20t12_01_22_958363": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-20T12:01:22.958363"
   }
 }
