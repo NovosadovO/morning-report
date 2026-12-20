@@ -1,4 +1,9 @@
 {
+  "people|2026-12-20t08_49_45_062629": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
+    "ts": "2026-12-20T08:49:45.062629"
+  },
   "selfact|2026-12-20t08_45_33_376866": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кін",
@@ -293,10 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Стабільність сну сьогодні — 6.1 години. Це нижче за середній показник за 7 днів, який становить 7.6 години.",
     "ts": "2026-12-19T21:06:16.147535"
-  },
-  "action_detect|2026-12-19t21_02_30_704960": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-19T21:02:30.704960"
   }
 }
