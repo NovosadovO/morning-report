@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-14",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-14T11:56:54"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "Календар на 7 днів показує нічну зміну 25.12 о 17:00.",
       "module": "selfact",
       "ts": "2026-12-20T19:39:49"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, 26.12 у тебе нічна зміна о 17:00. Плануй свій день ві",
+      "detail": "Календар на 7 днів: 26.12: 06:00 Річниця пів року весілля; 17:00 Нічна зміна",
+      "module": "selfact",
+      "ts": "2026-12-20T19:54:57"
     }
   ]
 }
