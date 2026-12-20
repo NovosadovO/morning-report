@@ -2829,5 +2829,25 @@
     "sleep_hours": 6.07,
     "weight_kg": 84.3,
     "vo2max": 44.3
+  },
+  "2026-12-20": {
+    "steps": 35,
+    "sleep_total_min": 378,
+    "sleep_deep_min": 36,
+    "sleep_rem_min": 53,
+    "sleep_light_min": 289,
+    "sleep_awake_min": 30,
+    "hr_min": 45,
+    "hr_max": 71,
+    "hr_avg": 48,
+    "hrv": 37,
+    "spo2": 96,
+    "body_battery": 56,
+    "stress": 24,
+    "sleep_hours": 6.3,
+    "date": "2026-12-20",
+    "device_sync_at": "2026-12-20 04:45",
+    "source": "qwatch_auto",
+    "saved_at": "2026-12-20 04:55"
   }
 }
