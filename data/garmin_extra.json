@@ -3612,9 +3612,9 @@
     "stress_high_min": 18,
     "stress_q": "BALANCED",
     "bb_charged": 31,
-    "bb_drained": 37,
+    "bb_drained": 38,
     "bb_high": 56,
-    "bb_low": 19,
+    "bb_low": 18,
     "bb_wake": 56,
     "bb_sleep": 32,
     "spo2_avg": 96,
@@ -3779,6 +3779,6 @@
     "bb_change_sleep": 31,
     "run_impact": 25240,
     "run_tolerance": 20288,
-    "_at": "2026-12-20T20:29:16"
+    "_at": "2026-12-20T20:59:20"
   }
 }
