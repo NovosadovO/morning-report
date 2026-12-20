@@ -1,4 +1,9 @@
 {
+  "garmin_insight|2026-12-20t10_00_41_984374": {
+    "topic": "garmin_insight",
+    "gist": "```json {   \"text\": \"За вчорашній день, 20 грудня, кількість кроків склала лише **5583**, що значно нижче за Вашу 14-денну норму (13531.29). Цей показник, разом",
+    "ts": "2026-12-20T10:00:41.984374"
+  },
   "selfact|2026-12-20t09_48_45_164607": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі листи\",     \"text\": \"Олеже, у тебе є кілька важливих листів:\\n- Результати аналізів крові від medicalg",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-20T06:01:33.713175"
-  },
-  "action_detect|2026-12-20t06_01_22_753987": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-20T06:01:22.753987"
   }
 }
