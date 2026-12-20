@@ -22987,7 +22987,40 @@
     "action": "cw_miss",
     "pid": "4d54bc48cd",
     "subject": "🍯 Мед ❌",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 133782,
+        "kb": [
+          [
+            {
+              "text": "✅ Було",
+              "callback_data": "cw_done_4d54bc48cd"
+            },
+            {
+              "text": "❌ Не було",
+              "callback_data": "cw_miss_4d54bc48cd"
+            }
+          ],
+          [
+            {
+              "text": "⏭ Перенесли",
+              "callback_data": "cw_moved_4d54bc48cd"
+            },
+            {
+              "text": "✍️ Нотатка",
+              "callback_data": "cw_note_4d54bc48cd"
+            }
+          ],
+          [
+            {
+              "text": "🤖 Що далі?",
+              "callback_data": "cw_next_4d54bc48cd"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-20T11:06:34.070158+00:00"
   }
 }
