@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-06T23:58:25.463643+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_run"
-    },
-    {
       "ts": "2026-10-06T23:58:33.833861+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14787,6 +14781,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-20T20:52:33.220210+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
