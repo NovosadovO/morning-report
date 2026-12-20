@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-20t08_29_51_732316": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про важливі події\",     \"text\": \"Олеже, наближається річниця вашого півріччя весілля 26 грудня. Не забудьт",
+    "ts": "2026-12-20T08:29:51.732316"
+  },
   "market_insight|2026-12-20t08_23_32_127168": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"<b>-2.34%</b> зміна AVAX за 24 години є слабшим за <b>-1.38%</b> BTC, що вказує на потенційний індивідуальний тиск на актив, а не загальний",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-19T21:02:08.745673"
-  },
-  "action_detect|2026-12-19t21_01_57_748330": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Вітаміни\", \"action_date\": \"2026-12-19\", \"action_time\": \"09:00\", \"action_summary\": \"Прийняти вітаміни.\"}",
-    "ts": "2026-12-19T21:01:57.748330"
   }
 }
