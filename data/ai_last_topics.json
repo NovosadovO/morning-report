@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-20t14_20_14_784286": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це щоденний дайджест новин про криптовалюти, курований штучним інтелектом, від CryptoBeholder.com. Лист містить новини про безпеку Ethereum-гам",
+    "ts": "2026-12-20T14:20:14.784286"
+  },
+  "selfact|2026-12-20t14_14_41_141376": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA про авізо на сплату страхового полі",
+    "ts": "2026-12-20T14:14:41.141376"
+  },
   "email_ai_item|2026-12-20t14_11_53_739758": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Це щоденний дайджест криптоновин від CryptoBeholder.com за 20 грудня. У випуску обговорюються новини про квантові страхи, нові експл",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-20T09:10:31.541897"
-  },
-  "healthai|2026-12-20t09_05_07_141572": {
-    "topic": "healthai",
-    "gist": "💪 HRV за ніч — 37 мс, це на 11.6 мс нижче за твій середній показник за 7 днів (48.6 мс). Цей показник, разом із трендом сну, що падає (-1.0 год/тиждень), вказує",
-    "ts": "2026-12-20T09:05:07.141572"
-  },
-  "action_detect|2026-12-20t09_03_30_949791": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-20T09:03:30.949791"
   }
 }
