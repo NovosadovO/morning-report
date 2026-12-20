@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-04T11:52:51.288831+00:00",
-      "category": "calendar_button",
-      "question": "Конференція NBS: Slovenský finančný trh a inovácie 2026",
-      "answer": "snooze_60",
-      "extra": {
-        "stage": "snooze",
-        "when": "09:00–12:00",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-10-04T11:52:51.644977+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14785,6 +14774,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Оплатити страхування",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-20"
+      }
+    },
+    {
+      "ts": "2026-12-20T13:30:33.672445+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити лист про бенефіти",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-20"
