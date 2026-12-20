@@ -7314,5 +7314,30 @@
       "tag": "report"
     },
     "ts": "2026-12-20T21:16:50.389838+00:00"
+  },
+  "06581864bf": {
+    "key": "q| which economy did best in 2026",
+    "q": "▫️ Which economy did best in 2026?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Nubank now welcomes the AI Agents US banks block 🤖💸; Cl — Linas from Linas's Newslette\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed fo",
+      "tag": "report"
+    },
+    "ts": "2026-12-20T21:31:24.410936+00:00"
   }
 }
