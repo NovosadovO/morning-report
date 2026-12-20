@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-20t06_24_26_350602": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про ранкову зміну\",     \"text\": \"Олеже, сьогодні, 21 грудня, о 05:00 починається ранкова зміна.\", ",
+    "ts": "2026-12-20T06:24:26.350602"
+  },
   "openloop_promises|2026-12-20t06_16_04_832277": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав лист від Minebea Benefity щодо замовлення на 500.00 балів.\",     \"mail_uid\": \"86685\"   },   {     \"t",
     "ts": "2026-12-19T19:38:48.646876"
-  },
-  "action_detect|2026-12-19t19_26_25_179476": {
-    "topic": "action_detect",
-    "gist": "{ \"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null }",
-    "ts": "2026-12-19T19:26:25.179476"
   }
 }
