@@ -1,4 +1,44 @@
 {
+  "selfact|2026-12-20t18_52_37_488542": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про річницю весілля\",     \"text\": \"Олеже, нагадую, що 26 грудня у вас пів року весілля. Це особлива дата, ",
+    "ts": "2026-12-20T18:52:37.488542"
+  },
+  "action_detect|2026-12-20t18_46_59_673499": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Лягти спати\", \"action_date\": null, \"action_time\": \"22:00\", \"action_summary\": \"Лягти спати не пізніше 22:00, щоб зав",
+    "ts": "2026-12-20T18:46:59.673499"
+  },
+  "weekly_report|2026-12-20t18_46_50_661994": {
+    "topic": "weekly_report",
+    "gist": "Ранкова зміна о 06:00 вимагає чіткого режиму, але стабільність твого сну падає (мінус 1.0 год/тиждень). Легкий біг і дисципліна з вітамінами тримають базу, прот",
+    "ts": "2026-12-20T18:46:50.661994"
+  },
+  "gate_truthfix|2026-12-20t18_46_44_516335": {
+    "topic": "gate/truthfix",
+    "gist": "За останні 24 години ринок DeFi демонструє волатильність. Портфель за добу втратив 51 долар, загальна вартість становить 3,460 доларів. ETH втрачає 1.2%.  Завтр",
+    "ts": "2026-12-20T18:46:44.516335"
+  },
+  "action_detect|2026-12-20t18_46_22_289614": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про активність користувача з ботом за тиждень",
+    "ts": "2026-12-20T18:46:22.289614"
+  },
+  "action_detect|2026-12-20t18_46_11_248906": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-20T18:46:11.248906"
+  },
+  "action_detect|2026-12-20t18_46_00_203875": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-20T18:46:00.203875"
+  },
+  "action_detect|2026-12-20t18_45_49_225044": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-20T18:45:49.225044"
+  },
   "action_detect|2026-12-20t18_45_38_227224": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -258,45 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до за",
     "ts": "2026-12-20T15:31:21.472526"
-  },
-  "openloop_promises|2026-12-20t15_20_21_423936": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-20T15:20:21.423936"
-  },
-  "action_detect|2026-12-20t15_17_58_234126": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Закінчення знижки на проживання в Ждіарі\", \"action_date\": \"2023-12-30\", \"action_time\": null, \"action_summary\": \"Зак",
-    "ts": "2026-12-20T15:17:58.234126"
-  },
-  "action_detect|2026-12-20t15_17_47_389293": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-20T15:17:47.389293"
-  },
-  "action_detect|2026-12-20t15_17_36_346120": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-20T15:17:36.346120"
-  },
-  "action_detect|2026-12-20t15_17_25_215213": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Рання зміна\", \"action_date\": \"2026-12-21\", \"action_time\": \"06:00\", \"action_summary\": \"Завтра Олег працює ранковою з",
-    "ts": "2026-12-20T15:17:25.215213"
-  },
-  "action_detect|2026-12-20t15_17_14_200792": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про стан здоров'я та погоду.\"}",
-    "ts": "2026-12-20T15:17:14.200792"
-  },
-  "briefing|2026-12-20t15_17_05_252722": {
-    "topic": "briefing",
-    "gist": "🧭 **Пробіжка закінчена, час на відновлення** Твоє тіло потребує уваги після сьогоднішньої пробіжки: HRV за ніч склав 37 мс, що нижче норми (51.86), а пульс спок",
-    "ts": "2026-12-20T15:17:05.252722"
-  },
-  "gate_truthfix|2026-12-20t15_17_00_634319": {
-    "topic": "gate/truthfix",
-    "gist": "Вага 84.3 кг — це на 9.3 кг більше за ціль у 75 кг. Минулого тижня твій організм потребує відновлення через надмірне навантаження.  Сьогодні ти пройшов 10 093 к",
-    "ts": "2026-12-20T15:17:00.634319"
   }
 }
