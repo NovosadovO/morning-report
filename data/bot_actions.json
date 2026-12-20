@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-13",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-13T19:25:41"
-    },
-    {
       "kind": "notify",
       "what": "Залишилась одна нічна зміна",
       "detail": "У календарі вказано, що 17.12 та 18.12 Олег має нічні зміни. Сьогодні 13.12, тому 17.12 ще попереду, але 18.12 вже минуло. Тому повідомляємо про останню нічну зміну.",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-20T06:56:08"
+    },
+    {
+      "kind": "hcoach",
+      "what": "morning_plan",
+      "detail": "ранковий план здоров'я",
+      "module": "selfact",
+      "ts": "2026-12-20T07:01:38"
     }
   ]
 }
