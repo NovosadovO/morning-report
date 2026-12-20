@@ -1733,13 +1733,27 @@
     "saved_at": "2026-12-19 01:52"
   },
   "2026-12-19": {
-    "steps": 5782,
-    "hr_avg": 51,
-    "spo2": 94,
-    "stress": 30,
-    "body_battery": 18,
-    "saved_at": "2026-12-19 07:24",
-    "sleep_quality": "1",
-    "sleep_quality_label": "😩 Погано"
+    "steps": 21361,
+    "sleep_hours": 6.1,
+    "weight_kg": 84.3,
+    "hr_avg": 47,
+    "hrv": 71,
+    "spo2": 95,
+    "stress": 33,
+    "body_battery": 23,
+    "vo2max": 44.3,
+    "saved_at": "2026-12-20 04:55"
+  },
+  "2026-12-20": {
+    "steps": 35,
+    "sleep_hours": 6.3,
+    "hr_avg": 48,
+    "hrv": 37,
+    "spo2": 96,
+    "stress": 24,
+    "body_battery": 56,
+    "saved_at": "2026-12-20 07:55",
+    "sleep_quality": "2",
+    "sleep_quality_label": "😐 Нормально"
   }
 }
