@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-20t14_11_53_739758": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Це щоденний дайджест криптоновин від CryptoBeholder.com за 20 грудня. У випуску обговорюються новини про квантові страхи, нові експл",
+    "ts": "2026-12-20T14:11:53.739758"
+  },
   "healthai|2026-12-20t14_06_25_842562": {
     "topic": "healthai",
     "gist": "💪 HRV за ніч — 37.0 мс, це на 11.6 мс нижче за середній показник за 7 днів (48.6 мс). • Сон поки що становить 6.3 год (тренд падає -1.0 год/тиждень). • Завтрашн",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-20T09:03:30.949791"
-  },
-  "action_detect|2026-12-20t09_03_20_024274": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Ранкова зміна\",   \"action_date\": \"2023-12-21\",   \"action_time\": null,   \"action_summary\": \"Завтра, 21 ",
-    "ts": "2026-12-20T09:03:20.024274"
   }
 }
