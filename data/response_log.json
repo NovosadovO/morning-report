@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-04T04:57:24.849923+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_note_24fba0f96a"
-    },
-    {
       "ts": "2026-10-04T05:00:40.420882+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14785,6 +14779,17 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_miss_4d54bc48cd"
+    },
+    {
+      "ts": "2026-12-20T11:06:54.933667+00:00",
+      "category": "calendar_button",
+      "question": "🍯 Мед ❌",
+      "answer": "missed",
+      "extra": {
+        "stage": "after",
+        "when": "10:00–10:30",
+        "note": null
+      }
     }
   ]
 }
