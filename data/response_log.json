@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-03T05:26:45.020335+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_ack_5d622db9b1"
-    },
-    {
       "ts": "2026-10-03T05:26:54.700703+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14775,6 +14769,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_honey"
+    },
+    {
+      "ts": "2026-12-20T09:00:29.461124+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити листи від Minebea та Medicalgroup",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-20"
+      }
     }
   ]
 }
