@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-20t16_16_37_598519": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Нагадую, що 21 грудня о 05:00 починається твоя рання зміна на заводі. Не забудь про це!\",     \"w",
+    "ts": "2026-12-20T16:16:37.598519"
+  },
   "action_detect|2026-12-20t16_10_43_681953": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -293,10 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Сьогодні, 20 грудня 2026 року, твоє самопочуття потребує уваги.  HRV за ніч – 37.0 мс, це на 11.6 мс нижче за середній показник за 7 днів (48.6 мс). Сон станови",
     "ts": "2026-12-20T12:06:23.362560"
-  },
-  "action_detect|2026-12-20t12_01_33_979203": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-20T12:01:33.979203"
   }
 }
