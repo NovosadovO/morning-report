@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-20t13_49_54_477286": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-20T13:49:54.477286"
+  },
   "selfact|2026-12-20t13_43_25_492537": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати аналізів крові. Варто звернути увагу.\",  ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Річниця пів року весілля\", \"action_date\": \"2023-12-26\", \"action_time\": \"07:00\", \"action_summary\": \"Занотувати річни",
     "ts": "2026-12-20T09:02:47.076047"
-  },
-  "action_detect|2026-12-20t09_02_36_107431": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей звіт надає інформацію про стан здоров'я, ",
-    "ts": "2026-12-20T09:02:36.107431"
   }
 }
