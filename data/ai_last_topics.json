@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-20t13_58_37_341819": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, ви отримали сповіщення про необхідність сплатити страхо",
+    "ts": "2026-12-20T13:58:37.341819"
+  },
+  "deadlines|2026-12-20t13_50_52_820941": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-20T13:50:52.820941"
+  },
   "openloop_promises|2026-12-20t13_49_54_477286": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-20T09:03:09.317151"
-  },
-  "action_detect|2026-12-20t09_02_57_984248": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг, астрологію та спог",
-    "ts": "2026-12-20T09:02:57.984248"
-  },
-  "action_detect|2026-12-20t09_02_47_076047": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Річниця пів року весілля\", \"action_date\": \"2023-12-26\", \"action_time\": \"07:00\", \"action_summary\": \"Занотувати річни",
-    "ts": "2026-12-20T09:02:47.076047"
   }
 }
