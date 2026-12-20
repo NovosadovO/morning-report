@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-20t08_37_07_684160": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-20T08:37:07.684160"
+  },
   "selfact|2026-12-20t08_29_51_732316": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про важливі події\",     \"text\": \"Олеже, наближається річниця вашого півріччя весілля 26 грудня. Не забудьт",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про непрочитані листи, д",
     "ts": "2026-12-19T21:02:19.918659"
-  },
-  "action_detect|2026-12-19t21_02_08_745673": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-19T21:02:08.745673"
   }
 }
