@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-20t11_53_21_794530": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо страховки PZ 664117217",
+    "ts": "2026-12-20T11:53:21.794530"
+  },
   "selfact|2026-12-20t11_37_35_298074": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"86174",
@@ -293,10 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-20T07:50:47.732345"
-  },
-  "openloop_promises|2026-12-20t07_46_54_965783": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-20T07:46:54.965783"
   }
 }
