@@ -7264,5 +7264,30 @@
       "start": "2026-12-23T07:00:00"
     },
     "ts": "2026-12-20T20:26:05.993604+00:00"
+  },
+  "994acb76cb": {
+    "key": "q| which economy did best in 2026",
+    "q": "▫️ Which economy did best in 2026?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n🔴 Preview deployment failed for morning-report — Vercel\n▫️ Which economy did best in 2026? — The Economist Today\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Previ",
+      "tag": "report"
+    },
+    "ts": "2026-12-20T21:01:27.631363+00:00"
   }
 }
