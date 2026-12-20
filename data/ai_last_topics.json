@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-20t06_08_47_052572": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна\",     \"text\": \"Олеже, твоя ранкова зміна на заводі розпочнеться о 05:00.\",     \"date\": \"2026-12-21\",  ",
+    "ts": "2026-12-20T06:08:47.052572"
+  },
+  "action_detect|2026-12-20t06_01_44_811878": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-20T06:01:44.811878"
+  },
+  "action_detect|2026-12-20t06_01_33_713175": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-20T06:01:33.713175"
+  },
+  "action_detect|2026-12-20t06_01_22_753987": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-20T06:01:22.753987"
+  },
   "proactive_actions|2026-12-20t06_00_25_853254": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-20\",     \"time\": \"\",     \"message\": \"Олеже, є непрочи",
@@ -278,25 +298,5 @@
     "topic": "context_ask_ai",
     "gist": "Олеже, чудово, що ти вибрався на пробіжку! Щоб правильно провести вечір і підготуватися до завтрашньої роботи, ось кілька порад: 1. **Віднови сили:** Одразу піс",
     "ts": "2026-12-19T19:26:19.648471"
-  },
-  "action_detect|2026-12-19t19_25_33_125866": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Лікар\", \"action_date\": \"2023-12-20\", \"action_time\": \"10:00\", \"action_summary\": \"Записати подію: лікар завтра о 10:0",
-    "ts": "2026-12-19T19:25:33.125866"
-  },
-  "planner|2026-12-19t19_25_21_988688": {
-    "topic": "planner",
-    "gist": "[]",
-    "ts": "2026-12-19T19:25:21.988688"
-  },
-  "proactive_ai|2026-12-19t19_24_52_787602": {
-    "topic": "proactive_ai",
-    "gist": "Олеже, як пройшов твій день? Бачу, сьогодні відзначився бігом, вітамінами та горішками – молодець! Щодо ваги, пам'ятаєш, що ще є куди прагнути до 75 кг. Завтра,",
-    "ts": "2026-12-19T19:24:52.787602"
-  },
-  "selfact|2026-12-19t19_22_58_039925": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, зверни увагу на лист від KOOPERATIVA щодо обов'язкового",
-    "ts": "2026-12-19T19:22:58.039925"
   }
 }
