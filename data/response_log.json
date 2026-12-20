@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-04T19:32:10.587768+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_sauna"
-    },
-    {
       "ts": "2026-10-05T13:32:38.980882+00:00",
       "category": "calendar_button",
       "question": "Нагадування: попрацювати над DEX-ботом",
@@ -14792,6 +14786,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-20T19:51:50.265441+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
