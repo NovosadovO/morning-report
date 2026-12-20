@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-20t16_06_32_657109": {
+    "topic": "healthai",
+    "gist": "💪 Незважаючи на те, що ти виконав 10093 кроки, твої показники HRV (37.0 мс) та енергії (35.0) падають. Зважаючи на це, а також на те, що сон поки що становить 6",
+    "ts": "2026-12-20T16:06:32.657109"
+  },
   "selfact|2026-12-20t16_01_34_734009": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку авто\",     \"text\": \"Перевір стан страховки на авто. Залишилось 4 дні до закін",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-20T12:01:22.958363"
-  },
-  "action_detect|2026-12-20t12_01_11_843778": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-20T12:01:11.843778"
   }
 }
