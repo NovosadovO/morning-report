@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-20t08_45_33_376866": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кін",
+    "ts": "2026-12-20T08:45:33.376866"
+  },
   "bills|2026-12-20t08_37_07_684160": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-19T21:02:30.704960"
-  },
-  "action_detect|2026-12-19t21_02_19_918659": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про непрочитані листи, д",
-    "ts": "2026-12-19T21:02:19.918659"
   }
 }
