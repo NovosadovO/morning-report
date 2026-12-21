@@ -1,4 +1,9 @@
 {
+  "people|2026-12-21t16_49_59_469873": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"замовлення бенефітів\",",
+    "ts": "2026-12-21T16:49:59.469873"
+  },
   "bills|2026-12-21t16_44_43_759806": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": null,     \"currency\": null,     \"invoice_no\": \"6641172176\",     \"due\": null,     \"a",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-21\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непро",
     "ts": "2026-12-21T13:30:59.773211"
-  },
-  "selfact|2026-12-21t13_27_41_244873": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кін",
-    "ts": "2026-12-21T13:27:41.244873"
   }
 }
