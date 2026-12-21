@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-21t15_36_40_604365": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-21T15:36:40.604365"
+  },
+  "selfact|2026-12-21t15_33_50_089799": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав лист про підтвердження замовлення Minebea Benefity на 500.00 балів.\",     \"mail_uid\": \"86685\"   },  ",
+    "ts": "2026-12-21T15:33:50.089799"
+  },
   "openloop_promises|2026-12-21t15_29_52_792218": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "☀️ Ранкова зміна триває, тому варто звернути увагу на відновлення.  NEAR впав на 5.2%, сигналізуючи про корекцію на ринку криптовалют.",
     "ts": "2026-12-21T12:05:26.453720"
-  },
-  "action_detect|2026-12-21t12_02_03_155266": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T12:02:03.155266"
-  },
-  "action_detect|2026-12-21t12_01_52_439859": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T12:01:52.439859"
   }
 }
