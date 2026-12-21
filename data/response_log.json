@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-07T16:50:36.747638+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_note_12b110b700"
-    },
-    {
       "ts": "2026-10-07T16:50:42.735656+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14781,6 +14775,12 @@
     },
     {
       "ts": "2026-12-21T10:14:16.566645+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2026-12-21T10:14:20.059679+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
