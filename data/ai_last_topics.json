@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-21t06_07_47_784859": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про ранкову зміну\",     \"text\": \"Олеже, доброго ранку! Нагадую, що сьогодні, 21 грудня, у тебе ран",
+    "ts": "2026-12-21T06:07:47.784859"
+  },
+  "action_detect|2026-12-21t06_01_32_811426": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-21T06:01:32.811426"
+  },
+  "action_detect|2026-12-21t06_01_21_698308": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-21T06:01:21.698308"
+  },
+  "action_detect|2026-12-21t06_01_10_748568": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про робочу зміну, погоду, трафік та криптовал",
+    "ts": "2026-12-21T06:01:10.748568"
+  },
   "proactive_actions|2026-12-21t06_00_39_861296": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-21\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є но",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про інтервальне голодува",
     "ts": "2026-12-20T20:01:12.439407"
-  },
-  "assistant|2026-12-20t20_01_02_441142": {
-    "topic": "assistant",
-    "gist": "Щоб завтрашня рання зміна о 06:00 пройшла легко, спробуй сьогодні лягти спати трохи раніше, а всі необхідні речі для роботи підготуй заздалегідь.",
-    "ts": "2026-12-20T20:01:02.441142"
-  },
-  "action_detect|2026-12-20t20_00_52_917815": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цього тижня записів не було. Спробуй відповід",
-    "ts": "2026-12-20T20:00:52.917815"
-  },
-  "action_detect|2026-12-20t20_00_40_075664": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це тижневий звіт про біг Олега, який містить статисти",
-    "ts": "2026-12-20T20:00:40.075664"
-  },
-  "run_week_synth|2026-12-20t20_00_31_577966": {
-    "topic": "run_week_synth",
-    "gist": "Олеже, тиждень був насиченим. Біг на 20 км за два тренування, середній сон 7.5 годин, стрес 29.7. Твоя вага становить 84.3 кг, ціль — 75 кг.  У зв'язку між біго",
-    "ts": "2026-12-20T20:00:31.577966"
   }
 }
