@@ -1643,5 +1643,42 @@
         ]
       ]
     }
+  },
+  "2100366814_134105": {
+    "text": "📩 🔴 НОВЕ\n📌 Výsledky z krvi\n👤 medicalgroup@medicalgroup.sk",
+    "keyboard": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "🤖✍️ AI-Draft відповіді",
+            "callback_data": "email_reply_86174"
+          },
+          {
+            "text": "📖 Описати лист",
+            "callback_data": "email_describe_86174"
+          }
+        ],
+        [
+          {
+            "text": "⭐ Важливий",
+            "callback_data": "email_star_86174"
+          },
+          {
+            "text": "📅 В календар",
+            "callback_data": "email_cal_86174"
+          }
+        ],
+        [
+          {
+            "text": "📥 Залишити",
+            "callback_data": "email_keep_86174"
+          },
+          {
+            "text": "🗑 Видалити",
+            "callback_data": "email_delete_86174"
+          }
+        ]
+      ]
+    }
   }
 }
