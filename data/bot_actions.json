@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hcoach",
-      "what": "full_report",
-      "detail": "повна аналітика здоров'я",
-      "module": "selfact",
-      "ts": "2026-12-14T20:00:44"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-21T05:27:00"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, нагадую, що 26 грудня у тебе річниця пів року весілля",
+      "detail": "Календар на 7 днів вказує на річницю пів року весілля 26.12 та нічну зміну о 17:00.",
+      "module": "selfact",
+      "ts": "2026-12-21T05:52:05"
     }
   ]
 }
