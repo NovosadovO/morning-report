@@ -3783,17 +3783,17 @@
     "_final": true
   },
   "2026-12-21": {
-    "water_ml": 1900,
+    "water_ml": 2600,
     "water_goal_ml": 3000,
     "water_act_ml": 0,
-    "kcal_total": 2024,
+    "kcal_total": 2048,
     "kcal_active": 268,
-    "kcal_bmr": 1756,
+    "kcal_bmr": 1780,
     "dist_km": 17.49,
     "steps_goal": 15850,
     "min_high_active": 30,
     "min_active": 136,
-    "min_sedentary": 717,
+    "min_sedentary": 733,
     "min_sleeping": 276,
     "int_mod": 0,
     "int_vig": 0,
@@ -3807,9 +3807,9 @@
     "hr_rest_7d": 48,
     "stress_avg": 26,
     "stress_max": 76,
-    "stress_rest_min": 337,
-    "stress_low_min": 187,
-    "stress_med_min": 46,
+    "stress_rest_min": 340,
+    "stress_low_min": 188,
+    "stress_med_min": 47,
     "stress_high_min": 1,
     "stress_q": "BALANCED",
     "bb_charged": 36,
@@ -3975,6 +3975,6 @@
     "bb_change_sleep": 44,
     "run_impact": 0,
     "run_tolerance": 22054,
-    "_at": "2026-12-21T18:29:38"
+    "_at": "2026-12-21T18:58:40"
   }
 }
