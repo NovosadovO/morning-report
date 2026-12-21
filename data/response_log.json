@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-08T21:06:39.608208+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити виплату за вересень",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-09"
-      }
-    },
-    {
       "ts": "2026-10-08T21:06:44.269015+00:00",
       "category": "proactive_offer",
       "question": "Пропоную додати в календар",
@@ -14799,6 +14789,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-21T20:54:39.276774+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
