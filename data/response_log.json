@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-06T23:58:42.568460+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_tea"
-    },
-    {
       "ts": "2026-10-06T23:58:49.684758+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14787,6 +14781,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-21T05:26:50.161866+00:00",
+      "category": "confirm",
+      "question": "calrem_skip: Перевірити оплату страховки",
+      "answer": "yes"
     }
   ]
 }
