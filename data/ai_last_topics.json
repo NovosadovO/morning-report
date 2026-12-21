@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-21t17_00_13_608905": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-21T17:00:13.608905"
+  },
   "deadlines|2026-12-21t16_55_58_056603": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Також надійшов лист від Maroš Sivák з",
     "ts": "2026-12-21T13:43:49.505708"
-  },
-  "action_detect|2026-12-21t13_36_53_579830": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано текст, але конкретних дій для запису в",
-    "ts": "2026-12-21T13:36:53.579830"
   }
 }
