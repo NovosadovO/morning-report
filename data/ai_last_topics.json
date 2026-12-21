@@ -1,4 +1,24 @@
 {
+  "gate_truthfix|2026-12-21t18_28_46_862560": {
+    "topic": "gate/truthfix",
+    "gist": "Сьогодні, 21 грудня, ти на ранковій зміні. Твоє тіло сигналізує про перевантаження, хоча зміна вже закінчилася.  За останні 24 години ринок DeFi показав неодноз",
+    "ts": "2026-12-21T18:28:46.862560"
+  },
+  "selfact|2026-12-21t18_25_55_264084": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові. Потрібно ознайомитись.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notif",
+    "ts": "2026-12-21T18:25:55.264084"
+  },
+  "action_detect|2026-12-21t18_22_18_781807": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-21T18:22:18.781807"
+  },
+  "action_detect|2026-12-21t18_15_41_910573": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-21T18:15:41.910573"
+  },
   "defi_digest|2026-12-21t18_15_28_266887": {
     "topic": "defi_digest",
     "gist": "За останні 24 години ринок DeFi показав неоднозначні тенденції: помітний приріст продемонстрував Nexus BTC (+16.0%), тоді як деякі активи, як-от \"cap\" (-8.5%) т",
@@ -278,35 +298,5 @@
     "topic": "healthai",
     "gist": "☀️ Ранок на зміні триває, але варто звернути увагу на твоє відновлення. Средня тривалість сну за тиждень знижується (-0.5 год), а стабільність сну вказує на \"ду",
     "ts": "2026-12-21T15:05:12.691608"
-  },
-  "action_detect|2026-12-21t15_02_40_189148": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-21T15:02:40.189148"
-  },
-  "selfact|2026-12-21t15_02_37_145937": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до зав",
-    "ts": "2026-12-21T15:02:37.145937"
-  },
-  "action_detect|2026-12-21t15_02_29_165072": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T15:02:29.165072"
-  },
-  "action_detect|2026-12-21t15_02_18_137269": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T15:02:18.137269"
-  },
-  "action_detect|2026-12-21t18_22_18_781807": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T18:22:18.781807"
-  },
-  "action_detect|2026-12-21t18_15_41_910573": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-21T18:15:41.910573"
   }
 }
