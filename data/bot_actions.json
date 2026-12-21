@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "сповіщення про здоров'я: sleep_good",
-      "detail": "😴 Сон за тиждень у середньому 7.5 год — стабільно добре",
-      "module": "healthai",
-      "ts": "2026-12-15T11:30:39"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-21T08:58:13"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: weight_week",
+      "detail": "Остання вага з Garmin — 85.7 кг, до цілі 75 кг лишилось 10.7 кг",
+      "module": "healthai",
+      "ts": "2026-12-21T09:01:31"
     }
   ]
 }
