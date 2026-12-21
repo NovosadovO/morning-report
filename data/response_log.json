@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-07T20:21:15.572546+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-10-07T20:21:17.681386+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14789,6 +14783,12 @@
         "when": "10:00–10:30",
         "note": null
       }
+    },
+    {
+      "ts": "2026-12-21T11:55:10.384072+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cw_done_979ddc5733"
     }
   ]
 }
