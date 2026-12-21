@@ -851,19 +851,6 @@
     "done": false,
     "created": "2026-11-21"
   },
-  "страховка_авто_kooperativa_оплата|2026-11-21": {
-    "kind": "insurance",
-    "title": "Страховка авто KOOPERATIVA — оплата",
-    "org": "KOOPERATIVA",
-    "deadline": "2026-11-21",
-    "action": "Оплатити страховий поліс PZ 6641172176.",
-    "why": "Необхідно сплатити страховку, щоб автомобіль залишався застрахованим.",
-    "uid": "80711",
-    "sender": "Notifikácie KOOPERATIVA <notifikacie@ekooperativa.sk>",
-    "done": true,
-    "created": "2026-11-21",
-    "done_at": "2026-11-21"
-  },
   "страховка_авто_оплата|2026-11-21": {
     "kind": "insurance",
     "title": "Страховка авто — оплата",
