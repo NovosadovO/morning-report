@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-21t19_05_26_093260": {
+    "topic": "healthai",
+    "gist": "✨ Сьогоднішні дані свідчать про те, що тренд середньої тривалості сну за 7 днів падає (-0.5 год), а поки що зафіксовано 6.6 год. Це може впливати на відновлення",
+    "ts": "2026-12-21T19:05:26.093260"
+  },
+  "action_detect|2026-12-21t19_00_36_795941": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення про вечерю та нагадування про практик",
+    "ts": "2026-12-21T19:00:36.795941"
+  },
   "selfact|2026-12-21t18_56_22_165793": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страху",
@@ -288,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз дня від AI-асистента, який надає інформацію",
     "ts": "2026-12-21T15:17:42.844587"
-  },
-  "action_detect|2026-12-21t15_17_31_660193": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T15:17:31.660193"
-  },
-  "action_detect|2026-12-21t15_17_21_202157": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-21T15:17:21.202157"
-  },
-  "action_detect|2026-12-21t19_00_36_795941": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення про вечерю та нагадування про практик",
-    "ts": "2026-12-21T19:00:36.795941"
   }
 }
