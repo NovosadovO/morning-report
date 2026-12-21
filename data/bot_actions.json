@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-15",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_avg, hrv, spo2, body_battery, stress, vo2max",
-      "module": "qwsync",
-      "ts": "2026-12-16T10:02:57"
-    },
-    {
       "kind": "idea",
       "what": "ідея здоров'я: recovery_easy",
       "detail": "HRV 34.0 мс — нижче за тижневе середнє 50.1 мс",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-21T15:05:23"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-21",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-21T15:28:10"
     }
   ]
 }
