@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "сповіщення про здоров'я: sleep_unstable",
-      "detail": "😴 Сон дуже нерівний останні дні (розкид ±2.02 год) — тіло не встигає підлаштуватись під ритм",
-      "module": "healthai",
-      "ts": "2026-12-15T11:30:17"
-    },
-    {
-      "kind": "notify",
       "what": "сповіщення про здоров'я: steps_good",
       "detail": "🚶 Кроки за тиждень у середньому 10978 — ціль 8000 досягнута",
       "module": "healthai",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-21T08:27:18"
+    },
+    {
+      "kind": "notify",
+      "what": "Пропозиція від Reserved",
+      "detail": "Отримано лист від Reserved з пропозицією знижки, яка діє сьогодні.",
+      "module": "selfact",
+      "ts": "2026-12-21T08:43:48"
     }
   ]
 }
