@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "У тебе є незаплановані витрати на Runable ($10.00), які потр",
-      "detail": "Дані про підписки містять інформацію про невдалий платіж на Runable ($10.00) з приміткою 'Потрібно оновити платіжну інформацію'.",
-      "module": "selfact",
-      "ts": "2026-12-16T05:00:13"
-    },
-    {
       "kind": "hcoach",
       "what": "morning_plan",
       "detail": "ранковий план здоров'я",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-21T13:28:54"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-21",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-21T13:58:05"
     }
   ]
 }
