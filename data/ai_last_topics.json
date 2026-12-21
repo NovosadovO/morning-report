@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-21t18_56_22_165793": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страху",
+    "ts": "2026-12-21T18:56:22.165793"
+  },
+  "bills|2026-12-21t18_41_26_164354": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-21T18:41:26.164354"
+  },
   "selfact|2026-12-21t18_41_01_080704": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан страхо",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-21T15:17:21.202157"
-  },
-  "action_detect|2026-12-21t15_17_09_613339": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T15:17:09.613339"
-  },
-  "action_detect|2026-12-21t15_16_58_816350": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Легке тренування\", \"action_date\": \"2023-12-21\", \"action_time\": null, \"action_summary\": \"Після роботи спробувати про",
-    "ts": "2026-12-21T15:16:58.816350"
   }
 }
