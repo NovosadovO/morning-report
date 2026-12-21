@@ -1,9 +1,4 @@
 {
-  "84177": {
-    "sender": "onboarding@resend.dev",
-    "sender_raw": "Morning Report <onboarding@resend.dev>",
-    "seen_ts": "2026-11-24T18:32:41.094399+00:00"
-  },
   "84176": {
     "sender": "events@blockworks.com",
     "sender_raw": "Blockworks <events@blockworks.com>",
@@ -1498,5 +1493,10 @@
     "sender": "message@message.reserved.com",
     "sender_raw": "Reserved <message@message.reserved.com>",
     "seen_ts": "2026-12-21T07:43:35.035997+00:00"
+  },
+  "88286": {
+    "sender": "jobalerts-noreply@linkedin.com",
+    "sender_raw": "Сповіщення про вакансії LinkedIn<jobalerts-noreply@linkedin.com>",
+    "seen_ts": "2026-12-21T08:14:36.440164+00:00"
   }
 }
