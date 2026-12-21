@@ -1,4 +1,9 @@
 {
+  "gate_truthfix|2026-12-21t13_57_28_382166": {
+    "topic": "gate/truthfix",
+    "gist": "Сьогодні, 21 грудня 2026 року, ти на ранковій зміні. О 13:36 обідній час, до кінця зміни ще 4.5 години.  Увагу потребує твоє самопочуття. Тіла призводить до пря",
+    "ts": "2026-12-21T13:57:28.382166"
+  },
   "deadlines|2026-12-21t13_51_28_675066": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз дня, який включає інформацію про вагу, порт",
     "ts": "2026-12-21T09:32:48.776977"
-  },
-  "action_detect|2026-12-21t09_32_37_781628": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T09:32:37.781628"
   }
 }
