@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-21t12_56_16_159450": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав для тебе результати аналізів крові від medicalgroup@medicalgroup.sk. Можеш переглянути ї",
+    "ts": "2026-12-21T12:56:16.159450"
+  },
   "calendar|2026-12-21t12_50_39_314014": {
     "topic": "calendar",
     "gist": "Олеже, бачу, що сьогодні, 21 грудня, ти на ранковій зміні, яка триває до 18:00. Це непростий час, особливо коли є чіткі цілі, як-от схуднути до 75 кг і досягти ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Подія 'Доваленка під монітором'\", \"action_date\": \"2026-11-29\", \"action_time\": \"09:00\", \"action_summary\": \"Завтра о ",
     "ts": "2026-12-21T09:18:13.991884"
-  },
-  "action_detect|2026-12-21t09_18_02_833055": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T09:18:02.833055"
   }
 }
