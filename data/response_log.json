@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-07T16:49:31.236071+00:00",
-      "category": "day_energy",
-      "question": "Як ти сьогодні",
-      "answer": "Норма",
-      "extra": {
-        "shift": "night"
-      }
-    },
-    {
       "ts": "2026-10-07T16:49:35.694784+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14787,6 +14778,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-21T10:14:13.923301+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
