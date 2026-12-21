@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-07T00:38:09.604895+00:00",
-      "category": "confirm",
-      "question": "gate_bill_due_paid: 🔴 ПРОСТРОЧЕНИЙ РАХУНОК (14 дн.)",
-      "answer": "no"
-    },
-    {
       "ts": "2026-10-07T00:38:09.996921+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14787,6 +14781,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-21T10:08:26.669045+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "pm_skip_cd2a5e619f"
     }
   ]
 }
