@@ -1,4 +1,14 @@
 {
+  "calendar|2026-12-21t12_50_39_314014": {
+    "topic": "calendar",
+    "gist": "Олеже, бачу, що сьогодні, 21 грудня, ти на ранковій зміні, яка триває до 18:00. Це непростий час, особливо коли є чіткі цілі, як-от схуднути до 75 кг і досягти ",
+    "ts": "2026-12-21T12:50:39.314014"
+  },
+  "bills|2026-12-21t12_40_23_548974": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-21T12:40:23.548974"
+  },
   "selfact|2026-12-21t12_39_59_866759": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, нагадую, що 4 листопада потрібно перевірити стан страховки на а",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-21T09:18:02.833055"
-  },
-  "action_detect|2026-12-21t09_17_53_647043": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Рання зміна\", \"action_date\": \"2026-12-21\", \"action_time\": \"06:00\", \"action_summary\": \"Занотувати подію: Рання зміна",
-    "ts": "2026-12-21T09:17:53.647043"
-  },
-  "action_detect|2026-12-21t09_17_40_799782": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T09:17:40.799782"
   }
 }
