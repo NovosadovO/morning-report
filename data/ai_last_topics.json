@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-22t19_27_13_216943": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погода на завтра\", \"action_date\": \"2023-12-23\", \"action_time\": null, \"action_summary\": \"На завтра прогнозується мря",
+    "ts": "2026-12-22T19:27:13.216943"
+  },
   "selfact|2026-12-22t19_21_13_223256": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
@@ -293,10 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-22T15:40:26.202592"
-  },
-  "selfact|2026-12-22t15_29_19_382271": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
-    "ts": "2026-12-22T15:29:19.382271"
   }
 }
