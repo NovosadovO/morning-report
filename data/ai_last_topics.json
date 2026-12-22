@@ -1,4 +1,9 @@
 {
+  "people|2026-12-22t04_27_07_338382": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
+    "ts": "2026-12-22T04:27:07.338382"
+  },
   "selfact|2026-12-22t04_14_14_061353": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна на заводі\",     \"text\": \"Олеже, нагадую, що сьогодні, 22 грудня, у тебе ранкова зміна на заводі. Почат",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-21T18:15:41.910573"
-  },
-  "defi_digest|2026-12-21t18_15_28_266887": {
-    "topic": "defi_digest",
-    "gist": "За останні 24 години ринок DeFi показав неоднозначні тенденції: помітний приріст продемонстрував Nexus BTC (+16.0%), тоді як деякі активи, як-от \"cap\" (-8.5%) т",
-    "ts": "2026-12-21T18:15:28.266887"
   }
 }
