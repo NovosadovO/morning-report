@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-22t13_02_41_544008": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від Dr. Max з пропозицією придбати подарункову картку або сертифікат. Лист адресований Олегу і містить посилання на акції, комфортне доста",
+    "ts": "2026-12-22T13:02:41.544008"
+  },
   "selfact|2026-12-22t12_51_53_675811": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення щодо страховки\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кінця терм",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-22T09:03:20.648661"
-  },
-  "action_detect|2026-12-22t09_03_09_846354": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-22T09:03:09.846354"
   }
 }
