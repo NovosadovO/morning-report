@@ -3980,40 +3980,147 @@
   },
   "2026-12-22": {
     "water_goal_ml": 3000,
-    "kcal_total": 59,
+    "kcal_total": 431,
     "kcal_active": 0,
-    "kcal_bmr": 59,
+    "kcal_bmr": 431,
+    "dist_km": 0.03,
     "steps_goal": 17040,
     "min_high_active": 0,
     "min_active": 0,
-    "min_sedentary": 39,
-    "min_sleeping": 0,
+    "min_sedentary": 10,
+    "min_sleeping": 275,
     "int_mod": 0,
     "int_vig": 0,
     "int_goal": 150,
     "floors_up": 0,
     "floors_down": 0,
     "floors_goal": 10,
-    "hr_min": 53,
-    "hr_max": 65,
-    "hr_rest": 52,
-    "hr_rest_7d": 49,
-    "stress_avg": 29,
+    "hr_min": 46,
+    "hr_max": 78,
+    "hr_rest": 50,
+    "hr_rest_7d": 48,
+    "stress_avg": 22,
     "stress_max": 48,
-    "stress_rest_min": 18,
-    "stress_low_min": 21,
+    "stress_rest_min": 197,
+    "stress_low_min": 86,
     "stress_q": "UNKNOWN",
-    "bb_charged": 5,
+    "bb_charged": 29,
     "bb_drained": 0,
-    "bb_high": 35,
+    "bb_high": 59,
     "bb_low": 30,
-    "spo2_avg": 96,
-    "spo2_low": 94,
-    "resp_wake": 15,
+    "bb_wake": 59,
+    "bb_sleep": 44,
+    "spo2_avg": 97,
+    "spo2_low": 93,
+    "resp_wake": 14,
+    "bb_events": [
+      {
+        "t": "SLEEP",
+        "i": 44,
+        "m": 436
+      }
+    ],
+    "resp_sleep": 13,
+    "resp_low": 8,
+    "resp_high": 20,
     "im_week_mod": 0,
     "im_week_vig": 0,
     "im_week_total": 0,
     "im_week_goal": 150,
+    "ready_last": {
+      "score": 23,
+      "level": "POOR",
+      "fb": "TIME_TO_SLOW_DOWN",
+      "sleep_score": 79,
+      "recovery_min": 2275,
+      "acute_load": 265,
+      "hrv_week": 43,
+      "ts": "2026-12-22T04:38",
+      "f_sleep": [
+        68,
+        "MODERATE"
+      ],
+      "f_recovery": [
+        39,
+        "POOR"
+      ],
+      "f_acwr": [
+        80,
+        "GOOD"
+      ],
+      "f_stress": [
+        80,
+        "GOOD"
+      ],
+      "f_hrv": [
+        41,
+        "MODERATE"
+      ],
+      "f_sleep_hist": [
+        55,
+        "MODERATE"
+      ]
+    },
+    "ready_morning": {
+      "score": 23,
+      "level": "POOR",
+      "fb": "TIME_TO_SLOW_DOWN",
+      "sleep_score": 79,
+      "recovery_min": 2275,
+      "acute_load": 265,
+      "hrv_week": 43,
+      "ts": "2026-12-22T04:38",
+      "f_sleep": [
+        68,
+        "MODERATE"
+      ],
+      "f_recovery": [
+        39,
+        "POOR"
+      ],
+      "f_acwr": [
+        80,
+        "GOOD"
+      ],
+      "f_stress": [
+        80,
+        "GOOD"
+      ],
+      "f_hrv": [
+        41,
+        "MODERATE"
+      ],
+      "f_sleep_hist": [
+        55,
+        "MODERATE"
+      ]
+    },
+    "ts_phrase": "PRODUCTIVE_5",
+    "acwr_pct": 52,
+    "acwr_status": "OPTIMAL",
+    "load_acute": 265,
+    "load_chronic": 210,
+    "load_chronic_min": 168,
+    "load_chronic_max": 315,
+    "acwr": 1.2,
+    "load_balance": {
+      "low": 0,
+      "low_min": 123,
+      "low_max": 334,
+      "high": 778,
+      "high_min": 264,
+      "high_max": 475,
+      "ana": 0,
+      "ana_min": 0,
+      "ana_max": 211,
+      "fb": "AEROBIC_LOW_SHORTAGE"
+    },
+    "vo2max": 44.3,
+    "endurance": 5219,
+    "endurance_cls": "середній",
+    "hill": 21,
+    "hill_strength": 12,
+    "hill_endurance": 4,
     "race": {
       "5k": 1597,
       "10k": 3484,
@@ -4027,9 +4134,39 @@
     "bmi_target": 21.2,
     "vig_min_avg": 65.6,
     "vig_min_target": 75,
+    "hrv_status": "UNBALANCED",
+    "hrv_week": 43,
+    "hrv_night": 37,
+    "hrv_5min_high": 82,
+    "hrv_base_low": 46,
+    "hrv_base_high": 65,
+    "sleep_score": 79,
+    "sleep_score_q": "FAIR",
+    "sleep_rem_pct": 17,
+    "sleep_rem_q": "FAIR",
+    "sleep_deep_pct": 11,
+    "sleep_deep_q": "FAIR",
+    "sleep_light_pct": 71,
+    "sleep_light_q": "FAIR",
+    "sleep_stress_q": "FAIR",
+    "sleep_restless_q": "EXCELLENT",
+    "sleep_awake_cnt": 0,
+    "sleep_stress": 25,
+    "sleep_hr": 58,
+    "sleep_spo2": 97,
+    "sleep_spo2_low": 85,
+    "sleep_resp": 13,
     "sleep_need_min": 490,
+    "sleep_need_next_min": 490,
+    "breath_disrupt": "NONE",
+    "sleep_align": "IRREGULAR",
+    "sleep_fb": "POSITIVE_LONG_AND_CONTINUOUS",
+    "restless_cnt": 42,
+    "skin_temp_dev": 0.3,
+    "hrv_overnight": 37,
+    "bb_change_sleep": 44,
     "run_impact": 0,
     "run_tolerance": 22054,
-    "_at": "2026-12-21T23:48:34"
+    "_at": "2026-12-22T04:01:05"
   }
 }
