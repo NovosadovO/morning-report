@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-22t18_35_00_286938": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливо: Результати аналізу крові\",     \"text\": \"Олеже, ти отримав результати аналізу крові від medicalgroup@m",
+    "ts": "2026-12-22T18:35:00.286938"
+  },
   "selfact|2026-12-22t18_19_52_518620": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Це може бути важливим для моніторингу йо",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нова вакансія\",     \"text\": \"Знайшов для тебе цікаву вакансію: Operations Transformation Specialist (f/m/d) в Deutsche",
     "ts": "2026-12-22T15:14:42.546144"
-  },
-  "bills|2026-12-22t15_11_53_423417": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-22T15:11:53.423417"
   }
 }
