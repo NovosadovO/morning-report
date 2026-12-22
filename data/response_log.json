@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-09T12:06:38.443893+00:00",
-      "category": "proactive_offer",
-      "question": "Лист чекає на відповідь",
-      "answer": "Відповісти Erik Balla у TikTok",
-      "extra": {
-        "kind": "reply",
-        "date": "2026-10-09"
-      }
-    },
-    {
       "ts": "2026-10-09T13:58:50.181081+00:00",
       "category": "deadline_found",
       "question": "Термін дії словацької віньєтки",
@@ -14755,6 +14745,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-22T21:01:19.752495+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
