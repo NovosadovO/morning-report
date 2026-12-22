@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Сповіщення про оплату пошти PZ",
-      "detail": "Отримано лист від KOOPERATIVA з анонсом оплати страхового полісу.",
-      "module": "selfact",
-      "ts": "2026-12-16T17:04:39"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-22T00:48:32"
+    },
+    {
+      "kind": "notify",
+      "what": "сповіщення про здоров'я: energy_low",
+      "detail": "🔋 Енергія (body battery) за тиждень у середньому 21.6 — нижче за 30, організм виснажений",
+      "module": "healthai",
+      "ts": "2026-12-22T04:01:15"
     }
   ]
 }
