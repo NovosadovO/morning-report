@@ -242,6 +242,16 @@ def _webhook_guard() -> str:
     st["checked_at"] = now.isoformat(timespec="seconds")
     err = str(info.get("last_error_message") or "")
     pending = int(info.get("pending_update_count") or 0)
+    # Діагностика на гілку data: що бачить Telegram і що бачить сам процес
+    st["info"] = {"pending": pending, "error": err[:200],
+                  "error_date": info.get("last_error_date"),
+                  "url_ok": bool(info.get("url")),
+                  "max_conn": info.get("max_connections")}
+    try:
+        import whstats
+        st["proc"] = whstats.snapshot()
+    except Exception:
+        pass
     want = _wh_url()
     cur = str(info.get("url") or "")
     broken = bool(err) or pending > 5 or (want and cur != want)
@@ -264,6 +274,19 @@ def _webhook_guard() -> str:
         K.log(TAG, "setWebhook error: " + str(e))
     st["state"] = "refixed" if ok else "broken"
     st["last_error"] = err[:200]
+    # Черга не тане, а переустановка вебхука не допомагає — процес завис.
+    # Рестарт (не частіше разу на 3 год).
+    restart = False
+    if pending > 5:
+        try:
+            last = datetime.fromisoformat(str(st.get("restarted_at"))[:19])
+            recent = (now.replace(tzinfo=None) - last.replace(tzinfo=None)
+                      ).total_seconds() < 3 * 3600
+        except Exception:
+            recent = False
+        if not recent:
+            restart = True
+            st["restarted_at"] = now.isoformat(timespec="seconds")
     st["fixed_at"] = now.isoformat(timespec="seconds") if ok else \
         st.get("fixed_at")
     K.save(_WH_FILE, st)
@@ -278,7 +301,17 @@ def _webhook_guard() -> str:
         K.send_card(msg, tag=TAG)
     except Exception:
         pass
+    if restart:
+        K.log(TAG, "черга апдейтів не тане (" + str(pending) + ") — рестарт процесу")
+        _restart_process()
     return "webhook"
+
+
+def _restart_process():
+    import os
+    import time
+    time.sleep(5)
+    os._exit(3)
 
 
 def run(force=False) -> int:
