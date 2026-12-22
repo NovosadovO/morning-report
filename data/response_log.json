@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-09T13:58:50.181081+00:00",
-      "category": "deadline_found",
-      "question": "Термін дії словацької віньєтки",
-      "answer": "2026-10-09",
-      "extra": {
-        "kind": "vehicle"
-      }
-    },
-    {
       "ts": "2026-10-09T21:01:22.938382+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14748,6 +14739,12 @@
     },
     {
       "ts": "2026-12-22T21:01:19.752495+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-22T21:01:23.115980+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
