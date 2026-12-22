@@ -1,4 +1,34 @@
 {
+  "action_detect|2026-12-22t04_45_22_016742": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"None\"} ```",
+    "ts": "2026-12-22T04:45:22.016742"
+  },
+  "selfact|2026-12-22t04_31_52_665187": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Ранкова зміна на заводі\",     \"text\": \"Олеже, нагадую, що сьогодні, 22 грудня, у тебе ранкова зміна на завод",
+    "ts": "2026-12-22T04:31:52.665187"
+  },
+  "proactive_actions|2026-12-22t04_31_21_088132": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-22\",     \"time\": \"\",     \"message\": \"Олеже, у тебе непр",
+    "ts": "2026-12-22T04:31:21.088132"
+  },
+  "action_detect|2026-12-22t04_31_10_024847": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Виїзд до Прешова\",   \"action_date\": \"2023-12-26\",   \"action_time\": null,   \"action_summary\": \"Найближч",
+    "ts": "2026-12-22T04:31:10.024847"
+  },
+  "action_detect|2026-12-22t04_31_02_360377": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Ранкова зміна\",   \"action_date\": null,   \"action_time\": \"06:00\",   \"action_summary\": \"Початок ранкової",
+    "ts": "2026-12-22T04:31:02.360377"
+  },
+  "msg_event_soon|2026-12-22t04_30_44_122961": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "✅ Готуємося до ранкової зміни, яка починається о 06:00.  **Що взяти:** *   **Телефон і ключі:** основне, як завжди. *   **Робочі інструменти:** переконайся, що ",
+    "ts": "2026-12-22T04:30:44.122961"
+  },
   "people|2026-12-22t04_27_07_338382": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
@@ -268,50 +298,5 @@
     "topic": "astro_ai/truthfix",
     "gist": "Сьогодні, 21 грудня 2026 року, твоя рання зміна завершилася. Хоча дані Garmin ще не синхронізовані повністю за сьогодні, показники з останнього синхрону (15:20)",
     "ts": "2026-12-21T18:29:16.675771"
-  },
-  "astro_ai|2026-12-21t18_29_06_311444": {
-    "topic": "astro_ai",
-    "gist": "Сатурн, що зараз перебуває в IX домі, у квадраті до натального Сатурна у VI домі, може спричинити відчуття кризи структури у сфері роботи, рутини та здоров'я. Ц",
-    "ts": "2026-12-21T18:29:06.311444"
-  },
-  "gate_truthfix|2026-12-21t18_29_04_652146": {
-    "topic": "gate/truthfix",
-    "gist": "Ринок DeFi демонструє неоднозначні тенденції: за останні 24 години спостерігається помітний приріст.  Сьогодні, 21 грудня 2026 року, твоя рання зміна завершилас",
-    "ts": "2026-12-21T18:29:04.652146"
-  },
-  "gate_truthfix|2026-12-21t18_28_46_862560": {
-    "topic": "gate/truthfix",
-    "gist": "Сьогодні, 21 грудня, ти на ранковій зміні. Твоє тіло сигналізує про перевантаження, хоча зміна вже закінчилася.  За останні 24 години ринок DeFi показав неодноз",
-    "ts": "2026-12-21T18:28:46.862560"
-  },
-  "selfact|2026-12-21t18_25_55_264084": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові. Потрібно ознайомитись.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notif",
-    "ts": "2026-12-21T18:25:55.264084"
-  },
-  "action_detect|2026-12-21t18_22_18_781807": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-21T18:22:18.781807"
-  },
-  "action_detect|2026-12-21t18_15_41_910573": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-21T18:15:41.910573"
-  },
-  "action_detect|2026-12-22t04_31_10_024847": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Виїзд до Прешова\",   \"action_date\": \"2023-12-26\",   \"action_time\": null,   \"action_summary\": \"Найближч",
-    "ts": "2026-12-22T04:31:10.024847"
-  },
-  "action_detect|2026-12-22t04_31_02_360377": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Ранкова зміна\",   \"action_date\": null,   \"action_time\": \"06:00\",   \"action_summary\": \"Початок ранкової",
-    "ts": "2026-12-22T04:31:02.360377"
-  },
-  "msg_event_soon|2026-12-22t04_30_44_122961": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "✅ Готуємося до ранкової зміни, яка починається о 06:00.  **Що взяти:** *   **Телефон і ключі:** основне, як завжди. *   **Робочі інструменти:** переконайся, що ",
-    "ts": "2026-12-22T04:30:44.122961"
   }
 }
