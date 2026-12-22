@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-09T21:04:12.700549+00:00",
-      "category": "event_done",
-      "question": "📅 🍵 Трав'яний чай ✅\nПланувалась до 20:40 — виконано?",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-09T21:04:16.084945+00:00",
       "category": "event_done",
       "question": "📅 🧖 Сауна ❌\nПланувалась до 20:40 — виконано?",
@@ -14748,6 +14742,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-22T21:01:50.712263+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_sauna"
     }
   ]
 }
