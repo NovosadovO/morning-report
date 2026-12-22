@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Нагадую, що сьогодні о 07:30 у тебе автосервіс для LE066BI,",
-      "detail": "КАЛЕНДАР НА 7 ДНІВ: 17.12: 07:30 Автосервіс — LE066BI, VW Golf 7",
-      "module": "selfact",
-      "ts": "2026-12-17T04:35:49"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-17",
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-22T12:28:06"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-22",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-22T12:58:59"
     }
   ]
 }
