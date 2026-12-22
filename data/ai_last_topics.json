@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-22t09_00_29_416284": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це урок про диверсифікацію інвестицій, який пояснює, ",
+    "ts": "2026-12-22T09:00:29.416284"
+  },
+  "bills|2026-12-22t08_58_36_717073": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-22T08:58:36.717073"
+  },
   "selfact|2026-12-22t08_55_01_331857": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -288,15 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-22T04:58:30.149342"
-  },
-  "bills|2026-12-22t04_57_44_427777": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-22T04:57:44.427777"
-  },
-  "selfact|2026-12-22t04_45_33_583560": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Рання зміна\",     \"date\": \"2026-12-22\",     \"time\": \"05:00\",     \"why\": \"Запланована ранкова зміна на заводі.\",",
-    "ts": "2026-12-22T04:45:33.583560"
   }
 }
