@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-08T22:44:15.145733+00:00",
-      "category": "deadline_found",
-      "question": "Garmin Connect+ підписка — скасування",
-      "answer": "2026-11-04",
-      "extra": {
-        "kind": "contract"
-      }
-    },
-    {
       "ts": "2026-10-09T04:36:34.468591+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14780,6 +14771,16 @@
       "extra": {
         "kind": "reminder",
         "date": "2026-12-22"
+      }
+    },
+    {
+      "ts": "2026-12-22T09:01:47.362336+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Підготуватися до пробіжки",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-23"
       }
     }
   ]
