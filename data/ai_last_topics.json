@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-22t17_14_49_719998": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії в Словаччині: \\\"SAP Basis Consultant _1031\\\" в Intelli Owl та \\\"Cybersecurity ",
+    "ts": "2026-12-22T17:14:49.719998"
+  },
+  "bills|2026-12-22t17_11_53_868838": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-22T17:11:53.868838"
+  },
   "openloop_promises|2026-12-22t17_10_40_300611": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-22\",     \"time\": \"\",     \"message\": \"Олеже, є новий лист в",
     "ts": "2026-12-22T15:01:29.911810"
-  },
-  "selfact|2026-12-22t14_57_54_171462": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка\",     \"text\": \"Олеже, нагадую про пробіжку сьогодні о 07:00.\",     \"date\": \"2026-12-23\",     \"time\"",
-    "ts": "2026-12-22T14:57:54.171462"
-  },
-  "deadlines|2026-12-22t14_56_16_054931": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-22T14:56:16.054931"
   }
 }
