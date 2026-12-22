@@ -15,6 +15,17 @@ whstats.end(5)
 assert whstats.snapshot()["inflight"] == {} and whstats.snapshot()["done_n"] == 1
 assert "MainThread" in whstats.dump_threads()
 
+# 1b. повільний апдейт: стек потоку зберігається
+_ev = threading.Event()
+def _slow():
+    whstats.begin(11, "message"); _ev.wait(5); whstats.end(11)
+_t = threading.Thread(target=_slow); _t.start(); time.sleep(0.2)
+whstats.sample_slow(0)
+sl = whstats.snapshot().get("slow")
+assert sl and sl[0]["uid"] == "11" and "_slow" in sl[0]["stack"], sl
+json.dumps(whstats.snapshot())
+_ev.set(); _t.join()
+
 # 2. зависання: завислий апдейт → дамп + рестарт (os._exit підмінено)
 saved = {}
 restarted = []

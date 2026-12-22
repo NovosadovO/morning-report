@@ -199,8 +199,9 @@ def _stuck_guard_loop():
     Так бот не мовчить годинами на команди й кнопки."""
     import whstats
     while True:
-        time.sleep(60)
+        time.sleep(15)
         try:
+            whstats.sample_slow()
             age = whstats.oldest_inflight_age()
             if age < STUCK_AFTER_S:
                 continue

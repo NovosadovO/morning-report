@@ -23,7 +23,8 @@ def note_recv():
 
 def begin(uid, kind):
     with _LOCK:
-        _S["inflight"][str(uid)] = (time.time(), kind)
+        _S["inflight"][str(uid)] = (time.time(), kind,
+                                    threading.get_ident())
 
 
 def end(uid, err=None):
@@ -34,6 +35,25 @@ def end(uid, err=None):
         if err:
             _S["err_n"] += 1
             _S["last_err"] = str(err)[:300]
+
+
+def sample_slow(min_age=25):
+    """Повільний апдейт: зберегти повний стек його потоку (останні 3 зразки)."""
+    now = time.time()
+    frames = sys._current_frames()
+    with _LOCK:
+        items = list(_S["inflight"].items())
+        seen = _S.setdefault("slow_seen", set())
+    for uid, (t0, kind, ident) in items:
+        if now - t0 < min_age or uid in seen or ident not in frames:
+            continue
+        txt = "".join(traceback.format_stack(frames[ident])[-40:])
+        with _LOCK:
+            seen.add(uid)
+            _S.setdefault("slow", []).append(
+                {"uid": uid, "kind": kind, "age_s": round(now - t0),
+                 "stack": txt[-6000:]})
+            _S["slow"] = _S["slow"][-3:]
 
 
 def oldest_inflight_age():
@@ -48,7 +68,8 @@ def snapshot():
     with _LOCK:
         infl = {k: {"age_s": round(now - v[0]), "kind": v[1]}
                 for k, v in _S["inflight"].items()}
-        out = {k: v for k, v in _S.items() if k != "inflight"}
+        out = {k: v for k, v in _S.items()
+               if k not in ("inflight", "slow_seen")}
     out["inflight"] = infl
     out["uptime_s"] = round(now - out.pop("started"))
     for k in ("recv_ts", "done_ts"):
