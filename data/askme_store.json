@@ -7786,5 +7786,30 @@
       "tag": "report"
     },
     "ts": "2026-12-22T15:02:38.683017+00:00"
+  },
+  "512bba26ee": {
+    "key": "q| ešte vám chýbajú darčeky pod stromček",
+    "q": "▫️ 🎁Ešte Vám chýbajú darčeky pod stromček?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Operations Transformation Specialist (f/m/d) в Deutsche — Сповіщення про вакансії Link\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed fo",
+      "tag": "report"
+    },
+    "ts": "2026-12-22T15:16:44.141074+00:00"
   }
 }
