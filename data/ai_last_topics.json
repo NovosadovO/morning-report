@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-22t21_25_51_903593": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
+    "ts": "2026-12-22T21:25:51.903593"
+  },
+  "action_detect|2026-12-22t21_13_28_404021": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-22T21:13:28.404021"
+  },
+  "bills|2026-12-22t21_12_01_853921": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-22T21:12:01.853921"
+  },
+  "email_ai_item|2026-12-22t21_11_41_309472": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист від Reserved інформує про розпродаж до 50% в мобільному додатку та безкоштовну доставку до пункту видачі до 27.12.2026. Предста",
+    "ts": "2026-12-22T21:11:41.309472"
+  },
   "selfact|2026-12-22t21_10_02_849822": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У вас є несплачений рахунок від GASTROMILA, spol. s r.o. на суму 4680.00 EUR (рахунок B2026046).\",     \"why\": \"",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-22T18:16:16.629167"
-  },
-  "gate_truthfix|2026-12-22t18_16_03_561345": {
-    "topic": "gate/truthfix",
-    "gist": "Олеже, ти повернувся з ранньої зміни. Вчора пройшов 17043 кроки, спав 7.2 години. Зважся, але бігти зараз, після такого, мабуть, не варто — краще відпочинь. Кри",
-    "ts": "2026-12-22T18:16:03.561345"
-  },
-  "action_detect|2026-12-22t18_16_02_304987": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-22T18:16:02.304987"
-  },
-  "defi_digest|2026-12-22t18_15_56_801154": {
-    "topic": "defi_digest",
-    "gist": "За останні 24 години на ринку DeFi спостерігається значна волатильність, зокрема помітне падіння таких активів як b14g (-17.3%) та Babylon Protocol (-11.7%), то",
-    "ts": "2026-12-22T18:15:56.801154"
-  },
-  "action_detect|2026-12-22t18_15_51_218788": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-22T18:15:51.218788"
   }
 }
