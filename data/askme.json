@@ -11414,5 +11414,10 @@
     "q": "📝 Хочу записати нотатку:\n\n« Олег придбав 50 одиниць Ticket Restaurant на карті Edenred, »\n\nОлег придбав 50 одиниць Ticket Restaurant на карті Edenred, загальною вартістю 500.00 балів, 10 грудня 2026 року.\n\nПоставити?",
     "kind": "write",
     "asked_at": "2026-12-22T14:26:22"
+  },
+  "q| ešte vám chýbajú darčeky pod stromček": {
+    "q": "▫️ 🎁Ešte Vám chýbajú darčeky pod stromček?",
+    "kind": "confirm",
+    "asked_at": "2026-12-22T15:02:40"
   }
 }
