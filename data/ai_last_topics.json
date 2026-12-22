@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-22t19_12_31_956248": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-22T19:12:31.956248"
+  },
+  "selfact|2026-12-22t19_06_07_270139": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізу крові\",     \"text\": \"Олеже, отримав результати аналізу крові від medicalgroup.sk. В",
+    "ts": "2026-12-22T19:06:07.270139"
+  },
   "healthai|2026-12-22t19_05_28_462325": {
     "topic": "healthai",
     "gist": "⚡ HRV 37.0 мс — це нижче твоїх середніх за останні 7 днів (44.4 мс), що, враховуючи \"дуже нерівний ритм\" сну (±1.62 год), може свідчити про недостатнє відновлен",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-22T15:17:09.321596"
-  },
-  "action_detect|2026-12-22t15_16_58_471342": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-22T15:16:58.471342"
-  },
-  "action_detect|2026-12-22t15_16_47_949848": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Рання зміна\", \"action_date\": \"2026-12-22\", \"action_time\": \"06:00\", \"action_summary\": \"Початок ранкової зміни 22.12.",
-    "ts": "2026-12-22T15:16:47.949848"
   }
 }
