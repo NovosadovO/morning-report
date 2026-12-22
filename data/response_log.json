@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-08T22:36:41.060491+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Запланувати сауну",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-09"
-      }
-    },
-    {
       "ts": "2026-10-08T22:36:46.261398+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14780,6 +14770,17 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "pm_skip_26de74edd5"
+    },
+    {
+      "ts": "2026-12-22T07:56:04.387272+00:00",
+      "category": "calendar_button",
+      "question": "26.07",
+      "answer": "remembered",
+      "extra": {
+        "stage": "t3d",
+        "when": "07:00–21:00",
+        "note": null
+      }
     }
   ]
 }
