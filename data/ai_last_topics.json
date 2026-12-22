@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-22t08_55_01_331857": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Отримано сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-22T08:55:01.331857"
+  },
   "selfact|2026-12-22t08_38_57_680447": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medicalgroup\",     \"text\": \"Олеже, отримав від Medicalgroup результати твоїх аналізів крові. Варто з",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Рання зміна\",     \"date\": \"2026-12-22\",     \"time\": \"05:00\",     \"why\": \"Запланована ранкова зміна на заводі.\",",
     "ts": "2026-12-22T04:45:33.583560"
-  },
-  "action_detect|2026-12-22t04_45_22_016742": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"None\"} ```",
-    "ts": "2026-12-22T04:45:22.016742"
   }
 }
