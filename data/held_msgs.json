@@ -71,6 +71,12 @@
       "kind": "MSG_FORESIGHT_CRYPTO",
       "text": "🟢▲ BTC +7.5% за 24г\n\nЗараз: 48298.54 $\n24г тому: 44923.71 $\n\n📊 Джерело: DefiLlama (coins.llama.fi)",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-23T00:29:52.110647",
+      "kind": "watchdog",
+      "text": "🔌 <b>Вебхук впав — я його підняв</b>\n\nTelegram не міг доставляти повідомлення\n\n✅ Вебхук перевстановлено — бот знову чує тебе.",
+      "keyboard": null
     }
   ]
 }
