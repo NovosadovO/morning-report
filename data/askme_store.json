@@ -7761,5 +7761,30 @@
       "kind": "note"
     },
     "ts": "2026-12-22T14:26:18.749753+00:00"
+  },
+  "247232bed5": {
+    "key": "q| ešte vám chýbajú darčeky pod stromček",
+    "q": "▫️ 🎁Ešte Vám chýbajú darčeky pod stromček?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ JPMo",
+      "tag": "report"
+    },
+    "ts": "2026-12-22T15:02:38.683017+00:00"
   }
 }
