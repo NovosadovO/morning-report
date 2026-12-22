@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-08T21:06:49.074683+00:00",
-      "category": "proactive_offer",
-      "question": "Лист чекає на відповідь",
-      "answer": "Підключити Garmin Connect",
-      "extra": {
-        "kind": "reply",
-        "date": "2026-10-09"
-      }
-    },
-    {
       "ts": "2026-10-08T21:37:19.888182+00:00",
       "category": "bill_found",
       "question": "Garmin Connect+",
@@ -14791,6 +14781,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_spray"
+    },
+    {
+      "ts": "2026-12-22T07:54:39.328103+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
