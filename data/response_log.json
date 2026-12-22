@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-09T21:04:19.811526+00:00",
-      "category": "event_done",
-      "question": "📅 🏃 Біг ✅\nПланувалась до 20:40 — виконано?",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-09T21:04:22.257025+00:00",
       "category": "event_done",
       "question": "📅 💈 Спрей для волосся ❌\nПланувалась до 20:40 — виконано?",
@@ -14748,6 +14742,15 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-22T21:50:40.990137+00:00",
+      "category": "mood",
+      "question": "Оцінка настрою",
+      "answer": "😊 Добре",
+      "extra": {
+        "score": 4
+      }
     }
   ]
 }
