@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-22t19_21_13_223256": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
+    "ts": "2026-12-22T19:21:13.223256"
+  },
+  "calendar|2026-12-22t19_12_50_734172": {
+    "topic": "calendar",
+    "gist": "Сьогодні чудовий день для тебе, Олеже – повна свобода від робочих завдань та планів! 🎉 Це чудова можливість приділити час тому, що справді важливо для твоїх ціл",
+    "ts": "2026-12-22T19:12:50.734172"
+  },
   "bills|2026-12-22t19_12_31_956248": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового ст",
     "ts": "2026-12-22T15:29:19.382271"
-  },
-  "action_detect|2026-12-22t15_17_20_293789": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-22T15:17:20.293789"
-  },
-  "action_detect|2026-12-22t15_17_09_321596": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-22T15:17:09.321596"
   }
 }
