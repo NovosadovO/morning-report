@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-22t21_30_46_668768": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це підсумок дня Олега, який включає інформацію про йо",
+    "ts": "2026-12-22T21:30:46.668768"
+  },
   "selfact|2026-12-22t21_25_51_903593": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-22T18:16:27.649146"
-  },
-  "action_detect|2026-12-22t18_16_16_629167": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-22T18:16:16.629167"
   }
 }
