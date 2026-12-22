@@ -298,5 +298,20 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-21T18:15:41.910573"
+  },
+  "action_detect|2026-12-22t04_31_10_024847": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Виїзд до Прешова\",   \"action_date\": \"2023-12-26\",   \"action_time\": null,   \"action_summary\": \"Найближч",
+    "ts": "2026-12-22T04:31:10.024847"
+  },
+  "action_detect|2026-12-22t04_31_02_360377": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Ранкова зміна\",   \"action_date\": null,   \"action_time\": \"06:00\",   \"action_summary\": \"Початок ранкової",
+    "ts": "2026-12-22T04:31:02.360377"
+  },
+  "msg_event_soon|2026-12-22t04_30_44_122961": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "✅ Готуємося до ранкової зміни, яка починається о 06:00.  **Що взяти:** *   **Телефон і ключі:** основне, як завжди. *   **Робочі інструменти:** переконайся, що ",
+    "ts": "2026-12-22T04:30:44.122961"
   }
 }
