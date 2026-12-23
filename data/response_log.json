@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T06:00:19.261066+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Оновити дані про вагу",
-      "extra": {
-        "kind": "note",
-        "date": "2026-10-10"
-      }
-    },
-    {
       "ts": "2026-10-10T06:00:23.641571+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14720,6 +14710,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-23T21:28:52.332756+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
