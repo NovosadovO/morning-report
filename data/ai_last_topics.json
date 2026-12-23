@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-23t07_41_11_037468": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"event\",     \"title\": \"Зміна на заводі\",     \"text\": \"Заводська зміна\",     \"date\": \"2026-12-26\",     \"time\": \"06:00\",     \"why\": \"Календар на",
+    "ts": "2026-12-23T07:41:11.037468"
+  },
   "proactive_actions|2026-12-23t07_31_32_940024": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити лист від Minebea Benefity\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, є не",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-22T21:03:50.025862"
-  },
-  "action_detect|2026-12-22t21_03_39_037990": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Мітинг із Марошом\", \"action_date\": \"2023-12-26\", \"action_time\": \"11:00\", \"action_summary\": \"Заплановано мітинг із М",
-    "ts": "2026-12-22T21:03:39.037990"
   }
 }
