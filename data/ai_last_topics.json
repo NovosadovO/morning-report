@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-23t04_01_11_742236": {
+    "topic": "healthai",
+    "gist": "Вага 85.7 кг, що на 10.7 кг перевищує цільову вагу 75 кг, була зафіксована 21 грудня. Сон тривалістю 7.2 години, виміряний 22 грудня, показує зростаючий тренд (",
+    "ts": "2026-12-23T04:01:11.742236"
+  },
   "action_detect|2026-12-22t21_50_45_643713": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить аналіз настрою та нагадування",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Medical Group\",     \"text\": \"Прийшов лист від medicalgroup@medicalgroup.sk з результатами ан",
     "ts": "2026-12-22T18:50:29.611797"
-  },
-  "openloop_promises|2026-12-22t18_41_24_842519": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-22T18:41:24.842519"
   }
 }
