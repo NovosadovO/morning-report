@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T00:00:15.703791+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Ознайомитись з новинами Avalanche",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-10"
-      }
-    },
-    {
       "ts": "2026-10-10T01:30:16.301100+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14744,6 +14734,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-23T14:00:51.096301+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
