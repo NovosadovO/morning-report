@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T04:30:12.223168+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-10"
-      }
-    },
-    {
       "ts": "2026-10-10T05:10:54.628151+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14728,6 +14718,12 @@
         "kind": "reminder",
         "date": "2026-12-23"
       }
+    },
+    {
+      "ts": "2026-12-23T18:21:50.601203+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "gx_later_40d3bc1d02"
     }
   ]
 }
