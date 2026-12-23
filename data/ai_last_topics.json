@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-23t20_25_50_557423": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Прийшло сповіщення від KOOPERATIVA щодо обов'язкового страху",
+    "ts": "2026-12-23T20:25:50.557423"
+  },
   "selfact|2026-12-23t20_09_46_952201": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Результати аналізу крові\",     \"text\": \"Олеже, надійшли результати аналізу крові від medicalgroup@medicalgroup",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування (Garmin Coach)\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе заплановане тренування за планом Gar",
     "ts": "2026-12-23T16:01:02.373535"
-  },
-  "openloop_promises|2026-12-23t15_54_27_878428": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-23T15:54:27.878428"
   }
 }
