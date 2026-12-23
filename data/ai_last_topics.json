@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-23t21_35_43_935061": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют, зокрема активності альткоїн",
+    "ts": "2026-12-23T21:35:43.935061"
+  },
+  "msg_crypto_move|2026-12-23t21_35_33_793439": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "💹 Ринок криптовалют демонструє помітну активність, особливо серед альткоїнів, де спостерігаються значні стрибки цін. Особливо виділяються HYPE (+6.5%), ZEC (+19",
+    "ts": "2026-12-23T21:35:33.793439"
+  },
+  "action_detect|2026-12-23t21_32_11_866062": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Стабільно — і це вже добре.\"} ```",
+    "ts": "2026-12-23T21:32:11.866062"
+  },
   "action_detect|2026-12-23t21_31_34_282473": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Ремонт машини та пробіжка\",   \"action_date\": \"2023-12-24\",   \"action_time\": \"08:00\",   \"action_summary",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-23T18:02:46.830654"
-  },
-  "action_detect|2026-12-23t18_02_35_884728": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-23T18:02:35.884728"
-  },
-  "astro_ai_truthfix|2026-12-23t18_02_16_343009": {
-    "topic": "astro_ai/truthfix",
-    "gist": "Сьогодні, 23 грудня 2026 року, твоя вага становить 84.8 кг, що на 9.8 кг перевищує цільову позначку 75 кг. HRV за ніч — 48 мс. Транзитний Місяць у кон'юнкції з ",
-    "ts": "2026-12-23T18:02:16.343009"
-  },
-  "astro_ai|2026-12-23t18_02_05_395639": {
-    "topic": "astro_ai",
-    "gist": "Сьогоднішній день, 23 грудня 2026 року, розпочався з показника HRV 48 мс, що є нормою для тебе, але твоя вага 84.8 кг все ще на 9.8 кг вища за цільову 75 кг. Це",
-    "ts": "2026-12-23T18:02:05.395639"
   }
 }
