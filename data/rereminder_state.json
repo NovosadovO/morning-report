@@ -1,4 +1,27 @@
 {
-  "items": {},
+  "items": {
+    "evdone:done_pf7oquas0aopfn26pqsns3d0g8_2026-12-23": {
+      "text": "📅 <b>🏃 Тренування (Garmin Coach)</b>\nПланувалась до 19:00 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_pf7oquas0aopfn26pqsns3d0g8_2026-12-23"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_pf7oquas0aopfn26pqsns3d0g8_2026-12-23"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_pf7oquas0aopfn26pqsns3d0g8_2026-12-23"
+          }
+        ]
+      ],
+      "t0": 1798052468,
+      "last": 1798052468,
+      "n": 0
+    }
+  },
   "last_any": 1797591078
 }
