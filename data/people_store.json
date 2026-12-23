@@ -208,20 +208,5 @@
     "relation": "робота",
     "silence": 9,
     "ts": "2026-12-19T16:49:55.337167+00:00"
-  },
-  "81609ca4c5": {
-    "email": "parking@bud.hu",
-    "name": "Parkoló Üzemeltetés",
-    "topics": [
-      "зміна часу заїзду",
-      "парковка"
-    ],
-    "next_step": "Написати Parkoló Üzemeltetés з питанням щодо зміни часу заїзду на парковку.",
-    "open_question": "",
-    "my_promises": [],
-    "their_promises": [],
-    "relation": "сервіс",
-    "silence": 136,
-    "ts": "2026-12-24T00:25:07.918030+00:00"
   }
 }
