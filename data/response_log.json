@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T05:10:54.628151+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_shower"
-    },
-    {
       "ts": "2026-10-10T05:12:10.942188+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
@@ -14724,6 +14718,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "gx_later_40d3bc1d02"
+    },
+    {
+      "ts": "2026-12-23T21:28:38.853007+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
