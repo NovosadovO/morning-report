@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T01:30:22.675679+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити нові оголошення про квартири",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-11"
-      }
-    },
-    {
       "ts": "2026-10-10T01:30:28.885697+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14733,6 +14723,12 @@
     },
     {
       "ts": "2026-12-23T14:00:58.908090+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2026-12-23T14:01:01.484096+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
