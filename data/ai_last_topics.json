@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-23t08_19_38_023613": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-23T08:19:38.023613"
+  },
   "selfact|2026-12-23t08_12_42_018848": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку авто\",     \"text\": \"Нагадую, що 4 листопада тобі потрібно перевірити стан стр",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-22T21:13:28.404021"
-  },
-  "bills|2026-12-22t21_12_01_853921": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-22T21:12:01.853921"
   }
 }
