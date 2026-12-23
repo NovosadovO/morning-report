@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-12-23t21_01_49_032012": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, в тебе є непрочитаний",
+    "ts": "2026-12-23T21:01:49.032012"
+  },
+  "action_detect|2026-12-23t21_00_34_635879": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-23T21:00:34.635879"
+  },
   "selfact|2026-12-23t20_57_13_549315": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування Garmin Coach\",     \"text\": \"Олеже, нагадую про заплановане тренування за програмою Garmin Coach с",
     "ts": "2026-12-23T16:31:40.494755"
-  },
-  "action_detect|2026-12-23t16_31_27_615477": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Тренування за планом Garmin Coach\",   \"action_date\": null,   \"action_time\": null,   \"action_summary\": ",
-    "ts": "2026-12-23T16:31:27.615477"
-  },
-  "msg_event_soon|2026-12-23t16_31_07_321152": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "🏃🏻‍♂️ **Через 1.5 години — твоє тренування за планом Garmin Coach.**  **Що взяти:** *   Спортивний одяг та взуття. *   Пляшку з водою. *   Телефон/годинник для ",
-    "ts": "2026-12-23T16:31:07.321152"
   }
 }
