@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T05:12:22.247833+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_258ba9dd88"
-    },
-    {
       "ts": "2026-10-10T06:00:14.804419+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14724,6 +14718,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_water"
+    },
+    {
+      "ts": "2026-12-23T21:28:44.701221+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_sauna"
     }
   ]
 }
