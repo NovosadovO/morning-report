@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:07:12.342754+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_skip_382d69a321"
-    },
-    {
       "ts": "2026-10-10T08:07:12.343156+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14712,6 +14706,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-23T21:29:17.622074+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_spray"
     }
   ]
 }
