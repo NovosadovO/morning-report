@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-23t11_20_27_582247": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-23T11:20:27.582247"
+  },
+  "email_ai_item|2026-12-23t11_14_26_147691": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це сповіщення від LinkedIn про дві вакансії: \\\"Customer Support Associate (Full-time, Remote)\\\" в компанії Wolt (місто Košice) та \\\"Customer Fa",
+    "ts": "2026-12-23T11:14:26.147691"
+  },
+  "bills|2026-12-23t11_12_33_633113": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-23T11:12:33.633113"
+  },
   "action_detect|2026-12-23t11_12_04_093405": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про зважування та ",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення про оплату страхового полісу PZ 6641172176 для а",
     "ts": "2026-12-23T07:57:23.969764"
-  },
-  "selfact|2026-12-23t07_41_11_037468": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"event\",     \"title\": \"Зміна на заводі\",     \"text\": \"Заводська зміна\",     \"date\": \"2026-12-26\",     \"time\": \"06:00\",     \"why\": \"Календар на",
-    "ts": "2026-12-23T07:41:11.037468"
-  },
-  "proactive_actions|2026-12-23t07_31_32_940024": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити лист від Minebea Benefity\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, є не",
-    "ts": "2026-12-23T07:31:32.940024"
-  },
-  "selfact|2026-12-23t07_24_55_243654": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",     \"text\": \"Потрібно о",
-    "ts": "2026-12-23T07:24:55.243654"
   }
 }
