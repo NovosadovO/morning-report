@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:07:21.264305+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_b8ae957969"
-    },
-    {
       "ts": "2026-10-10T08:07:23.727946+00:00",
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
@@ -14712,6 +14706,15 @@
       "category": "event_done",
       "question": "⏰ Ти пропустив відмітити:\n\n📅 🏃 Тренування (Garmin Coach)\nПланувалась до 19:00 — виконано?",
       "answer": "no"
+    },
+    {
+      "ts": "2026-12-23T21:32:11.326422+00:00",
+      "category": "mood",
+      "question": "Оцінка настрою",
+      "answer": "😐 Нормально",
+      "extra": {
+        "score": 3
+      }
     }
   ]
 }
