@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-23t06_48_40_643178": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-23T06:48:40.643178"
+  },
   "selfact|2026-12-23t06_37_28_876623": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"event\",     \"title\": \"Зміна на заводі\",     \"text\": \"Наступна зміна на заводі о 06:00.\",     \"date\": \"2026-12-26\",     \"time\": \"06:00\",     \"",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-22T20:58:24.535110"
-  },
-  "deadlines|2026-12-22t20_56_24_718686": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-22T20:56:24.718686"
   }
 }
