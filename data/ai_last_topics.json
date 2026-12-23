@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-23t08_56_42_390622": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-23T08:56:42.390622"
+  },
   "selfact|2026-12-23t08_44_06_606695": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Результати аналізів крові\",     \"text\": \"Олеже, надійшли результати твоїх аналізів крові. Можеш переглянути їх у листі",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить аналіз настрою та нагадування",
     "ts": "2026-12-22T21:50:45.643713"
-  },
-  "openloop_promises|2026-12-22t21_42_32_871499": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-22T21:42:32.871499"
   }
 }
