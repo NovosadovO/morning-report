@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T05:12:10.942188+00:00",
-      "category": "confirm",
-      "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
-      "answer": "yes"
-    },
-    {
-      "ts": "2026-10-10T05:12:22.247409+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_skip_117215541d"
-    },
-    {
       "ts": "2026-10-10T05:12:22.247833+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14724,6 +14712,18 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-23T21:28:41.235965+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_tea"
+    },
+    {
+      "ts": "2026-12-23T21:28:43.450768+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_water"
     }
   ]
 }
