@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-09T21:44:50.461391+00:00",
-      "category": "bill_found",
-      "question": "Garmin",
-      "answer": "8.99 EUR",
-      "extra": {
-        "due": "2026-11-05"
-      }
-    },
-    {
       "ts": "2026-10-10T00:00:11.038964+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14751,6 +14742,12 @@
       "category": "confirm",
       "question": "calrem_skip: Перегляд фінансових витрат",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-23T10:47:33.165663+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_20fb08429f"
     }
   ]
 }
