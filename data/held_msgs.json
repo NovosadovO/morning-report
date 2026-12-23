@@ -44,6 +44,45 @@
           ]
         ]
       }
+    },
+    {
+      "ts": "2026-12-23T23:14:08.569158",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Operations Assistant в Remote Leverage»\n\n<i>«Сповіщення про вакансії в Slovakia            \r\nOperations Assistant\r\nRemote Leverage\r\nEuropean Union\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4504014711/?trackingId=vHA%2FjDvs3mKFfNRpdtZG3g%3D%3D&amp;refId=uGGEEkX6fTLSzHgnC6E9zw%3D%3D&amp;lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_d...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_88690"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_88690"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_88690"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_88690"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_88690"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_88690"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
