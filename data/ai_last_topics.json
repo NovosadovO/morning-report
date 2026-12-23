@@ -1,4 +1,14 @@
 {
+  "gate_truthfix|2026-12-23t09_57_09_325607": {
+    "topic": "gate/truthfix",
+    "gist": "Привіт, Олег!  Твій HRV становить 37.0 мс, що нижче за середній показник за 7 днів (48.2 уд/хв).  Дані про сон відсутні, Garmin ще не синхронізував дані за цей ",
+    "ts": "2026-12-23T09:57:09.325607"
+  },
+  "openloop_promises|2026-12-23t09_50_21_637284": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-23T09:50:21.637284"
+  },
   "selfact|2026-12-23t09_46_29_541984": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Отримав від тебе лист із результатами аналізу крові від medicalgroup@medicalgroup.sk. Хочеш, щоб ",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Мітинг із Марошом\",     \"text\": \"Мітинг із Марошом у Прешові.\",     \"date\": \"2026-12-26\",     \"time\": \"10:00\", ",
     "ts": "2026-12-23T06:06:11.925331"
-  },
-  "action_detect|2026-12-23t06_02_04_335941": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-23T06:02:04.335941"
-  },
-  "action_detect|2026-12-23t06_01_53_214664": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг, астрологію та спог",
-    "ts": "2026-12-23T06:01:53.214664"
   }
 }
