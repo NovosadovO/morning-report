@@ -274,6 +274,12 @@ def _webhook_guard() -> str:
         K.log(TAG, "setWebhook error: " + str(e))
     st["state"] = "refixed" if ok else "broken"
     st["last_error"] = err[:200]
+    # Що саме було «зламано» — щоб причину було видно з даних, а не вгадувати
+    ev = list(st.get("events") or [])[-9:]
+    ev.append({"at": now.isoformat(timespec="seconds"), "cur_url": cur,
+               "want_url": want, "pending": pending, "err": err[:200],
+               "err_date": info.get("last_error_date"), "fixed": ok})
+    st["events"] = ev
     # Черга не тане, а переустановка вебхука не допомагає — процес завис.
     # Рестарт (не частіше разу на 3 год).
     restart = False
@@ -297,10 +303,14 @@ def _webhook_guard() -> str:
            "\n\n" + ("✅ Вебхук перевстановлено — бот знову чує тебе."
                      if ok else
                      "❌ Перевстановити не вдалось — потрібна ручна дія."))
-    try:
-        K.send_card(msg, tag=TAG)
-    except Exception:
-        pass
+    # Олег просив не спамити: якщо вебхук успішно перевстановлено — мовчимо
+    # (подія лишається в watchdog_webhook.json → events). Пишемо лише коли
+    # перевстановити НЕ вдалось і потрібна ручна дія.
+    if not ok:
+        try:
+            K.send_card(msg, tag=TAG)
+        except Exception:
+            pass
     if restart:
         K.log(TAG, "черга апдейтів не тане (" + str(pending) + ") — рестарт процесу")
         _restart_process()
