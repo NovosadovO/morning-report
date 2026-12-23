@@ -1,4 +1,9 @@
 {
+  "openloop_promises|2026-12-23t15_54_27_878428": {
+    "topic": "openloop_promises",
+    "gist": "[]",
+    "ts": "2026-12-23T15:54:27.878428"
+  },
   "email_ai_item|2026-12-23t15_50_08_006139": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це інформаційний лист від LinkedIn про групу \\\"AI Innovators Network for Artificial Intelligence, ChatGPT, Claude, Gemini, Perplexity & Copilot",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-23T12:01:40.871608"
-  },
-  "proactive_actions|2026-12-23t12_01_34_700213": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, в тебе є ",
-    "ts": "2026-12-23T12:01:34.700213"
   }
 }
