@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T06:00:23.641571+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Запланувати сауну",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-10"
-      }
-    },
-    {
       "ts": "2026-10-10T08:06:51.324694+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
@@ -14713,6 +14703,12 @@
     },
     {
       "ts": "2026-12-23T21:28:52.332756+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-23T21:28:54.905915+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
