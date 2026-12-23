@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-23t21_43_16_807417": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Привіт, Олеже! Нагадую, що тобі потрібно перевірити стан страх",
+    "ts": "2026-12-23T21:43:16.807417"
+  },
   "action_detect|2026-12-23t21_35_43_935061": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют, зокрема активності альткоїн",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-23T18:02:58.029455"
-  },
-  "action_detect|2026-12-23t18_02_46_830654": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-23T18:02:46.830654"
   }
 }
