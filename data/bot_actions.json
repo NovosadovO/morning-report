@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-18",
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-18T05:30:11"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-18",
-      "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-18T06:00:11"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-23T16:30:58"
+    },
+    {
+      "kind": "notify",
+      "what": "Послуги від GASTROMILA",
+      "detail": "У розділі 'НЕОПЛАЧЕНІ РАХУНКИ' є запис про GASTROMILA, spol. s r.o. з сумою 4680.00 EUR, але він позначений як 'paid: true'. Це може бути розбіжність або вимагати уточнення.",
+      "module": "selfact",
+      "ts": "2026-12-23T16:31:45"
     }
   ]
 }
