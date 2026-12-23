@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-23t17_17_53_410544": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування (Garmin Coach)\",     \"text\": \"Олеже, час для твого тренування за планом Garmin Coach.\",     \"date",
+    "ts": "2026-12-23T17:17:53.410544"
+  },
+  "email_ai_item|2026-12-23t17_14_13_611686": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансії від UNIQA CZ та Canonical у Братиславі. Вакансії стосуються посад Obchodný manažér (m/ž) та P",
+    "ts": "2026-12-23T17:14:13.611686"
+  },
   "bills|2026-12-23t17_12_46_073957": {
     "topic": "bills",
     "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Сповіщення про оплату",
@@ -288,15 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: IT System Operator з SAP Basis Фокусом у компанії itesys AG та Customer Support Associate у компанії ",
     "ts": "2026-12-23T13:14:14.590202"
-  },
-  "bills|2026-12-23t13_12_39_313365": {
-    "topic": "bills",
-    "gist": "[{\"uid\":\"85062\",\"vendor\":\"KOOPERATIVA\",\"amount\":\"\",\"currency\":\"\",\"invoice_no\":\"6641172176\",\"due\":\"\",\"already_paid\":false,\"auto_charge\":false,\"note\":\"Повідомленн",
-    "ts": "2026-12-23T13:12:39.313365"
-  },
-  "selfact|2026-12-23t13_08_48_761209": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Підготуватися до тренування\",     \"text\": \"Олеже, твоє тренування Garmin Coach розпочнеться через 52 хвилини",
-    "ts": "2026-12-23T13:08:48.761209"
   }
 }
