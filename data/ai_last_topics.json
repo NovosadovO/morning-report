@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-23t07_57_23_969764": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення про оплату страхового полісу PZ 6641172176 для а",
+    "ts": "2026-12-23T07:57:23.969764"
+  },
   "selfact|2026-12-23t07_41_11_037468": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"event\",     \"title\": \"Зміна на заводі\",     \"text\": \"Заводська зміна\",     \"date\": \"2026-12-26\",     \"time\": \"06:00\",     \"why\": \"Календар на",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-22T21:04:00.971564"
-  },
-  "action_detect|2026-12-22t21_03_50_025862": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-22T21:03:50.025862"
   }
 }
