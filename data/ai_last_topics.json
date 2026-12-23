@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-23t15_50_08_006139": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це інформаційний лист від LinkedIn про групу \\\"AI Innovators Network for Artificial Intelligence, ChatGPT, Claude, Gemini, Perplexity & Copilot",
+    "ts": "2026-12-23T15:50:08.006139"
+  },
   "selfact|2026-12-23t15_45_47_450827": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Тренування Garmin Coach\",     \"text\": \"Олеже, нагадую про тренування за планом Garmin Coach сьогодні о 17:00.\",     ",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, в тебе є ",
     "ts": "2026-12-23T12:01:34.700213"
-  },
-  "action_detect|2026-12-23t12_01_29_668464": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-23T12:01:29.668464"
   }
 }
