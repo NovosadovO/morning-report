@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-23t09_30_17_001178": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про пробіжки та особисті",
+    "ts": "2026-12-23T09:30:17.001178"
+  },
   "selfact|2026-12-23t09_15_47_224439": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"86174",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш лист від Medicalgroup з результатами аналізу крові. Варто переглянути.\",     \"mail_uid\": \"86174\"   },   { ",
     "ts": "2026-12-23T05:34:10.750841"
-  },
-  "selfact|2026-12-23t05_18_47_810526": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Отримано листа з результатами аналізу крові. Варто переглянути.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\"",
-    "ts": "2026-12-23T05:18:47.810526"
   }
 }
