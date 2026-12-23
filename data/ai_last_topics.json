@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-23t10_31_42_549810": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є не",
+    "ts": "2026-12-23T10:31:42.549810"
+  },
   "selfact|2026-12-23t10_16_51_096412": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто його переглянути.\",  ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові. Перегляньте їх.\",     \"mail_uid\": \"86174\",     \"why\": \"Отримано лист з р",
     "ts": "2026-12-23T06:53:39.074834"
-  },
-  "openloop_promises|2026-12-23t06_48_40_643178": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-23T06:48:40.643178"
   }
 }
