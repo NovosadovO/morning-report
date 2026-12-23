@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:06:51.324694+00:00",
-      "category": "confirm",
-      "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-10T08:06:58.578738+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: 📝 Пропоную занотувати",
@@ -14712,6 +14706,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-23T21:29:05.638109+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_water"
     }
   ]
 }
