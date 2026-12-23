@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-23t07_31_32_940024": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити лист від Minebea Benefity\",     \"date\": \"2026-12-23\",     \"time\": \"\",     \"message\": \"Олеже, є не",
+    "ts": "2026-12-23T07:31:32.940024"
+  },
   "selfact|2026-12-23t07_24_55_243654": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",     \"text\": \"Потрібно о",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Мітинг із Марошом\", \"action_date\": \"2023-12-26\", \"action_time\": \"11:00\", \"action_summary\": \"Заплановано мітинг із М",
     "ts": "2026-12-22T21:03:39.037990"
-  },
-  "action_detect|2026-12-22t21_03_28_061136": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": \"2023-12-23\",   \"action_time\": \"08:00\",   \"action_summary\": \"Запланувати п",
-    "ts": "2026-12-22T21:03:28.061136"
   }
 }
