@@ -2911,5 +2911,18 @@
     "source": "qwatch_auto",
     "saved_at": "2026-12-23 23:59",
     "weight_kg": 84.8
+  },
+  "2026-12-24": {
+    "steps": 20,
+    "hr_min": 42,
+    "hr_max": 74,
+    "hr_avg": 44,
+    "spo2": 98,
+    "body_battery": 84,
+    "stress": 14,
+    "date": "2026-12-24",
+    "device_sync_at": "2026-12-24 05:16",
+    "source": "qwatch_auto",
+    "saved_at": "2026-12-24 05:22"
   }
 }
