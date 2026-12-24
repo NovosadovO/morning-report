@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Добрий ранок, Олеже! Сьогодні, 19 грудня, у тебе вільний ден",
-      "detail": "Поточна дата 19.12.2026, а наступні зміни заплановані на 21.12 та 22.12. Сьогодні Олег вдома, тож можна нагадати про майбутні зміни.",
-      "module": "selfact",
-      "ts": "2026-12-19T03:43:38"
-    },
-    {
-      "kind": "notify",
       "what": "сповіщення про здоров'я: energy_low",
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 21.6 — нижче за 30, організм виснажений",
       "module": "healthai",
@@ -2799,6 +2792,13 @@
       "detail": "Термін дії знижки на проживання в Ждіарі вже минув (30.12).",
       "module": "selfact",
       "ts": "2026-12-24T14:48:52"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-24",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-24T15:01:10"
     }
   ]
 }
