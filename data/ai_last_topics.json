@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-24t16_21_48_374562": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нагадування про знижку на проживання в Ждіарі\",     \"text\": \"Олеже, сьогодні останній день, коли діє знижка 10% на п",
+    "ts": "2026-12-24T16:21:48.374562"
+  },
   "action_detect|2026-12-24t16_12_36_683459": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про акції GAVA та нагаду",
@@ -293,10 +298,5 @@
     "topic": "healthai",
     "gist": "💪 Енергія (body battery) сьогодні висока — 93.0, що значно краще за середнє за 7 днів (33.4), і це, ймовірно, пов'язано з довгим сном, який поки що становить 10",
     "ts": "2026-12-24T12:05:49.259695"
-  },
-  "action_detect|2026-12-24t12_02_01_497422": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-24T12:02:01.497422"
   }
 }
