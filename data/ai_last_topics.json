@@ -1,4 +1,29 @@
 {
+  "healthai|2026-12-24t12_05_49_259695": {
+    "topic": "healthai",
+    "gist": "💪 Енергія (body battery) сьогодні висока — 93.0, що значно краще за середнє за 7 днів (33.4), і це, ймовірно, пов'язано з довгим сном, який поки що становить 10",
+    "ts": "2026-12-24T12:05:49.259695"
+  },
+  "action_detect|2026-12-24t12_02_01_497422": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-24T12:02:01.497422"
+  },
+  "proactive_actions|2026-12-24t12_01_52_378894": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-24\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є не",
+    "ts": "2026-12-24T12:01:52.378894"
+  },
+  "action_detect|2026-12-24t12_01_50_188024": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-24T12:01:50.188024"
+  },
+  "action_detect|2026-12-24t12_01_39_192226": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-24T12:01:39.192226"
+  },
   "selfact|2026-12-24t11_56_35_180180": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нагадування про знижку в Ждіарі\",     \"text\": \"Олеже, нагадую, що сьогодні, 30 грудня, закінчується термін д",
@@ -273,35 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-24T09:03:05.381676"
-  },
-  "action_detect|2026-12-24t09_02_54_306629": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T09:02:54.306629"
-  },
-  "action_detect|2026-12-24t09_02_43_592773": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": \"2023-12-24\",   \"action_time\": \"18:00\",   \"action_summary\": \"Запланувати п",
-    "ts": "2026-12-24T09:02:43.592773"
-  },
-  "briefing|2026-12-24t09_02_34_224119": {
-    "topic": "briefing",
-    "gist": "🧭 **Твоя вага потребує уваги.** На сьогодні вона становить 84.8 кг, що на 9.8 кг більше за твою ціль у 75 кг. 🎯 **Дії:** *   **Перевір споживання води:** Garmin",
-    "ts": "2026-12-24T09:02:34.224119"
-  },
-  "themes_ai|2026-12-24t09_02_29_849072": {
-    "topic": "themes_ai",
-    "gist": "Вага 84.8 кг, що на 9.8 кг більше за ціль 75 кг. Останні 5 вимірів показують зростання ваги на 0.2 кг. 💰 Фінанси: підписки коштують 69.82€ на місяць. 🏃 Біг: ост",
-    "ts": "2026-12-24T09:02:29.849072"
-  },
-  "gate_truthfix|2026-12-24t09_02_27_376077": {
-    "topic": "gate/truthfix",
-    "gist": "Вага 84.8 кг, що на 9.8 кг більше за ціль 75 кг. Останні 5 вимірів показують зростання ваги на 0.2 кг.  💰 Фінанси: підписки коштують 69.82€ на місяць.  🏃 Біг: о",
-    "ts": "2026-12-24T09:02:27.376077"
-  },
-  "action_detect|2026-12-24t12_01_39_192226": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T12:01:39.192226"
   }
 }
