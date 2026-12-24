@@ -298,5 +298,10 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка\",     \"text\": \"Олеже, нагадую, що сьогодні о 17:00 у тебе запланована пробіжка.\",     \"date\": \"2026-12-24\",",
     "ts": "2026-12-24T04:49:59.580952"
+  },
+  "action_detect|2026-12-24t09_10_11_236168": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-24T09:10:11.236168"
   }
 }
