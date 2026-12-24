@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Важливе сповіщення про страховку",
-      "detail": "Є заплановане нагадування 'Перевірити страховку авто' від 2026-11-04, яке вказує на критичний термін.",
-      "module": "selfact",
-      "ts": "2026-12-18T19:38:53"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-18",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Отримано інформацію про оплату рахунку від 'Dekoračný servis' та виставлений рахунок від GASTROMILA, spol. s r.o.",
       "module": "selfact",
       "ts": "2026-12-24T09:18:14"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-24",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-24T09:28:48"
     }
   ]
 }
