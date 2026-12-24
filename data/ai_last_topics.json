@@ -1,4 +1,19 @@
 {
+  "gate_truthfix|2026-12-24t12_30_37_722430": {
+    "topic": "gate/truthfix",
+    "gist": "HRV 57 мс — це показник вищий за твій середній за останні 7 днів (44.4 мс). Енергія (body battery) сьогодні висока — 93.0, що значно краще за середнє за 7 днів ",
+    "ts": "2026-12-24T12:30:37.722430"
+  },
+  "healthai|2026-12-24t12_29_22_607623": {
+    "topic": "healthai",
+    "gist": "🔥HRV за ніч — 57 мс. Це вище за твою 14-денну норму (48 мс), що свідчить про хороше відновлення. 💪Body Battery на рівні 93/100, що вказує на високий рівень енер",
+    "ts": "2026-12-24T12:29:22.607623"
+  },
+  "selfact|2026-12-24t12_28_30_678538": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid",
+    "ts": "2026-12-24T12:28:30.678538"
+  },
   "deadlines|2026-12-24t12_26_19_120269": {
     "topic": "deadlines",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це сповіщення від LinkedIn про вакансію \\\"Head of Operations (Lounges)\\\" у компанії Revolut, яка шукає кандидатів у Португалії та Чехії. Лист н",
     "ts": "2026-12-24T09:15:21.121626"
-  },
-  "action_detect|2026-12-24t09_10_11_236168": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T09:10:11.236168"
-  },
-  "healthai|2026-12-24t09_05_56_927555": {
-    "topic": "healthai",
-    "gist": "💪 Твоя енергія (body battery) сьогодні – 84.0, що значно вище за середнє за останні 7 днів (32.1), хоча тенденція за 14 днів зростає. Це може пояснити, чому сьо",
-    "ts": "2026-12-24T09:05:56.927555"
-  },
-  "action_detect|2026-12-24t09_03_27_459886": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T09:03:27.459886"
   }
 }
