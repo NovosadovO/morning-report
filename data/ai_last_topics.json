@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-24t17_24_34_171128": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові. Можливо, варто переглянути.\",     \"mail_uid\": \"86174@medicalgroup@m",
+    "ts": "2026-12-24T17:24:34.171128"
+  },
   "mailcal_extract|2026-12-24t17_14_09_314108": {
     "topic": "mailcal_extract",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "openloop_promises",
     "gist": "[]",
     "ts": "2026-12-24T13:05:07.242641"
-  },
-  "action_detect|2026-12-24t13_00_26_973957": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": null,   \"action_time\": \"14:00\",   \"action_summary\": \"Зробити 20 хв пробіжк",
-    "ts": "2026-12-24T13:00:26.973957"
   }
 }
