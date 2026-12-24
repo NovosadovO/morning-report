@@ -1,4 +1,64 @@
 {
+  "deadlines|2026-12-24t21_27_00_367979": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-24T21:27:00.367979"
+  },
+  "action_detect|2026-12-24t21_17_38_829184": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Аналіз портфеля\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Провести аналіз портфеля, виявивши а",
+    "ts": "2026-12-24T21:17:38.829184"
+  },
+  "action_detect|2026-12-24t21_17_27_703493": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-24T21:17:27.703493"
+  },
+  "action_detect|2026-12-24t21_17_16_743337": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-24T21:17:16.743337"
+  },
+  "action_detect|2026-12-24t21_17_05_898513": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2023-12-30\", \"action_time\": \"10:00\", \"action_summary",
+    "ts": "2026-12-24T21:17:05.898513"
+  },
+  "selfact|2026-12-24t21_16_55_112700": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Ремонт машини\",     \"text\": \"Олеже, сьогодні о 23:00 у тебе заплановано ремонт машини.\",     \"date\": \"2026-1",
+    "ts": "2026-12-24T21:16:55.112700"
+  },
+  "action_detect|2026-12-24t21_16_54_743739": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-24T21:16:54.743739"
+  },
+  "briefing|2026-12-24t21_16_45_409972": {
+    "topic": "briefing",
+    "gist": "Вага сьогодні — 83.8 кг. Це на 1.0 кг менше, ніж напередодні. До цілі у 75 кг залишається +8.8 кг. Оцінка дня від Garmin — 74/100. Сьогоднішні ринкові дані: BTC",
+    "ts": "2026-12-24T21:16:45.409972"
+  },
+  "gate_truthfix|2026-12-24t21_16_42_997207": {
+    "topic": "gate/truthfix",
+    "gist": "Вага сьогодні — 83.8 кг. Це на 1.0 кг менше, ніж напередодні. До цілі у 75 кг залишається +8.8 кг. Оцінка дня від Garmin — 74/100.  Сьогоднішні ринкові дані: BT",
+    "ts": "2026-12-24T21:16:42.997207"
+  },
+  "gate_truthfix|2026-12-24t21_16_31_970413": {
+    "topic": "gate/truthfix",
+    "gist": "Вага становить 83.8 кг, що на 1.0 кг менше, ніж 23 грудня. До цілі у 75 кг залишається 8.8 кг. Оцінка дня від Garmin – 74. HRV за ніч – 57.0 мс, що значно вище ",
+    "ts": "2026-12-24T21:16:31.970413"
+  },
+  "themes_ai_truthfix|2026-12-24t21_16_21_011258": {
+    "topic": "themes_ai/truthfix",
+    "gist": "Твоя вага — 83.8 кг, ціль — 75 кг. Це означає, що до мети залишилося скинути 8.8 кг. За останні 5 вимірів спостерігається прогрес — мінус 1.0 кг, але темп повіл",
+    "ts": "2026-12-24T21:16:21.011258"
+  },
+  "themes_ai|2026-12-24t21_16_16_639006": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Це сигналізує про позитивну динаміку на ринку. Щоб наблизитись до фінансової незалежності, проведи сьогодні аналіз свого портфеля, виявив активи з най",
+    "ts": "2026-12-24T21:16:16.639006"
+  },
   "gate_truthfix|2026-12-24t21_16_09_424452": {
     "topic": "gate/truthfix",
     "gist": "Ціна ETH тримається вище $1500, а BTC перетнув $48000. Це сигналізує про позитивну динаміку на ринку. Щоб наблизитись до фінансової незалежності, проведи сьогод",
@@ -238,65 +298,5 @@
     "topic": "healthai",
     "gist": "📈 Зважаючи на вихідний, коли організм міг би відновитися, середня вага за 7 та 14 днів становить 84.7 кг, що на 8.8 кг перевищує ціль у 75 кг. Зафіксована сього",
     "ts": "2026-12-24T18:06:01.630827"
-  },
-  "action_detect|2026-12-24t18_02_30_469495": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Крок у сфері фінансів/ресурсів\", \"action_date\": \"2026-12-24\", \"action_time\": null, \"action_summary\": \"Зроби один ко",
-    "ts": "2026-12-24T18:02:30.469495"
-  },
-  "action_detect|2026-12-24t18_02_19_634271": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-24T18:02:19.634271"
-  },
-  "action_detect|2026-12-24t18_02_08_337718": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T18:02:08.337718"
-  },
-  "action_detect|2026-12-24t18_01_57_316802": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T18:01:57.316802"
-  },
-  "proactive_actions|2026-12-24t18_01_54_696613": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити листи від Minebea та Medical Group\",     \"date\": \"2026-12-24\",     \"time\": \"18:05\",     \"message\"",
-    "ts": "2026-12-24T18:01:54.696613"
-  },
-  "astro_ai|2026-12-24t18_01_42_911829": {
-    "topic": "astro_ai",
-    "gist": "Сьогодні, 24 грудня 2026 року, відбуваються цікаві космічні взаємодії, що стосуються твоєї сфери особистих ресурсів та самооцінки. Транзитний Марс, що знаходить",
-    "ts": "2026-12-24T18:01:42.911829"
-  },
-  "action_detect|2026-12-24t18_00_54_535160": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про кількість крок",
-    "ts": "2026-12-24T18:00:54.535160"
-  },
-  "action_detect|2026-12-24t18_00_40_551312": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це рекомендації щодо вечері для тих, хто практикує ін",
-    "ts": "2026-12-24T18:00:40.551312"
-  },
-  "selfact|2026-12-24t17_56_00_403926": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Нагадування про ремонт машини\",     \"text\": \"Олеже, сьогодні о 23:00 у тебе заплановано ремонт машини. Перев",
-    "ts": "2026-12-24T17:56:00.403926"
-  },
-  "selfact|2026-12-24t17_40_23_762661": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Наближається термін дії знижки 10% на проживання в Ждіарі (30.12). Варто забронювати, якщо плануєш поїздку.\",     \"why\"",
-    "ts": "2026-12-24T17:40:23.762661"
-  },
-  "openloop_promises|2026-12-24t17_37_51_492741": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-24T17:37:51.492741"
-  },
-  "bills|2026-12-24t17_27_21_558802": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-24T17:27:21.558802"
   }
 }
