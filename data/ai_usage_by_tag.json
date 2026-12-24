@@ -2816,5 +2816,143 @@
       1,
       14284
     ]
+  },
+  "2026-12-24": {
+    "openloop_promises": [
+      12,
+      16592
+    ],
+    "gate/truthfix": [
+      48,
+      542074
+    ],
+    "healthai": [
+      48,
+      675110
+    ],
+    "selfact": [
+      70,
+      572664
+    ],
+    "foresight": [
+      4,
+      46106
+    ],
+    "proactive_actions": [
+      12,
+      34840
+    ],
+    "MSG_EVENT_SOON": [
+      9,
+      126876
+    ],
+    "action_detect": [
+      61,
+      115457
+    ],
+    "calendar": [
+      6,
+      71825
+    ],
+    "bills": [
+      9,
+      25834
+    ],
+    "deadlines": [
+      6,
+      10983
+    ],
+    "healthai/truthfix": [
+      2,
+      23032
+    ],
+    "MORNING_AI": [
+      1,
+      12690
+    ],
+    "hcoach": [
+      4,
+      61735
+    ],
+    "assistant": [
+      2,
+      23549
+    ],
+    "proactive_ai": [
+      2,
+      23849
+    ],
+    "run_insight": [
+      1,
+      3673
+    ],
+    "healthideas": [
+      8,
+      109916
+    ],
+    "astro_ai": [
+      5,
+      90850
+    ],
+    "themes_ai": [
+      10,
+      128815
+    ],
+    "briefing": [
+      8,
+      130573
+    ],
+    "email_ai_item": [
+      8,
+      25341
+    ],
+    "healthreport": [
+      1,
+      3431
+    ],
+    "garmin_insight": [
+      1,
+      3481
+    ],
+    "people": [
+      2,
+      6390
+    ],
+    "LUNCH_AI": [
+      1,
+      13291
+    ],
+    "LUNCH_AI/truthfix": [
+      2,
+      23449
+    ],
+    "MSG_CRYPTO_MOVE": [
+      2,
+      30142
+    ],
+    "market_insight": [
+      1,
+      1700
+    ],
+    "mailcal_extract": [
+      1,
+      2960
+    ],
+    "defi_digest": [
+      1,
+      12092
+    ],
+    "EVENING_AI": [
+      1,
+      12795
+    ],
+    "themes_ai/truthfix": [
+      1,
+      11802
+    ],
+    "planner": [
+      1,
+      1348
+    ]
   }
 }
