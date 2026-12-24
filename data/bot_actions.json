@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "garmin_periodic",
-      "what": "Garmin: що нового + AI",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-19T01:52:37"
-    },
-    {
       "kind": "notify",
       "what": "Добрий ранок, Олеже! Сьогодні, 19 грудня, у тебе вільний ден",
       "detail": "Поточна дата 19.12.2026, а наступні зміни заплановані на 21.12 та 22.12. Сьогодні Олег вдома, тож можна нагадати про майбутні зміни.",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-24T14:30:08"
+    },
+    {
+      "kind": "notify",
+      "what": "Прострочена знижка на проживання",
+      "detail": "Термін дії знижки на проживання в Ждіарі вже минув (30.12).",
+      "module": "selfact",
+      "ts": "2026-12-24T14:48:52"
     }
   ]
 }
