@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "garmin_periodic",
-      "what": "Garmin: що нового + AI",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-18T16:29:14"
-    },
-    {
       "kind": "notify",
       "what": "сповіщення про здоров'я: energy_low",
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 25.6 — нижче за 30, організм виснажений",
@@ -2799,6 +2792,13 @@
       "detail": "Запланована подія в календарі: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі.",
       "module": "selfact",
       "ts": "2026-12-24T04:18:32"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-24",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-24T05:22:23"
     }
   ]
 }
