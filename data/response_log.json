@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:07:23.727946+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_note_198aceb382"
-    },
-    {
       "ts": "2026-10-10T08:07:50.319930+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Переглянути прострочені дедлайни",
@@ -14714,6 +14708,16 @@
       "answer": "😐 Нормально",
       "extra": {
         "score": 3
+      }
+    },
+    {
+      "ts": "2026-12-24T10:32:02.697858+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Переглянути результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-24"
       }
     }
   ]
