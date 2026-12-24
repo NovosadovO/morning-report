@@ -2913,23 +2913,24 @@
     "weight_kg": 84.8
   },
   "2026-12-24": {
-    "steps": 150,
+    "steps": 454,
     "hr_min": 42,
-    "hr_max": 84,
+    "hr_max": 95,
     "hr_avg": 44,
     "spo2": 98,
-    "body_battery": 93,
-    "stress": 15,
+    "body_battery": 79,
+    "stress": 17,
     "date": "2026-12-24",
-    "device_sync_at": "2026-12-24 11:57",
+    "device_sync_at": "2026-12-24 13:33",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-24 13:29",
+    "saved_at": "2026-12-24 14:00",
     "sleep_total_min": 614,
     "sleep_deep_min": 80,
     "sleep_rem_min": 145,
     "sleep_light_min": 389,
     "sleep_awake_min": 11,
     "hrv": 57,
-    "sleep_hours": 10.23
+    "sleep_hours": 10.23,
+    "weight_kg": 83.8
   }
 }
