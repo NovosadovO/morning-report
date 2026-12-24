@@ -298,5 +298,10 @@
     "topic": "gate/truthfix",
     "gist": "Вага 84.8 кг, що на 9.8 кг більше за ціль 75 кг. Останні 5 вимірів показують зростання ваги на 0.2 кг.  💰 Фінанси: підписки коштують 69.82€ на місяць.  🏃 Біг: о",
     "ts": "2026-12-24T09:02:27.376077"
+  },
+  "action_detect|2026-12-24t12_01_39_192226": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-24T12:01:39.192226"
   }
 }
