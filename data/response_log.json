@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T20:23:34.976185+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_tea"
-    },
-    {
-      "ts": "2026-10-10T20:23:39.031867+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-10-10T20:24:01.116397+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14717,6 +14705,18 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-24T22:00:32.461897+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_water"
+    },
+    {
+      "ts": "2026-12-24T22:00:36.849186+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_spray"
     }
   ]
 }
