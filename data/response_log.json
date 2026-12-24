@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:16:45.011955+00:00",
-      "category": "confirm",
-      "question": "gate_dl_cal: 📄 ДЕДЛАЙН У ПОШТІ — ДОГОВІР",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-10T08:16:50.311508+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14716,6 +14710,12 @@
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-24T11:13:38.580039+00:00",
+      "category": "proactive_action",
+      "question": "Кнопка пропозиції",
+      "answer": "pa_skip_c750c7485c"
     }
   ]
 }
