@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:07:50.319930+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Переглянути прострочені дедлайни",
-      "answer": "yes"
-    },
-    {
-      "ts": "2026-10-10T08:08:24.840328+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_b0892e5028"
-    },
-    {
       "ts": "2026-10-10T08:14:12.542021+00:00",
       "category": "deadline_found",
       "question": "Garmin Connect+ — скасування підписки",
@@ -14719,6 +14707,18 @@
         "kind": "reminder",
         "date": "2026-12-24"
       }
+    },
+    {
+      "ts": "2026-12-24T11:12:18.334601+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-24T11:12:28.878031+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
