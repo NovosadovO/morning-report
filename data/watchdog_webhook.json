@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-24T08:04:18+00:00",
-  "state": "ok",
+  "checked_at": "2026-12-24T09:00:52+00:00",
+  "state": "refixed",
   "last_error": "",
-  "fixed_at": "2026-12-24T04:22:39+00:00",
+  "fixed_at": "2026-12-24T09:00:52+00:00",
   "info": {
     "pending": 0,
     "error": "",
     "error_date": null,
-    "url_ok": true,
-    "max_conn": 40
+    "url_ok": false,
+    "max_conn": null
   },
   "proc": {
     "recv_n": 23,
@@ -16,9 +16,9 @@
     "err_n": 0,
     "last_err": "",
     "inflight": {},
-    "uptime_s": 49163,
-    "recv_ts_ago_s": 32310,
-    "done_ts_ago_s": 32305,
+    "uptime_s": 52557,
+    "recv_ts_ago_s": 35703,
+    "done_ts_ago_s": 35699,
     "threads": 59
   },
   "events": [
@@ -42,6 +42,15 @@
     },
     {
       "at": "2026-12-24T04:22:39+00:00",
+      "cur_url": "",
+      "want_url": "https://resourceful-alignment-production-eb17.up.railway.app/telegram",
+      "pending": 0,
+      "err": "",
+      "err_date": null,
+      "fixed": true
+    },
+    {
+      "at": "2026-12-24T09:00:52+00:00",
       "cur_url": "",
       "want_url": "https://resourceful-alignment-production-eb17.up.railway.app/telegram",
       "pending": 0,
