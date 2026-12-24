@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T14:20:38.635390+00:00",
-      "category": "deadline_found",
-      "question": "Garmin Connect+ - скасування підписки",
-      "answer": "2026-11-04",
-      "extra": {
-        "kind": "contract"
-      }
-    },
-    {
       "ts": "2026-10-10T16:20:54.595244+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Перегляд непрочитаних листів",
@@ -14716,6 +14707,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-24T12:09:02.155036+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
