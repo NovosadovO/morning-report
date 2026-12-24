@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:16:50.312352+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_2a0f1a225d"
-    },
-    {
       "ts": "2026-10-10T14:20:38.635390+00:00",
       "category": "deadline_found",
       "question": "Garmin Connect+ - скасування підписки",
@@ -14716,6 +14710,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cfm_y_f04dbdd8d3"
+    },
+    {
+      "ts": "2026-12-24T11:13:54.001576+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
