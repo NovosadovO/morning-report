@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Нагадую про необхідність перевірити налаштування входу в обл",
-      "detail": "Наявність дедлайну 'Socios.com: зміна способу входу' з датою 2026-08-27 та дією 'Переконатися, що обліковий запис Socios.com налаштований на вхід за допомогою Passkey'.",
-      "module": "selfact",
-      "ts": "2026-12-19T09:59:14"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-24T19:30:38"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-24",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-24T20:01:33"
     }
   ]
 }
