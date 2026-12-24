@@ -298,5 +298,25 @@
     "topic": "gate/truthfix",
     "gist": "Ваша вага на 23 грудня 2026 року становить 84.8 кг. Це на 9.8 кг більше за вашу ціль у 75 кг.  **Криптовалюти:**  *   ONDO демонструє зростання +6.5% за добу. В",
     "ts": "2026-12-23T21:02:33.357257"
+  },
+  "selfact|2026-12-24t06_09_00_720051": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Ремонт машини\",     \"text\": \"Ремонт машини.\",     \"date\": \"2026-12-24\",     \"time\": \"23:00\",     \"why\": \"Заплан",
+    "ts": "2026-12-24T06:09:00.720051"
+  },
+  "proactive_actions|2026-12-24t06_01_51_049044": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути листа про виплати від Minebea Benefity\",     \"date\": \"2026-12-24\",     \"time\": \"\",     \"message\": \"Олеже",
+    "ts": "2026-12-24T06:01:51.049044"
+  },
+  "action_detect|2026-12-24t06_01_35_034838": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-24T06:01:35.034838"
+  },
+  "action_detect|2026-12-24t06_01_23_887310": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-24T06:01:23.887310"
   }
 }
