@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T08:16:50.311508+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dl_cal_daac77c7ef"
-    },
-    {
       "ts": "2026-10-10T08:16:50.312352+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14716,6 +14710,12 @@
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
       "answer": "pa_skip_c750c7485c"
+    },
+    {
+      "ts": "2026-12-24T11:13:38.580552+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cfm_y_f04dbdd8d3"
     }
   ]
 }
