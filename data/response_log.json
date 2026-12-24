@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T20:32:43.806751+00:00",
-      "category": "confirm",
-      "question": "gx_later: здоров'я і вага",
-      "answer": "no"
-    },
-    {
       "ts": "2026-10-10T20:32:44.156030+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14717,6 +14711,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "pm_skip_f2e1018af4"
+    },
+    {
+      "ts": "2026-12-24T22:01:31.502446+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
