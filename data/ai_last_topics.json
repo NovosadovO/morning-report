@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-24t21_00_55_840957": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про енергію, зроблені справи ",
+    "ts": "2026-12-24T21:00:55.840957"
+  },
   "selfact|2026-12-24t20_46_15_201448": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу: у тебе заплановано мітинг із Марошом у Прешеві 26.12 о 10:00. Не забудь про нього.\",     \"mail_ui",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нагадування про знижку на проживання в Ждіарі\",     \"text\": \"Олеже, сьогодні останній день, коли діє знижка 10% на п",
     "ts": "2026-12-24T16:21:48.374562"
-  },
-  "action_detect|2026-12-24t16_12_36_683459": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про акції GAVA та нагаду",
-    "ts": "2026-12-24T16:12:36.683459"
   }
 }
