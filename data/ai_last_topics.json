@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-24t20_46_15_201448": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу: у тебе заплановано мітинг із Марошом у Прешеві 26.12 о 10:00. Не забудь про нього.\",     \"mail_ui",
+    "ts": "2026-12-24T20:46:15.201448"
+  },
   "openloop_promises|2026-12-24t20_39_48_280222": {
     "topic": "openloop_promises",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про акції GAVA та нагаду",
     "ts": "2026-12-24T16:12:36.683459"
-  },
-  "openloop_promises|2026-12-24t16_07_34_991831": {
-    "topic": "openloop_promises",
-    "gist": "[]",
-    "ts": "2026-12-24T16:07:34.991831"
   }
 }
