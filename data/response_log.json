@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T16:21:07.068168+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_51de9993a7"
-    },
-    {
       "ts": "2026-10-10T20:23:24.736899+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14713,6 +14707,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2026-12-24T12:10:39.018937+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
