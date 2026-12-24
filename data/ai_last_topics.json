@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-24t06_25_01_531168": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Олеже, надійшло сповіщення від KOOPERATIVA про сплату страхового пол",
+    "ts": "2026-12-24T06:25:01.531168"
+  },
+  "selfact|2026-12-24t06_09_00_720051": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Ремонт машини\",     \"text\": \"Ремонт машини.\",     \"date\": \"2026-12-24\",     \"time\": \"23:00\",     \"why\": \"Заплан",
+    "ts": "2026-12-24T06:09:00.720051"
+  },
+  "proactive_actions|2026-12-24t06_01_51_049044": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути листа про виплати від Minebea Benefity\",     \"date\": \"2026-12-24\",     \"time\": \"\",     \"message\": \"Олеже",
+    "ts": "2026-12-24T06:01:51.049044"
+  },
+  "action_detect|2026-12-24t06_01_35_034838": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-24T06:01:35.034838"
+  },
+  "action_detect|2026-12-24t06_01_23_887310": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-24T06:01:23.887310"
+  },
   "action_detect|2026-12-24t06_01_12_827553": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -273,50 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-23T21:03:29.143545"
-  },
-  "action_detect|2026-12-23t21_03_18_082951": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-23T21:03:18.082951"
-  },
-  "action_detect|2026-12-23t21_03_07_302072": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Тренування (Garmin Coach)\", \"action_date\": \"2026-12-23\", \"action_time\": \"18:00\", \"action_summary\": \"Зробити тренува",
-    "ts": "2026-12-23T21:03:07.302072"
-  },
-  "action_detect|2026-12-23t21_02_56_321392": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт за день, який містить інформацію про ",
-    "ts": "2026-12-23T21:02:56.321392"
-  },
-  "briefing|2026-12-23t21_02_40_889046": {
-    "topic": "briefing",
-    "gist": "🧭 **Рівень енергії та вага вимагають уваги.** Хоча Garmin синхронізувався 3 хвилини тому, Body Battery на рівні 46/100, що може свідчити про накопичену втому. Т",
-    "ts": "2026-12-23T21:02:40.889046"
-  },
-  "gate_truthfix|2026-12-23t21_02_33_357257": {
-    "topic": "gate/truthfix",
-    "gist": "Ваша вага на 23 грудня 2026 року становить 84.8 кг. Це на 9.8 кг більше за вашу ціль у 75 кг.  **Криптовалюти:**  *   ONDO демонструє зростання +6.5% за добу. В",
-    "ts": "2026-12-23T21:02:33.357257"
-  },
-  "selfact|2026-12-24t06_09_00_720051": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Ремонт машини\",     \"text\": \"Ремонт машини.\",     \"date\": \"2026-12-24\",     \"time\": \"23:00\",     \"why\": \"Заплан",
-    "ts": "2026-12-24T06:09:00.720051"
-  },
-  "proactive_actions|2026-12-24t06_01_51_049044": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути листа про виплати від Minebea Benefity\",     \"date\": \"2026-12-24\",     \"time\": \"\",     \"message\": \"Олеже",
-    "ts": "2026-12-24T06:01:51.049044"
-  },
-  "action_detect|2026-12-24t06_01_35_034838": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-24T06:01:35.034838"
-  },
-  "action_detect|2026-12-24t06_01_23_887310": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-24T06:01:23.887310"
   }
 }
