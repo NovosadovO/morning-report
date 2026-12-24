@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-24t12_26_19_120269": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-24T12:26:19.120269"
+  },
   "selfact|2026-12-24t12_12_32_277570": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Нагадування про знижку в Ждіарі\",     \"text\": \"Олеже, нагадую, що сьогодні, 30 грудня, закінчується термін дії знижк",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-24T09:03:27.459886"
-  },
-  "action_detect|2026-12-24t09_03_16_547401": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Пробіжка\", \"action_date\": \"2020-12-24\", \"action_time\": \"18:00\", \"action_summary\": \"Заплановано пробіжку сьогодні о ",
-    "ts": "2026-12-24T09:03:16.547401"
   }
 }
