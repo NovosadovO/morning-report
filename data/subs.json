@@ -77,36 +77,6 @@
     "last_seen": "2026-09-23",
     "next_due": "2026-10-22"
   },
-  "chatgptgo": {
-    "vendor": "ChatGPT Go",
-    "cycle": "monthly",
-    "currency": "EUR",
-    "charges": [
-      {
-        "date": "2026-08-25",
-        "amount": "7.99",
-        "uid": "77982"
-      },
-      {
-        "date": "2026-09-25",
-        "amount": "7.99",
-        "uid": "79739"
-      }
-    ],
-    "active": false,
-    "cancelled": true,
-    "confirmed": true,
-    "skipped": false,
-    "first_seen": "2026-08-25",
-    "note": "Підписка на сервіс ChatGPT Go з автоматичним поновленням, списується щомісяця.",
-    "next_due": "2026-10-25",
-    "amount": "7.99",
-    "sender": "Google Play <googleplay-noreply@google.com>",
-    "subject": "Квитанція замовлення в Google Play від 25 вер. 2026 р.",
-    "uid": "79739",
-    "last_seen": "2026-09-25",
-    "cancelled_at": "2026-08-25"
-  },
   "railway": {
     "vendor": "Railway",
     "cycle": "unknown",
