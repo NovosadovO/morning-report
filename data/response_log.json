@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T20:25:15.909870+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "pm_skip_1c3e714115"
-    },
-    {
       "ts": "2026-10-10T20:32:34.616753+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14717,6 +14711,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_water"
+    },
+    {
+      "ts": "2026-12-24T22:00:44.376044+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
