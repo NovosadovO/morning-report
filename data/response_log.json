@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-10T16:20:54.595244+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Перегляд непрочитаних листів",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-10T16:21:07.068168+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14713,6 +14707,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2026-12-24T12:09:05.292747+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
     }
   ]
 }
