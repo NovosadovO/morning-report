@@ -1,27 +1,4 @@
 {
-  "items": {
-    "evdone:done_3v4p5sd2k15bvi3lrjd5oh8nq8_2026-12-24": {
-      "text": "📅 <b>Пробіжка</b>\nПланувалась до 19:00 — виконано?",
-      "kb": [
-        [
-          {
-            "text": "✅ Виконано",
-            "callback_data": "evdone_yes_done_3v4p5sd2k15bvi3lrjd5oh8nq8_2026-12-24"
-          },
-          {
-            "text": "❌ Не виконано",
-            "callback_data": "evdone_no_done_3v4p5sd2k15bvi3lrjd5oh8nq8_2026-12-24"
-          },
-          {
-            "text": "⏭ Перенести",
-            "callback_data": "evdone_skip_done_3v4p5sd2k15bvi3lrjd5oh8nq8_2026-12-24"
-          }
-        ]
-      ],
-      "t0": 1798139035,
-      "last": 1798144460,
-      "n": 1
-    }
-  },
+  "items": {},
   "last_any": 1798144460
 }
