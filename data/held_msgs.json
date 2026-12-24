@@ -167,6 +167,45 @@
       "kind": "MSG_FORESIGHT_CRYPTO",
       "text": "🟢▲ ONDO +5.8% за 24г\n\nЗараз: 0.1626 $\n24г тому: 0.1536 $\n\n📊 Джерело: DefiLlama (coins.llama.fi)",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-24T03:14:26.106247",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «itesys AG наймає: IT System Operator mit SAP Basis Fokus (m/w/d) in Ko»\n\n<i>«Сповіщення про вакансії в Košice            \r\nIT System Operator mit SAP Basis Fokus (m/w/d) in Košice\r\nitesys AG\r\nKošice\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4503170919/?trackingId=imS4HRiX1WV0vIXUQSvlSQ%3D%3D&amp;refId=7DY%2BoVIGWk6yMO2YOIvRiQ%3D%3D&amp;lipi=urn%3Ali%3Apage%3Aema...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_88713"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_88713"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_88713"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_88713"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_88713"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_88713"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
