@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-25t13_28_08_112394": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, нагадую про заплановану пробіжку на 10 км сьогодні о 17:00.\",     \"date",
+    "ts": "2026-12-25T13:28:08.112394"
+  },
+  "email_ai_item|2026-12-25t13_15_02_851691": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Business Analyst\\\" в Fluent Trade Technologies та \\\"CRM Team Lead\\\" в GR8_TECH. Надают",
+    "ts": "2026-12-25T13:15:02.851691"
+  },
   "selfact|2026-12-25t13_12_13_435797": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, нагадую про заплановану пробіжку на 10 км сьогодні о 17:00.\",     \"date",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе запланована пробіжка на 10 км.\",     \"date\": \"2026-12-2",
     "ts": "2026-12-25T09:32:45.566099"
-  },
-  "action_detect|2026-12-25t09_30_47_865815": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить рекомендації щодо тренування ",
-    "ts": "2026-12-25T09:30:47.865815"
-  },
-  "bills|2026-12-25t09_27_57_791904": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-25T09:27:57.791904"
   }
 }
