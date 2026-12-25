@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T06:00:35.911291+00:00",
-      "category": "confirm",
-      "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-11T06:00:37.097280+00:00",
       "category": "calendar_button",
       "question": "agenda",
@@ -14732,6 +14726,12 @@
     },
     {
       "ts": "2026-12-25T11:42:38.443213+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-25T11:42:45.016010+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
