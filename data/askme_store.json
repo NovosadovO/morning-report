@@ -8437,5 +8437,28 @@
       "tag": "report"
     },
     "ts": "2026-12-25T09:03:03.883405+00:00"
+  },
+  "53571d3d03": {
+    "key": "note|новий лист від medicalgroup",
+    "q": "📝 Хочу записати нотатку:\n\n« Новий лист від Medicalgroup »\n\nОтримано лист з результатами аналізу крові від medicalgroup@medicalgroup.sk.\n\nПоставити?",
+    "kind": "write",
+    "opts": [
+      [
+        "save",
+        "💾 Так, запиши"
+      ],
+      [
+        "no",
+        "🚫 Не треба"
+      ]
+    ],
+    "meta": {
+      "summary": "Новий лист від Medicalgroup",
+      "desc": "Отримано лист з результатами аналізу крові від medicalgroup@medicalgroup.sk.",
+      "minutes": 30,
+      "calendar": true,
+      "kind": "note"
+    },
+    "ts": "2026-12-25T13:58:33.306372+00:00"
   }
 }
