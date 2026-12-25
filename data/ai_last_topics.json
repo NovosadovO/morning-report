@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-25t06_01_07_950770": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-25T06:01:07.950770"
+  },
+  "selfact|2026-12-25t05_55_27_029602": {
+    "topic": "selfact",
+    "gist": "[{\"type\": \"event\", \"title\": \"Пробіжка 10 км\", \"text\": \"Олеже, сьогодні о 17:00 у тебе запланована пробіжка на 10 км.\", \"date\": \"2026-12-25\", \"time\": \"17:00\", \"w",
+    "ts": "2026-12-25T05:55:27.029602"
+  },
   "email_ai_item|2026-12-25t05_53_04_954868": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від Phantom повідомляє про продовження зворотного відліку до 2027 року, щодня розглядаючи один ринок. Зазначається, що до Нового року зали",
@@ -288,15 +298,5 @@
     "topic": "healthai",
     "gist": "🔥 HRV за ніч – 57.0 мс, що значно вище середнього за 7 днів (48.7 мс), свідчить про гарне відновлення, попри частково зафіксовані сьогодні 10.2 год сну, які пок",
     "ts": "2026-12-24T21:06:19.324835"
-  },
-  "action_detect|2026-12-24t21_03_06_937464": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз дня, який включає інформацію про вагу, фізи",
-    "ts": "2026-12-24T21:03:06.937464"
-  },
-  "action_detect|2026-12-24t21_02_55_813906": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T21:02:55.813906"
   }
 }
