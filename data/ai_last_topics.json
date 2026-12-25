@@ -1,4 +1,14 @@
 {
+  "gate_truthfix|2026-12-25t13_05_49_879361": {
+    "topic": "gate/truthfix",
+    "gist": "🔥 Олег, зафіксовано 11.4 години сну. Це значно більше за типову норму.  Зафіксовано 11.4 години сну.  🔥 Олег, твоя енергія зашкалює: Body Battery 91.0 — це знач",
+    "ts": "2026-12-25T13:05:49.879361"
+  },
+  "action_detect|2026-12-25t13_00_44_219558": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить рекомендації щодо здорового х",
+    "ts": "2026-12-25T13:00:44.219558"
+  },
   "action_detect|2026-12-25t13_00_08_232019": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": null,   \"action_time\": \"14:00\",   \"action_summary\": \"Зробити 20-хвилинну п",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це дашборд з інформацією про криптовалюти та особисті",
     "ts": "2026-12-25T09:10:23.851647"
-  },
-  "healthai|2026-12-25t09_05_42_694157": {
-    "topic": "healthai",
-    "gist": "🔥 Олеже, сьогодні гарний день для пробіжки на 10 км, хоч остання була 19 грудня. Зважаючи на твої вихідні, варто пам'ятати, що стабільність сну у тебе поки що \"",
-    "ts": "2026-12-25T09:05:42.694157"
-  },
-  "action_detect|2026-12-25t09_04_05_070563": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплата підписок\", \"action_date\": \"2026-12-31\", \"action_time\": null, \"action_summary\": \"Оплатити підписки на суму 69",
-    "ts": "2026-12-25T09:04:05.070563"
   }
 }
