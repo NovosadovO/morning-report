@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: hrv_good",
-      "detail": "HRV 71.0 мс проти тижневої норми 48.7 мс",
-      "module": "healthai",
-      "ts": "2026-12-19T15:01:38"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-19",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "😴 Сон за тиждень у середньому 7.8 год — стабільно добре",
       "module": "healthai",
       "ts": "2026-12-25T04:03:24"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-25",
+      "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-25T05:00:50"
     }
   ]
 }
