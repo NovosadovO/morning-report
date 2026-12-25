@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: weight_move",
-      "detail": "Вага 84.3 кг (-0.4 кг за період), до цілі 75 кг — 9.3 кг",
-      "module": "healthai",
-      "ts": "2026-12-19T16:02:14"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-25T06:01:12"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-25",
+      "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-25T06:30:26"
     }
   ]
 }
