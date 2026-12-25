@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-25t05_53_04_954868": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від Phantom повідомляє про продовження зворотного відліку до 2027 року, щодня розглядаючи один ринок. Зазначається, що до Нового року зали",
+    "ts": "2026-12-25T05:53:04.954868"
+  },
   "selfact|2026-12-25t05_39_41_951946": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, нагадую про заплановану пробіжку на 10 км сьогодні о 17:00.\",     \"date\": \"2026",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-24T21:02:55.813906"
-  },
-  "action_detect|2026-12-24t21_02_45_372885": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-24T21:02:45.372885"
   }
 }
