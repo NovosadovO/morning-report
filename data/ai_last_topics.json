@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-25t05_39_41_951946": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, нагадую про заплановану пробіжку на 10 км сьогодні о 17:00.\",     \"date\": \"2026",
+    "ts": "2026-12-25T05:39:41.951946"
+  },
+  "bills|2026-12-25t05_27_49_493857": {
+    "topic": "bills",
+    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
+    "ts": "2026-12-25T05:27:49.493857"
+  },
   "selfact|2026-12-25t05_23_53_697639": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе запланована пробіжка на 10 км.\",     \"date\": \"2026-12-2",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-24T21:02:45.372885"
-  },
-  "action_detect|2026-12-24t21_02_33_960713": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary\": \"",
-    "ts": "2026-12-24T21:02:33.960713"
-  },
-  "action_detect|2026-12-24t21_02_22_873525": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-24T21:02:22.873525"
   }
 }
