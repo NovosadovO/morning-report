@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-25t07_44_17_095453": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Мітинг із Марошом\",     \"text\": \"Нагадую про мітинг із Марошом сьогодні о 10:00 в Прешові.\",     \"date\": \"2026-12-26",
+    "ts": "2026-12-25T07:44:17.095453"
+  },
   "proactive_actions|2026-12-25t07_32_02_886307": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити листи від Minebea Benefity та medicalgroup\",     \"date\": \"2026-12-25\",     \"time\": \"\",     \"message\": \"Ол",
@@ -293,10 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Вага становить 83.8 кг, що на 8.8 кг більше за ціль у 75 кг. Zcash (ZEC) демонструє зростання на 5.1% за останні 24 години. Нагадування: ремонт машини о 2 годин",
     "ts": "2026-12-24T22:01:48.357025"
-  },
-  "action_detect|2026-12-24t22_01_34_959062": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Легкий біг\",   \"action_date\": null,   \"action_time\": \"15:00\",   \"action_summary\": \"Зробити легкий біг ",
-    "ts": "2026-12-24T22:01:34.959062"
   }
 }
