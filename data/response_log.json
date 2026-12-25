@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T05:12:16.216595+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Спланувати біг та оплатити Strava",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-11T05:12:30.895634+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14727,6 +14721,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Переглянути результати аналізів",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "ts": "2026-12-25T04:32:25.625297+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити листа про бенефіти",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-25"
