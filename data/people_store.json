@@ -163,5 +163,19 @@
     "relation": "робота",
     "silence": 9,
     "ts": "2026-12-19T16:49:55.337167+00:00"
+  },
+  "28e0a19dc0": {
+    "email": "info@ionian-cruises.com",
+    "name": "Ionian Cruises",
+    "topics": [
+      "скасування круїзу"
+    ],
+    "next_step": "Надіслати нагадування Ionian Cruises щодо скасування круїзу, оскільки відповіді немає вже 18 днів.",
+    "open_question": "",
+    "my_promises": [],
+    "their_promises": [],
+    "relation": "сервіс",
+    "silence": 129,
+    "ts": "2026-12-25T16:26:09.345078+00:00"
   }
 }
