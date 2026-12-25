@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T05:12:11.856413+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_skip_a5a5469757"
-    },
-    {
       "ts": "2026-10-11T05:12:11.856783+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14723,6 +14717,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-25T04:32:08.778600+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити пошту про страховку",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-25"
+      }
     }
   ]
 }
