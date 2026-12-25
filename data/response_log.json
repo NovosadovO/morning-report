@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T05:12:11.856783+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_7ffd7b08cd"
-    },
-    {
       "ts": "2026-10-11T05:12:16.216595+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Спланувати біг та оплатити Strava",
@@ -14723,6 +14717,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити пошту про страховку",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "ts": "2026-12-25T04:32:18.440178+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Переглянути результати аналізів",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-25"
