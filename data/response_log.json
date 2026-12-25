@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T05:12:30.895634+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_6fb607cd47"
-    },
-    {
       "ts": "2026-10-11T06:00:15.337057+00:00",
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
@@ -14731,6 +14725,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Перевірити листа про бенефіти",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-25"
+      }
+    },
+    {
+      "ts": "2026-12-25T07:32:08.696667+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Перевірити листи від Minebea Benefity та medicalgroup",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-25"
