@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-25t13_00_08_232019": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": null,   \"action_time\": \"14:00\",   \"action_summary\": \"Зробити 20-хвилинну п",
+    "ts": "2026-12-25T13:00:08.232019"
+  },
   "selfact|2026-12-25t12_55_50_972093": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, сьогодні о 17:00 у тебе запланована пробіжка на 10 км.\",     \"date\": \"2",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Оплата підписок\", \"action_date\": \"2026-12-31\", \"action_time\": null, \"action_summary\": \"Оплатити підписки на суму 69",
     "ts": "2026-12-25T09:04:05.070563"
-  },
-  "action_detect|2026-12-25t09_03_54_350931": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Пробіжка 10 км\", \"action_date\": \"2026-12-25\", \"action_time\": \"18:00\", \"action_summary\": \"Заплановано подію \\\"Пробіж",
-    "ts": "2026-12-25T09:03:54.350931"
   }
 }
