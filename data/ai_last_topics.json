@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-25t18_01_02_402256": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Нагадування про вечерю за правилам",
+    "ts": "2026-12-25T18:01:02.402256"
+  },
   "selfact|2026-12-25t17_54_06_146270": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, нагадую про заплановану пробіжку на 10 км сьогодні.\",     \"date\": \"2026",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Мітинг із Марошом\",     \"text\": \"Нагадую про мітинг із Марошом завтра о 10:00 в Прешові.\",     \"date\": \"2026-12-26\",",
     "ts": "2026-12-25T13:43:26.491422"
-  },
-  "proactive_actions|2026-12-25t13_32_04_430579": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-25\",     \"time\": \"\",     \"message\": \"Олеже, надійшов но",
-    "ts": "2026-12-25T13:32:04.430579"
   }
 }
