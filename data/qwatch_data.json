@@ -2935,14 +2935,15 @@
   },
   "2026-12-25": {
     "hr_min": 44,
-    "hr_max": 65,
+    "hr_max": 70,
     "hr_avg": 45,
     "spo2": 97,
-    "body_battery": 80,
-    "stress": 16,
+    "body_battery": 89,
+    "stress": 17,
     "date": "2026-12-25",
-    "device_sync_at": "2026-12-25 04:09",
+    "device_sync_at": "2026-12-25 07:27",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-25 07:00"
+    "saved_at": "2026-12-25 07:30",
+    "steps": 25
   }
 }
