@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T06:00:15.337057+00:00",
-      "category": "proactive_offer",
-      "question": "Лист чекає на відповідь",
-      "answer": "Відповісти Temu про доставку",
-      "extra": {
-        "kind": "reply",
-        "date": "2026-10-11"
-      }
-    },
-    {
       "ts": "2026-10-11T06:00:35.911291+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: ✉️ Лист чекає на відповідь",
@@ -14739,6 +14729,12 @@
         "kind": "reminder",
         "date": "2026-12-25"
       }
+    },
+    {
+      "ts": "2026-12-25T11:42:38.443213+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
