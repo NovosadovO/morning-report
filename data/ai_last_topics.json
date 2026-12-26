@@ -1,4 +1,9 @@
 {
+  "gate_truthfix|2026-12-26t21_23_50_344115": {
+    "topic": "gate/truthfix",
+    "gist": "HRV за ніч становить 29 мс, що нижче за 7-денний середній показник 42.4 мс. Це свідчить про недостатнє відновлення.  За останнє тренування 25.12 Олег подолав 10",
+    "ts": "2026-12-26T21:23:50.344115"
+  },
   "email_ai_item|2026-12-26t21_15_51_390115": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn про вакансію Senior IT Application Support Engineer в компанії Multitude в Братиславі. Повідомлення надіслано, оскільки раніш",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-26T18:01:45.266287"
-  },
-  "action_detect|2026-12-26t18_01_34_342204": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-26T18:01:34.342204"
   }
 }
