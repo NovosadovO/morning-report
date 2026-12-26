@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T20:07:17.751903+00:00",
-      "category": "bill_found",
-      "question": "Mariia Ovsiienko",
-      "answer": "сума не вказана",
-      "extra": {
-        "due": ""
-      }
-    },
-    {
       "ts": "2026-10-11T20:28:33.800898+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14715,6 +14706,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-26T16:30:31.516864+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист від Maroš Sivák",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-26"
+      }
     }
   ]
 }
