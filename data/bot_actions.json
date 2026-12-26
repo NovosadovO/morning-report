@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-20",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-20T23:30:44"
-    },
-    {
       "kind": "notify",
       "what": "сповіщення про здоров'я: energy_low",
       "detail": "🔋 Енергія (body battery) за тиждень у середньому 18.0 — нижче за 30, організм виснажений",
@@ -2799,6 +2792,13 @@
       "detail": "Календар: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі.",
       "module": "selfact",
       "ts": "2026-12-26T11:01:31"
+    },
+    {
+      "kind": "notify",
+      "what": "Олег, нагадую про твоє планове тренування завтра, 27.12, о 1",
+      "detail": "Календар: 27.12: 17:00 🏃 Планове тренування (Garmin Coach).",
+      "module": "selfact",
+      "ts": "2026-12-26T11:01:37"
     }
   ]
 }
