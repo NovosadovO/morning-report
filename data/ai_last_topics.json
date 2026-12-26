@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-26t10_30_22_929477": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-26\",     \"time\": \"\",     \"message\": \"Олеже, є непрочита",
+    "ts": "2026-12-26T10:30:22.929477"
+  },
   "people|2026-12-26t10_25_54_543771": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"minebea@edenredbenefity.sk\",     \"name\": \"Minebea Benefity\",     \"relation\": \"робота\",     \"topics\": [       \"Замовлення пільг\",    ",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
     "ts": "2026-12-26T07:28:46.298822"
-  },
-  "selfact|2026-12-26t07_24_09_027832": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Зустріч із Марошом\",     \"text\": \"Зустріч із Марошом у Прешові.\",     \"date\": \"2026-12-26\",     \"time\": \"10:00\"",
-    "ts": "2026-12-26T07:24:09.027832"
   }
 }
