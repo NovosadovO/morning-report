@@ -1,4 +1,9 @@
 {
+  "calendar|2026-12-26t06_18_55_900230": {
+    "topic": "calendar",
+    "gist": "Олеже, сьогодні у тебе вільний день, що чудово! Також, враховуючи твою ціль схуднути до 75 кг, це ідеальний час для додаткової активності. 😉 А ще, якщо є можлив",
+    "ts": "2026-12-26T06:18:55.900230"
+  },
   "selfact|2026-12-26t06_05_49_130047": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Зміна на заводі\",     \"text\": \"Олег, сьогодні ранкова зміна на заводі.\",     \"date\": \"2026-12-26\",     \"time\": ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-26T00:01:36.399906"
-  },
-  "action_detect|2026-12-26t00_01_25_422428": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-26T00:01:25.422428"
   }
 }
