@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T04:30:20.122379+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную додати в календар",
-      "answer": "Finweek Bratislava: BLOOD, SWEAT & MiCA",
-      "extra": {
-        "kind": "calendar",
-        "date": "2026-10-13"
-      }
-    },
-    {
       "ts": "2026-10-12T07:30:15.745731+00:00",
       "category": "proactive_offer",
       "question": "Пропоную додати в календар",
@@ -14708,6 +14698,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_cardio_np"
+    },
+    {
+      "ts": "2026-12-26T22:03:33.270453+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_tea"
     }
   ]
 }
