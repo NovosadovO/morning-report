@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Майже пів року весілля! 26 грудня — особлива дата, заплануй",
-      "detail": "26.12: 06:00 Річниця пів року весілля",
-      "module": "selfact",
-      "ts": "2026-12-20T16:47:23"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-20",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-26T05:31:21"
+    },
+    {
+      "kind": "notify",
+      "what": "Нагадую, що 30 грудня закінчується знижка 10% на проживання",
+      "detail": "Календар на 7 днів: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
+      "module": "selfact",
+      "ts": "2026-12-26T05:50:55"
     }
   ]
 }
