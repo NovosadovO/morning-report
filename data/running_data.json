@@ -317,5 +317,26 @@
     "ground_contact_ms": 286.0,
     "vert_osc_cm": 9.38,
     "avg_power": 337.0
+  },
+  "garmin_25514880239": {
+    "type": "Walk",
+    "distance": 2952.3798828125,
+    "moving_time": 2744.0,
+    "start_date_local": "2026-12-26T20:24:38",
+    "start_date": "2026-12-26T20:24:38",
+    "average_heartrate": 83.0,
+    "total_elevation_gain": 21.0,
+    "name": "Kosice Walking",
+    "notes": "авто з Garmin Connect",
+    "source": "garmin",
+    "saved_at": "2026-12-26 21:23",
+    "max_hr": 105.0,
+    "aerobic_te": 0.4,
+    "average_cadence": 94.797,
+    "calories": 200.0,
+    "training_load": 4.509,
+    "vo2max": 44.0,
+    "average_speed": 1.031,
+    "stride_m": 65.194
   }
 }
