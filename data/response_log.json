@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T20:13:26.409136+00:00",
-      "category": "bill_found",
-      "question": "NAY",
-      "answer": "сума не вказана",
-      "extra": {
-        "due": ""
-      }
-    },
-    {
       "ts": "2026-10-12T20:23:25.855737+00:00",
       "category": "deadline_found",
       "question": "Кредит Temu за затримку доставки",
@@ -14694,6 +14685,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2026-12-26T22:05:22.866987+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_honey"
     }
   ]
 }
