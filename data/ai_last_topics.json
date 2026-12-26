@@ -1,4 +1,14 @@
 {
+  "gate_truthfix|2026-12-26t12_59_51_310654": {
+    "topic": "gate/truthfix",
+    "gist": "HRV за ніч становить 29.0 мс, що значно нижче твого середнього показника за 7 днів (42.4 мс).  Твоя вага 83.4 кг, останні дані від 25.12. Це на 8.4 кг вище до ц",
+    "ts": "2026-12-26T12:59:51.310654"
+  },
+  "selfact|2026-12-26t12_51_31_879217": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, ти отримав результати аналізів крові. Варто переглянути, чи все в порядку.\",     \"mail_uid\": \"86174\"   }",
+    "ts": "2026-12-26T12:51:31.879217"
+  },
   "deadlines|2026-12-26t12_50_57_664136": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це астрологічний аналіз, який описує вплив космічних ",
     "ts": "2026-12-26T09:03:20.447208"
-  },
-  "action_detect|2026-12-26t09_03_09_412700": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Мітинг із Марошем\", \"action_date\": \"2026-12-26\", \"action_time\": \"11:00\", \"action_summary\": \"Заплановано мітинг із М",
-    "ts": "2026-12-26T09:03:09.412700"
-  },
-  "action_detect|2026-12-26t09_02_58_523081": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-26T09:02:58.523081"
   }
 }
