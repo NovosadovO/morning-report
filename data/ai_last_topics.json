@@ -1,4 +1,44 @@
 {
+  "healthai|2026-12-26t21_05_43_703821": {
+    "topic": "healthai",
+    "gist": "🏋️ Біг на 10 км за тиждень – це чудово, особливо з огляду на стабільний темп 5:55 хв/км, але HRV 29.0 мс, що значно нижче за твою середню норму (42.4 мс за 7 дн",
+    "ts": "2026-12-26T21:05:43.703821"
+  },
+  "action_detect|2026-12-26t21_02_22_344415": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-26T21:02:22.344415"
+  },
+  "action_detect|2026-12-26t21_02_11_353518": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-26T21:02:11.353518"
+  },
+  "action_detect|2026-12-26t21_02_00_426356": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary",
+    "ts": "2026-12-26T21:02:00.426356"
+  },
+  "action_detect|2026-12-26t21_01_49_411524": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-26T21:01:49.411524"
+  },
+  "briefing|2026-12-26t21_01_40_187603": {
+    "topic": "briefing",
+    "gist": "🧭 **Наближається завершення року, і найнеочікуванішою цифрою дня є 29 мс, що відображає твій HRV.** Це показник, який значно нижчий за твою норму в 48.5 мс, сиг",
+    "ts": "2026-12-26T21:01:40.187603"
+  },
+  "themes_ai|2026-12-26t21_01_32_340289": {
+    "topic": "themes_ai",
+    "gist": "26 грудня 2026 року, 21:01, Кошице. Тиждень 52. Вечір. Ти зараз не на заводі, але це не означає, що можеш розслабитися. Минуло вже 20:01, і це твій час діяти. 💰",
+    "ts": "2026-12-26T21:01:32.340289"
+  },
+  "proactive_actions|2026-12-26t21_00_23_954379": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-27\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є не",
+    "ts": "2026-12-26T21:00:23.954379"
+  },
   "action_detect|2026-12-26t21_00_12_792081": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -258,45 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Minebea Benefity\",     \"date\": \"2026-12-26\",     \"time\": \"\",     \"message\": \"Олеже, отримав лист",
     "ts": "2026-12-26T18:00:24.496586"
-  },
-  "action_detect|2026-12-26t18_00_16_997587": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-26T18:00:16.997587"
-  },
-  "selfact|2026-12-26t17_45_55_428991": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що знижка 10% на проживання в Ждіарі закінчується 30 грудня.\",     \"why",
-    "ts": "2026-12-26T17:45:55.428991"
-  },
-  "action_detect|2026-12-26t17_37_15_589737": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Планування бігу\",   \"action_date\": \"2026-12-27\",   \"action_time\": null,   \"action_summary\": \"Запланува",
-    "ts": "2026-12-26T17:37:15.589737"
-  },
-  "msg_event_soon|2026-12-26t17_37_04_954298": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "Вчорашня 10-кілометрова пробіжка – чудово, але динаміка за тиждень показує всього одну таку дистанцію. Треба збільшувати регулярність. 🗓️ **Підготуйся до завтра",
-    "ts": "2026-12-26T17:37:04.954298"
-  },
-  "bills|2026-12-26t17_36_33_044904": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-26T17:36:33.044904"
-  },
-  "selfact|2026-12-26t17_30_37_252929": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізу крові від medicalgroup@medicalgroup.sk. Потрібно перевірити, чи є загрози для здо",
-    "ts": "2026-12-26T17:30:37.252929"
-  },
-  "selfact|2026-12-26t17_15_16_768685": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки\",     \"text\": \"Нагадую, що знижка 10% на проживання в Ждіарі закінчується 30 грудня.\",     \"",
-    "ts": "2026-12-26T17:15:16.768685"
-  },
-  "healthai|2026-12-26t17_09_58_287682": {
-    "topic": "healthai",
-    "gist": "Олеже, результати аналізів крові від medicalgroup@medic надійшли. Також є нагадування переглянути їх до 2026-12. Сьогодні, 30 грудня, діє знижка.",
-    "ts": "2026-12-26T17:09:58.287682"
   }
 }
