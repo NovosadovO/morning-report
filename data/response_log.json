@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T18:00:33.799729+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути виплатну відомість",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-12"
-      }
-    },
-    {
       "ts": "2026-10-11T18:00:38.263353+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14722,6 +14712,17 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2026-12-26T12:06:08.790656+00:00",
+      "category": "calendar_button",
+      "question": "Мітинг із Марошом — Прешів",
+      "answer": "remembered",
+      "extra": {
+        "stage": "t30",
+        "when": "11:00–12:00",
+        "note": null
+      }
     }
   ]
 }
