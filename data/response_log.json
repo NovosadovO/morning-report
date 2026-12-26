@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T18:00:38.263353+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Прочитати лист від Garmin про реєстрацію Venu X1",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-12"
-      }
-    },
-    {
       "ts": "2026-10-11T18:00:45.840078+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14723,6 +14713,12 @@
         "when": "11:00–12:00",
         "note": null
       }
+    },
+    {
+      "ts": "2026-12-26T12:06:09.116845+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cw_ok_6cac35e0e8"
     }
   ]
 }
