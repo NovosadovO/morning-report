@@ -2956,15 +2956,16 @@
     "vo2max": 44.4
   },
   "2026-12-26": {
-    "hr_min": 53,
-    "hr_max": 72,
+    "hr_min": 52,
+    "hr_max": 83,
     "hr_avg": 52,
     "spo2": 97,
-    "body_battery": 33,
-    "stress": 34,
+    "body_battery": 38,
+    "stress": 32,
     "date": "2026-12-26",
-    "device_sync_at": "2026-12-26 03:22",
+    "device_sync_at": "2026-12-26 07:02",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-26 06:34"
+    "saved_at": "2026-12-26 07:04",
+    "steps": 35
   }
 }
