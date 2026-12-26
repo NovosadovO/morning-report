@@ -135,6 +135,15 @@ def prepare(body_bytes):
             facts = ""
             _log("facts skip: " + str(e)[:80])
         add = "\n\n[ПЕРЕВІРЕНІ ФАКТИ ПРО ДНІ] " + facts if facts else ""
+        try:
+            import nowctx
+            if nowctx.MARK not in prompt:
+                import recall
+                ab = recall.answered_block()
+                if ab:
+                    add += "\n\n[ЧАС І ВІДПОВІДІ ОЛЕГА] " + ab
+        except Exception as e:
+            _log("answered skip: " + str(e)[:80])
         add += RULE + MARK
         # додаємо до ОСТАННЬОЇ текстової частини першого повідомлення
         c0 = body["contents"][0]

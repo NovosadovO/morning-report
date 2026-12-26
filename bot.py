@@ -1947,6 +1947,12 @@ def handle_event_done_callback(callback_query):
         pass
     key    = parts[2] if len(parts) > 2 else ""
     try:
+        import evstate as _evs_b
+        _t_ev = orig.split("\n")[0]
+        _evs_b.mark(_t_ev, {"yes": "done", "skip": "moved"}.get(answer, "missed"), "evdone")
+    except Exception as _e_evs:
+        print(f"evstate mark error: {_e_evs}")
+    try:
         import rereminder as _rr
         _rr.close("evdone", key)
     except Exception as _e_rr:
@@ -6611,7 +6617,17 @@ def _route_callback(cb, confirmed: bool = False):
             for _b in _row or []:
                 if _b.get("callback_data") == data:
                     _lbl = _b.get("text", "")
-        _rc_cb.log_button(data, _lbl)
+        _ctx_txt = (cb.get("message", {}) or {}).get("text", "") or (cb.get("message", {}) or {}).get("caption", "") or ""
+        _asked = ""
+        try:
+            _md = (cb.get("message", {}) or {}).get("date")
+            if _md:
+                import tzclock as _tzc_cb
+                from datetime import datetime as _dtc, timezone as _tzu
+                _asked = (_dtc.fromtimestamp(int(_md), _tzu.utc) + _tzc_cb.local_offset()).replace(tzinfo=None).isoformat()
+        except Exception:
+            _asked = ""
+        _rc_cb.log_button(data, _lbl, ctx=_ctx_txt, asked=_asked)
     except Exception as _rcbe:
         print(f"[recall] btn error: {_rcbe}", flush=True)
     # Натиск кнопки = дія Олега → режим сну не глушить реакцію на неї.

@@ -588,8 +588,37 @@ def _send_event(ev, stage: str, events=None) -> bool:
     ok = K.send_card(text, _kb_event(pid, stage), tag=TAG)
     if ok:
         _mark(ev["id"], stage)
+        if stage == "after":
+            try:
+                import evstate
+                evstate.mark_asked(ev["title"], "calendar_watch", ev["start"])
+            except Exception:
+                pass
         K.log(TAG, f"✅ {stage}: {ev['title']}")
     return ok
+
+
+def _quiet_for(ev, stage: str) -> bool:
+    """Єдина пам'ять про подію (evstate): чи ще має сенс цей етап нагадування/питання.
+    Закрита (було/не було/перенесли/скасовано, або Garmin уже записав біг) — мовчимо;
+    «Пам'ятаю» щойно — пре-нагадування t2h/t30 зайві; питали «як пройшло» — вдруге ні."""
+    try:
+        import evstate
+        t, s, e = ev["title"], ev["start"], ev["end"]
+        if evstate.resolved(t, s):
+            return True
+        if stage == "after":
+            if evstate.was_asked(t, s):
+                return True
+            if evstate.auto_done_by_garmin(t, s, e):
+                return True
+        elif stage in ("t2h", "t30") and evstate.remembered_recently(t, s):
+            return True
+        elif stage in ("t2h", "t30", "t24h", "t3d") and evstate.auto_done_by_garmin(t, s, e):
+            return True
+    except Exception as ex:
+        K.log(TAG, f"evstate skip: {ex}")
+    return False
 
 
 def tick() -> int:
@@ -609,32 +638,32 @@ def tick() -> int:
         mins = (ev["start"] - n).total_seconds() / 60
 
         # 2-4 дні до події — завчасне попередження (щоб нічого не було раптом)
-        if 2880 <= mins <= 5760 and not _sent(ev["id"], "t3d"):
+        if 2880 <= mins <= 5760 and not _sent(ev["id"], "t3d") and not _quiet_for(ev, "t3d"):
             if _send_event(ev, "t3d", events):
                 sent += 1
                 continue
 
         # 24 години до події
-        if 1440 - 45 <= mins <= 1440 + 45 and not _sent(ev["id"], "t24h"):
+        if 1440 - 45 <= mins <= 1440 + 45 and not _sent(ev["id"], "t24h") and not _quiet_for(ev, "t24h"):
             if _send_event(ev, "t24h", events):
                 sent += 1
                 continue
 
         # 2 години до
-        if 120 - WINDOW_MIN <= mins <= 120 + WINDOW_MIN and not _sent(ev["id"], "t2h"):
+        if 120 - WINDOW_MIN <= mins <= 120 + WINDOW_MIN and not _sent(ev["id"], "t2h") and not _quiet_for(ev, "t2h"):
             if _send_event(ev, "t2h", events):
                 sent += 1
                 continue
 
         # 30 хвилин до
-        if 30 - WINDOW_MIN <= mins <= 30 + WINDOW_MIN and not _sent(ev["id"], "t30"):
+        if 30 - WINDOW_MIN <= mins <= 30 + WINDOW_MIN and not _sent(ev["id"], "t30") and not _quiet_for(ev, "t30"):
             if _send_event(ev, "t30", events):
                 sent += 1
                 continue
 
         # після завершення (+15..+40 хв) — «як пройшло?»
         after = (n - ev["end"]).total_seconds() / 60
-        if 15 <= after <= 45 and not _sent(ev["id"], "after"):
+        if 15 <= after <= 45 and not _sent(ev["id"], "after") and not _quiet_for(ev, "after"):
             if _send_event(ev, "after", events):
                 sent += 1
 
@@ -660,6 +689,13 @@ def _fire_snoozed() -> int:
         if is_blocked(rec.get("evid"), str(rec.get("title") or "")):
             K.remove_key(SNOOZE_FILE, key)   # скасували подію — знімаємо і відкладене
             continue
+        try:
+            import evstate
+            if evstate.resolved(rec.get("title")):
+                K.remove_key(SNOOZE_FILE, key)   # подію вже закрито (було/скасовано/Garmin)
+                continue
+        except Exception:
+            pass
         pid = _store.put({"evid": rec.get("evid"), "title": rec.get("title"),
                           "stage": "snooze", "when": rec.get("when")})
         text = (f"🔔 <b>Нагадую ще раз</b>\n━━━━━━━━━━━━━━━━━━━━\n"
@@ -1051,6 +1087,14 @@ def _ack(pid: str, answer: str, extra: dict = None) -> dict:
     if extra:
         rec.update(extra)
     K.update_key(ACK_FILE, K.Dedup.key(key), rec)
+    try:
+        import evstate
+        _st = {"remembered": "remembered", "done": "done", "missed": "missed",
+               "moved": "moved", "cancelled": "cancelled"}.get(answer)
+        if _st and p.get("title"):
+            evstate.mark(p["title"], _st, "calendar_watch", p.get("start") or None)
+    except Exception as e:
+        K.log(TAG, f"evstate mark error: {e}")
     try:
         import response_log
         response_log.log_response("calendar_button", rec["title"], answer,

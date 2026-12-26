@@ -40,6 +40,10 @@ REMIND_SNOOZE_DAYS = 3         # «Нагадати» — календар уж�
 
 SCAN_MIN_GAP_MIN = 60 * 8      # оновлювати картки не частіше 3 разів на добу
 OFFER_MIN_GAP_MIN = 60 * 20    # карточку-нагадування максимум раз на ~добу
+OFFERED_FILE = "people_offered.json"     # {email: {"ts": "YYYY-MM-DD", "last_in": ...}}
+OFFER_COOLDOWN_DAYS = 7        # одну людину — не частіше разу на тиждень (якщо нічого нового)
+STALE_CARD_DAYS = 30           # картка не оновлювалась > 30 днів = дані застарілі, не будимо
+MAX_SILENCE_DAYS = 45          # тиша довша за 45 днів — це вже не «терміново», не нагадуємо
 SILENCE_PING_DAYS = 7          # тиша по важливому контакту
 MAX_PEOPLE = 40
 
@@ -389,6 +393,27 @@ def _silence_days(rec) -> int:
         return 999
 
 
+def _days_ago(s) -> int:
+    """Скільки днів тому YYYY-MM-DD…; 9999 якщо дати немає/зіпсована."""
+    try:
+        return (K.now().date() - datetime.strptime(str(s)[:10], "%Y-%m-%d").date()).days
+    except Exception:
+        return 9999
+
+
+def _recently_offered(email: str, rec: dict) -> bool:
+    """Людину вже показували протягом тижня і нового листа від неї немає."""
+    o = (K.load(OFFERED_FILE, default={}) or {}).get(email) or {}
+    if not o.get("ts"):
+        return False
+    if _days_ago(o["ts"]) >= OFFER_COOLDOWN_DAYS:
+        return False
+    return str(rec.get("last_in") or "") <= str(o.get("last_in") or "")
+
+
+_REL_TIME = re.compile(r"\d+\s*(?:дн|день|днів|дні|тиж|міс)", re.I)
+
+
 def needs_attention() -> list:
     """[(score, email, rec)] — кому варто написати, найважливіші зверху."""
     out = []
@@ -401,6 +426,14 @@ def needs_attention() -> list:
         rec = _filter_closed(email, rec, closed_all)
         ping = rec.get("ping_in_days")
         sil = _silence_days(rec)
+        # ЧАС: картка, яку давно не оновлювали, і тиша «з минулого життя» — не привід
+        # будити Олега («відповіді немає вже 18 днів» у картці з серпня при реальних 129).
+        if sil >= 999 or sil > MAX_SILENCE_DAYS:
+            continue
+        if _days_ago(rec.get("updated")) > STALE_CARD_DAYS:
+            continue
+        if _recently_offered(email, rec):
+            continue
         score = 0
         why = []
         if rec.get("my_promises"):
@@ -449,6 +482,7 @@ def offer(force: bool = False) -> bool:
                       "their_promises": rec.get("their_promises"),
                       "relation": rec.get("relation"), "silence": rec.get("silence")})
 
+    K.update_key(OFFERED_FILE, email, {"ts": K.today_str(), "last_in": rec.get("last_in") or ""})
     vip = "⭐ " if rec.get("vip") else ""
     text = [f"🧠 <b>ПАМ'ЯТЬ ПРО ЛЮДЕЙ</b>", "━━━━━━━━━━━━━━━━━━━━",
             f"{vip}👤 <b>{K.esc(rec.get('name'))}</b>  ·  {K.esc(rec.get('relation'))}",
@@ -468,7 +502,8 @@ def offer(force: bool = False) -> bool:
             text.append(f"   • {K.esc(p)}")
     if rec.get("open_question"):
         text.append(f"\n❓ Зависло: <i>{K.esc(rec['open_question'])}</i>")
-    if rec.get("next_step"):
+    # «вже 18 днів» у збереженому тексті — заморожене на момент створення картки; не показуємо
+    if rec.get("next_step") and not _REL_TIME.search(str(rec["next_step"])):
         text.append(f"\n➡️ <b>Далі:</b> {K.esc(rec['next_step'])}")
     if rec.get("why"):
         text.append(f"\n<i>Чому пишу: {K.esc(', '.join(rec['why']))}</i>")
@@ -563,6 +598,8 @@ def do_draft(pid: str) -> dict:
     p = _store.get(pid)
     if not p:
         return {"ok": False, "error": "payload_missing"}
+    if p.get("email"):
+        snooze(p["email"], 3)      # відкрив чернетку — це вже реакція, не питаємо знову
     body = K.gemini_text(_DRAFT_PROMPT.format(
         name=p.get("name"), to=p.get("email"), relation=p.get("relation") or "інше",
         topics=", ".join(p.get("topics") or []) or "—",
@@ -596,19 +633,22 @@ def do_send(pid: str) -> dict:
         return {"ok": False, "error": str(e)}
     if not res.get("ok"):
         return {"ok": False, "error": res.get("error", "send_error")}
-    _mark_pinged(p["email"])
+    _mark_pinged(p["email"], sent=True)
     snooze(p["email"], 7)
     _store.drop(pid)
     return {"ok": True, "to": p["email"], "name": p.get("name")}
 
 
-def _mark_pinged(email: str):
+def _mark_pinged(email: str, sent: bool = False):
+    """sent=True — лист реально пішов (тоді last_out = сьогодні). Інакше «Пропустити»/
+    «Нагадати» не мають псувати відлік тиші."""
     people = load_people()
     rec = people.get(email)
     if not rec:
         return
     rec["pinged_at"] = K.today_str()
-    rec["last_out"] = K.today_str()
+    if sent:
+        rec["last_out"] = K.today_str()
     K.update_key(PEOPLE_FILE, email, rec)
 
 
@@ -662,6 +702,8 @@ def do_skip(pid: str) -> dict:
         # назавжди закриваємо саме ці пункти + 2 тижні тиші про людину,
         # а відповідь Олега йде в пам'ять AI, щоб він не питав про це знов
         close_items(p["email"], p)
+        if _silence_days(load_people().get(p["email"]) or {}) > 21:
+            snooze(p["email"], 90)     # давня історія — «в минулому» значить надовго
         try:
             import ai_brain
             what = (p.get("next_step") or p.get("open_question")

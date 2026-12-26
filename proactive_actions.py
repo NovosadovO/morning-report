@@ -161,6 +161,41 @@ def _similar_offered(kind: str, title: str, date: str) -> str:
     return ""
 
 
+def _already_in_calendar(title: str, date: str) -> str:
+    """Така подія вже є в календарі (сьогодні/завтра) або вже закрита (evstate).
+    Повертає причину або ''. 25.12 бот «пропонував поставити нагадування» про
+    «Пробіжку 10 км», яка вже стояла в календарі й уже йшла."""
+    try:
+        mine = _title_words(title)
+        if not mine:
+            return ""
+        try:
+            import evstate
+            if date and evstate.resolved(title, date):
+                return "подію вже закрито (" + evstate.status(title, date) + ")"
+        except Exception:
+            pass
+        today = _now().strftime("%Y-%m-%d")
+        tomorrow = (_now() + timedelta(days=1)).strftime("%Y-%m-%d")
+        if date not in (today, tomorrow):
+            return ""
+        import context as _ctx
+        evs = _ctx.get_calendar_events(days=2)
+        rows = evs.get("today" if date == today else "tomorrow") or []
+        for r in rows:
+            summ = r[1] if isinstance(r, (list, tuple)) and len(r) > 1 else str(r)
+            theirs = _title_words(summ)
+            if not theirs:
+                continue
+            inter = len(mine & theirs)
+            if inter >= min(2, len(mine), len(theirs)) and \
+                    inter / min(len(mine), len(theirs)) >= 0.6:
+                return "вже є в календарі: " + str(summ)[:40]
+    except Exception as e:
+        _log(f"calendar dup check error: {e}")
+    return ""
+
+
 def _mark_answered(p: dict):
     """Олег натиснув кнопку — ця тема більше не пропонується (30 днів)."""
     try:
@@ -341,7 +376,8 @@ _PROMPT = """Ти — особистий AI-асистент Олега (Кош�
    - "reply"    — лист потребує відповіді (тоді обовʼязково скопіюй ЧИСЛОВИЙ uid=... з блоку пошти в поле email_uid)
 5. date — завжди YYYY-MM-DD, не в минулому. time — "HH:MM" або "" якщо весь день.
 6. Врахуй зміни: під час зміни (06:00-18:00 рання / 18:00-06:00 нічна) Олег не може нічого робити.
-7. message — 2-4 живих речення українською, звертайся "Олеже", поясни ЧОМУ це важливо.
+7. НЕ пропонуй те, що вже є в календарі вище або вже минуло/почалось (час — ЗАРАЗ). Подія, яка триває чи закінчилась, — не «нагадування».
+8. message — 2-4 живих речення українською, звертайся "Олеже", поясни ЧОМУ це важливо.
 
 Формат — ТІЛЬКИ валідний JSON-масив без markdown:
 [
@@ -441,6 +477,11 @@ def offer(item: dict) -> bool:
                 return False
         except Exception:
             pass
+    if kind in ("calendar", "reminder"):
+        _why_cal = _already_in_calendar(title, date)
+        if _why_cal:
+            _log(f"skip ({_why_cal}): {kind}|{title[:40]}")
+            return False
     message = (item.get("message") or "").strip()
     email_uid = str(item.get("email_uid") or "").strip()
     # AI іноді пише email-адресу замість IMAP UID — така кнопка була б мертвою

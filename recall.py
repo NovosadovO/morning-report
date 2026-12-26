@@ -64,12 +64,22 @@ def log_message(text: str, kind: str = "msg"):
     _log("повідомлення збережено: " + t[:60])
 
 
-def log_button(data: str, label: str = ""):
-    """Кожне натискання кнопки — це теж його відповідь."""
+def log_button(data: str, label: str = "", ctx: str = "", asked: str = ""):
+    """Кожне натискання кнопки — це теж його відповідь.
+
+    ctx   — текст повідомлення, під яким була кнопка (ПИТАННЯ). Без нього запис
+            «✅ Зробив» нічого не каже AI: на що саме була відповідь.
+    asked — коли це питання надіслали (ISO, місцевий час)."""
     d = _clean(data, 120)
     if not d:
         return
-    _put({"t": "btn", "data": d, "label": _clean(label, 160), "ts": _now_iso()})
+    rec = {"t": "btn", "data": d, "label": _clean(label, 160), "ts": _now_iso()}
+    c = _question_of(ctx)
+    if c:
+        rec["ctx"] = c
+    if asked:
+        rec["asked"] = str(asked)[:19]
+    _put(rec)
     _log("кнопка збережена: " + d[:50])
 
 
@@ -89,6 +99,19 @@ def log_answer(question: str, answer: str, topic: str = ""):
         _log("ai_brain: " + str(e))
 
 
+def _question_of(text: str, n: int = 170) -> str:
+    """Суть питання з тексту картки: без ліній-розділювачів, 1-2 перші рядки."""
+    rows = []
+    for ln in str(text or "").splitlines():
+        ln = ln.strip()
+        if not ln or set(ln) <= set("━─—-=_ •"):
+            continue
+        rows.append(ln)
+        if len(rows) >= 3:
+            break
+    return _clean(" · ".join(rows), n)
+
+
 def _dt(rec):
     try:
         return datetime.fromisoformat(str(rec.get("ts")))
@@ -101,12 +124,78 @@ def _line(rec) -> str:
     when = d.strftime("%d.%m %H:%M") if d else "?"
     t = rec.get("t")
     if t == "btn":
+        c = rec.get("ctx")
+        if c:
+            return when + " на «" + c + "» він натиснув: " + (rec.get("label") or rec.get("data", ""))
         return when + " [кнопка] " + (rec.get("label") or rec.get("data", ""))
     if t == "ans":
         q = rec.get("q") or ""
         head = ("на «" + q[:60] + "»: ") if q else ""
         return when + " " + head + rec.get("text", "")
     return when + " " + rec.get("text", "")
+
+
+def _now_line() -> str:
+    try:
+        import nowctx
+        return nowctx.stamp()
+    except Exception:
+        return K.now().strftime("%d.%m.%Y %H:%M")
+
+
+def today_answers(max_items: int = 18, max_chars: int = 1100, items=None) -> list:
+    """Усе, на що Олег ВЖЕ відповів/що натиснув СЬОГОДНІ (місцевий день), з часом.
+    Те саме питання двічі не показуємо — лишається остання відповідь."""
+    items = load() if items is None else items
+    today = K.now().replace(tzinfo=None).strftime("%Y-%m-%d")
+    seen, rows = set(), []
+    for r in reversed(items):
+        d = _dt(r)
+        if not d or d.strftime("%Y-%m-%d") != today:
+            continue
+        t = r.get("t")
+        if t == "msg" and r.get("kind") == "cmd":
+            continue                      # команди — не відповіді на питання
+        if t == "btn":
+            if str(r.get("data", "")).startswith(("noop", "menu")):
+                continue
+            ident = (r.get("ctx") or r.get("data", ""))[:60] + "|" + str(r.get("label"))
+            q = r.get("ctx")
+            line = d.strftime("%H:%M") + (" на «" + q + "» → " if q else " кнопка ") \
+                + (r.get("label") or r.get("data", ""))
+        else:
+            ident = str(r.get("text"))[:60]
+            line = d.strftime("%H:%M") + " сказав: " + _clean(r.get("text"), 160)
+        if ident in seen:
+            continue
+        seen.add(ident)
+        rows.append(line)
+        if len(rows) >= max_items:
+            break
+    rows.reverse()
+    out, used = [], 0
+    for ln in reversed(rows):             # при нестачі місця губимо найстаріше
+        if used + len(ln) + 3 > max_chars:
+            break
+        out.append(ln)
+        used += len(ln) + 3
+    out.reverse()
+    return out
+
+
+def answered_block(max_chars: int = 1300) -> str:
+    """Короткий блок для ВСІХ промптів: що зараз і на що Олег уже відповів сьогодні."""
+    try:
+        rows = today_answers(max_chars=max_chars - 350)
+    except Exception:
+        rows = []
+    head = "ЗАРАЗ (місцевий час): " + _now_line() + ". Усе, що було ДО цього моменту, — минуле: " \
+           "події, які вже почались чи закінчились, не «наближаються»; не питай і не нагадуй про те, " \
+           "що Олег уже зробив чи на що відповів."
+    if not rows:
+        return head + " Сьогодні він ще ні на що не відповідав кнопками чи текстом."
+    return head + "\nОЛЕГ СЬОГОДНІ ВЖЕ ВІДПОВІВ (час → що → як; не питай цього знову):\n" \
+        + "\n".join("• " + x for x in rows)
 
 
 def block(max_chars: int = MAX_CHARS) -> str:

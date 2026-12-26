@@ -8332,6 +8332,26 @@ def check_event_done():
                 print(f"[event_done] статус з назви ({_mk}): {summary} — не питаю, збережено")
                 continue
 
+            # Єдина пам'ять про подію (evstate): уже закрита / уже питали з календаря /
+            # Garmin сам записав біг — не питаємо вдруге.
+            try:
+                import evstate as _evs
+                _s_loc = datetime.fromisoformat((ev["start"].get("dateTime") or end_raw).replace("Z", "+00:00"))
+                _s_loc = (_s_loc + local_offset(_s_loc)).replace(tzinfo=None)
+                _e_loc = (end_dt + local_offset(end_dt)).replace(tzinfo=None)
+                if (_evs.resolved(summary, _s_loc) or _evs.was_asked(summary, _s_loc)
+                        or _evs.auto_done_by_garmin(summary, _s_loc, _e_loc)):
+                    if key not in new_asked:
+                        new_asked.append(key)
+                    _sk2 = f"asked_{_ev_norm(summary)}_{today_str}"
+                    if _sk2 not in new_asked:
+                        new_asked.append(_sk2)
+                    save_json_file(EVENT_DONE_FILE, new_asked[-500:])
+                    print(f"[event_done] {summary}: статус уже відомий (evstate) — не питаю")
+                    continue
+            except Exception as _e_evs:
+                print(f"[event_done] evstate error: {_e_evs}")
+
             # Dedup по summary+date — головний захист від повторів
             # (recurring events можуть мати різний ev_id при кожному запиті!)
             summary_key = _ev_norm(summary)
@@ -8396,6 +8416,11 @@ def check_event_done():
                 resp.read()
 
             print(f"[event_done] asked: {summary} (ended {t})")
+            try:
+                import evstate as _evs2
+                _evs2.mark_asked(summary, "monitor", _s_loc)
+            except Exception:
+                pass
             try:
                 import rereminder as _rr
                 _rr.track("evdone", safe_key, text, [[
