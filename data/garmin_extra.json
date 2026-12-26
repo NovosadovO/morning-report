@@ -4775,14 +4775,14 @@
   },
   "2026-12-26": {
     "water_goal_ml": 3000,
-    "kcal_total": 686,
+    "kcal_total": 807,
     "kcal_active": 0,
-    "kcal_bmr": 686,
+    "kcal_bmr": 807,
     "dist_km": 0.03,
     "steps_goal": 15690,
     "min_high_active": 0,
     "min_active": 0,
-    "min_sedentary": 50,
+    "min_sedentary": 131,
     "min_sleeping": 409,
     "int_mod": 0,
     "int_vig": 0,
@@ -4790,18 +4790,18 @@
     "floors_up": 0,
     "floors_down": 0,
     "floors_goal": 10,
-    "hr_min": 52,
+    "hr_min": 50,
     "hr_max": 83,
     "hr_rest": 52,
     "hr_rest_7d": 48,
-    "stress_avg": 32,
+    "stress_avg": 31,
     "stress_max": 74,
-    "stress_rest_min": 87,
-    "stress_low_min": 356,
+    "stress_rest_min": 111,
+    "stress_low_min": 413,
     "stress_med_min": 12,
     "stress_q": "UNKNOWN",
     "bb_charged": 15,
-    "bb_drained": 0,
+    "bb_drained": 1,
     "bb_high": 39,
     "bb_low": 24,
     "bb_wake": 38,
@@ -4809,6 +4809,13 @@
     "spo2_avg": 97,
     "spo2_low": 94,
     "resp_wake": 13,
+    "bb_events": [
+      {
+        "t": "SLEEP",
+        "i": 16,
+        "m": 472
+      }
+    ],
     "resp_sleep": 13,
     "resp_low": 8,
     "resp_high": 20,
@@ -4956,6 +4963,6 @@
     "bb_change_sleep": 16,
     "run_impact": 12140,
     "run_tolerance": 22054,
-    "_at": "2026-12-26T07:34:30"
+    "_at": "2026-12-26T08:04:20"
   }
 }
