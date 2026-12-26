@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T09:00:13.512657+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную додати в календар",
-      "answer": "Підготуватися до Finweek Bratislava",
-      "extra": {
-        "kind": "calendar",
-        "date": "2026-10-12"
-      }
-    },
-    {
       "ts": "2026-10-12T10:06:11.279573+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14700,6 +14690,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_sauna"
+    },
+    {
+      "ts": "2026-12-26T22:03:45.153329+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
