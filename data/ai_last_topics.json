@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-26t06_05_49_130047": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Зміна на заводі\",     \"text\": \"Олег, сьогодні ранкова зміна на заводі.\",     \"date\": \"2026-12-26\",     \"time\": ",
+    "ts": "2026-12-26T06:05:49.130047"
+  },
+  "action_detect|2026-12-26t06_01_16_321651": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-26T06:01:16.321651"
+  },
+  "action_detect|2026-12-26t06_01_05_193985": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-26T06:01:05.193985"
+  },
+  "action_detect|2026-12-26t06_00_54_214318": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про погоду, трафік та криптовалюти.\"}",
+    "ts": "2026-12-26T06:00:54.214318"
+  },
   "proactive_actions|2026-12-26t06_00_22_922065": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути лист про Minebea Benefity\",     \"date\": \"2026-12-26\",     \"time\": \"\",     \"message\": \"Олеже, є непрочита",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-26T00:01:25.422428"
-  },
-  "foresight_truthfix|2026-12-26t00_01_15_016805": {
-    "topic": "foresight/truthfix",
-    "gist": "Зверни увагу на лист від Maroš Sivák.",
-    "ts": "2026-12-26T00:01:15.016805"
-  },
-  "action_detect|2026-12-26t00_01_14_555890": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-26T00:01:14.555890"
-  },
-  "foresight|2026-12-26t00_01_05_505600": {
-    "topic": "foresight",
-    "gist": "📬 від Minebea Benefity → лист про бенефіти, поки без дії. 📬 від medicalgroup → результати аналізів, поки без дії. 📬 від Notifikácie KOOPERATIVA → нагадування пр",
-    "ts": "2026-12-26T00:01:05.505600"
-  },
-  "gate_truthfix|2026-12-26t00_01_04_202799": {
-    "topic": "gate/truthfix",
-    "gist": "Наближається термін дії знижки 10% на проживання в Ждіарі — 30.12.  Завтра, 26.12, о 11:00 відбудеться мітинг із Марошом у Пр.  Твоя вага становить 83.4 кг.",
-    "ts": "2026-12-26T00:01:04.202799"
   }
 }
