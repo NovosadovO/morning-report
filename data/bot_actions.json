@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-21",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-21T09:28:39"
-    },
-    {
       "kind": "notify",
       "what": "Олеже, не забудь про холодний душ о 08:00. Це вже було відзн",
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 21.12: 05:00 Рання зміна; 08:00 🚿 Холодний душ ✅; 08:00 🚿 Холодний душ ✅",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-26T16:53:40"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, нагадую, що 30 грудня закінчується термін дії знижки",
+      "detail": "30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
+      "module": "selfact",
+      "ts": "2026-12-26T17:00:11"
     }
   ]
 }
