@@ -1,4 +1,27 @@
 {
-  "items": {},
+  "items": {
+    "evdone:done_crm2cfqjmj8qssopddu0ce34ag_2026-12-26": {
+      "text": "📅 <b>Мітинг із Марошом — Прешів</b>\nПланувалась до 12:00 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_crm2cfqjmj8qssopddu0ce34ag_2026-12-26"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_crm2cfqjmj8qssopddu0ce34ag_2026-12-26"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_crm2cfqjmj8qssopddu0ce34ag_2026-12-26"
+          }
+        ]
+      ],
+      "t0": 1798286663,
+      "last": 1798286663,
+      "n": 0
+    }
+  },
   "last_any": 1798144460
 }
