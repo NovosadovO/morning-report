@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-20",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-20T21:29:13"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-20",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-20T21:59:17"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 26.12: 06:00 26.07; 10:00 Мітинг із Марошом — Прешів",
       "module": "selfact",
       "ts": "2026-12-26T10:15:25"
+    },
+    {
+      "kind": "notify",
+      "what": "Сьогодні, 30.12, закінчується термін дії знижки 10% на прожи",
+      "detail": "КАЛЕНДАР НА 7 ДНІВ: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
+      "module": "selfact",
+      "ts": "2026-12-26T10:15:31"
     }
   ]
 }
