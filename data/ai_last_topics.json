@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-26t21_30_35_953373": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-26T21:30:35.953373"
+  },
+  "selfact|2026-12-26t21_24_19_794845": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що 30 грудня закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"why\": \"Знижка на прожив",
+    "ts": "2026-12-26T21:24:19.794845"
+  },
+  "healthai|2026-12-26t21_23_57_268267": {
+    "topic": "healthai",
+    "gist": "🏃 За сьогоднішню активність в Garmin записано 2.95 км за 45 хвилин. Це пробіжка, яка відбулася у вихідний день, коли змін у графіку немає. 📉 Body Battery станов",
+    "ts": "2026-12-26T21:23:57.268267"
+  },
   "gate_truthfix|2026-12-26t21_23_50_344115": {
     "topic": "gate/truthfix",
     "gist": "HRV за ніч становить 29 мс, що нижче за 7-денний середній показник 42.4 мс. Це свідчить про недостатнє відновлення.  За останнє тренування 25.12 Олег подолав 10",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про знижку\",     \"text\": \"Нагадую, що 30 грудня закінчується термін дії знижки 10% на проживання в ",
     "ts": "2026-12-26T18:02:26.646462"
-  },
-  "action_detect|2026-12-26t18_02_07_520967": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це астрологічний аналіз, який описує вплив планет на ",
-    "ts": "2026-12-26T18:02:07.520967"
-  },
-  "action_detect|2026-12-26t18_01_56_447138": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-26T18:01:56.447138"
-  },
-  "action_detect|2026-12-26t18_01_45_266287": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-26T18:01:45.266287"
   }
 }
