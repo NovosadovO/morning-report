@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "сповіщення про здоров'я: sleep_unstable",
-      "detail": "😴 Сон дуже нерівний останні дні (розкид ±1.96 год) — тіло не встигає підлаштуватись під ритм",
-      "module": "healthai",
-      "ts": "2026-12-20T16:33:31"
-    },
-    {
-      "kind": "notify",
       "what": "Майже пів року весілля! 26 грудня — особлива дата, заплануй",
       "detail": "26.12: 06:00 Річниця пів року весілля",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-26T05:01:03"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-26",
+      "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-26T05:31:21"
     }
   ]
 }
