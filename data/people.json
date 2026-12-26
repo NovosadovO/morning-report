@@ -494,14 +494,14 @@
     "relation": "робота",
     "vip": true,
     "topics": [
-      "Фотографія",
-      "Робочі питання"
+      "робочі фото",
+      "документи"
     ],
     "my_promises": [],
     "their_promises": [],
-    "open_question": "Чи отримав Олег відповідь на своє фото?",
-    "next_step": "Надіслати нагадування про фотографію, якщо відповідь не надійшла.",
-    "ping_in_days": 0,
+    "open_question": "",
+    "next_step": "",
+    "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "2026-12-10",
