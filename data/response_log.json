@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T20:28:39.504334+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-10-11T20:32:41.702616+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14716,6 +14710,12 @@
       "category": "confirm",
       "question": "gate_cal_skip: Погода на завтра",
       "answer": "yes"
+    },
+    {
+      "ts": "2026-12-26T20:04:33.338532+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_spray"
     }
   ]
 }
