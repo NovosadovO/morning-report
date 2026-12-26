@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-26t01_10_11_511072": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про знижку\",     \"text\": \"Олеже, нагадую, що 30 грудня закінчується термін дії знижки 10% на прожи",
+    "ts": "2026-12-26T01:10:11.511072"
+  },
   "selfact|2026-12-26t00_54_52_138182": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Пробіжка 10 км\",     \"text\": \"Олеже, нагадую про заплановану пробіжку на 10 км сьогодні о 17:00.\",     \"date",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про інтервальне го",
     "ts": "2026-12-25T20:02:13.897050"
-  },
-  "action_detect|2026-12-25t20_01_00_607746": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Зустріч із Марошом\", \"action_date\": null, \"action_time\": \"11:00\", \"action_summary\": \"Зустріч із Марошом у Прешові о",
-    "ts": "2026-12-25T20:01:00.607746"
   }
 }
