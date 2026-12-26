@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-26t13_35_51_616098": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-26T13:35:51.616098"
+  },
   "proactive_actions|2026-12-26t13_30_23_619530": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Minebea Benefity\",     \"date\": \"2026-12-26\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є неп",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": null,     \"currency\": null,     \"invoice_no\": \"6641172176\",     \"due\": null,     \"a",
     "ts": "2026-12-26T09:28:49.980079"
-  },
-  "selfact|2026-12-26t09_28_38_863350": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні о 10:00 у тебе мітинг із Марошом у Прешові.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 26.12: ... 1",
-    "ts": "2026-12-26T09:28:38.863350"
   }
 }
