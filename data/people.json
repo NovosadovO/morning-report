@@ -1058,16 +1058,16 @@
   },
   "minebea@edenredbenefity.sk": {
     "name": "Minebea Benefity",
-    "relation": "робота",
+    "relation": "сервіс",
     "vip": true,
     "topics": [
-      "Замовлення пільг",
-      "Квитанція про покупку"
+      "замовлення бенефітів",
+      "квитанція"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити статус замовлення пільг.",
+    "next_step": "Перевірити деталі замовлення бенефітів.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
