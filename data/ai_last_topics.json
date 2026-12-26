@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-26t18_00_16_997587": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-26T18:00:16.997587"
+  },
   "selfact|2026-12-26t17_45_55_428991": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що знижка 10% на проживання в Ждіарі закінчується 30 грудня.\",     \"why",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав результати аналізів крові. Потрібно їх переглянути.\",     \"mail_uid\": \"86174\"   },   {     \"type",
     "ts": "2026-12-26T13:37:58.688055"
-  },
-  "bills|2026-12-26t13_35_51_616098": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-26T13:35:51.616098"
   }
 }
