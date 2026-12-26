@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-20",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-20T22:29:58"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-20",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-20T23:00:18"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "У тебе сьогодні, 26.12, о 10:00 мітинг із Марошом у Прешові. Нагадую, щоб ти не забув.",
       "module": "selfact",
       "ts": "2026-12-26T10:30:39"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-26",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-26T10:34:39"
     }
   ]
 }
