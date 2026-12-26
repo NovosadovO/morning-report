@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-26t12_50_57_664136": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-26T12:50:57.664136"
+  },
   "selfact|2026-12-26t12_35_15_788374": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"why\": \"С",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-26T09:02:58.523081"
-  },
-  "action_detect|2026-12-26t09_02_47_431996": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-26T09:02:47.431996"
   }
 }
