@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Олеже, 26.12 у тебе нічна зміна о 17:00. Плануй свій день ві",
-      "detail": "Календар на 7 днів: 26.12: 06:00 Річниця пів року весілля; 17:00 Нічна зміна",
-      "module": "selfact",
-      "ts": "2026-12-20T19:54:57"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-20",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "У календарі є подія '10:00 Мітинг із Марошом — Прешів' на 26.12. Поточний час 08:57, тому це актуальне нагадування.",
       "module": "selfact",
       "ts": "2026-12-26T08:57:58"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-26",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-26T09:04:17"
     }
   ]
 }
