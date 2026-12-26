@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T18:00:45.840078+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити нові оголошення про квартири",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-12"
-      }
-    },
-    {
       "ts": "2026-10-11T20:07:17.751903+00:00",
       "category": "bill_found",
       "question": "Mariia Ovsiienko",
@@ -14719,6 +14709,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_ok_6cac35e0e8"
+    },
+    {
+      "ts": "2026-12-26T12:06:35.649506+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
