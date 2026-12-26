@@ -8539,5 +8539,30 @@
       "tag": "report"
     },
     "ts": "2026-12-26T09:00:29.484978+00:00"
+  },
+  "21c2a7f6ff": {
+    "key": "q| why wait for january 1",
+    "q": "▫️ Why wait for January 1?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Вака",
+      "tag": "report"
+    },
+    "ts": "2026-12-26T18:01:41.729704+00:00"
   }
 }
