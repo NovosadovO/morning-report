@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-11T15:00:24.506434+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити виплатну картку Minebea Mitsumi",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-11"
-      }
-    },
-    {
       "ts": "2026-10-11T18:00:33.799729+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14726,6 +14716,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-26T12:05:58.824631+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
