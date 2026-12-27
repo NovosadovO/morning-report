@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-27t15_57_32_048528": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізів крові від medicalgroup@medicalgroup.sk. Можливо, варто їх переглянути.\",     \"mail_uid\": \"",
+    "ts": "2026-12-27T15:57:32.048528"
+  },
   "deadlines|2026-12-27t15_52_25_601759": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Нагадую, що 30 грудня закінчується термін дії знижки 10% на прожи",
     "ts": "2026-12-27T11:16:35.608332"
-  },
-  "email_ai_item|2026-12-27t11_13_59_476692": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надано дві вакансії: \\\"SAP Integration Consultant\\\" в EY та \\\"Graduate Recruitment Analyst\\\"",
-    "ts": "2026-12-27T11:13:59.476692"
   }
 }
