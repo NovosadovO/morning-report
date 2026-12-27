@@ -1,4 +1,9 @@
 {
+  "proactive_ai|2026-12-27t07_25_14_213808": {
+    "topic": "proactive_ai",
+    "gist": "Привіт! Як настрій сьогодні? Бачу, що в тебе вихідний, тож ніяких змін чи планів на сьогодні немає.",
+    "ts": "2026-12-27T07:25:14.213808"
+  },
   "selfact|2026-12-27t07_20_17_517716": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що 30 грудня закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"why\": \"Свіжі дані кален",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-26T21:02:11.353518"
-  },
-  "action_detect|2026-12-26t21_02_00_426356": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary",
-    "ts": "2026-12-26T21:02:00.426356"
   }
 }
