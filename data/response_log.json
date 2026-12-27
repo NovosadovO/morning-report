@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T06:00:15.206768+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Відстежити посилку Temu",
-      "extra": {
-        "kind": "note",
-        "date": "2026-10-13"
-      }
-    },
-    {
       "ts": "2026-10-13T07:30:16.266021+00:00",
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
@@ -14668,6 +14658,12 @@
     },
     {
       "ts": "2026-12-27T22:26:16.151332+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_tea"
+    },
+    {
+      "ts": "2026-12-27T22:26:18.523259+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_tea"
