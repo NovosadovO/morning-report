@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T20:26:13.619217+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dl_note_d67cf19573"
-    },
-    {
       "ts": "2026-10-12T21:22:49.856949+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14685,6 +14679,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_shower"
+    },
+    {
+      "ts": "2026-12-27T12:35:11.148668+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
