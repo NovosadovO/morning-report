@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-27t21_39_33_295874": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-27T21:39:33.295874"
+  },
+  "selfact|2026-12-27t21_32_11_583547": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового з'їзн",
+    "ts": "2026-12-27T21:32:11.583547"
+  },
   "action_detect|2026-12-27t21_31_31_734347": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -288,15 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-27T18:53:20.765101"
-  },
-  "action_detect|2026-12-27t18_47_03_595408": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Аналіз прогресу за тиждень та пост",
-    "ts": "2026-12-27T18:47:03.595408"
-  },
-  "weekly_report|2026-12-27t18_46_55_023542": {
-    "topic": "weekly_report",
-    "gist": "Тренд ваги тримається на відмітці 84.4 кг, а загальний прогрес за тиждень сягнув -2.3 кг. Головним слабким місцем залишається біг: лише одна пробіжка на 10 км з",
-    "ts": "2026-12-27T18:46:55.023542"
   }
 }
