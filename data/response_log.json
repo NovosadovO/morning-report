@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T07:30:16.266021+00:00",
-      "category": "proactive_offer",
-      "question": "Лист чекає на відповідь",
-      "answer": "Відповісти на лист від Notifikácie KOOPERATIVA",
-      "extra": {
-        "kind": "reply",
-        "date": "2026-10-13"
-      }
-    },
-    {
       "ts": "2026-10-13T07:30:21.330210+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14667,6 +14657,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_tea"
+    },
+    {
+      "ts": "2026-12-27T22:26:23.689472+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_spray"
     }
   ]
 }
