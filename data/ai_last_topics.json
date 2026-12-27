@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-27t07_30_29_097002": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-27\",     \"time\": \"\",     \"message\": \"Олеже, отримав ли",
+    "ts": "2026-12-27T07:30:29.097002"
+  },
   "proactive_ai|2026-12-27t07_25_14_213808": {
     "topic": "proactive_ai",
     "gist": "Привіт! Як настрій сьогодні? Бачу, що в тебе вихідний, тож ніяких змін чи планів на сьогодні немає.",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-26T21:02:22.344415"
-  },
-  "action_detect|2026-12-26t21_02_11_353518": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-26T21:02:11.353518"
   }
 }
