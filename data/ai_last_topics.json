@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-27t19_39_23_479008": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-27T19:39:23.479008"
+  },
   "proactive_actions|2026-12-27t19_31_24_472954": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочита",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-27\",     \"time\": \"\",     \"message\": \"Олеже, отримав л",
     "ts": "2026-12-27T16:30:42.640012"
-  },
-  "email_ai_item|2026-12-27t16_29_52_887977": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від Maroš Sivák (INTERFIN) з темою \\\"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\\\". Лист містить інформацію про інвестиційний ",
-    "ts": "2026-12-27T16:29:52.887977"
   }
 }
