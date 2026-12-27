@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-27t18_45_57_656796": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це тижневий підсумок інформації про Олега, що",
+    "ts": "2026-12-27T18:45:57.656796"
+  },
   "selfact|2026-12-27t18_37_46_178534": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов інвестиційний ebook та інструкція для іноземців від Maroš Sivák.\",     \"mail_uid\": \"uid=89189\"   },   ",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про вакансію VP Operations в компанії ICEYE та Head of Operational Excellence в Greiner. Ці вакансії відп",
     "ts": "2026-12-27T15:14:53.589089"
-  },
-  "selfact|2026-12-27t15_10_40_549354": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Варто було б переглянути їх,",
-    "ts": "2026-12-27T15:10:40.549354"
   }
 }
