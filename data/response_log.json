@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T21:59:23.760236+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_c656b7edd3"
-    },
-    {
       "ts": "2026-10-12T22:20:03.294974+00:00",
       "category": "bill_found",
       "question": "KOOPERATIVA",
@@ -14686,6 +14680,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2026-12-27T20:14:40.169759+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cw_miss_7f8353ffab"
     }
   ]
 }
