@@ -1,4 +1,9 @@
 {
+  "healthai|2026-12-27t13_05_31_466011": {
+    "topic": "healthai",
+    "gist": "💪 HRV 34.0 мс — це помітно нижче твого середнього за 7 днів (42.0 мс), що може свідчити про недостатнє відновлення. Цікаво, що на цьому фоні твоя енергія (body ",
+    "ts": "2026-12-27T13:05:31.466011"
+  },
   "action_detect|2026-12-27t13_00_48_678407": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -293,10 +298,5 @@
     "topic": "healthreport",
     "gist": "```json {   \"summary\": \"Сьогоднішні дані вказують на зниження відновлення: HRV значно нижчий за норму (-31.5%), а пульс спокою вищий (+6.7%), що свідчить про пе",
     "ts": "2026-12-27T09:00:40.463303"
-  },
-  "action_detect|2026-12-27t09_00_33_705314": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T09:00:33.705314"
   }
 }
