@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-27t15_52_25_601759": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-27T15:52:25.601759"
+  },
   "selfact|2026-12-27t15_41_49_087084": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від Minebea Benefity щодо замовлення №1280727 від 10 грудня 2026 року на 500.00 балів. Це стосуєт",
@@ -293,10 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надано дві вакансії: \\\"SAP Integration Consultant\\\" в EY та \\\"Graduate Recruitment Analyst\\\"",
     "ts": "2026-12-27T11:13:59.476692"
-  },
-  "action_detect|2026-12-27t11_11_49_078919": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про вагу користу",
-    "ts": "2026-12-27T11:11:49.078919"
   }
 }
