@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T22:20:03.294974+00:00",
-      "category": "bill_found",
-      "question": "KOOPERATIVA",
-      "answer": "сума не вказана",
-      "extra": {
-        "due": ""
-      }
-    },
-    {
       "ts": "2026-10-13T04:30:16.647639+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14686,6 +14677,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_miss_7f8353ffab"
+    },
+    {
+      "ts": "2026-12-27T22:26:00.221668+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_spray"
     }
   ]
 }
