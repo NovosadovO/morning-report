@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-27t14_52_03_412755": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Це щоденний дайджест новин про криптовалюти, зібраний штучним інтелектом від CryptoBeholder.com. Лист містить ключові новини про біт",
+    "ts": "2026-12-27T14:52:03.412755"
+  },
+  "email_ai_item|2026-12-27t14_41_44_794826": {
+    "topic": "email_ai_item",
+    "gist": "{   \"description\": \"Це щоденний дайджест новин про криптовалюти від Олега Безуглого. Лист містить інформацію про хакерську атаку на Coinbase на суму 86 мільйоні",
+    "ts": "2026-12-27T14:41:44.794826"
+  },
   "selfact|2026-12-27t14_39_49_875014": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-27T09:03:12.793512"
-  },
-  "action_detect|2026-12-27t09_03_01_851646": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T09:03:01.851646"
-  },
-  "action_detect|2026-12-27t09_02_50_743565": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T09:02:50.743565"
   }
 }
