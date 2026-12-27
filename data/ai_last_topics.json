@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-27t21_31_31_734347": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T21:31:31.734347"
+  },
+  "hcoach|2026-12-27t21_21_27_931530": {
+    "topic": "hcoach",
+    "gist": "HRV 34.0 мс — це нижче за твій середній показник за 7 днів (42.0 мс). SpO2 97.0% — стабільно високий показник.  Зверни увагу на показники за 25.12: VO2max 44.4,",
+    "ts": "2026-12-27T21:21:27.931530"
+  },
   "gate_truthfix|2026-12-27t21_21_22_611025": {
     "topic": "gate/truthfix",
     "gist": "HRV 34.0 мс — це нижче за твій середній показник за 7 днів (42.0 мс). SpO2 97.0% — стабільно високий показник.  Зверни увагу на показники за 25.12: VO2max 44.4,",
@@ -288,15 +298,5 @@
     "topic": "weekly_report",
     "gist": "Тренд ваги тримається на відмітці 84.4 кг, а загальний прогрес за тиждень сягнув -2.3 кг. Головним слабким місцем залишається біг: лише одна пробіжка на 10 км з",
     "ts": "2026-12-27T18:46:55.023542"
-  },
-  "action_detect|2026-12-27t18_46_41_597101": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз активності користувача за тиждень т",
-    "ts": "2026-12-27T18:46:41.597101"
-  },
-  "action_detect|2026-12-27t18_46_30_568359": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-27T18:46:30.568359"
   }
 }
