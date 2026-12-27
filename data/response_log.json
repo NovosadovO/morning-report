@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T21:58:59.403267+00:00",
-      "category": "confirm",
-      "question": "gate_calrem_add: Сплатити страховку авто",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-12T21:59:05.938658+00:00",
       "category": "calendar_reminder_confirm",
       "question": "Avízo na zaplatenie poistného PZ 6641172176 – povinného zmluvného poistenia MV, EČV LE066BI",
@@ -14689,6 +14683,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-27T20:10:54.197811+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_water"
     }
   ]
 }
