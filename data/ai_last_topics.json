@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-27t10_13_34_191149": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Незабаром, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Варто врахувати, якщо плануєте поїздку",
+    "ts": "2026-12-27T10:13:34.191149"
+  },
   "healthai|2026-12-27t10_05_26_440624": {
     "topic": "healthai",
     "gist": "👀 HRV 34.0 мс — це відчутно нижче, ніж твоє середнє за 7 днів (42.0 мс), хоча загалом показник енергії (body battery) зростає. При цьому тренд кроків за тиждень",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це повідомлення містить інформацію",
     "ts": "2026-12-27T06:16:31.317935"
-  },
-  "action_detect|2026-12-27t06_16_09_093164": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T06:16:09.093164"
   }
 }
