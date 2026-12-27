@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-12T21:23:16.896948+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_shower"
-    },
-    {
       "ts": "2026-10-12T21:58:59.403267+00:00",
       "category": "confirm",
       "question": "gate_calrem_add: Сплатити страховку авто",
@@ -14689,6 +14683,12 @@
         "kind": "reply",
         "date": "2026-12-28"
       }
+    },
+    {
+      "ts": "2026-12-27T20:10:53.034075+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_run"
     }
   ]
 }
