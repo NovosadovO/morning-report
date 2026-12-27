@@ -23411,7 +23411,43 @@
     "pid": "email_star_89189",
     "subject": "Investičný ebook + manuál pre cudzincov - UA a SK jazyk",
     "extra": {
-      "msg": "📩 Лист від Maroš Sivák | INTERFIN\n📋 Тема: «Investičný ebook + manuál pre cudzincov - UA a SK jazyk»\n\nЛист від Maroš Sivák (INTERFIN) з темою \"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\". Лист містить інформацію про інвестиційний ebook та посібник для іноземців українською та словацькою мовами. Відправник вказав свої контактні дані.\n\n🤖 Це інформаційний лист, який не потребує негайної р"
+      "msg": "📩 Лист від Maroš Sivák | INTERFIN\n📋 Тема: «Investičný ebook + manuál pre cudzincov - UA a SK jazyk»\n\nЛист від Maroš Sivák (INTERFIN) з темою \"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\". Лист містить інформацію про інвестиційний ebook та посібник для іноземців українською та словацькою мовами. Відправник вказав свої контактні дані.\n\n🤖 Це інформаційний лист, який не потребує негайної р",
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 135527,
+        "kb": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_89189"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_89189"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_89189"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_89189"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_89189"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_89189"
+            }
+          ]
+        ]
+      }
     },
     "ts": "2026-12-27T18:11:21.750742+00:00"
   }
