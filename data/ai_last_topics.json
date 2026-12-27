@@ -1,4 +1,59 @@
 {
+  "gate_truthfix|2026-12-27t18_05_37_644753": {
+    "topic": "gate/truthfix",
+    "gist": "✨ HRV 34.0 мс — це показник, що відчутно нижчий за твоє середнє за 7 днів (42.0 мс). 📉 Тренд кроків за тиждень падає (-5623.0). 🌡️ Стріс 39.0, що вище середньог",
+    "ts": "2026-12-27T18:05:37.644753"
+  },
+  "action_detect|2026-12-27t18_03_03_359248": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T18:03:03.359248"
+  },
+  "action_detect|2026-12-27t18_02_52_755493": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T18:02:52.755493"
+  },
+  "action_detect|2026-12-27t18_02_41_433605": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T18:02:41.433605"
+  },
+  "action_detect|2026-12-27t18_02_30_373271": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T18:02:30.373271"
+  },
+  "astro_ai|2026-12-27t18_02_21_009595": {
+    "topic": "astro_ai",
+    "gist": "Станом на 18:02 27 грудня 2026 року, твоя енергія спрямована на сферу грошей та самооцінки, оскільки транзитний Юпітер вже 6 місяців перебуває у твоєму другому ",
+    "ts": "2026-12-27T18:02:21.009595"
+  },
+  "proactive_actions|2026-12-27t18_02_11_658324": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, о",
+    "ts": "2026-12-27T18:02:11.658324"
+  },
+  "action_detect|2026-12-27t18_00_59_831885": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це нагадування про вечерю для тих, хто практи",
+    "ts": "2026-12-27T18:00:59.831885"
+  },
+  "garmin_weekly|2026-12-27t18_00_38_140168": {
+    "topic": "garmin_weekly",
+    "gist": "```json {   \"text\": \"Цього тижня показники сну значно покращилися: <b>9 годин</b> проти 7.53 минулого тижня (+19.5%), що добре для відновлення. Однак, HRV знизи",
+    "ts": "2026-12-27T18:00:38.140168"
+  },
+  "action_detect|2026-12-27t18_00_24_628812": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T18:00:24.628812"
+  },
+  "action_detect|2026-12-27t18_00_13_762565": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary",
+    "ts": "2026-12-27T18:00:13.762565"
+  },
   "run_planner|2026-12-27t18_00_05_143106": {
     "topic": "run_planner",
     "gist": "```json [   {     \"date\": \"2026-12-28\",     \"time\": \"09:30\",     \"type\": \"легкий\",     \"dist_km\": 5.5,     \"why\": \"Після вихідного дня та перед робочим тижнем, ",
@@ -243,60 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано повідомлення електронної пошти",
     "ts": "2026-12-27T15:01:59.678282"
-  },
-  "action_detect|2026-12-27t15_01_48_531578": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-27T15:01:48.531578"
-  },
-  "action_detect|2026-12-27t15_01_37_631263": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary\": \"",
-    "ts": "2026-12-27T15:01:37.631263"
-  },
-  "action_detect|2026-12-27t15_01_26_477145": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз даних про здоров'я, ринок криптовалют ",
-    "ts": "2026-12-27T15:01:26.477145"
-  },
-  "briefing|2026-12-27t15_01_22_081132": {
-    "topic": "briefing",
-    "gist": "HRV 34 мс — це показник, що відчутно нижчий за твою середню норму за 7 днів (42.0 мс). Сьогоднішній показник Body Battery становить 40.0, що вище за середні пок",
-    "ts": "2026-12-27T15:01:22.081132"
-  },
-  "gate_truthfix|2026-12-27t15_01_20_034984": {
-    "topic": "gate/truthfix",
-    "gist": "HRV 34 мс — це показник, що відчутно нижчий за твою середню норму за 7 днів (42.0 мс). Сьогоднішній показник Body Battery становить 40.0, що вище за середні пок",
-    "ts": "2026-12-27T15:01:20.034984"
-  },
-  "themes_ai|2026-12-27t15_01_10_603675": {
-    "topic": "themes_ai",
-    "gist": "3.4 кг — це показник від 25 грудня, який все ще на 8.4 кг вище цільового показника 75 кг.  Надійшов лист з результатами аналізів крові від medic.  Це щоденний д",
-    "ts": "2026-12-27T15:01:10.603675"
-  },
-  "gate_truthfix|2026-12-27t15_01_08_627521": {
-    "topic": "gate/truthfix",
-    "gist": "3.4 кг — це показник від 25 грудня, який все ще на 8.4 кг вище цільового показника 75 кг.  Надійшов лист з результатами аналізів крові від medic.  Це щоденний д",
-    "ts": "2026-12-27T15:01:08.627521"
-  },
-  "gate_truthfix|2026-12-27t15_00_57_742622": {
-    "topic": "gate/truthfix",
-    "gist": "Сьогодні, 26 грудня 2026 року, о 09:01, у Кошице спостерігається активність транзитного Мі.  Вага 83.4 кг — це показник від 25 грудня, який все ще на 8.4 кг вищ",
-    "ts": "2026-12-27T15:00:57.742622"
-  },
-  "proactive_actions|2026-12-27t15_00_40_796990": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-27\",     \"time\": \"\",     \"message\": \"Олеже, є н",
-    "ts": "2026-12-27T15:00:40.796990"
-  },
-  "healthideas|2026-12-27t15_00_35_489941": {
-    "topic": "healthideas",
-    "gist": "Зважаючи на те, що вага 83.4 кг — це показник від 25 грудня, який все ще на 8.4 кг вище твоєї цілі 75 кг, а твій HRV становить 34.0 мс (нижче середнього за 7 дн",
-    "ts": "2026-12-27T15:00:35.489941"
-  },
-  "selfact|2026-12-27t14_54_47_485753": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олег, надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Можливо, варто переглянути.\",     \"",
-    "ts": "2026-12-27T14:54:47.485753"
   }
 }
