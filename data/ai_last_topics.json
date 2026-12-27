@@ -298,5 +298,30 @@
     "topic": "hcoach",
     "gist": "Твоя вага 83.4 кг на 25.12 — це на 8.4 кг вище цілі 75 кг. Останні дані про сон відсутні, оскільки Garmin ще не синхронізував їх за цей тиждень. Сьогоднішній по",
     "ts": "2026-12-26T20:01:42.856863"
+  },
+  "action_detect|2026-12-27t06_15_58_086881": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-27T06:15:58.086881"
+  },
+  "selfact|2026-12-27t06_02_12_331447": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, 30 грудня закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"why\": \"Календар місти",
+    "ts": "2026-12-27T06:02:12.331447"
+  },
+  "action_detect|2026-12-27t06_02_07_923747": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T06:02:07.923747"
+  },
+  "action_detect|2026-12-27t06_01_46_900964": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-27T06:01:46.900964"
+  },
+  "action_detect|2026-12-27t06_01_35_909936": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T06:01:35.909936"
   }
 }
