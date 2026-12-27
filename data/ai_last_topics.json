@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-27t13_00_48_678407": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-27T13:00:48.678407"
+  },
+  "deadlines|2026-12-27t12_51_47_881758": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-27T12:51:47.881758"
+  },
   "selfact|2026-12-27t12_50_25_040625": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Надійшло нагадування про перевірку страховки авто. Залишилось ",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-27T09:00:33.705314"
-  },
-  "proactive_actions|2026-12-27t09_00_29_162363": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-27\",     \"time\": \"\",     \"message\": \"Олеже, отримав листи з р",
-    "ts": "2026-12-27T09:00:29.162363"
-  },
-  "assistant|2026-12-27t09_00_17_510126": {
-    "topic": "assistant",
-    "gist": "Ось кілька корисних справ, які можна додати до календаря на сьогодні: * Заплануй 30-хвилинну пробіжку в першій половині дня, щоб підтримати тижневу ціль у 40 км",
-    "ts": "2026-12-27T09:00:17.510126"
   }
 }
