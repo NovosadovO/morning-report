@@ -1,4 +1,54 @@
 {
+  "healthai|2026-12-27t21_05_41_964980": {
+    "topic": "healthai",
+    "gist": "💪 Зміна ваги на 2 кг за два дні (83.4 кг станом на 25.12 проти середньої за 7 днів 84.4 кг) сигналізує про позитивну динаміку, хоч до цілі 75 кг ще +8.4 кг. ⚫️ ",
+    "ts": "2026-12-27T21:05:41.964980"
+  },
+  "action_detect|2026-12-27t21_02_50_754129": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T21:02:50.754129"
+  },
+  "action_detect|2026-12-27t21_02_40_023222": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
+    "ts": "2026-12-27T21:02:40.023222"
+  },
+  "action_detect|2026-12-27t21_02_28_874764": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-27T21:02:28.874764"
+  },
+  "action_detect|2026-12-27t21_02_17_759305": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T21:02:17.759305"
+  },
+  "briefing|2026-12-27t21_02_08_663761": {
+    "topic": "briefing",
+    "gist": "HRV 34 мс — це показник, який відчутно нижчий за твій середній за 7 днів (42.0 мс), що може свідчити про недостатнє відновлення. Сьогодні твоє Body Battery стан",
+    "ts": "2026-12-27T21:02:08.663761"
+  },
+  "gate_truthfix|2026-12-27t21_02_04_196878": {
+    "topic": "gate/truthfix",
+    "gist": "Твоя вага 83.4 кг, що на 8.4 кг вище за ціль 75 кг, потребує уваги. HRV 34 мс — це показник, що відчутно нижчий за твою середню норму за 7 днів (42.0 мс). 30 гр",
+    "ts": "2026-12-27T21:02:04.196878"
+  },
+  "themes_ai|2026-12-27t21_01_53_077202": {
+    "topic": "themes_ai",
+    "gist": "Надвечір неділі, 27 грудня, за тобою спостерігаю. 💰 ФІНАНСИ Зараз немає деталей про поточний стан твоїх фінансів, але враховуючи ціль фінансової незалежності, к",
+    "ts": "2026-12-27T21:01:53.077202"
+  },
+  "proactive_actions|2026-12-27t21_01_24_931722": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, є",
+    "ts": "2026-12-27T21:01:24.931722"
+  },
+  "selfact|2026-12-27t21_00_40_593531": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з інвестиційним ebook та інструкціями для іноземців українською та словацькою мов",
+    "ts": "2026-12-27T21:00:40.593531"
+  },
   "action_detect|2026-12-27t21_00_07_940592": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -248,55 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-27T18:02:41.433605"
-  },
-  "action_detect|2026-12-27t18_02_30_373271": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T18:02:30.373271"
-  },
-  "astro_ai|2026-12-27t18_02_21_009595": {
-    "topic": "astro_ai",
-    "gist": "Станом на 18:02 27 грудня 2026 року, твоя енергія спрямована на сферу грошей та самооцінки, оскільки транзитний Юпітер вже 6 місяців перебуває у твоєму другому ",
-    "ts": "2026-12-27T18:02:21.009595"
-  },
-  "proactive_actions|2026-12-27t18_02_11_658324": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, о",
-    "ts": "2026-12-27T18:02:11.658324"
-  },
-  "action_detect|2026-12-27t18_00_59_831885": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це нагадування про вечерю для тих, хто практи",
-    "ts": "2026-12-27T18:00:59.831885"
-  },
-  "garmin_weekly|2026-12-27t18_00_38_140168": {
-    "topic": "garmin_weekly",
-    "gist": "```json {   \"text\": \"Цього тижня показники сну значно покращилися: <b>9 годин</b> проти 7.53 минулого тижня (+19.5%), що добре для відновлення. Однак, HRV знизи",
-    "ts": "2026-12-27T18:00:38.140168"
-  },
-  "action_detect|2026-12-27t18_00_24_628812": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T18:00:24.628812"
-  },
-  "action_detect|2026-12-27t18_00_13_762565": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary",
-    "ts": "2026-12-27T18:00:13.762565"
-  },
-  "run_planner|2026-12-27t18_00_05_143106": {
-    "topic": "run_planner",
-    "gist": "```json [   {     \"date\": \"2026-12-28\",     \"time\": \"09:30\",     \"type\": \"легкий\",     \"dist_km\": 5.5,     \"why\": \"Після вихідного дня та перед робочим тижнем, ",
-    "ts": "2026-12-27T18:00:05.143106"
-  },
-  "selfact|2026-12-27t17_51_14_109838": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з інвестиційним ebook та інструкціями для іноземців (UA та SK).\",     \"mail_uid\":",
-    "ts": "2026-12-27T17:51:14.109838"
-  },
-  "bills|2026-12-27t17_40_09_653758": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-27T17:40:09.653758"
   }
 }
