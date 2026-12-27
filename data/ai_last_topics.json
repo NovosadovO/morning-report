@@ -1,4 +1,14 @@
 {
+  "deadlines|2026-12-27t09_51_46_807241": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-27T09:51:46.807241"
+  },
+  "selfact|2026-12-27t09_42_11_955329": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Закінчення знижки\",     \"text\": \"Незабаром, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Це г",
+    "ts": "2026-12-27T09:42:11.955329"
+  },
   "bills|2026-12-27t09_38_33_366356": {
     "topic": "bills",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-27T06:02:07.923747"
-  },
-  "action_detect|2026-12-27t06_01_46_900964": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-27T06:01:46.900964"
-  },
-  "action_detect|2026-12-27t06_01_35_909936": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T06:01:35.909936"
   }
 }
