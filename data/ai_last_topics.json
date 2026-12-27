@@ -1,4 +1,14 @@
 {
+  "healthideas|2026-12-27t15_00_35_489941": {
+    "topic": "healthideas",
+    "gist": "Зважаючи на те, що вага 83.4 кг — це показник від 25 грудня, який все ще на 8.4 кг вище твоєї цілі 75 кг, а твій HRV становить 34.0 мс (нижче середнього за 7 дн",
+    "ts": "2026-12-27T15:00:35.489941"
+  },
+  "selfact|2026-12-27t14_54_47_485753": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олег, надійшов лист з результатами аналізів крові від medicalgroup@medicalgroup.sk. Можливо, варто переглянути.\",     \"",
+    "ts": "2026-12-27T14:54:47.485753"
+  },
   "email_ai_item|2026-12-27t14_52_03_412755": {
     "topic": "email_ai_item",
     "gist": "```json {   \"description\": \"Це щоденний дайджест новин про криптовалюти, зібраний штучним інтелектом від CryptoBeholder.com. Лист містить ключові новини про біт",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-27T09:03:34.749351"
-  },
-  "action_detect|2026-12-27t09_03_23_828235": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Знижка на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": null,   \"action_summar",
-    "ts": "2026-12-27T09:03:23.828235"
-  },
-  "action_detect|2026-12-27t09_03_12_793512": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-27T09:03:12.793512"
   }
 }
