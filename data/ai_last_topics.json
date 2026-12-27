@@ -1,4 +1,39 @@
 {
+  "deadlines|2026-12-27t18_53_20_765101": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-27T18:53:20.765101"
+  },
+  "action_detect|2026-12-27t18_47_03_595408": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Аналіз прогресу за тиждень та пост",
+    "ts": "2026-12-27T18:47:03.595408"
+  },
+  "weekly_report|2026-12-27t18_46_55_023542": {
+    "topic": "weekly_report",
+    "gist": "Тренд ваги тримається на відмітці 84.4 кг, а загальний прогрес за тиждень сягнув -2.3 кг. Головним слабким місцем залишається біг: лише одна пробіжка на 10 км з",
+    "ts": "2026-12-27T18:46:55.023542"
+  },
+  "action_detect|2026-12-27t18_46_41_597101": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз активності користувача за тиждень т",
+    "ts": "2026-12-27T18:46:41.597101"
+  },
+  "action_detect|2026-12-27t18_46_30_568359": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-27T18:46:30.568359"
+  },
+  "action_detect|2026-12-27t18_46_19_574989": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-27T18:46:19.574989"
+  },
+  "action_detect|2026-12-27t18_46_08_558852": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-27T18:46:08.558852"
+  },
   "action_detect|2026-12-27t18_45_57_656796": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це тижневий підсумок інформації про Олега, що",
@@ -263,40 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Надійшли результати аналізів крові від medicalgroup@medical.  Термін дії знижки 10% на проживання в Ждіарі спливає 30.12.  За останні 7 днів ти пробіг 10.0 км. ",
     "ts": "2026-12-27T16:01:54.656852"
-  },
-  "gate_truthfix|2026-12-27t16_01_36_464603": {
-    "topic": "gate/truthfix",
-    "gist": "HRV 34.0 мс — це показник, який значно нижчий за твою середню за 7 днів (42.0 мс).  Вага 83.4 кг зафіксована 25 грудня.  Завтра, 28 грудня, у календарі подій не",
-    "ts": "2026-12-27T16:01:36.464603"
-  },
-  "selfact|2026-12-27t15_57_32_048528": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшли результати аналізів крові від medicalgroup@medicalgroup.sk. Можливо, варто їх переглянути.\",     \"mail_uid\": \"",
-    "ts": "2026-12-27T15:57:32.048528"
-  },
-  "deadlines|2026-12-27t15_52_25_601759": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-27T15:52:25.601759"
-  },
-  "selfact|2026-12-27t15_41_49_087084": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від Minebea Benefity щодо замовлення №1280727 від 10 грудня 2026 року на 500.00 балів. Це стосуєт",
-    "ts": "2026-12-27T15:41:49.087084"
-  },
-  "bills|2026-12-27t15_37_22_738943": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"PZ 6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-27T15:37:22.738943"
-  },
-  "selfact|2026-12-27t15_25_52_386887": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Термін дії знижки 10% на проживання в Ждіарі спливає 30 грудня. Варто подумати про бронювання, якщо плануєш пої",
-    "ts": "2026-12-27T15:25:52.386887"
-  },
-  "email_ai_item|2026-12-27t15_14_53_589089": {
-    "topic": "email_ai_item",
-    "gist": "{ \"description\": \"Лист від LinkedIn містить сповіщення про вакансію VP Operations в компанії ICEYE та Head of Operational Excellence в Greiner. Ці вакансії відп",
-    "ts": "2026-12-27T15:14:53.589089"
   }
 }
