@@ -23455,7 +23455,40 @@
     "action": "cw_miss",
     "pid": "7f8353ffab",
     "subject": "🏋️ Кардіо без телефону ❌",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 135586,
+        "kb": [
+          [
+            {
+              "text": "✅ Було",
+              "callback_data": "cw_done_7f8353ffab"
+            },
+            {
+              "text": "❌ Не було",
+              "callback_data": "cw_miss_7f8353ffab"
+            }
+          ],
+          [
+            {
+              "text": "⏭ Перенесли",
+              "callback_data": "cw_moved_7f8353ffab"
+            },
+            {
+              "text": "✍️ Нотатка",
+              "callback_data": "cw_note_7f8353ffab"
+            }
+          ],
+          [
+            {
+              "text": "🤖 Що далі?",
+              "callback_data": "cw_next_7f8353ffab"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-27T20:14:36.183297+00:00"
   }
 }
