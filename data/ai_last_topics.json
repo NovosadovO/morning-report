@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-27t21_00_07_940592": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-27T21:00:07.940592"
+  },
   "selfact|2026-12-27t20_45_10_700238": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Пам'ятай, що 30 грудня закінчується термін дії знижки 10% на проживання ",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
     "ts": "2026-12-27T17:40:09.653758"
-  },
-  "action_detect|2026-12-27t17_36_27_100977": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Аналіз ринку криптовалют та портфе",
-    "ts": "2026-12-27T17:36:27.100977"
   }
 }
