@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-28t13_16_24_932232": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Customer Support Associate (Full-time, Remote)\\\" в компанії Wolt та \\\"(Junior) SAP HCM",
+    "ts": "2026-12-28T13:16:24.932232"
+  },
+  "selfact|2026-12-28t13_13_07_573824": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Через 2 дні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Це важлива інформація, яку т",
+    "ts": "2026-12-28T13:13:07.573824"
+  },
   "deadlines|2026-12-28t13_10_18_515774": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "astro_ai",
     "gist": "Сьогодні, 28 грудня 2026 року, космічні ритми підкреслюють потребу в переосмисленні ваших дій та їх наслідків, особливо в контексті професійної діяльності та фі",
     "ts": "2026-12-28T09:05:35.926788"
-  },
-  "proactive_actions|2026-12-28t09_05_28_898286": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, ц",
-    "ts": "2026-12-28T09:05:28.898286"
-  },
-  "action_detect|2026-12-28t09_00_44_438261": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T09:00:44.438261"
   }
 }
