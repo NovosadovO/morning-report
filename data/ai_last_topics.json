@@ -1,4 +1,19 @@
 {
+  "proactive_actions|2026-12-28t09_05_28_898286": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, ц",
+    "ts": "2026-12-28T09:05:28.898286"
+  },
+  "action_detect|2026-12-28t09_00_44_438261": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-28T09:00:44.438261"
+  },
+  "action_detect|2026-12-28t09_00_33_435496": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-28T09:00:33.435496"
+  },
   "action_detect|2026-12-28t09_00_22_436286": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -283,20 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Сьогодні, 25 грудня, твоя вага становить 83.8 кг. Твій HRV 29.0 мс — це показник, що значно нижчий за середню норму за 7 днів (42.4 мс). Нагадую, що 30 грудня д",
     "ts": "2026-12-28T04:01:24.183846"
-  },
-  "selfact|2026-12-27t22_50_03_362597": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Нагадую, що 30 грудня діє знижка 10% на проживання в Ждіарі. Це може бути",
-    "ts": "2026-12-27T22:50:03.362597"
-  },
-  "selfact|2026-12-27t22_34_08_872926": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Нагадую, що 30 грудня діє знижка 10% на проживання в Ждіарі. Не п",
-    "ts": "2026-12-27T22:34:08.872926"
-  },
-  "proactive_actions|2026-12-27t22_31_27_101738": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, прийшов л",
-    "ts": "2026-12-27T22:31:27.101738"
   }
 }
