@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-28t13_00_48_048634": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-28T13:00:48.048634"
+  },
   "selfact|2026-12-28t12_44_20_978525": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива знижка закінчується!\",     \"text\": \"Пам'ятай, що 30 грудня закінчується термін дії знижки 10% на прожи",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T09:00:33.435496"
-  },
-  "action_detect|2026-12-28t09_00_22_436286": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T09:00:22.436286"
   }
 }
