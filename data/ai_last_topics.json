@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-28t21_17_43_864111": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: \\\"Customer Support Associate (Full-time, Remote)\\\" в компанії Wolt (Slovakia) та \\\"People Operations ",
+    "ts": "2026-12-28T21:17:43.864111"
+  },
   "proactive_actions|2026-12-28t21_12_09_187936": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Maroš Sivák\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, ти отрим",
@@ -293,10 +298,5 @@
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"Ціна ONDO досягла нового мінімуму вікна, втративши <b>7.01%</b> за 24 години, що перевищує падіння BTC на <b>2.66%</b>. Це свідчить про сла",
     "ts": "2026-12-28T18:43:42.187756"
-  },
-  "selfact|2026-12-28t18_33_33_918034": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Нагадую, що 30 грудня діє знижка 10% на проживання в Ждіарі. Не п",
-    "ts": "2026-12-28T18:33:33.918034"
   }
 }
