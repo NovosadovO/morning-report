@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T14:41:13.889466+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Збільшити щоденну активність",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-13T14:41:29.457759+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14648,6 +14642,12 @@
         "when": "",
         "note": null
       }
+    },
+    {
+      "ts": "2026-12-28T22:11:29.084545+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cw_ack_e437bd2c08"
     }
   ]
 }
