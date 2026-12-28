@@ -1,4 +1,44 @@
 {
+  "selfact|2026-12-28t15_20_18_155634": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш знижку 10% на проживання в Ждіарі, термін дії якої спливає 30.12.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 30.12:",
+    "ts": "2026-12-28T15:20:18.155634"
+  },
+  "proactive_actions|2026-12-28t15_11_55_523284": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Minebea Benefity\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у те",
+    "ts": "2026-12-28T15:11:55.523284"
+  },
+  "action_detect|2026-12-28t15_09_50_502667": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-28T15:09:50.502667"
+  },
+  "action_detect|2026-12-28t15_09_39_585594": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-28T15:09:39.585594"
+  },
+  "action_detect|2026-12-28t15_09_28_480322": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-28T15:09:28.480322"
+  },
+  "action_detect|2026-12-28t15_09_17_639480": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Закінчення знижки на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": null,   \"ac",
+    "ts": "2026-12-28T15:09:17.639480"
+  },
+  "briefing|2026-12-28t15_09_08_883622": {
+    "topic": "briefing",
+    "gist": "Твій портфель становить $3,338, але минулої доби він втратив $123.  Найближча подія в календарі — 30 грудня закінчується термін дії знижки 10% на проживання в Ж",
+    "ts": "2026-12-28T15:09:08.883622"
+  },
+  "gate_truthfix|2026-12-28t15_09_06_510490": {
+    "topic": "gate/truthfix",
+    "gist": "Твій портфель становить $3,338, але минулої доби він втратив $123.  Найближча подія в календарі — 30 грудня закінчується термін дії знижки 10% на проживання в Ж",
+    "ts": "2026-12-28T15:09:06.510490"
+  },
   "themes_ai|2026-12-28t15_08_50_510803": {
     "topic": "themes_ai",
     "gist": "💰 ФІНАНСИ Твій поточний портфель становить $3,338, але минулої доби він втратив $123, а незакриті рахунки за грудень сягають 475.10€. Час приділити увагу не тіл",
@@ -258,45 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це повідомлення містить план трену",
     "ts": "2026-12-28T09:30:31.512748"
-  },
-  "healthai|2026-12-28t09_27_39_038980": {
-    "topic": "healthai",
-    "gist": "❤️ Пульс спокою сьогодні: <b>47</b> уд/хв. Це значення в межах вашої 14-денної норми (48 уд/хв). 😴 Сон за вчора: <b>9г 12хв</b>. Це триваліший сон, ніж зазвичай",
-    "ts": "2026-12-28T09:27:39.038980"
-  },
-  "action_detect|2026-12-28t09_19_23_398160": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Закінчення терміну дії знижки на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\":",
-    "ts": "2026-12-28T09:19:23.398160"
-  },
-  "action_detect|2026-12-28t09_19_12_754681": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Помилка при читанні даних.\"} ```",
-    "ts": "2026-12-28T09:19:12.754681"
-  },
-  "action_detect|2026-12-28t09_19_01_272207": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T09:19:01.272207"
-  },
-  "healthideas|2026-12-28t09_18_55_825982": {
-    "topic": "healthideas",
-    "gist": "HRV 34.0 мс, зафіксоване 27.12, на 8.0 мс нижче за твій середній показник за 7 днів (42.0 мс). Це сигнал про недостатнє відновлення, попри те, що сон тривав 9.2",
-    "ts": "2026-12-28T09:18:55.825982"
-  },
-  "action_detect|2026-12-28t09_18_50_207823": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T09:18:50.207823"
-  },
-  "briefing|2026-12-28t09_18_40_725720": {
-    "topic": "briefing",
-    "gist": "HRV 34 мс — це показник, що відчутно нижчий за твою середню норму за 7 днів (42.0 мс), що свідчить про недостатнє відновлення. Сьогодні показники Body Battery т",
-    "ts": "2026-12-28T09:18:40.725720"
-  },
-  "themes_ai|2026-12-28t09_18_33_463480": {
-    "topic": "themes_ai",
-    "gist": "🔥 HRV 34.0 мс, що нижче за середній показник за 7 днів (42.0 мс), вказує на недостатнє відновлення.  💰 Фінанси: 7 рахунків на суму 475.10€ потребують оплати, що",
-    "ts": "2026-12-28T09:18:33.463480"
   }
 }
