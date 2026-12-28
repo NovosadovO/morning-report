@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T11:41:05.589765+00:00",
-      "category": "confirm",
-      "question": "gate_cal_skip: Коригування тренувань",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-13T11:41:53.930709+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14646,6 +14640,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "rp_all_2245e1b3e4"
+    },
+    {
+      "ts": "2026-12-28T20:11:51.396929+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
