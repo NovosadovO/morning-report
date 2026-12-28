@@ -982,17 +982,18 @@
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Підтвердження оплати страхування"
+      "нагадування про страховку",
+      "обов'язкове страхування"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Переглянути підтвердження оплати страхування.",
+    "next_step": "Перевірити інформацію від KOOPERATIVA щодо обов'язкового страхування.",
     "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pinged_at": ""
   },
   "garmin@registration.garmin.com": {
