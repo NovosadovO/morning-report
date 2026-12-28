@@ -1,4 +1,24 @@
 {
+  "gate_truthfix|2026-12-28t18_07_02_883229": {
+    "topic": "gate/truthfix",
+    "gist": "Сьогодні, 28 грудня 2026 року, космічні ритми підкреслюють потребу в переосмисленні ваших філософських поглядів та світогляду. Надійшов лист від Maroš Sivák з і",
+    "ts": "2026-12-28T18:07:02.883229"
+  },
+  "selfact|2026-12-28t18_02_58_757371": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки\",     \"text\": \"Пам'ятай, що 30 грудня закінчується термін дії знижки 10% на проживання в Жді",
+    "ts": "2026-12-28T18:02:58.757371"
+  },
+  "action_detect|2026-12-28t18_00_59_705920": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Нагадування про вечерю для тих, хт",
+    "ts": "2026-12-28T18:00:59.705920"
+  },
+  "action_detect|2026-12-28t18_00_24_808720": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кроки, цілі ",
+    "ts": "2026-12-28T18:00:24.808720"
+  },
   "run_planner|2026-12-28t18_00_06_199675": {
     "topic": "run_planner",
     "gist": "```json [   {     \"date\": \"2026-12-29\",     \"time\": \"09:30\",     \"type\": \"довгий\",     \"dist_km\": 11.0,     \"why\": \"Це вільний день, тому можна виконати довгий ",
@@ -278,25 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Термін дії знижки 10% на проживання в Ждіарі закінчується 30 грудня.",
     "ts": "2026-12-28T12:26:30.926241"
-  },
-  "gate_truthfix|2026-12-28t12_26_16_098725": {
-    "topic": "gate/truthfix",
-    "gist": "Вага 83.4 кг, зафіксована 25.12, все ще на 8.4 кг вище цілі 75 кг.  Garmin не надав даних про сон за поточний тиждень.  HRV 34.0 мс, показник, відчутно нижчий з",
-    "ts": "2026-12-28T12:26:16.098725"
-  },
-  "selfact|2026-12-28t12_23_32_587134": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Через 2 дні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"why\": \"Календар на 7 ",
-    "ts": "2026-12-28T12:23:32.587134"
-  },
-  "action_detect|2026-12-28t12_10_40_425671": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-28T12:10:40.425671"
-  },
-  "action_detect|2026-12-28t12_10_27_915681": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T12:10:27.915681"
   }
 }
