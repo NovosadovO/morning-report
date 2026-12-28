@@ -1,4 +1,19 @@
 {
+  "gate_truthfix|2026-12-28t21_07_15_549065": {
+    "topic": "gate/truthfix",
+    "gist": "💰 **Фінанси:** Ваш портфель становить $3,338. Минулої доби він втратив $123.  📅 **Календар:** Вечір понеділка, 28 грудня 2026 року, добігає кінця.  🔥 **Здоров'я",
+    "ts": "2026-12-28T21:07:15.549065"
+  },
+  "foresight|2026-12-28t21_01_09_022384": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-28T21:01:09.022384"
+  },
+  "action_detect|2026-12-28t21_01_01_284783": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про енергію, досягнен",
+    "ts": "2026-12-28T21:01:01.284783"
+  },
   "selfact|2026-12-28t21_00_52_354971": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Покупка в Biedronka\",     \"text\": \"Не забудь про поїздку за покупками до Biedronka в Новому Тарзі завтра о 0",
@@ -283,20 +298,5 @@
     "topic": "healthai",
     "gist": "⚡️ HRV за ніч 52.0 мс, що помітно вище за середнє за останні 14 днів (45.0 мс), при цьому пульс залишається стабільним (47.0 уд/хв). Хоча вага 83.4 кг (замір ві",
     "ts": "2026-12-28T18:09:21.025811"
-  },
-  "gate_truthfix|2026-12-28t18_09_15_272506": {
-    "topic": "gate/truthfix",
-    "gist": "Твоя вага 83.4 кг, зафіксована 3 дні тому (25.12), все ще на 8.4 кг вище цілі 75 кг. HRV за ніч становив 52 мс.",
-    "ts": "2026-12-28T18:09:15.272506"
-  },
-  "action_detect|2026-12-28t18_08_13_726946": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата рахунків та підписок\",   \"action_date\": \"2026-12-31\",   \"action_time\": null,   \"action_summary\"",
-    "ts": "2026-12-28T18:08:13.726946"
-  },
-  "action_detect|2026-12-28t18_08_02_622172": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T18:08:02.622172"
   }
 }
