@@ -1,4 +1,14 @@
 {
+  "deadlines|2026-12-28t10_04_42_734450": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-28T10:04:42.734450"
+  },
+  "healthreport|2026-12-28t09_56_42_594967": {
+    "topic": "healthreport",
+    "gist": "```json {   \"summary\": \"Сон Олега демонструє позитивну динаміку, збільшившись на 13.5% порівняно з нормою за 30 днів і маючи тренд зростання на 2.3 години. Це п",
+    "ts": "2026-12-28T09:56:42.594967"
+  },
   "bills|2026-12-28t09_55_19_422062": {
     "topic": "bills",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T06:07:14.432059"
-  },
-  "action_detect|2026-12-28t06_07_03_441682": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T06:07:03.441682"
-  },
-  "action_detect|2026-12-28t06_06_52_500167": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T06:06:52.500167"
   }
 }
