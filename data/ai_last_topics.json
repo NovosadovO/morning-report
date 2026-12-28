@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-28t17_49_56_824436": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист запрошує на онлайн-конференцію Asteria & WEXO \\\"Kick Off konferencia\\\", яка відбудеться 9 січня 2027 року о 14:00. На конференції будуть п",
+    "ts": "2026-12-28T17:49:56.824436"
+  },
+  "selfact|2026-12-28t17_41_43_194842": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Наближається знижка\",     \"text\": \"Пам'ятай, що 30 грудня закінчується знижка 10% на проживання в Ждіарі.\",   ",
+    "ts": "2026-12-28T17:41:43.194842"
+  },
   "action_detect|2026-12-28t17_28_25_304597": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -288,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T12:10:16.958224"
-  },
-  "selfact|2026-12-28t12_07_35_213054": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Через 2 дні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Варто забронювати, якщо план",
-    "ts": "2026-12-28T12:07:35.213054"
-  },
-  "proactive_actions|2026-12-28t12_07_03_255086": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочит",
-    "ts": "2026-12-28T12:07:03.255086"
-  },
-  "selfact|2026-12-28t17_41_43_194842": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Наближається знижка\",     \"text\": \"Пам'ятай, що 30 грудня закінчується знижка 10% на проживання в Ждіарі.\",   ",
-    "ts": "2026-12-28T17:41:43.194842"
   }
 }
