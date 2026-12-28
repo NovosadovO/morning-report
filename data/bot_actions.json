@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-23",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-23T12:30:42"
-    },
-    {
       "kind": "idea",
       "what": "ідея здоров'я: weight_move",
       "detail": "Вага 84.8 кг (+0.7 кг за період), до цілі 75 кг — 9.8 кг",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-28T22:42:33"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-28",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-28T23:16:48"
     }
   ]
 }
