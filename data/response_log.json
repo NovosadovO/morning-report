@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T11:40:41.400591+00:00",
-      "category": "calendar_button",
-      "question": "BLOOD, SWEAT & MiCA — Finweek Bratislava",
-      "answer": "snooze_60",
-      "extra": {
-        "stage": "t2h",
-        "when": "13:45–14:45",
-        "note": null
-      }
-    },
-    {
       "ts": "2026-10-13T11:40:41.826289+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14651,6 +14640,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2026-12-28T13:59:52.495656+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
