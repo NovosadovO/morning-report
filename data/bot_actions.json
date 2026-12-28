@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "сповіщення про здоров'я: sleep_unstable",
-      "detail": "😴 Сон дуже нерівний останні дні (розкид ±1.64 год) — тіло не встигає підлаштуватись під ритм",
-      "module": "healthai",
-      "ts": "2026-12-23T04:01:44"
-    },
-    {
-      "kind": "notify",
       "what": "Планове тренування",
       "detail": "Заплановане тренування 27.12 о 17:00.",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "HRV 52.0 мс проти тижневої норми 43.4 мс",
       "module": "healthai",
       "ts": "2026-12-28T14:15:37"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-28",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-28T14:31:45"
     }
   ]
 }
