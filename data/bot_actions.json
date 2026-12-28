@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "garmin_periodic",
-      "what": "Garmin: що нового + AI",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-22T18:28:41"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-22",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "",
       "module": "healthai",
       "ts": "2026-12-28T06:26:33"
+    },
+    {
+      "kind": "notify",
+      "what": "Через 2 дні, 30 грудня, закінчується термін дії знижки 10% н",
+      "detail": "Календар містить інформацію про термін дії знижки 30.12.",
+      "module": "selfact",
+      "ts": "2026-12-28T07:26:09"
     }
   ]
 }
