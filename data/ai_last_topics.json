@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-28t08_00_28_916695": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_sum",
+    "ts": "2026-12-28T08:00:28.916695"
+  },
+  "selfact|2026-12-28t07_57_51_563921": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Через 2 дні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"why\": \"КАЛЕНДАР НА 7 ",
+    "ts": "2026-12-28T07:57:51.563921"
+  },
   "bills|2026-12-28t07_54_48_165194": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -288,15 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-27T21:53:57.833549"
-  },
-  "selfact|2026-12-27t21_48_23_569021": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з аналізом для Olexiho. Ймовірно, це стосується інвестицій.\",     \"mail_uid\": \"82",
-    "ts": "2026-12-27T21:48:23.569021"
-  },
-  "bills|2026-12-27t21_39_33_295874": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-27T21:39:33.295874"
   }
 }
