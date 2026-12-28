@@ -3014,5 +3014,18 @@
     "sleep_awake_min": 22,
     "hrv": 52,
     "sleep_hours": 9.35
+  },
+  "2026-12-29": {
+    "steps": 8,
+    "hr_min": 56,
+    "hr_max": 65,
+    "hr_avg": 52,
+    "spo2": 97,
+    "body_battery": 32,
+    "stress": 32,
+    "date": "2026-12-29",
+    "device_sync_at": "2026-12-29 00:37",
+    "source": "qwatch_auto",
+    "saved_at": "2026-12-29 00:51"
   }
 }
