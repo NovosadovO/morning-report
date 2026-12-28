@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-28t06_22_22_492882": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Термін дії знижки 10% на проживання в Ждіарі закінчується 30.12.\",     \"why\": \"Календар на 7 днів містить запис про тер",
+    "ts": "2026-12-28T06:22:22.492882"
+  },
+  "selfact|2026-12-28t06_07_43_941034": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, термін дії знижки 10% на проживання в Ждіарі закінчується 30 грудня. Це може бути актуально для п",
+    "ts": "2026-12-28T06:07:43.941034"
+  },
+  "action_detect|2026-12-28t06_07_14_432059": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-28T06:07:14.432059"
+  },
+  "action_detect|2026-12-28t06_07_03_441682": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-28T06:07:03.441682"
+  },
+  "action_detect|2026-12-28t06_06_52_500167": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-28T06:06:52.500167"
+  },
   "proactive_actions|2026-12-28t06_03_52_719985": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є ",
@@ -273,30 +298,5 @@
     "topic": "healthai",
     "gist": "💪 Зміна ваги на 2 кг за два дні (83.4 кг станом на 25.12 проти середньої за 7 днів 84.4 кг) сигналізує про позитивну динаміку, хоч до цілі 75 кг ще +8.4 кг. ⚫️ ",
     "ts": "2026-12-27T21:05:41.964980"
-  },
-  "action_detect|2026-12-27t21_02_50_754129": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T21:02:50.754129"
-  },
-  "action_detect|2026-12-27t21_02_40_023222": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-27T21:02:40.023222"
-  },
-  "action_detect|2026-12-27t21_02_28_874764": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-27T21:02:28.874764"
-  },
-  "action_detect|2026-12-27t21_02_17_759305": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T21:02:17.759305"
-  },
-  "briefing|2026-12-27t21_02_08_663761": {
-    "topic": "briefing",
-    "gist": "HRV 34 мс — це показник, який відчутно нижчий за твій середній за 7 днів (42.0 мс), що може свідчити про недостатнє відновлення. Сьогодні твоє Body Battery стан",
-    "ts": "2026-12-27T21:02:08.663761"
   }
 }
