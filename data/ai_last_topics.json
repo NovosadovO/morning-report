@@ -1,4 +1,9 @@
 {
+  "proactive_ai|2026-12-28t07_30_03_369138": {
+    "topic": "proactive_ai",
+    "gist": "Привіт! Як настрій сьогодні? Сьогодні вихідний, тож сподіваюся, зможеш відпочити.",
+    "ts": "2026-12-28T07:30:03.369138"
+  },
   "selfact|2026-12-28t07_26_01_220976": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Через 2 дні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Варто подумати, чи хочеш скористатис",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-27T21:18:12.719650"
-  },
-  "action_detect|2026-12-27t21_18_01_578180": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary\": \"Закінчується знижка 10%",
-    "ts": "2026-12-27T21:18:01.578180"
   }
 }
