@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-28t09_55_19_422062": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-28T09:55:19.422062"
+  },
   "selfact|2026-12-28t09_50_12_833076": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Через 2 дні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Варто забронювати, якщо план",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-28T06:06:52.500167"
-  },
-  "proactive_actions|2026-12-28t06_03_52_719985": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є ",
-    "ts": "2026-12-28T06:03:52.719985"
   }
 }
