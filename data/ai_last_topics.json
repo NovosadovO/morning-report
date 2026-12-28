@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-12-28t19_42_11_257959": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-28\",     \"time\": \"20:00\",     \"message\": \"Олеже",
+    "ts": "2026-12-28T19:42:11.257959"
+  },
+  "foresight|2026-12-28t19_37_41_777373": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-28T19:37:41.777373"
+  },
   "selfact|2026-12-28t19_37_32_162217": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Поїздка за покупками\",     \"text\": \"Олеже, завтра, 29 грудня, о 09:00 у тебе запланована поїздка за покупкам",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш знижку 10% на проживання в Ждіарі, термін дії якої спливає 30.12.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 30.12:",
     "ts": "2026-12-28T15:20:18.155634"
-  },
-  "proactive_actions|2026-12-28t15_11_55_523284": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Minebea Benefity\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у те",
-    "ts": "2026-12-28T15:11:55.523284"
-  },
-  "action_detect|2026-12-28t15_09_50_502667": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T15:09:50.502667"
   }
 }
