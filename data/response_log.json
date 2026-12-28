@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T11:41:53.930709+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_3a6e44532e"
-    },
-    {
       "ts": "2026-10-13T11:43:19.060004+00:00",
       "category": "confirm",
       "question": "calrem_skip: Нагадування",
@@ -14646,6 +14640,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2026-12-28T20:11:57.134991+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
