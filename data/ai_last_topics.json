@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-28t22_42_04_786444": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, над",
+    "ts": "2026-12-28T22:42:04.786444"
+  },
   "foresight|2026-12-28t22_31_16_758159": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-28T20:13:06.621729"
-  },
-  "foresight|2026-12-28t20_11_56_917873": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T20:11:56.917873"
   }
 }
