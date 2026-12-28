@@ -1,15 +1,15 @@
 {
   "recent": [
-    "stress",
     "sleep_hours",
     "hr_avg",
     "steps",
     "stress",
-    "body_battery"
+    "body_battery",
+    "spo2"
   ],
   "last": {
-    "field": "body_battery",
-    "day": "2026-12-27",
-    "z": -1.49
+    "field": "spo2",
+    "day": "2026-12-28",
+    "z": 1.57
   }
 }
