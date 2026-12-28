@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-28t14_05_45_231007": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Нагадую, що 30 грудня закінчується термін дії знижки 10% на прожи",
+    "ts": "2026-12-28T14:05:45.231007"
+  },
+  "selfact|2026-12-28t13_44_01_714775": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадування: 30 грудня закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"why\": \"Календар на 7 д",
+    "ts": "2026-12-28T13:44:01.714775"
+  },
   "proactive_actions|2026-12-28t13_42_01_833275": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, н",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз останніх листів та збережених даних про Оле",
     "ts": "2026-12-28T09:06:36.750252"
-  },
-  "action_detect|2026-12-28t09_06_25_653484": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T09:06:25.653484"
-  },
-  "action_detect|2026-12-28t09_06_14_608192": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T09:06:14.608192"
   }
 }
