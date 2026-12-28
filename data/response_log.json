@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T11:41:04.418149+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_3a6e44532e"
-    },
-    {
       "ts": "2026-10-13T11:41:05.589765+00:00",
       "category": "confirm",
       "question": "gate_cal_skip: Коригування тренувань",
@@ -14646,6 +14640,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-28T19:03:27.211827+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "rp_all_2245e1b3e4"
     }
   ]
 }
