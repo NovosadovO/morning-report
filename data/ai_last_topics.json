@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-28t21_00_52_354971": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Покупка в Biedronka\",     \"text\": \"Не забудь про поїздку за покупками до Biedronka в Новому Тарзі завтра о 0",
+    "ts": "2026-12-28T21:00:52.354971"
+  },
+  "foresight|2026-12-28t20_45_07_396453": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-28T20:45:07.396453"
+  },
   "selfact|2026-12-28t20_44_58_425974": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про знижку!\",     \"text\": \"Олеже, пам'ятай, що завтра, 29 грудня, закінчується знижка 10% на прожи",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T18:08:02.622172"
-  },
-  "action_detect|2026-12-28t18_07_51_679492": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T18:07:51.679492"
-  },
-  "action_detect|2026-12-28t18_07_40_822452": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Робота\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"06:00\",   \"action_summary\": \"У Олега завтра ",
-    "ts": "2026-12-28T18:07:40.822452"
   }
 }
