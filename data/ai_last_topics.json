@@ -1,4 +1,14 @@
 {
+  "healthideas|2026-12-28t14_15_26_029517": {
+    "topic": "healthideas",
+    "gist": "Твоя вага 83.4 кг, вимір від 25.12, ще на 8.4 кг вище цілі 75 кг. Дані про сон показують, що поки що зафіксовано 9.3 год, але тренд зростання тривалості сну (+1",
+    "ts": "2026-12-28T14:15:26.029517"
+  },
+  "bills|2026-12-28t14_07_02_359697": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-28T14:07:02.359697"
+  },
   "selfact|2026-12-28t14_05_45_231007": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Нагадую, що 30 грудня закінчується термін дії знижки 10% на прожи",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2026-12-28T09:06:58.676054"
-  },
-  "action_detect|2026-12-28t09_06_47_771877": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплата прострочених рахунків\",   \"action_date\": \"2026-12-28\",   \"action_time\": null,   \"action_summary",
-    "ts": "2026-12-28T09:06:47.771877"
-  },
-  "action_detect|2026-12-28t09_06_36_750252": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз останніх листів та збережених даних про Оле",
-    "ts": "2026-12-28T09:06:36.750252"
   }
 }
