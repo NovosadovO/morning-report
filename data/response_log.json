@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T14:41:29.457759+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_00e7dfab02"
-    },
-    {
       "ts": "2026-10-13T15:17:19.008129+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14648,6 +14642,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_ack_e437bd2c08"
+    },
+    {
+      "ts": "2026-12-28T22:12:05.269413+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
