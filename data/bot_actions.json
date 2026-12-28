@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-22",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-22T18:58:42"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "Календар містить інформацію про термін дії знижки 30.12.",
       "module": "selfact",
       "ts": "2026-12-28T07:26:09"
+    },
+    {
+      "kind": "notify",
+      "what": "Завтра, 30 грудня, закінчується термін дії знижки 10% на про",
+      "detail": "Календар на 7 днів: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
+      "module": "selfact",
+      "ts": "2026-12-28T07:42:15"
     }
   ]
 }
