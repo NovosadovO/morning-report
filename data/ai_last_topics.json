@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-28t19_37_32_162217": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Поїздка за покупками\",     \"text\": \"Олеже, завтра, 29 грудня, о 09:00 у тебе запланована поїздка за покупкам",
+    "ts": "2026-12-28T19:37:32.162217"
+  },
+  "foresight|2026-12-28t19_20_11_541745": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-28T19:20:11.541745"
+  },
   "selfact|2026-12-28t19_19_58_915661": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається термін дії знижки 10% на проживання в Ждіарі (30.12). Варто перевірити деталі та, можливо, заброню",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T15:09:50.502667"
-  },
-  "action_detect|2026-12-28t15_09_39_585594": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T15:09:39.585594"
-  },
-  "action_detect|2026-12-28t15_09_28_480322": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-28T15:09:28.480322"
   }
 }
