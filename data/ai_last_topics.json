@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-28t17_28_25_304597": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-28T17:28:25.304597"
+  },
   "selfact|2026-12-28t17_23_06_814932": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про знижку\",     \"text\": \"Увага, 30 грудня закінчується термін дії знижки 10% на проживання в Ждіар",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочит",
     "ts": "2026-12-28T12:07:03.255086"
-  },
-  "bills|2026-12-28t11_57_39_172719": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-28T11:57:39.172719"
   }
 }
