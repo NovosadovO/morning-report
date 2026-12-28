@@ -1,4 +1,9 @@
 {
+  "run_planner|2026-12-28t18_00_06_199675": {
+    "topic": "run_planner",
+    "gist": "```json [   {     \"date\": \"2026-12-29\",     \"time\": \"09:30\",     \"type\": \"довгий\",     \"dist_km\": 11.0,     \"why\": \"Це вільний день, тому можна виконати довгий ",
+    "ts": "2026-12-28T18:00:06.199675"
+  },
   "email_ai_item|2026-12-28t17_49_56_824436": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист запрошує на онлайн-конференцію Asteria & WEXO \\\"Kick Off konferencia\\\", яка відбудеться 9 січня 2027 року о 14:00. На конференції будуть п",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T12:10:27.915681"
-  },
-  "action_detect|2026-12-28t12_10_16_958224": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T12:10:16.958224"
   }
 }
