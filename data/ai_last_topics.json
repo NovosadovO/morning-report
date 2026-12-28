@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-28t07_35_06_758925": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є ",
+    "ts": "2026-12-28T07:35:06.758925"
+  },
   "proactive_ai|2026-12-28t07_30_03_369138": {
     "topic": "proactive_ai",
     "gist": "Привіт! Як настрій сьогодні? Сьогодні вихідний, тож сподіваюся, зможеш відпочити.",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-27T21:18:23.500247"
-  },
-  "action_detect|2026-12-27t21_18_12_719650": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T21:18:12.719650"
   }
 }
