@@ -23520,7 +23520,40 @@
     "action": "cw_miss",
     "pid": "991a66c168",
     "subject": "🏋️ Кардіо без телефону ❌",
-    "extra": {},
+    "extra": {
+      "origin": {
+        "chat_id": 2100366814,
+        "msg_id": 135817,
+        "kb": [
+          [
+            {
+              "text": "✅ Було",
+              "callback_data": "cw_done_991a66c168"
+            },
+            {
+              "text": "❌ Не було",
+              "callback_data": "cw_miss_991a66c168"
+            }
+          ],
+          [
+            {
+              "text": "⏭ Перенесли",
+              "callback_data": "cw_moved_991a66c168"
+            },
+            {
+              "text": "✍️ Нотатка",
+              "callback_data": "cw_note_991a66c168"
+            }
+          ],
+          [
+            {
+              "text": "🤖 Що далі?",
+              "callback_data": "cw_next_991a66c168"
+            }
+          ]
+        ]
+      }
+    },
     "ts": "2026-12-28T22:12:00.972428+00:00"
   }
 }
