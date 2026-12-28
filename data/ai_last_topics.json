@@ -1,4 +1,9 @@
 {
+  "gate_truthfix|2026-12-28t07_39_13_466818": {
+    "topic": "gate/truthfix",
+    "gist": "Ринок криптовалют демонструє певну активність. Monero (XMR) та CC показали зростання на 7.5% та 8.2% відповідно за останній період.  На сьогоднішній день показн",
+    "ts": "2026-12-28T07:39:13.466818"
+  },
   "proactive_actions|2026-12-28t07_35_06_758925": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Зустріч Доваленка під монітором\",   \"action_date\": \"2026-11-29\",   \"action_time\": \"09:00\",   \"action_s",
     "ts": "2026-12-27T21:18:34.677290"
-  },
-  "action_detect|2026-12-27t21_18_23_500247": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-27T21:18:23.500247"
   }
 }
