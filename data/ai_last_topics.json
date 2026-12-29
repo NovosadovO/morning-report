@@ -1,4 +1,34 @@
 {
+  "foresight|2026-12-29t05_16_27_478152": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:16:27.478152"
+  },
+  "foresight|2026-12-29t05_15_19_718248": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:15:19.718248"
+  },
+  "foresight|2026-12-29t05_15_08_757992": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T05:15:08.757992"
+  },
+  "foresight|2026-12-29t05_14_02_086992": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:14:02.086992"
+  },
+  "foresight|2026-12-29t05_13_51_079249": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T05:13:51.079249"
+  },
+  "foresight|2026-12-29t05_12_35_363212": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:12:35.363212"
+  },
   "foresight|2026-12-29t05_12_24_285547": {
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-28T21:34:13.047571"
-  },
-  "selfact|2026-12-28t21_34_02_599826": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо знижки\",     \"text\": \"Нагадую, що завтра, 29 грудня, є знижка 10% на проживання в Ждіа",
-    "ts": "2026-12-28T21:34:02.599826"
-  },
-  "foresight|2026-12-28t21_28_09_166884": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:28:09.166884"
-  },
-  "foresight|2026-12-28t21_27_00_529975": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:27:00.529975"
-  },
-  "foresight|2026-12-28t21_25_51_471016": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:25:51.471016"
-  },
-  "foresight|2026-12-28t21_24_30_883182": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:24:30.883182"
-  },
-  "foresight|2026-12-28t21_18_09_098197": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:18:09.098197"
   }
 }
