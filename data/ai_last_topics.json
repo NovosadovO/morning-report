@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-29t18_30_39_236916": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Майже кінець робочого дня. Не забудь про тренування о 17:00.\",     \"why\": \"Час 18:30, а тренування заплановане ",
+    "ts": "2026-12-29T18:30:39.236916"
+  },
+  "foresight|2026-12-29t18_25_38_621479": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T18:25:38.621479"
+  },
+  "foresight|2026-12-29t18_25_26_958433": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:25:26.958433"
+  },
+  "foresight|2026-12-29t18_24_02_797279": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T18:24:02.797279"
+  },
+  "foresight|2026-12-29t18_23_51_787737": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:23:51.787737"
+  },
   "proactive_actions|2026-12-29t18_22_10_725415": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти Maroš Sivák про інвестиційний ebook\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеж",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T16:42:24.406029"
-  },
-  "foresight|2026-12-29t16_42_13_443441": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:42:13.443441"
-  },
-  "selfact|2026-12-29t16_41_56_722691": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування (Garmin Coach)\",     \"text\": \"Олеже, нагадую про заплановане тренування за програмою Garmin Coach",
-    "ts": "2026-12-29T16:41:56.722691"
-  },
-  "bills|2026-12-29t16_38_25_078026": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2026-12-29T16:38:25.078026"
-  },
-  "foresight|2026-12-29t16_36_30_091371": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T16:36:30.091371"
-  },
-  "foresight|2026-12-29t16_36_19_077021": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T16:36:19.077021"
   }
 }
