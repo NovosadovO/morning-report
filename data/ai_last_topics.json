@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t17_28_09_942346": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T17:28:09.942346"
+  },
+  "foresight|2026-12-29t17_22_31_024487": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T17:22:31.024487"
+  },
+  "foresight|2026-12-29t17_22_20_196371": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T17:22:20.196371"
+  },
+  "foresight|2026-12-29t17_21_10_086377": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T17:21:10.086377"
+  },
+  "foresight|2026-12-29t17_20_59_168664": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T17:20:59.168664"
+  },
+  "foresight|2026-12-29t17_19_34_822446": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T17:19:34.822446"
+  },
+  "foresight|2026-12-29t17_19_23_790999": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T17:19:23.790999"
+  },
   "selfact|2026-12-29t17_19_15_013385": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування за планом Garmin Coach\",     \"text\": \"Олеже, нагадую про тренування за планом Garmin Coach сьогод",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T15:54:11.752846"
-  },
-  "selfact|2026-12-29t15_54_03_031665": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація від Maroš Sivák\",     \"text\": \"Від Maroš Sivák надійшов лист з інвестиційним ebook та мануа",
-    "ts": "2026-12-29T15:54:03.031665"
-  },
-  "foresight|2026-12-29t15_48_34_962063": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:48:34.962063"
-  },
-  "foresight|2026-12-29t15_48_24_002455": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:48:24.002455"
-  },
-  "foresight|2026-12-29t15_47_15_383760": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:47:15.383760"
-  },
-  "foresight|2026-12-29t15_47_04_342269": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T15:47:04.342269"
-  },
-  "foresight|2026-12-29t15_45_57_355051": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:45:57.355051"
-  },
-  "foresight|2026-12-29t15_45_46_400929": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T15:45:46.400929"
   }
 }
