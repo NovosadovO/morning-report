@@ -1,4 +1,69 @@
 {
+  "foresight|2026-12-29t12_34_07_502355": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T12:34:07.502355"
+  },
+  "foresight|2026-12-29t12_32_59_071213": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:32:59.071213"
+  },
+  "foresight|2026-12-29t12_32_48_030633": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:32:48.030633"
+  },
+  "lunch_ai|2026-12-29t12_32_18_307219": {
+    "topic": "LUNCH_AI",
+    "gist": "Марош Сівак надіслав інвестиційний ebook та мануал. Завтра, 30 грудня, о 10:00 закінчується термін дії знижки 10% на проживання в Ждіарі. Також на 10:00 заплано",
+    "ts": "2026-12-29T12:32:18.307219"
+  },
+  "gate_truthfix|2026-12-29t12_32_16_060570": {
+    "topic": "gate/truthfix",
+    "gist": "Марош Сівак надіслав інвестиційний ebook та мануал.  Завтра, 30 грудня, о 10:00 закінчується термін дії знижки 10% на проживання в Ждіарі. Також на 10:00 заплан",
+    "ts": "2026-12-29T12:32:16.060570"
+  },
+  "gate_truthfix|2026-12-29t12_32_01_598274": {
+    "topic": "gate/truthfix",
+    "gist": "Зустріч з Марошем у Прешові завершилася. Зафіксовано 11.4 години сну.",
+    "ts": "2026-12-29T12:32:01.598274"
+  },
+  "foresight|2026-12-29t12_31_39_502886": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:31:39.502886"
+  },
+  "foresight|2026-12-29t12_31_28_562241": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:31:28.562241"
+  },
+  "healthai|2026-12-29t12_30_55_438574": {
+    "topic": "healthai",
+    "gist": "Вага становить 84.5 кг, що на 9.5 кг більше за цільові 75 кг. HRV становить 48.0 мс, що вище за середнє за останні 7 днів (45.0 мс). Body Battery становить 94.0",
+    "ts": "2026-12-29T12:30:55.438574"
+  },
+  "gate_truthfix|2026-12-29t12_30_52_964727": {
+    "topic": "gate/truthfix",
+    "gist": "Вага становить 84.5 кг, що на 9.5 кг більше за цільові 75 кг. HRV становить 48.0 мс, що вище за середнє за останні 7 днів (45.0 мс). Body Battery становить 94.0",
+    "ts": "2026-12-29T12:30:52.964727"
+  },
+  "gate_truthfix|2026-12-29t12_30_38_986784": {
+    "topic": "gate/truthfix",
+    "gist": "HRV становить 48.0 мс, що вище за середній показник за останні 7 днів (45.0 мс). Ваша вага — 84.5 кг, що все ще на 9.5 кг вище за цільову.  Заплановано: * Серед",
+    "ts": "2026-12-29T12:30:38.986784"
+  },
+  "foresight|2026-12-29t12_30_15_091898": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:30:15.091898"
+  },
+  "foresight|2026-12-29t12_30_04_194099": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T12:30:04.194099"
+  },
   "people|2026-12-29t12_29_53_983179": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
@@ -233,70 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T11:34:48.909245"
-  },
-  "foresight|2026-12-29t11_34_37_934708": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:34:37.934708"
-  },
-  "selfact|2026-12-29t11_34_29_028114": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні, 29.12, закінчується термін дії знижки 10% на прожи",
-    "ts": "2026-12-29T11:34:29.028114"
-  },
-  "email_ai_item|2026-12-29t11_16_40_727806": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Operations Assistant\\\" та \\\"Administrative Assistant\\\" від компанії \\\"Remote Leverage\\",
-    "ts": "2026-12-29T11:16:40.727806"
-  },
-  "foresight|2026-12-29t11_16_29_278511": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:16:29.278511"
-  },
-  "foresight|2026-12-29t11_16_18_403459": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T11:16:18.403459"
-  },
-  "foresight|2026-12-29t11_15_04_217910": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:15:04.217910"
-  },
-  "foresight|2026-12-29t11_14_53_447782": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:14:53.447782"
-  },
-  "foresight|2026-12-29t11_13_41_611098": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:13:41.611098"
-  },
-  "foresight|2026-12-29t11_13_30_634738": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:13:30.634738"
-  },
-  "foresight|2026-12-29t11_12_15_239813": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T11:12:15.239813"
-  },
-  "foresight|2026-12-29t11_12_05_674711": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T11:12:05.674711"
-  },
-  "action_detect|2026-12-29t11_11_07_251485": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізуй цей текст (повідомлення/аналіз ві",
-    "ts": "2026-12-29T11:11:07.251485"
-  },
-  "foresight|2026-12-29t11_10_53_131547": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:10:53.131547"
   }
 }
