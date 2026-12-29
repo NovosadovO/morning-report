@@ -1,4 +1,39 @@
 {
+  "action_detect|2026-12-29t21_23_02_822647": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Поїздка за покупками\", \"action_date\": \"2026-12-29\", \"action_time\": \"10:00\", \"action_summary\": \"Поїздка за покупками",
+    "ts": "2026-12-29T21:23:02.822647"
+  },
+  "action_detect|2026-12-29t21_22_51_793962": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про показники сну, Body Battery, вагу, готовн",
+    "ts": "2026-12-29T21:22:51.793962"
+  },
+  "briefing|2026-12-29t21_22_40_541227": {
+    "topic": "briefing",
+    "gist": "Твої показники сну за сьогодні, 6 год 48 хв, є задовільними, але Body Battery на 41/100. При цьому, згідно з даними Garmin, твоя вага становить 84.5 кг, що на 9",
+    "ts": "2026-12-29T21:22:40.541227"
+  },
+  "themes_ai|2026-12-29t21_22_34_611525": {
+    "topic": "themes_ai",
+    "gist": "Завтра, 30 грудня, о 10:00 діє знижка 10% на проживання в Ждіарі. Портфель становить $3,313, втративши за добу $27. Останнє тренування з бігу було 25 грудня: 10",
+    "ts": "2026-12-29T21:22:34.611525"
+  },
+  "gate_truthfix|2026-12-29t21_22_31_736406": {
+    "topic": "gate/truthfix",
+    "gist": "Завтра, 30 грудня, о 10:00 діє знижка 10% на проживання в Ждіарі.  Портфель становить $3,313, втративши за добу $27.  Останнє тренування з бігу було 25 грудня: ",
+    "ts": "2026-12-29T21:22:31.736406"
+  },
+  "proactive_actions|2026-12-29t21_22_21_231672": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Maroš Sivák про інвестиційний ebook\",     \"date\": \"2026-12-30\",     \"time\": \"09:00\",    ",
+    "ts": "2026-12-29T21:22:21.231672"
+  },
+  "gate_truthfix|2026-12-29t21_22_09_989303": {
+    "topic": "gate/truthfix",
+    "gist": "📅 **ЗАВТРА, 30 грудня**  *   **10:00** — Термін дії знижки 10% на проживання в Ждіарі. *   **10:00** — Поїздка до Мароша (Прешів).  💰 **ФІНАНСИ** Твій портфель ",
+    "ts": "2026-12-29T21:22:09.989303"
+  },
   "mailcal_extract|2026-12-29t21_19_02_205198": {
     "topic": "mailcal_extract",
     "gist": "[]",
@@ -263,40 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про інтервальне голодування 16:8,",
     "ts": "2026-12-29T20:03:01.086633"
-  },
-  "foresight|2026-12-29t20_00_05_058317": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T20:00:05.058317"
-  },
-  "foresight|2026-12-29t19_59_54_126115": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T19:59:54.126115"
-  },
-  "email_ai_item|2026-12-29t19_58_59_223361": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від LinkedIn сповіщає про вакансію Senior Account Executive - South & East Europe від компанії Backbase. Повідомлення надіслано",
-    "ts": "2026-12-29T19:58:59.223361"
-  },
-  "foresight|2026-12-29t19_58_44_079330": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T19:58:44.079330"
-  },
-  "foresight|2026-12-29t19_58_33_217486": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T19:58:33.217486"
-  },
-  "foresight|2026-12-29t19_57_20_952402": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T19:57:20.952402"
-  },
-  "foresight|2026-12-29t19_57_10_493595": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T19:57:10.493595"
   }
 }
