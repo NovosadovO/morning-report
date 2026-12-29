@@ -1,4 +1,34 @@
 {
+  "proactive_actions|2026-12-29t19_52_42_354182": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
+    "ts": "2026-12-29T19:52:42.354182"
+  },
+  "foresight|2026-12-29t19_50_31_707006": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T19:50:31.707006"
+  },
+  "foresight|2026-12-29t19_50_20_687244": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T19:50:20.687244"
+  },
+  "foresight|2026-12-29t19_49_11_529385": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:49:11.529385"
+  },
+  "foresight|2026-12-29t19_49_00_589955": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T19:49:00.589955"
+  },
+  "foresight|2026-12-29t19_47_43_477029": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:47:43.477029"
+  },
   "foresight|2026-12-29t19_47_32_411452": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-29T18:16:51.042629"
-  },
-  "foresight|2026-12-29t18_16_40_052611": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:16:40.052611"
-  },
-  "selfact|2026-12-29t18_16_30_580533": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо знижки\",     \"text\": \"Увага! Сьогодні, 29.12.2026, закінчується термін дії знижки 10% ",
-    "ts": "2026-12-29T18:16:30.580533"
-  },
-  "defi_digest|2026-12-29t18_15_50_365682": {
-    "topic": "defi_digest",
-    "gist": "За останні 24 години на ринку DeFi спостерігалася помітна волатильність: Nexus BTC показав значне зростання (+11.3%), тоді як Morpho Midnight зазнав падіння (-1",
-    "ts": "2026-12-29T18:15:50.365682"
-  },
-  "healthai|2026-12-29t18_11_01_662485": {
-    "topic": "healthai",
-    "gist": "📈 HRV 48.0 мс — це показник відновлення, вищий за твій середній за 7 днів (45.0 мс), а енергія Body Battery на 57.0 свідчить про значне відновлення, але вага 84",
-    "ts": "2026-12-29T18:11:01.662485"
-  },
-  "action_detect|2026-12-29t18_05_52_307847": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Легка прогулянка\",   \"action_date\": \"2026-12-29\",   \"action_time\": null,   \"action_summary\": \"Зробити ",
-    "ts": "2026-12-29T18:05:52.307847"
-  },
-  "action_detect|2026-12-29t18_05_41_543734": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-29T18:05:41.543734"
   }
 }
