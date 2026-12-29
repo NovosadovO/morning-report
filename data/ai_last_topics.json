@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-29t13_55_57_489980": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Нагадую, що сьогодні, 29 грудня, о 17:00 у тебе заплановане тренування за планом Garmin Coach.\", ",
+    "ts": "2026-12-29T13:55:57.489980"
+  },
+  "foresight|2026-12-29t13_47_53_861179": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T13:47:53.861179"
+  },
+  "foresight|2026-12-29t13_47_42_864827": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:47:42.864827"
+  },
+  "foresight|2026-12-29t13_46_36_043642": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T13:46:36.043642"
+  },
   "foresight|2026-12-29t13_46_25_037870": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T12:42:05.407762"
-  },
-  "selfact|2026-12-29t12_41_56_070428": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від Maroš Sivák\",     \"text\": \"Від Maroš Sivák надійшов лист з інвестиційним ebook та інстр",
-    "ts": "2026-12-29T12:41:56.070428"
-  },
-  "bills|2026-12-29t12_35_57_510605": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-29T12:35:57.510605"
-  },
-  "foresight|2026-12-29t12_34_17_621725": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T12:34:17.621725"
-  },
-  "foresight|2026-12-29t12_34_07_502355": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T12:34:07.502355"
   }
 }
