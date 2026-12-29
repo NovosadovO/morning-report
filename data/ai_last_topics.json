@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-29t17_19_15_013385": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування за планом Garmin Coach\",     \"text\": \"Олеже, нагадую про тренування за планом Garmin Coach сьогод",
+    "ts": "2026-12-29T17:19:15.013385"
+  },
+  "foresight|2026-12-29t17_05_33_693122": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T17:05:33.693122"
+  },
   "foresight|2026-12-29t17_05_21_387319": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T15:45:46.400929"
-  },
-  "foresight|2026-12-29t15_44_36_886775": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:44:36.886775"
-  },
-  "foresight|2026-12-29t15_44_25_817639": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T15:44:25.817639"
   }
 }
