@@ -1,3 +1,43 @@
 {
-  "items": []
+  "items": [
+    {
+      "ts": "2026-12-29T23:15:32.270253",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «Посада Junior Regional Shared Account Executive, зарплата до 1,6 тис. »\n\n<i>«Сповіщення про вакансії в Slovakia            \r\nJunior Regional Shared Account Executive\r\nNATEK\r\nKosice, Slovakia\r\n\r\nЦя компанія активно наймає персонал\r\nПодати заявку за допомогою резюме і профілю\r\nПереглянути вакансію: https://www.linkedin.com/comm/jobs/view/4505009068/?trackingId=4zNmTH7YbvmkPZ%2...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_89526"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_89526"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_89526"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_89526"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_89526"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_89526"
+            }
+          ]
+        ]
+      }
+    }
+  ]
 }
