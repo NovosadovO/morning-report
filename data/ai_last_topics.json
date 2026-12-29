@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t20_21_08_003098": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T20:21:08.003098"
+  },
+  "foresight|2026-12-29t20_11_26_085308": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:11:26.085308"
+  },
+  "foresight|2026-12-29t20_11_15_004000": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T20:11:15.004000"
+  },
   "selfact|2026-12-29t20_11_05_728706": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T18:35:00.077567"
-  },
-  "foresight|2026-12-29t18_33_50_869228": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T18:33:50.869228"
-  },
-  "foresight|2026-12-29t18_33_39_879528": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:33:39.879528"
-  },
-  "foresight|2026-12-29t18_32_30_814975": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T18:32:30.814975"
   }
 }
