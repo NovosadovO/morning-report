@@ -1,4 +1,34 @@
 {
+  "selfact|2026-12-29t10_33_16_636758": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Не забудь про тренування сьогодні о 17:00. Це за планом Garmin Coach.\",     \"why\": \"Сьогодні заплановано тренув",
+    "ts": "2026-12-29T10:33:16.636758"
+  },
+  "foresight|2026-12-29t10_29_02_162973": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T10:29:02.162973"
+  },
+  "foresight|2026-12-29t10_28_51_181528": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T10:28:51.181528"
+  },
+  "foresight|2026-12-29t10_27_43_386334": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:27:43.386334"
+  },
+  "foresight|2026-12-29t10_27_32_460305": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T10:27:32.460305"
+  },
+  "foresight|2026-12-29t10_26_17_310376": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:26:17.310376"
+  },
   "foresight|2026-12-29t10_26_06_231858": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T09:17:16.248750"
-  },
-  "selfact|2026-12-29t09_17_06_902245": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Час скористатися!\",",
-    "ts": "2026-12-29T09:17:06.902245"
-  },
-  "calendar|2026-12-29t09_16_44_569191": {
-    "topic": "calendar",
-    "gist": "Привіт, Олеже! 👋 Завтра в тебе важлива зустріч із Марошем у Прешові, яка почнеться о 10:00. Це чудовий шанс для тебе, адже день вільний від змін, а отже, ти мож",
-    "ts": "2026-12-29T09:16:44.569191"
-  },
-  "proactive_actions|2026-12-29t09_12_38_197646": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти Maroš Sivák щодо Investičný ebook\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже,",
-    "ts": "2026-12-29T09:12:38.197646"
-  },
-  "foresight|2026-12-29t09_12_26_353904": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T09:12:26.353904"
-  },
-  "foresight|2026-12-29t09_12_15_397630": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T09:12:15.397630"
-  },
-  "foresight|2026-12-29t09_10_59_265297": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T09:10:59.265297"
   }
 }
