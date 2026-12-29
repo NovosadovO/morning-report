@@ -1,4 +1,39 @@
 {
+  "selfact|2026-12-29t06_25_11_718306": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"mail_uid\": \"86685\"   }, ",
+    "ts": "2026-12-29T06:25:11.718306"
+  },
+  "bills|2026-12-29t06_20_48_522917": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-29T06:20:48.522917"
+  },
+  "foresight|2026-12-29t06_20_20_484313": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T06:20:20.484313"
+  },
+  "foresight|2026-12-29t06_20_09_579280": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T06:20:09.579280"
+  },
+  "foresight|2026-12-29t06_18_56_796101": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T06:18:56.796101"
+  },
+  "foresight|2026-12-29t06_18_45_778190": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T06:18:45.778190"
+  },
+  "foresight|2026-12-29t06_17_38_388244": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T06:17:38.388244"
+  },
   "foresight|2026-12-29t06_17_27_395757": {
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-29T05:19:23.533172"
-  },
-  "foresight|2026-12-29t05_19_12_487189": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T05:19:12.487189"
-  },
-  "selfact|2026-12-29t05_19_02_954719": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прожи",
-    "ts": "2026-12-29T05:19:02.954719"
-  },
-  "foresight|2026-12-29t05_16_38_487295": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T05:16:38.487295"
-  },
-  "foresight|2026-12-29t05_16_27_478152": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T05:16:27.478152"
-  },
-  "foresight|2026-12-29t05_15_19_718248": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T05:15:19.718248"
-  },
-  "foresight|2026-12-29t05_15_08_757992": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T05:15:08.757992"
-  },
-  "foresight|2026-12-29t05_14_02_086992": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T05:14:02.086992"
   }
 }
