@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t05_24_43_235020": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T05:24:43.235020"
+  },
+  "foresight|2026-12-29t05_24_32_222234": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T05:24:32.222234"
+  },
+  "foresight|2026-12-29t05_23_23_454377": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T05:23:23.454377"
+  },
+  "foresight|2026-12-29t05_23_12_443926": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:23:12.443926"
+  },
+  "foresight|2026-12-29t05_22_05_200724": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T05:22:05.200724"
+  },
+  "foresight|2026-12-29t05_21_54_133664": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:21:54.133664"
+  },
+  "foresight|2026-12-29t05_20_46_375563": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:20:46.375563"
+  },
   "foresight|2026-12-29t05_20_35_358977": {
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-28T22:10:33.423616"
-  },
-  "foresight|2026-12-28t22_09_23_443879": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-28T22:09:23.443879"
-  },
-  "foresight|2026-12-28t22_08_15_540384": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-28T22:08:15.540384"
-  },
-  "healthai|2026-12-28t22_08_03_591670": {
-    "topic": "healthai",
-    "gist": "✨ HRV 52.0 мс – це чудове відновлення, значно вище за середнє за останні 14 днів (45.0 мс), хоча пульс залишається стабільним на 47.0 уд/хв. Ти ще маєш +8.4 кг ",
-    "ts": "2026-12-28T22:08:03.591670"
-  },
-  "foresight|2026-12-28t22_05_53_138398": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-28T22:05:53.138398"
-  },
-  "selfact|2026-12-28t22_05_43_406792": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Завтра, 29 грудня, у тебе запланована поїздка за покупками до Biedronka у Новому Тарзі. Не забудь взяти список ",
-    "ts": "2026-12-28T22:05:43.406792"
-  },
-  "foresight|2026-12-28t21_59_04_269232": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:59:04.269232"
-  },
-  "foresight|2026-12-28t21_57_48_325647": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:57:48.325647"
   }
 }
