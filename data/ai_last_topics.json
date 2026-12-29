@@ -1,4 +1,39 @@
 {
+  "action_detect|2026-12-29t20_03_01_086633": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про інтервальне голодування 16:8,",
+    "ts": "2026-12-29T20:03:01.086633"
+  },
+  "foresight|2026-12-29t20_00_05_058317": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:00:05.058317"
+  },
+  "foresight|2026-12-29t19_59_54_126115": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T19:59:54.126115"
+  },
+  "email_ai_item|2026-12-29t19_58_59_223361": {
+    "topic": "email_ai_item",
+    "gist": "```json {   \"description\": \"Лист від LinkedIn сповіщає про вакансію Senior Account Executive - South & East Europe від компанії Backbase. Повідомлення надіслано",
+    "ts": "2026-12-29T19:58:59.223361"
+  },
+  "foresight|2026-12-29t19_58_44_079330": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:58:44.079330"
+  },
+  "foresight|2026-12-29t19_58_33_217486": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T19:58:33.217486"
+  },
+  "foresight|2026-12-29t19_57_20_952402": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:57:20.952402"
+  },
   "foresight|2026-12-29t19_57_10_493595": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -263,40 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Майже кінець робочого дня. Не забудь про тренування о 17:00.\",     \"why\": \"Час 18:30, а тренування заплановане ",
     "ts": "2026-12-29T18:30:39.236916"
-  },
-  "foresight|2026-12-29t18_25_38_621479": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T18:25:38.621479"
-  },
-  "foresight|2026-12-29t18_25_26_958433": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:25:26.958433"
-  },
-  "foresight|2026-12-29t18_24_02_797279": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T18:24:02.797279"
-  },
-  "foresight|2026-12-29t18_23_51_787737": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:23:51.787737"
-  },
-  "proactive_actions|2026-12-29t18_22_10_725415": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти Maroš Sivák про інвестиційний ebook\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеж",
-    "ts": "2026-12-29T18:22:10.725415"
-  },
-  "foresight|2026-12-29t18_18_21_521564": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T18:18:21.521564"
-  },
-  "foresight|2026-12-29t18_18_10_473778": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:18:10.473778"
   }
 }
