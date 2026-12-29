@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t16_32_00_176806": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T16:32:00.176806"
+  },
+  "foresight|2026-12-29t16_26_34_986101": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T16:26:34.986101"
+  },
+  "foresight|2026-12-29t16_26_23_990614": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T16:26:23.990614"
+  },
   "selfact|2026-12-29t16_26_14_375308": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою \\\"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\\\". Зберігай йог",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Знижка на проживання в Ждіарі та поїздка до Мароша\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"",
     "ts": "2026-12-29T15:06:11.859001"
-  },
-  "action_detect|2026-12-29t15_06_00_643155": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз повідомлень електронної пошти та збереженої ін",
-    "ts": "2026-12-29T15:06:00.643155"
-  },
-  "action_detect|2026-12-29t15_05_49_676652": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-29T15:05:49.676652"
-  },
-  "action_detect|2026-12-29t15_05_38_746274": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Поїздка за покупками\", \"action_date\": \"2026-12-29\", \"action_time\": \"10:00\", \"action_summary\": \"Поїздка за покупками",
-    "ts": "2026-12-29T15:05:38.746274"
   }
 }
