@@ -1,4 +1,34 @@
 {
+  "foresight|2026-12-29t13_28_31_574704": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:28:31.574704"
+  },
+  "foresight|2026-12-29t13_27_25_190978": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:27:25.190978"
+  },
+  "foresight|2026-12-29t13_27_14_175383": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:27:14.175383"
+  },
+  "foresight|2026-12-29t13_26_07_742353": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:26:07.742353"
+  },
+  "foresight|2026-12-29t13_25_56_556598": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:25:56.556598"
+  },
+  "foresight|2026-12-29t13_24_36_783800": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:24:36.783800"
+  },
   "foresight|2026-12-29t13_24_25_618699": {
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
@@ -268,35 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-29T12:19:39.277338"
-  },
-  "action_detect|2026-12-29t12_19_28_250353": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-29T12:19:28.250353"
-  },
-  "proactive_actions|2026-12-29t12_12_44_903927": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочита",
-    "ts": "2026-12-29T12:12:44.903927"
-  },
-  "foresight|2026-12-29t12_12_32_700402": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T12:12:32.700402"
-  },
-  "foresight|2026-12-29t12_12_21_671238": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:12:21.671238"
-  },
-  "foresight|2026-12-29t12_10_58_780492": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T12:10:58.780492"
-  },
-  "foresight|2026-12-29t12_10_47_768688": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:10:47.768688"
   }
 }
