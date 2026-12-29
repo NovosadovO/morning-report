@@ -1,4 +1,14 @@
 {
+  "people|2026-12-29t20_30_09_663883": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Інвестиційний ebook\"",
+    "ts": "2026-12-29T20:30:09.663883"
+  },
+  "foresight|2026-12-29t20_21_19_039731": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T20:21:19.039731"
+  },
   "foresight|2026-12-29t20_21_08_003098": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -288,15 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
     "ts": "2026-12-29T18:40:53.258958"
-  },
-  "foresight|2026-12-29t18_35_11_008175": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T18:35:11.008175"
-  },
-  "foresight|2026-12-29t18_35_00_077567": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:35:00.077567"
   }
 }
