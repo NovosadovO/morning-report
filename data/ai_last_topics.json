@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t14_57_06_799899": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:57:06.799899"
+  },
+  "foresight|2026-12-29t14_55_57_996291": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T14:55:57.996291"
+  },
+  "foresight|2026-12-29t14_55_46_993641": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:55:46.993641"
+  },
+  "email_ai_item|2026-12-29t14_54_57_944700": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це щоденний дайджест криптоновин від Олега Безуглого за 29 грудня. Лист містить посилання на статтю на LinkedIn та відео на YouTube, а також но",
+    "ts": "2026-12-29T14:54:57.944700"
+  },
+  "foresight|2026-12-29t14_54_27_570333": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T14:54:27.570333"
+  },
+  "foresight|2026-12-29t14_54_16_676175": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:54:16.676175"
+  },
+  "foresight|2026-12-29t14_53_06_421644": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T14:53:06.421644"
+  },
   "foresight|2026-12-29t14_52_55_301067": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T13:42:20.579635"
-  },
-  "foresight|2026-12-29t13_41_13_252650": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T13:41:13.252650"
-  },
-  "foresight|2026-12-29t13_41_02_203157": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T13:41:02.203157"
-  },
-  "foresight|2026-12-29t13_39_55_455815": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T13:39:55.455815"
-  },
-  "foresight|2026-12-29t13_39_44_493564": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T13:39:44.493564"
-  },
-  "foresight|2026-12-29t13_38_21_918762": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T13:38:21.918762"
-  },
-  "foresight|2026-12-29t13_38_10_963826": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T13:38:10.963826"
-  },
-  "selfact|2026-12-29t13_38_01_114021": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з файлами для інвестиційного ebook. Варто переглянути.\",     \"mail_uid\": \"89189\" ",
-    "ts": "2026-12-29T13:38:01.114021"
   }
 }
