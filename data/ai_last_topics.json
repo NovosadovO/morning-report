@@ -1,4 +1,19 @@
 {
+  "gate_truthfix|2026-12-29t16_04_48_062596": {
+    "topic": "gate/truthfix",
+    "gist": "Надійшов лист від Maroš Sivák з файлами для інвестицій.  На тлі загальної волатильності ринок криптовалют демонструє змішану динаміку.  Завтра, 30.12, закінчуєт",
+    "ts": "2026-12-29T16:04:48.062596"
+  },
+  "foresight|2026-12-29t15_54_22_710375": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T15:54:22.710375"
+  },
+  "foresight|2026-12-29t15_54_11_752846": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T15:54:11.752846"
+  },
   "selfact|2026-12-29t15_54_03_031665": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація від Maroš Sivák\",     \"text\": \"Від Maroš Sivák надійшов лист з інвестиційним ebook та мануа",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T14:57:06.799899"
-  },
-  "foresight|2026-12-29t14_55_57_996291": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T14:55:57.996291"
-  },
-  "foresight|2026-12-29t14_55_46_993641": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T14:55:46.993641"
-  },
-  "email_ai_item|2026-12-29t14_54_57_944700": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це щоденний дайджест криптоновин від Олега Безуглого за 29 грудня. Лист містить посилання на статтю на LinkedIn та відео на YouTube, а також но",
-    "ts": "2026-12-29T14:54:57.944700"
   }
 }
