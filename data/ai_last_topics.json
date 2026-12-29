@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-29t19_57_10_493595": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T19:57:10.493595"
+  },
+  "foresight|2026-12-29t19_55_49_905717": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:55:49.905717"
+  },
+  "foresight|2026-12-29t19_55_39_211750": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T19:55:39.211750"
+  },
+  "selfact|2026-12-29t19_55_30_450038": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового страх",
+    "ts": "2026-12-29T19:55:30.450038"
+  },
   "proactive_actions|2026-12-29t19_52_42_354182": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є н",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T18:18:10.473778"
-  },
-  "action_detect|2026-12-29t18_17_43_341851": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Помилка: The read operation timed out\"} ```",
-    "ts": "2026-12-29T18:17:43.341851"
-  },
-  "action_detect|2026-12-29t18_17_32_496960": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
-    "ts": "2026-12-29T18:17:32.496960"
-  },
-  "action_detect|2026-12-29t18_17_21_353973": {
-    "topic": "action_detect",
-    "gist": "{ \"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null }",
-    "ts": "2026-12-29T18:17:21.353973"
-  },
-  "foresight|2026-12-29t18_16_51_042629": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T18:16:51.042629"
   }
 }
