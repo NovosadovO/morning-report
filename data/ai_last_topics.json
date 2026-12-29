@@ -1,4 +1,34 @@
 {
+  "selfact|2026-12-29t11_50_01_416528": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримує результати аналізів крові від medicalgroup@medicalgroup.sk. Варто було б нагадати йому переглянути ї",
+    "ts": "2026-12-29T11:50:01.416528"
+  },
+  "foresight|2026-12-29t11_45_30_320240": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T11:45:30.320240"
+  },
+  "foresight|2026-12-29t11_45_19_352595": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T11:45:19.352595"
+  },
+  "foresight|2026-12-29t11_44_10_735931": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T11:44:10.735931"
+  },
+  "foresight|2026-12-29t11_43_59_706302": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T11:43:59.706302"
+  },
+  "foresight|2026-12-29t11_42_46_074317": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T11:42:46.074317"
+  },
   "foresight|2026-12-29t11_42_35_086942": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T10:20:57.818344"
-  },
-  "foresight|2026-12-29t10_20_46_888259": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T10:20:46.888259"
-  },
-  "foresight|2026-12-29t10_19_27_551842": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T10:19:27.551842"
-  },
-  "foresight|2026-12-29t10_19_16_589987": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T10:19:16.589987"
-  },
-  "selfact|2026-12-29t10_19_07_899446": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ж",
-    "ts": "2026-12-29T10:19:07.899446"
-  },
-  "deadlines|2026-12-29t10_14_00_992137": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-29T10:14:00.992137"
-  },
-  "foresight|2026-12-29t10_13_33_276128": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T10:13:33.276128"
   }
 }
