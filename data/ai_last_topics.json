@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t19_47_32_411452": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T19:47:32.411452"
+  },
+  "foresight|2026-12-29t19_41_06_872455": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:41:06.872455"
+  },
+  "foresight|2026-12-29t19_40_55_763184": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T19:40:55.763184"
+  },
   "selfact|2026-12-29t19_40_46_400942": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Увага! Термін дії знижки 10% на проживання в Ждіарі спливає сього",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-29T18:05:41.543734"
-  },
-  "action_detect|2026-12-29t18_05_30_333066": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-29T18:05:30.333066"
-  },
-  "action_detect|2026-12-29t18_05_19_265402": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-29T18:05:19.265402"
-  },
-  "astro_ai|2026-12-29t18_05_03_652125": {
-    "topic": "astro_ai",
-    "gist": "Сьогодні, 29 грудня 2026 року, твоя вага становить 84.5 кг, що на 9.5 кг перевищує ціль у 75 кг. Це свідчить про наростаючу тенденцію, що потребує уваги. Транзи",
-    "ts": "2026-12-29T18:05:03.652125"
   }
 }
