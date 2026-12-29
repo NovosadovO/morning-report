@@ -1,4 +1,44 @@
 {
+  "gate_truthfix|2026-12-29t09_05_09_447664": {
+    "topic": "gate/truthfix",
+    "gist": "⏰ **10:00** — час виїзду на покупки до Biedronka в Новому Тарзі.  Термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.",
+    "ts": "2026-12-29T09:05:09.447664"
+  },
+  "foresight|2026-12-29t09_04_18_648284": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T09:04:18.648284"
+  },
+  "foresight|2026-12-29t09_04_07_359284": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T09:04:07.359284"
+  },
+  "healthreport|2026-12-29t09_03_50_278660": {
+    "topic": "healthreport",
+    "gist": "```json {   \"summary\": \"Сьогоднішні показники свідчать про помірне відновлення: індекс відновлення 62 є незначним кроком вперед порівняно з попереднім днем, про",
+    "ts": "2026-12-29T09:03:50.278660"
+  },
+  "foresight|2026-12-29t09_01_54_907081": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:01:54.907081"
+  },
+  "foresight|2026-12-29t09_01_43_925534": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T09:01:43.925534"
+  },
+  "selfact|2026-12-29t09_01_33_970644": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Завершення знижки\",     \"text\": \"Олеже, сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання ",
+    "ts": "2026-12-29T09:01:33.970644"
+  },
+  "action_detect|2026-12-29t09_00_57_450610": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це навчальний матеріал про складний відсоток ",
+    "ts": "2026-12-29T09:00:57.450610"
+  },
   "action_detect|2026-12-29t09_00_44_718912": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -258,45 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива знижка закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на",
     "ts": "2026-12-29T07:55:21.710087"
-  },
-  "foresight|2026-12-29t07_53_16_543587": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T07:53:16.543587"
-  },
-  "foresight|2026-12-29t07_53_05_606352": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:53:05.606352"
-  },
-  "foresight|2026-12-29t07_51_56_995770": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T07:51:56.995770"
-  },
-  "foresight|2026-12-29t07_51_45_993045": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:51:45.993045"
-  },
-  "calendar|2026-12-29t07_48_46_485998": {
-    "topic": "calendar",
-    "gist": "Олеже, чудово, що ти плануєш цю поїздку до Biedronka сьогодні! 😊 Це прекрасна нагода вирватись на шопінг, коли немає робочої зміни. Пам'ятай, що твій крок до 75",
-    "ts": "2026-12-29T07:48:46.485998"
-  },
-  "foresight|2026-12-29t07_47_19_781384": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T07:47:19.781384"
-  },
-  "foresight|2026-12-29t07_47_08_817360": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T07:47:08.817360"
-  },
-  "foresight|2026-12-29t07_45_59_424394": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T07:45:59.424394"
   }
 }
