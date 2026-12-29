@@ -1,4 +1,49 @@
 {
+  "foresight|2026-12-29t16_36_19_077021": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T16:36:19.077021"
+  },
+  "foresight|2026-12-29t16_35_10_262488": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T16:35:10.262488"
+  },
+  "foresight|2026-12-29t16_34_59_290328": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T16:34:59.290328"
+  },
+  "email_ai_item|2026-12-29t16_34_48_640124": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це ранковий дайджест ринків від Morning Report за 29 грудня 2026 року. Лист містить інформацію про індекси S&P 500, NASDAQ 100, Dow Jones та VI",
+    "ts": "2026-12-29T16:34:48.640124"
+  },
+  "action_detect|2026-12-29t16_33_47_778260": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Тренування за програмою Garmin Coach\",   \"action_date\": null,   \"action_time\": \"17:45\",   \"action_summ",
+    "ts": "2026-12-29T16:33:47.778260"
+  },
+  "foresight|2026-12-29t16_33_36_679055": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T16:33:36.679055"
+  },
+  "foresight|2026-12-29t16_33_25_692310": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T16:33:25.692310"
+  },
+  "msg_event_soon|2026-12-29t16_33_14_102555": {
+    "topic": "MSG_EVENT_SOON",
+    "gist": "⏰ **17:45** — Олег, через 15 хвилин розпочинається твоє тренування за програмою Garmin Coach. **Підготовка:** *   **Що взяти:** спортивний одяг, взуття, пляшку ",
+    "ts": "2026-12-29T16:33:14.102555"
+  },
+  "foresight|2026-12-29t16_32_11_167482": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T16:32:11.167482"
+  },
   "foresight|2026-12-29t16_32_00_176806": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -253,50 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T15:20:36.655548"
-  },
-  "foresight|2026-12-29t15_19_18_917641": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T15:19:18.917641"
-  },
-  "foresight|2026-12-29t15_19_07_955631": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:19:07.955631"
-  },
-  "selfact|2026-12-29t15_18_59_463788": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про вакансію\",     \"text\": \"Ви отримали сповіщення про вакансію Product Lead (f/m/d) в Crop",
-    "ts": "2026-12-29T15:18:59.463788"
-  },
-  "email_ai_item|2026-12-29t15_16_25_742193": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії у Відні, Австрія: \\\"Product Lead (f/m/d)\\\" в Cropster та \\\"Sales Development Representati",
-    "ts": "2026-12-29T15:16:25.742193"
-  },
-  "proactive_actions|2026-12-29t15_15_58_397311": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів крові\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є неп",
-    "ts": "2026-12-29T15:15:58.397311"
-  },
-  "foresight|2026-12-29t15_14_03_619582": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T15:14:03.619582"
-  },
-  "foresight|2026-12-29t15_13_50_226772": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T15:13:50.226772"
-  },
-  "healthideas|2026-12-29t15_13_28_399573": {
-    "topic": "healthideas",
-    "gist": "Сьогоднішня активність нарахувала лише 585 кроків, що значно нижче за денну ціль у 8000. Це показник, який відбивається на загальній картині відновлення, адже н",
-    "ts": "2026-12-29T15:13:28.399573"
-  },
-  "action_detect|2026-12-29t15_06_11_859001": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Знижка на проживання в Ждіарі та поїздка до Мароша\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"",
-    "ts": "2026-12-29T15:06:11.859001"
   }
 }
