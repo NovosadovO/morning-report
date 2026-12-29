@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-29t05_12_24_285547": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:12:24.285547"
+  },
+  "foresight|2026-12-29t05_05_26_302998": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T05:05:26.302998"
+  },
+  "foresight|2026-12-29t05_05_15_309609": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:05:15.309609"
+  },
+  "selfact|2026-12-29t05_05_05_840074": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Олеже, сьогодні, 29 грудня, закінчується термін дії знижки 10% на прожив",
+    "ts": "2026-12-29T05:05:05.840074"
+  },
   "calendar|2026-12-29t05_03_04_073377": {
     "topic": "calendar",
     "gist": "Сьогодні чудовий день, Олеже, адже він вільний від робочих змін! ☀️ Це дає чудову нагоду приділити час собі та своїм цілям. Зокрема, сьогодні важливим пріоритет",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-28T21:18:09.098197"
-  },
-  "selfact|2026-12-28t21_17_59_326292": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш новий лист від Maroš Sivák щодо інвестиційного ebook для іноземців українською та словацькою мовами. Можли",
-    "ts": "2026-12-28T21:17:59.326292"
-  },
-  "email_ai_item|2026-12-28t21_17_43_864111": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: \\\"Customer Support Associate (Full-time, Remote)\\\" в компанії Wolt (Slovakia) та \\\"People Operations ",
-    "ts": "2026-12-28T21:17:43.864111"
-  },
-  "proactive_actions|2026-12-28t21_12_09_187936": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Maroš Sivák\",     \"date\": \"2026-12-28\",     \"time\": \"\",     \"message\": \"Олеже, ти отрим",
-    "ts": "2026-12-28T21:12:09.187936"
-  },
-  "action_detect|2026-12-28t21_08_27_226251": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Перевірити та сплатити прострочені платежі\",   \"action_date\": \"2026-12-29\",   \"action_time\": null,   \"",
-    "ts": "2026-12-28T21:08:27.226251"
   }
 }
