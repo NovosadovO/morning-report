@@ -8964,5 +8964,30 @@
       "kind": "note"
     },
     "ts": "2026-12-29T05:05:08.745603+00:00"
+  },
+  "0e81072052": {
+    "key": "q| who fixes defis abandoned code",
+    "q": "▫️ Who Fixes DeFi's Abandoned Code?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Prev",
+      "tag": "report"
+    },
+    "ts": "2026-12-29T06:04:06.041687+00:00"
   }
 }
