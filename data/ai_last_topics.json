@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-29t21_44_19_445846": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
+    "ts": "2026-12-29T21:44:19.445846"
+  },
+  "foresight|2026-12-29t21_39_48_864625": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T21:39:48.864625"
+  },
+  "foresight|2026-12-29t21_39_37_921600": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T21:39:37.921600"
+  },
+  "foresight|2026-12-29t21_38_24_560287": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T21:38:24.560287"
+  },
   "foresight|2026-12-29t21_38_13_238176": {
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T20:39:51.822930"
-  },
-  "foresight|2026-12-29t20_38_43_921800": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T20:38:43.921800"
-  },
-  "foresight|2026-12-29t20_38_32_884787": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T20:38:32.884787"
-  },
-  "foresight|2026-12-29t20_37_13_777282": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T20:37:13.777282"
-  },
-  "foresight|2026-12-29t20_37_02_743604": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T20:37:02.743604"
   }
 }
