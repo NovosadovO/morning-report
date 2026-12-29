@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-29t05_20_35_358977": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:20:35.358977"
+  },
+  "foresight|2026-12-29t05_19_23_533172": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:19:23.533172"
+  },
+  "foresight|2026-12-29t05_19_12_487189": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:19:12.487189"
+  },
+  "selfact|2026-12-29t05_19_02_954719": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прожи",
+    "ts": "2026-12-29T05:19:02.954719"
+  },
+  "foresight|2026-12-29t05_16_38_487295": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:16:38.487295"
+  },
   "foresight|2026-12-29t05_16_27_478152": {
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-28T21:57:48.325647"
-  },
-  "foresight|2026-12-28t21_56_31_963270": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:56:31.963270"
-  },
-  "foresight|2026-12-28t21_50_05_376289": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-28T21:50:05.376289"
-  },
-  "selfact|2026-12-28t21_49_56_162528": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається поїздка за покупками до Biedronka в Новому Тарзі завтра о 09:00. Не забудьте список покупок.\",    ",
-    "ts": "2026-12-28T21:49:56.162528"
-  },
-  "action_detect|2026-12-28t21_36_12_599151": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"shopping\",   \"action_title\": \"Списки покупок до Biedronka\",   \"action_date\": \"2026-12-29\",   \"action_time\": null,   \"action_summary\"",
-    "ts": "2026-12-28T21:36:12.599151"
-  },
-  "foresight|2026-12-28t21_34_13_047571": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T21:34:13.047571"
   }
 }
