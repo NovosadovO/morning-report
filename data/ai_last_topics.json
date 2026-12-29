@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-29t12_19_28_250353": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-29T12:19:28.250353"
+  },
+  "proactive_actions|2026-12-29t12_12_44_903927": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є непрочита",
+    "ts": "2026-12-29T12:12:44.903927"
+  },
+  "foresight|2026-12-29t12_12_32_700402": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:12:32.700402"
+  },
   "foresight|2026-12-29t12_12_21_671238": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-29T11:05:42.721609"
-  },
-  "selfact|2026-12-29t11_05_33_480027": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається термін дії знижки 10% на проживання в Ждіарі. Актуально до сьогодні.\",     \"why\": \"КАЛЕНДАР НА 7 Д",
-    "ts": "2026-12-29T11:05:33.480027"
-  },
-  "foresight|2026-12-29t11_00_38_345907": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:00:38.345907"
-  },
-  "action_detect|2026-12-29t11_00_32_385761": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-29T11:00:32.385761"
   }
 }
