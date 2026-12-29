@@ -1,4 +1,24 @@
 {
+  "action_detect|2026-12-29t21_01_00_496365": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-29T21:01:00.496365"
+  },
+  "foresight|2026-12-29t20_55_33_769868": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T20:55:33.769868"
+  },
+  "foresight|2026-12-29t20_55_22_739444": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T20:55:22.739444"
+  },
+  "foresight|2026-12-29t20_54_12_936610": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:54:12.936610"
+  },
   "foresight|2026-12-29t20_54_01_980541": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Увага! Термін дії знижки 10% на проживання в Ждіарі спливає сього",
     "ts": "2026-12-29T19:40:46.400942"
-  },
-  "foresight|2026-12-29t19_25_38_432927": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T19:25:38.432927"
-  },
-  "foresight|2026-12-29t19_25_27_291250": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T19:25:27.291250"
-  },
-  "selfact|2026-12-29t19_25_15_182984": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Завтра, 30 грудня, у тебе поїздка до Мароша в Прешів. Не забудь про це.\",     \"why\": \"З календаря на 7 днів: 30",
-    "ts": "2026-12-29T19:25:15.182984"
-  },
-  "deadlines|2026-12-29t19_21_15_271077": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-29T19:21:15.271077"
   }
 }
