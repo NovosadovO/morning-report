@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t20_54_01_980541": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T20:54:01.980541"
+  },
+  "foresight|2026-12-29t20_52_54_179619": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:52:54.179619"
+  },
+  "foresight|2026-12-29t20_52_43_176602": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T20:52:43.176602"
+  },
+  "foresight|2026-12-29t20_51_34_001966": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T20:51:34.001966"
+  },
+  "foresight|2026-12-29t20_51_22_900534": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T20:51:22.900534"
+  },
+  "foresight|2026-12-29t20_50_01_618496": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T20:50:01.618496"
+  },
+  "foresight|2026-12-29t20_49_50_579067": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T20:49:50.579067"
+  },
   "selfact|2026-12-29t20_49_41_848224": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо знижки\",     \"text\": \"Нагадую, що завтра, 30 грудня, закінчується термін дії знижки 10% на про",
@@ -263,40 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-29T19:21:15.271077"
-  },
-  "email_ai_item|2026-12-29t19_15_03_554582": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Lead Process Engineer\\\" в компанії SWEP та \\\"Senior Security Monitoring Analyst – Lead",
-    "ts": "2026-12-29T19:15:03.554582"
-  },
-  "foresight|2026-12-29t19_14_40_991944": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T19:14:40.991944"
-  },
-  "foresight|2026-12-29t19_14_29_880915": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T19:14:29.880915"
-  },
-  "calendar|2026-12-29t19_07_24_580205": {
-    "topic": "calendar",
-    "gist": "Олеже, завтрашній день, 30 грудня, виглядає як чудова нагода для переключення уваги та планування. Зважаючи на твої цілі – фінансову незалежність, схуднення до ",
-    "ts": "2026-12-29T19:07:24.580205"
-  },
-  "proactive_ai|2026-12-29t19_05_44_551114": {
-    "topic": "proactive_ai",
-    "gist": "Як пройшов твій вільний вечір, Олеже? Чудово, що встиг відмітити всі сьогоднішні звички. Пам'ятай про завтрашній день, вихідний, але це ж чудова нагода відпочит",
-    "ts": "2026-12-29T19:05:44.551114"
-  },
-  "foresight|2026-12-29t19_04_12_300545": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T19:04:12.300545"
-  },
-  "foresight|2026-12-29t19_04_01_335700": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T19:04:01.335700"
   }
 }
