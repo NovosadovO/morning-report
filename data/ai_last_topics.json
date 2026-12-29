@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-29t13_24_25_618699": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T13:24:25.618699"
+  },
+  "foresight|2026-12-29t13_19_19_913772": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:19:19.913772"
+  },
+  "foresight|2026-12-29t13_19_08_829737": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T13:19:08.829737"
+  },
+  "selfact|2026-12-29t13_18_59_864008": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Потрібно переглянути.\",     \"mail_uid\": ",
+    "ts": "2026-12-29T13:18:59.864008"
+  },
   "deadlines|2026-12-29t13_15_26_654976": {
     "topic": "deadlines",
     "gist": "[]",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T12:10:47.768688"
-  },
-  "foresight|2026-12-29t12_09_35_443654": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T12:09:35.443654"
-  },
-  "foresight|2026-12-29t12_09_24_420226": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:09:24.420226"
-  },
-  "foresight|2026-12-29t12_08_14_758972": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T12:08:14.758972"
-  },
-  "foresight|2026-12-29t12_08_03_699671": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:08:03.699671"
   }
 }
