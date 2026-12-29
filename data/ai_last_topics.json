@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t05_48_59_596870": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T05:48:59.596870"
+  },
+  "foresight|2026-12-29t05_38_46_233031": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T05:38:46.233031"
+  },
+  "foresight|2026-12-29t05_38_35_234464": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T05:38:35.234464"
+  },
   "selfact|2026-12-29t05_38_25_562916": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10%",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що завтра, 29.12, запланована поїздка за покупками до Biedronka в Новому Тарзі. Час виїзду - 09:00.\", ",
     "ts": "2026-12-28T23:03:14.413884"
-  },
-  "foresight|2026-12-28t22_56_58_658489": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-28T22:56:58.658489"
-  },
-  "foresight|2026-12-28t22_55_51_234266": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T22:55:51.234266"
-  },
-  "foresight|2026-12-28t22_54_43_892847": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T22:54:43.892847"
   }
 }
