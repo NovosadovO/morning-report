@@ -1,4 +1,39 @@
 {
+  "healthai|2026-12-29t07_10_42_249333": {
+    "topic": "healthai",
+    "gist": "✨ HRV 48.0 мс — це чудовий показник відновлення, вищий за середнє за останні 7 днів (45.0 мс), хоча вага 83.4 кг (замір від 25.12) все ще на 8.4 кг вище цілі 75",
+    "ts": "2026-12-29T07:10:42.249333"
+  },
+  "healthai|2026-12-29t07_10_32_133227": {
+    "topic": "healthai",
+    "gist": "✨ Сьогодні, 29.12, зафіксовано поки що 6.8 години сну, що значно більше за середнє за 7 днів (9.3 год), але ще далеко до норми, враховуючи нерівний ритм сну (±1",
+    "ts": "2026-12-29T07:10:32.133227"
+  },
+  "foresight|2026-12-29t07_08_42_958956": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T07:08:42.958956"
+  },
+  "foresight|2026-12-29t07_08_31_972749": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T07:08:31.972749"
+  },
+  "healthai|2026-12-29t07_08_24_973608": {
+    "topic": "healthai",
+    "gist": "📈 HRV 48.0 мс — це добрий показник відновлення, вищий за середній за останні 7 днів (45.0 мс), хоча вага 83.4 кг (замір від 25.12) все ще на 8.4 кг вище цілі 75",
+    "ts": "2026-12-29T07:08:24.973608"
+  },
+  "foresight|2026-12-29t07_07_01_950331": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T07:07:01.950331"
+  },
+  "foresight|2026-12-29t07_06_50_989737": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T07:06:50.989737"
+  },
   "selfact|2026-12-29t07_06_41_068870": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива знижка закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T06:04:41.008015"
-  },
-  "action_detect|2026-12-29t06_04_19_007027": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано пошту та збережені дані про Олега.\"}",
-    "ts": "2026-12-29T06:04:19.007027"
-  },
-  "action_detect|2026-12-29t06_04_07_948437": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-29T06:04:07.948437"
-  },
-  "action_detect|2026-12-29t06_03_57_000588": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Ранкова зміна\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"06:00\",   \"action_summary\": \"Початок ",
-    "ts": "2026-12-29T06:03:57.000588"
-  },
-  "foresight|2026-12-29t06_03_33_106908": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T06:03:33.106908"
-  },
-  "foresight|2026-12-29t06_03_22_060344": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T06:03:22.060344"
-  },
-  "foresight|2026-12-29t06_02_01_244047": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T06:02:01.244047"
-  },
-  "foresight|2026-12-29t06_01_50_253060": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T06:01:50.253060"
   }
 }
