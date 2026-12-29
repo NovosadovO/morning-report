@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t17_05_21_387319": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T17:05:21.387319"
+  },
+  "foresight|2026-12-29t16_59_54_983341": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T16:59:54.983341"
+  },
+  "foresight|2026-12-29t16_59_44_090080": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T16:59:44.090080"
+  },
+  "foresight|2026-12-29t16_58_35_803429": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T16:58:35.803429"
+  },
+  "foresight|2026-12-29t16_58_24_806718": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T16:58:24.806718"
+  },
+  "foresight|2026-12-29t16_57_04_788357": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T16:57:04.788357"
+  },
+  "foresight|2026-12-29t16_56_53_696643": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T16:56:53.696643"
+  },
   "selfact|2026-12-29t16_56_44_194241": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Сьогодні 29 грудня, і до кінця дня залишилося трохи часу. Ти планував тренування о 17:00. Не заб",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T15:44:25.817639"
-  },
-  "foresight|2026-12-29t15_43_04_963346": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:43:04.963346"
-  },
-  "foresight|2026-12-29t15_42_53_926279": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T15:42:53.926279"
-  },
-  "foresight|2026-12-29t15_41_45_569657": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:41:45.569657"
-  },
-  "foresight|2026-12-29t15_41_34_528771": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:41:34.528771"
-  },
-  "msg_crypto_move|2026-12-29t15_41_02_683923": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "📈 Ринок криптовалют демонструє змішану динаміку, але на тлі загальної волатильності окремі активи виділяються значними рухами. Особливо помітними є показники **",
-    "ts": "2026-12-29T15:41:02.683923"
-  },
-  "foresight|2026-12-29t15_40_27_559670": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:40:27.559670"
-  },
-  "foresight|2026-12-29t15_40_16_516202": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:40:16.516202"
   }
 }
