@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t14_00_23_103395": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:00:23.103395"
+  },
+  "foresight|2026-12-29t13_59_12_722905": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:59:12.722905"
+  },
+  "foresight|2026-12-29t13_59_01_786019": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:59:01.786019"
+  },
+  "foresight|2026-12-29t13_57_54_165045": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:57:54.165045"
+  },
+  "foresight|2026-12-29t13_57_43_190064": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:57:43.190064"
+  },
+  "foresight|2026-12-29t13_56_18_029226": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:56:18.029226"
+  },
+  "foresight|2026-12-29t13_56_07_094470": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:56:07.094470"
+  },
   "selfact|2026-12-29t13_55_57_489980": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Нагадую, що сьогодні, 29 грудня, о 17:00 у тебе заплановане тренування за планом Garmin Coach.\", ",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T12:46:24.815992"
-  },
-  "foresight|2026-12-29t12_46_13_806710": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:46:13.806710"
-  },
-  "foresight|2026-12-29t12_45_06_204998": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T12:45:06.204998"
-  },
-  "foresight|2026-12-29t12_44_55_260306": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:44:55.260306"
-  },
-  "foresight|2026-12-29t12_43_40_350429": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T12:43:40.350429"
-  },
-  "foresight|2026-12-29t12_43_29_516947": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T12:43:29.516947"
-  },
-  "foresight|2026-12-29t12_42_16_469992": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T12:42:16.469992"
-  },
-  "foresight|2026-12-29t12_42_05_407762": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:42:05.407762"
   }
 }
