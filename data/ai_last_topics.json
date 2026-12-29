@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-29t11_34_29_028114": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні, 29.12, закінчується термін дії знижки 10% на прожи",
+    "ts": "2026-12-29T11:34:29.028114"
+  },
+  "email_ai_item|2026-12-29t11_16_40_727806": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Operations Assistant\\\" та \\\"Administrative Assistant\\\" від компанії \\\"Remote Leverage\\",
+    "ts": "2026-12-29T11:16:40.727806"
+  },
+  "foresight|2026-12-29t11_16_29_278511": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T11:16:29.278511"
+  },
+  "foresight|2026-12-29t11_16_18_403459": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T11:16:18.403459"
+  },
+  "foresight|2026-12-29t11_15_04_217910": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T11:15:04.217910"
+  },
   "foresight|2026-12-29t11_14_53_447782": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-29T10:12:02.326583"
-  },
-  "foresight|2026-12-29t10_10_53_021695": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T10:10:53.021695"
-  },
-  "foresight|2026-12-29t10_10_42_089714": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T10:10:42.089714"
-  },
-  "foresight|2026-12-29t10_09_30_939953": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T10:09:30.939953"
-  },
-  "foresight|2026-12-29t10_09_19_931272": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T10:09:19.931272"
-  },
-  "foresight|2026-12-29t10_07_55_501593": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T10:07:55.501593"
   }
 }
