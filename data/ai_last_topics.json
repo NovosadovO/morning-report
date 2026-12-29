@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-29t16_41_56_722691": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Тренування (Garmin Coach)\",     \"text\": \"Олеже, нагадую про заплановане тренування за програмою Garmin Coach",
+    "ts": "2026-12-29T16:41:56.722691"
+  },
+  "bills|2026-12-29t16_38_25_078026": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-29T16:38:25.078026"
+  },
+  "foresight|2026-12-29t16_36_30_091371": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T16:36:30.091371"
+  },
   "foresight|2026-12-29t16_36_19_077021": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-29T15:22:05.051099"
-  },
-  "foresight|2026-12-29t15_21_54_085734": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:21:54.085734"
-  },
-  "foresight|2026-12-29t15_20_47_671208": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T15:20:47.671208"
-  },
-  "foresight|2026-12-29t15_20_36_655548": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:20:36.655548"
   }
 }
