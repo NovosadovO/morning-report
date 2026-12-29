@@ -1,4 +1,19 @@
 {
+  "bills|2026-12-29t14_35_19_379622": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-29T14:35:19.379622"
+  },
+  "foresight|2026-12-29t14_30_13_809333": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:30:13.809333"
+  },
+  "foresight|2026-12-29t14_30_02_784450": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:30:02.784450"
+  },
   "selfact|2026-12-29t14_29_53_478263": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що завтра, 30 грудня, закінчується термін дії знижки 10% на про",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-29T13:19:08.829737"
-  },
-  "selfact|2026-12-29t13_18_59_864008": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Потрібно переглянути.\",     \"mail_uid\": ",
-    "ts": "2026-12-29T13:18:59.864008"
-  },
-  "deadlines|2026-12-29t13_15_26_654976": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-29T13:15:26.654976"
-  },
-  "foresight|2026-12-29t13_09_01_710987": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T13:09:01.710987"
   }
 }
