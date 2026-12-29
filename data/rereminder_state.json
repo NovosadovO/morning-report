@@ -1,27 +1,4 @@
 {
-  "items": {
-    "evdone:done_kdn1gat7l069c5q34n5hu5l66k_2026-12-29": {
-      "text": "📅 <b>Поїздка за покупками — Biedronka, Новий Тарг</b>\nПланувалась до 11:00 — виконано?",
-      "kb": [
-        [
-          {
-            "text": "✅ Виконано",
-            "callback_data": "evdone_yes_done_kdn1gat7l069c5q34n5hu5l66k_2026-12-29"
-          },
-          {
-            "text": "❌ Не виконано",
-            "callback_data": "evdone_no_done_kdn1gat7l069c5q34n5hu5l66k_2026-12-29"
-          },
-          {
-            "text": "⏭ Перенести",
-            "callback_data": "evdone_skip_done_kdn1gat7l069c5q34n5hu5l66k_2026-12-29"
-          }
-        ]
-      ],
-      "t0": 1798542076,
-      "last": 1798547508,
-      "n": 1
-    }
-  },
-  "last_any": 1798547508
+  "items": {},
+  "last_any": 1798558349
 }
