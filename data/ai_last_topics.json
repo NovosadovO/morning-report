@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-29t04_33_07_859365": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Поїздка за покупками\",     \"text\": \"Олеже, сьогодні о 09:00 запланована поїздка до Biedronka в Новому Тарзі. Не забу",
+    "ts": "2026-12-29T04:33:07.859365"
+  },
   "people|2026-12-29t04_27_05_848852": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Поїздка за покупками\", \"action_date\": \"2026-12-29\", \"action_time\": \"10:00\", \"action_summary\": \"Поїздка за п",
     "ts": "2026-12-28T21:07:54.218302"
-  },
-  "action_detect|2026-12-28t21_07_43_216998": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Поїздка за покупками\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"10:00\",   \"action_summary\": \"П",
-    "ts": "2026-12-28T21:07:43.216998"
   }
 }
