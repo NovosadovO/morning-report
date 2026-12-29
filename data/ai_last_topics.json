@@ -1,4 +1,44 @@
 {
+  "foresight|2026-12-29t07_14_59_553590": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T07:14:59.553590"
+  },
+  "foresight|2026-12-29t07_13_51_088656": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T07:13:51.088656"
+  },
+  "foresight|2026-12-29t07_13_39_983567": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T07:13:39.983567"
+  },
+  "foresight|2026-12-29t07_12_22_115134": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T07:12:22.115134"
+  },
+  "foresight|2026-12-29t07_12_11_038117": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T07:12:11.038117"
+  },
+  "deadlines|2026-12-29t07_11_53_728783": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-29T07:11:53.728783"
+  },
+  "foresight|2026-12-29t07_11_02_586315": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T07:11:02.586315"
+  },
+  "foresight|2026-12-29t07_10_51_597847": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T07:10:51.597847"
+  },
   "healthai|2026-12-29t07_10_42_249333": {
     "topic": "healthai",
     "gist": "✨ HRV 48.0 мс — це чудовий показник відновлення, вищий за середнє за останні 7 днів (45.0 мс), хоча вага 83.4 кг (замір від 25.12) все ще на 8.4 кг вище цілі 75",
@@ -258,45 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T06:12:07.497020"
-  },
-  "proactive_actions|2026-12-29t06_11_24_542304": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Maroš Sivák\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, є непроч",
-    "ts": "2026-12-29T06:11:24.542304"
-  },
-  "foresight|2026-12-29t06_11_00_378566": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T06:11:00.378566"
-  },
-  "foresight|2026-12-29t06_10_49_299825": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T06:10:49.299825"
-  },
-  "foresight|2026-12-29t06_09_33_600014": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T06:09:33.600014"
-  },
-  "foresight|2026-12-29t06_09_22_691603": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T06:09:22.691603"
-  },
-  "selfact|2026-12-29t06_09_13_242029": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Олеже, сьогодні, 29 грудня, закінчується термін дії знижки 10% на прожив",
-    "ts": "2026-12-29T06:09:13.242029"
-  },
-  "foresight|2026-12-29t06_04_52_065021": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T06:04:52.065021"
-  },
-  "foresight|2026-12-29t06_04_41_008015": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T06:04:41.008015"
   }
 }
