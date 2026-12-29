@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t18_52_50_003343": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:52:50.003343"
+  },
+  "foresight|2026-12-29t18_51_40_814641": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T18:51:40.814641"
+  },
+  "foresight|2026-12-29t18_51_29_678531": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:51:29.678531"
+  },
+  "foresight|2026-12-29t18_50_19_864736": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T18:50:19.864736"
+  },
+  "foresight|2026-12-29t18_50_08_849881": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:50:08.849881"
+  },
+  "foresight|2026-12-29t18_48_49_198096": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T18:48:49.198096"
+  },
+  "foresight|2026-12-29t18_48_38_220111": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:48:38.220111"
+  },
   "selfact|2026-12-29t18_48_29_385143": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Майже кінець робочого дня. Не забудь про тренування о 17:00.\",     \"why\": \"Сьогоднішній календар містить тренув",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T16:59:54.983341"
-  },
-  "foresight|2026-12-29t16_59_44_090080": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:59:44.090080"
-  },
-  "foresight|2026-12-29t16_58_35_803429": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T16:58:35.803429"
-  },
-  "foresight|2026-12-29t16_58_24_806718": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T16:58:24.806718"
-  },
-  "foresight|2026-12-29t16_57_04_788357": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T16:57:04.788357"
-  },
-  "foresight|2026-12-29t16_56_53_696643": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:56:53.696643"
-  },
-  "selfact|2026-12-29t16_56_44_194241": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Сьогодні 29 грудня, і до кінця дня залишилося трохи часу. Ти планував тренування о 17:00. Не заб",
-    "ts": "2026-12-29T16:56:44.194241"
-  },
-  "email_ai_item|2026-12-29t16_52_10_257405": {
-    "topic": "email_ai_item",
-    "gist": "```json {   \"description\": \"Лист від UniCredit Bank інформує про деталі операції з карткою № 5427 XXXX XXXX 5159, яка включала конвертацію валюти (PLN) з єврово",
-    "ts": "2026-12-29T16:52:10.257405"
   }
 }
