@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t09_41_14_017845": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T09:41:14.017845"
+  },
+  "foresight|2026-12-29t09_40_06_493281": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:40:06.493281"
+  },
+  "foresight|2026-12-29t09_39_55_516138": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T09:39:55.516138"
+  },
+  "foresight|2026-12-29t09_38_43_902387": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:38:43.902387"
+  },
+  "foresight|2026-12-29t09_38_32_841133": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T09:38:32.841133"
+  },
+  "foresight|2026-12-29t09_37_12_377803": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:37:12.377803"
+  },
+  "foresight|2026-12-29t09_37_01_278874": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T09:37:01.278874"
+  },
   "selfact|2026-12-29t09_36_52_177829": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прож",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-29T08:50:52.286085"
-  },
-  "foresight|2026-12-29t08_50_41_294406": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T08:50:41.294406"
-  },
-  "foresight|2026-12-29t08_46_09_775748": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T08:46:09.775748"
-  },
-  "foresight|2026-12-29t08_45_58_897922": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T08:45:58.897922"
-  },
-  "selfact|2026-12-29t08_45_44_445240": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Олеже, сьогодні, 29 грудня, закінчується термін дії знижки 10% ",
-    "ts": "2026-12-29T08:45:44.445240"
-  },
-  "foresight|2026-12-29t08_40_24_270595": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T08:40:24.270595"
-  },
-  "foresight|2026-12-29t08_40_13_245945": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T08:40:13.245945"
-  },
-  "foresight|2026-12-29t08_39_02_287879": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T08:39:02.287879"
   }
 }
