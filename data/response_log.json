@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T20:40:46.272515+00:00",
-      "category": "deadline_found",
-      "question": "Кредит за затримку доставки Temu",
-      "answer": "2026-10-23",
-      "extra": {
-        "kind": "warranty"
-      }
-    },
-    {
       "ts": "2026-10-13T21:46:38.787625+00:00",
       "category": "mood",
       "question": "Оцінка настрою",
@@ -14653,6 +14644,12 @@
         "when": "10:00–10:30",
         "note": null
       }
+    },
+    {
+      "ts": "2026-12-29T10:55:20.187937+00:00",
+      "category": "automation",
+      "question": "Кнопка автоматизації",
+      "answer": "cw_done_530048fb1a"
     }
   ]
 }
