@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-29t12_41_56_070428": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від Maroš Sivák\",     \"text\": \"Від Maroš Sivák надійшов лист з інвестиційним ebook та інстр",
+    "ts": "2026-12-29T12:41:56.070428"
+  },
+  "bills|2026-12-29t12_35_57_510605": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-29T12:35:57.510605"
+  },
+  "foresight|2026-12-29t12_34_17_621725": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T12:34:17.621725"
+  },
   "foresight|2026-12-29t12_34_07_502355": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T11:43:59.706302"
-  },
-  "foresight|2026-12-29t11_42_46_074317": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T11:42:46.074317"
-  },
-  "foresight|2026-12-29t11_42_35_086942": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T11:42:35.086942"
-  },
-  "foresight|2026-12-29t11_34_48_909245": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:34:48.909245"
   }
 }
