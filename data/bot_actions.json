@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hcoach",
-      "what": "sleep_report",
-      "detail": "аналіз сну",
-      "module": "selfact",
-      "ts": "2026-12-23T14:41:24"
-    },
-    {
       "kind": "idea",
       "what": "ідея здоров'я: steps_pace",
       "detail": "Зараз 1650 кроків при цілі 8000",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-29T05:31:20"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-29",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-29T06:03:15"
     }
   ]
 }
