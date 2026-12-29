@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t12_46_13_806710": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:46:13.806710"
+  },
+  "foresight|2026-12-29t12_45_06_204998": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T12:45:06.204998"
+  },
+  "foresight|2026-12-29t12_44_55_260306": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:44:55.260306"
+  },
+  "foresight|2026-12-29t12_43_40_350429": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T12:43:40.350429"
+  },
+  "foresight|2026-12-29t12_43_29_516947": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T12:43:29.516947"
+  },
+  "foresight|2026-12-29t12_42_16_469992": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T12:42:16.469992"
+  },
+  "foresight|2026-12-29t12_42_05_407762": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:42:05.407762"
+  },
   "selfact|2026-12-29t12_41_56_070428": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від Maroš Sivák\",     \"text\": \"Від Maroš Sivák надійшов лист з інвестиційним ebook та інстр",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T11:51:40.582698"
-  },
-  "foresight|2026-12-29t11_50_21_828660": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:50:21.828660"
-  },
-  "foresight|2026-12-29t11_50_10_824147": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T11:50:10.824147"
-  },
-  "selfact|2026-12-29t11_50_01_416528": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримує результати аналізів крові від medicalgroup@medicalgroup.sk. Варто було б нагадати йому переглянути ї",
-    "ts": "2026-12-29T11:50:01.416528"
-  },
-  "foresight|2026-12-29t11_45_30_320240": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T11:45:30.320240"
-  },
-  "foresight|2026-12-29t11_45_19_352595": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:45:19.352595"
-  },
-  "foresight|2026-12-29t11_44_10_735931": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T11:44:10.735931"
-  },
-  "foresight|2026-12-29t11_43_59_706302": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T11:43:59.706302"
   }
 }
