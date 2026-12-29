@@ -1,4 +1,44 @@
 {
+  "foresight|2026-12-29t13_06_59_272265": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:06:59.272265"
+  },
+  "foresight|2026-12-29t13_01_46_745034": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:01:46.745034"
+  },
+  "foresight|2026-12-29t13_01_35_770258": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:01:35.770258"
+  },
+  "healthideas|2026-12-29t13_01_25_016759": {
+    "topic": "healthideas",
+    "gist": "HRV 48.0 мс — це показник відновлення, що вищий за середнє за 7 днів (45.0 мс). Поки що зафіксовано 6.8 години сну, але його якість знижується через нерівний ри",
+    "ts": "2026-12-29T13:01:25.016759"
+  },
+  "action_detect|2026-12-29t13_01_06_754896": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-29T13:01:06.754896"
+  },
+  "action_detect|2026-12-29t13_00_55_987289": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"13:00\",   \"action_summary\": \"Зробити 20 хв",
+    "ts": "2026-12-29T13:00:55.987289"
+  },
+  "foresight|2026-12-29t12_59_36_839813": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:59:36.839813"
+  },
+  "foresight|2026-12-29t12_59_25_773217": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T12:59:25.773217"
+  },
   "selfact|2026-12-29t12_59_17_046927": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що термін дії знижки 10% на проживання в Ждіарі спливає сьогодн",
@@ -258,45 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2026-12-29T12:04:32.738602"
-  },
-  "action_detect|2026-12-29t12_04_21_485295": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-29T12:04:21.485295"
-  },
-  "action_detect|2026-12-29t12_04_10_437277": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-29T12:04:10.437277"
-  },
-  "foresight|2026-12-29t11_59_57_194763": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:59:57.194763"
-  },
-  "foresight|2026-12-29t11_59_46_161513": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:59:46.161513"
-  },
-  "foresight|2026-12-29t11_58_38_560334": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T11:58:38.560334"
-  },
-  "foresight|2026-12-29t11_58_27_620834": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:58:27.620834"
-  },
-  "foresight|2026-12-29t11_57_19_461617": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:57:19.461617"
-  },
-  "foresight|2026-12-29t11_57_08_533182": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T11:57:08.533182"
   }
 }
