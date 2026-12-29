@@ -1,4 +1,34 @@
 {
+  "selfact|2026-12-29t14_29_53_478263": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що завтра, 30 грудня, закінчується термін дії знижки 10% на про",
+    "ts": "2026-12-29T14:29:53.478263"
+  },
+  "foresight|2026-12-29t14_20_57_903662": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:20:57.903662"
+  },
+  "foresight|2026-12-29t14_20_47_227141": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:20:47.227141"
+  },
+  "foresight|2026-12-29t14_19_39_368982": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:19:39.368982"
+  },
+  "foresight|2026-12-29t14_19_27_705608": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:19:27.705608"
+  },
+  "foresight|2026-12-29t14_18_13_425724": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:18:13.425724"
+  },
   "foresight|2026-12-29t14_18_02_346005": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T13:09:01.710987"
-  },
-  "foresight|2026-12-29t13_08_50_568272": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T13:08:50.568272"
-  },
-  "healthai|2026-12-29t13_08_38_562054": {
-    "topic": "healthai",
-    "gist": "📊 HRV 48.0 мс — це стабільно вищий показник відновлення, ніж середнє за останні 7 днів (45.0 мс), при цьому енергія (body battery) на 94.0 свідчить про майже по",
-    "ts": "2026-12-29T13:08:38.562054"
-  },
-  "foresight|2026-12-29t13_07_18_933033": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T13:07:18.933033"
-  },
-  "foresight|2026-12-29t13_06_59_272265": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T13:06:59.272265"
-  },
-  "foresight|2026-12-29t13_01_46_745034": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T13:01:46.745034"
-  },
-  "foresight|2026-12-29t13_01_35_770258": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T13:01:35.770258"
   }
 }
