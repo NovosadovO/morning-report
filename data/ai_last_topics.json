@@ -1,4 +1,34 @@
 {
+  "calendar|2026-12-29t09_16_44_569191": {
+    "topic": "calendar",
+    "gist": "Привіт, Олеже! 👋 Завтра в тебе важлива зустріч із Марошем у Прешові, яка почнеться о 10:00. Це чудовий шанс для тебе, адже день вільний від змін, а отже, ти мож",
+    "ts": "2026-12-29T09:16:44.569191"
+  },
+  "proactive_actions|2026-12-29t09_12_38_197646": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти Maroš Sivák щодо Investičný ebook\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже,",
+    "ts": "2026-12-29T09:12:38.197646"
+  },
+  "foresight|2026-12-29t09_12_26_353904": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T09:12:26.353904"
+  },
+  "foresight|2026-12-29t09_12_15_397630": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T09:12:15.397630"
+  },
+  "foresight|2026-12-29t09_10_59_265297": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T09:10:59.265297"
+  },
+  "foresight|2026-12-29t09_10_48_327712": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T09:10:48.327712"
+  },
   "action_detect|2026-12-29t09_10_41_473517": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T08:15:26.159669"
-  },
-  "selfact|2026-12-29t08_15_16_908866": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прожив",
-    "ts": "2026-12-29T08:15:16.908866"
-  },
-  "healthai|2026-12-29t08_10_03_763398": {
-    "topic": "healthai",
-    "gist": "🤔 Сьогодні, 29.12, ти плануєш поїздку за покупками до Biedronka о 10:00. Чи врахував ти, як це вплине на твій прийом їжі та чи встигнеш дотримуватися режиму 16:",
-    "ts": "2026-12-29T08:10:03.763398"
-  },
-  "gate_truthfix|2026-12-29t08_09_56_633978": {
-    "topic": "gate/truthfix",
-    "gist": "HRV 48.0 мс — це показник відновлення, вищий за середній за останні 7 днів (45.0 мс). Сьогодні, 29.12, зафіксовано 6.8 години сну, що значно більше за середнє з",
-    "ts": "2026-12-29T08:09:56.633978"
-  },
-  "foresight|2026-12-29t08_04_16_791503": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T08:04:16.791503"
-  },
-  "foresight|2026-12-29t08_04_05_819555": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T08:04:05.819555"
-  },
-  "foresight|2026-12-29t08_02_56_906715": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T08:02:56.906715"
   }
 }
