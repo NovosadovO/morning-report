@@ -1,4 +1,29 @@
 {
+  "deadlines|2026-12-29t13_15_26_654976": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-29T13:15:26.654976"
+  },
+  "foresight|2026-12-29t13_09_01_710987": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:09:01.710987"
+  },
+  "foresight|2026-12-29t13_08_50_568272": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T13:08:50.568272"
+  },
+  "healthai|2026-12-29t13_08_38_562054": {
+    "topic": "healthai",
+    "gist": "📊 HRV 48.0 мс — це стабільно вищий показник відновлення, ніж середнє за останні 7 днів (45.0 мс), при цьому енергія (body battery) на 94.0 свідчить про майже по",
+    "ts": "2026-12-29T13:08:38.562054"
+  },
+  "foresight|2026-12-29t13_07_18_933033": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:07:18.933033"
+  },
   "foresight|2026-12-29t13_06_59_272265": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T12:08:03.699671"
-  },
-  "healthai|2026-12-29t12_07_52_173738": {
-    "topic": "healthai",
-    "gist": "🔥 HRV 48.0 мс — це стійкий показник відновлення, вищий за середнє за останні 7 днів (45.0 мс), що разом з енергією (body battery) 94.0 свідчить про хороше відно",
-    "ts": "2026-12-29T12:07:52.173738"
-  },
-  "foresight|2026-12-29t12_05_48_029612": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T12:05:48.029612"
-  },
-  "foresight|2026-12-29t12_05_36_995283": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:05:36.995283"
-  },
-  "selfact|2026-12-29t12_05_27_222121": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 29 грудня, о 17:00 у тебе заплановане тренування за планом Garmin Coach.\",     \"why\": \"У ",
-    "ts": "2026-12-29T12:05:27.222121"
-  },
-  "action_detect|2026-12-29t12_04_32_738602": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-29T12:04:32.738602"
   }
 }
