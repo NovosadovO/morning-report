@@ -1,4 +1,29 @@
 {
+  "gate_truthfix|2026-12-29t06_29_29_065114": {
+    "topic": "gate/truthfix",
+    "gist": "HRV за ніч становило 48.0 мс. Це показник, значно вищий за середнє за останні 7 днів.  Завтра, 30.12, о 10:00 закінчується термін дії знижки 10% на проживання в",
+    "ts": "2026-12-29T06:29:29.065114"
+  },
+  "foresight|2026-12-29t06_27_00_778732": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T06:27:00.778732"
+  },
+  "foresight|2026-12-29t06_26_49_691826": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T06:26:49.691826"
+  },
+  "foresight|2026-12-29t06_25_32_854518": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T06:25:32.854518"
+  },
+  "foresight|2026-12-29t06_25_21_917928": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T06:25:21.917928"
+  },
   "selfact|2026-12-29t06_25_11_718306": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі.\",     \"mail_uid\": \"86685\"   }, ",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T05:23:12.443926"
-  },
-  "foresight|2026-12-29t05_22_05_200724": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T05:22:05.200724"
-  },
-  "foresight|2026-12-29t05_21_54_133664": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T05:21:54.133664"
-  },
-  "foresight|2026-12-29t05_20_46_375563": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T05:20:46.375563"
-  },
-  "foresight|2026-12-29t05_20_35_358977": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T05:20:35.358977"
-  },
-  "foresight|2026-12-29t05_19_23_533172": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T05:19:23.533172"
   }
 }
