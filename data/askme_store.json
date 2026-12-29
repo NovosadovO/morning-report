@@ -9258,5 +9258,30 @@
       "tag": "report"
     },
     "ts": "2026-12-30T00:20:31.993214+00:00"
+  },
+  "a7180874f5": {
+    "key": "q| getting back into your workout routine",
+    "q": "▫️ Getting back into your workout routine?",
+    "kind": "confirm",
+    "opts": [
+      [
+        "yes",
+        "✅ Так"
+      ],
+      [
+        "no",
+        "❌ Ні"
+      ],
+      [
+        "later",
+        "⏰ Пізніше"
+      ]
+    ],
+    "meta": {
+      "summary": "📬 ПОШТА  🔴 7 непрочитаних",
+      "desc": "📬 ПОШТА  🔴 7 непрочитаних\n\n📬 нових листів нема (7 непрочитаних уже показував раніше)\n\n📬 Останні 10 листів (🔴 непрочитані)\n▫️ Preview deployment failed for morning-report — Vercel\n▫️ Aave Gets Within $6.6 Million of Clearing Its Ethereum  — The Defiant\n▫️ Preview deployment failed for morning-report ",
+      "tag": "report"
+    },
+    "ts": "2026-12-30T00:34:56.853586+00:00"
   }
 }
