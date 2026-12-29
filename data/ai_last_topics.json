@@ -1,4 +1,74 @@
 {
+  "action_detect|2026-12-29t09_10_41_473517": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-29T09:10:41.473517"
+  },
+  "healthai|2026-12-29t09_07_13_827306": {
+    "topic": "healthai",
+    "gist": "🤔 HRV 48.0 мс — це показник відновлення, що перевищує середній за 7 днів (45.0 мс), хоча вага 83.4 кг (вимір від 25.12) все ще на 8.4 кг вище цілі. Сьогодні пок",
+    "ts": "2026-12-29T09:07:13.827306"
+  },
+  "action_detect|2026-12-29t09_06_49_670743": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"shopping\",   \"action_title\": \"Покупки в Biedronka\",   \"action_date\": null,   \"action_time\": \"10:00\",   \"action_summary\": \"Виїзд на п",
+    "ts": "2026-12-29T09:06:49.670743"
+  },
+  "action_detect|2026-12-29t09_06_38_677011": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Поїздка за покупками до Biedronka\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"10:00\",   \"action",
+    "ts": "2026-12-29T09:06:38.677011"
+  },
+  "action_detect|2026-12-29t09_06_27_541062": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-29T09:06:27.541062"
+  },
+  "action_detect|2026-12-29t09_06_16_624952": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-29T09:06:16.624952"
+  },
+  "action_detect|2026-12-29t09_06_05_750253": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\"",
+    "ts": "2026-12-29T09:06:05.750253"
+  },
+  "foresight|2026-12-29t09_05_56_248806": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T09:05:56.248806"
+  },
+  "action_detect|2026-12-29t09_05_54_538384": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-29T09:05:54.538384"
+  },
+  "briefing|2026-12-29t09_05_47_783014": {
+    "topic": "briefing",
+    "gist": "🧭 **Твоя готовність до бігу — зелена, але остання пробіжка була 25 грудня.** 🎯 *   Переглянь показник \"Оцінка дня\" від Garmin. Сьогодні він становить 52, що ниж",
+    "ts": "2026-12-29T09:05:47.783014"
+  },
+  "foresight|2026-12-29t09_05_45_318871": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T09:05:45.318871"
+  },
+  "healthai|2026-12-29t09_05_32_581721": {
+    "topic": "healthai",
+    "gist": "📈 HRV 48.0 мс — це стійкий показник відновлення, що перевищує середнє за тиждень (45.0 мс), але вага 83.4 кг (дані за 25.12) все ще на 8.4 кг вища цілі. сьогодн",
+    "ts": "2026-12-29T09:05:32.581721"
+  },
+  "themes_ai|2026-12-29t09_05_31_228912": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Незакриті рахунки на 475.10€ та щомісячні підписки на 69.82€ вимагають уваги. Сьогодні, 29 грудня, варто переглянути найближчі терміни платежів та спл",
+    "ts": "2026-12-29T09:05:31.228912"
+  },
+  "astro_ai|2026-12-29t09_05_16_209314": {
+    "topic": "astro_ai",
+    "gist": "⏰ **10:00** — час виїзду на покупки до Biedronka в Новому Тарзі.",
+    "ts": "2026-12-29T09:05:16.209314"
+  },
   "gate_truthfix|2026-12-29t09_05_09_447664": {
     "topic": "gate/truthfix",
     "gist": "⏰ **10:00** — час виїзду на покупки до Biedronka в Новому Тарзі.  Термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.",
@@ -228,75 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-29T08:02:56.906715"
-  },
-  "foresight|2026-12-29t08_02_45_897639": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T08:02:45.897639"
-  },
-  "foresight|2026-12-29t08_01_34_566458": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T08:01:34.566458"
-  },
-  "foresight|2026-12-29t08_01_23_554640": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T08:01:23.554640"
-  },
-  "market_insight|2026-12-29t08_01_13_119871": {
-    "topic": "market_insight",
-    "gist": "```json {   \"text\": \"Надмірний рух монети FIGURE на <b>-6.04%</b> за 24 години, тоді як BTC зріс на <b>+1.35%</b>, вказує на монетарний, а не ринковий рух. Це с",
-    "ts": "2026-12-29T08:01:13.119871"
-  },
-  "action_detect|2026-12-29t08_00_14_336826": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Поїздка за покупками\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"10:00\",   \"action_summary\": \"П",
-    "ts": "2026-12-29T08:00:14.336826"
-  },
-  "foresight|2026-12-29t07_59_59_949637": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T07:59:59.949637"
-  },
-  "foresight|2026-12-29t07_59_48_964140": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:59:48.964140"
-  },
-  "foresight|2026-12-29t07_58_22_908795": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T07:58:22.908795"
-  },
-  "foresight|2026-12-29t07_58_11_941088": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:58:11.941088"
-  },
-  "foresight|2026-12-29t07_57_04_046626": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T07:57:04.046626"
-  },
-  "foresight|2026-12-29t07_56_53_036337": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:56:53.036337"
-  },
-  "foresight|2026-12-29t07_55_42_061390": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T07:55:42.061390"
-  },
-  "foresight|2026-12-29t07_55_31_082381": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:55:31.082381"
-  },
-  "selfact|2026-12-29t07_55_21_710087": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива знижка закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на",
-    "ts": "2026-12-29T07:55:21.710087"
   }
 }
