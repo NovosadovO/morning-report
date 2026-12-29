@@ -1,4 +1,49 @@
 {
+  "foresight|2026-12-29t20_34_20_015021": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:34:20.015021"
+  },
+  "foresight|2026-12-29t20_34_09_222002": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T20:34:09.222002"
+  },
+  "msg_vip_email|2026-12-29t20_33_56_569092": {
+    "topic": "MSG_VIP_EMAIL",
+    "gist": "🤝 Треба врахувати, що хоч сьогоднішній день і був активним (зроблені горіхи та мед), але в плані бігу цей тиждень ще \"порожній\" – жодної пробіжки з понеділка. *",
+    "ts": "2026-12-29T20:33:56.569092"
+  },
+  "foresight|2026-12-29t20_33_01_062422": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:33:01.062422"
+  },
+  "foresight|2026-12-29t20_32_50_053128": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T20:32:50.053128"
+  },
+  "evening_ai|2026-12-29t20_32_31_816300": {
+    "topic": "EVENING_AI",
+    "gist": "Олеже, вечір вівторка, 29 грудня 2026 року, наближається до завершення. Сьогоднішній день відзначився низкою важливих подій та досягнень. Ти успішно впорався з ",
+    "ts": "2026-12-29T20:32:31.816300"
+  },
+  "foresight|2026-12-29t20_31_31_609094": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:31:31.609094"
+  },
+  "foresight|2026-12-29t20_31_20_627318": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T20:31:20.627318"
+  },
+  "selfact|2026-12-29t20_31_10_906401": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівак надіслав вам інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Він тако",
+    "ts": "2026-12-29T20:31:10.906401"
+  },
   "people|2026-12-29t20_30_09_663883": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Інвестиційний ebook\"",
@@ -253,50 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-29T18:53:00.953286"
-  },
-  "foresight|2026-12-29t18_52_50_003343": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:52:50.003343"
-  },
-  "foresight|2026-12-29t18_51_40_814641": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T18:51:40.814641"
-  },
-  "foresight|2026-12-29t18_51_29_678531": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:51:29.678531"
-  },
-  "foresight|2026-12-29t18_50_19_864736": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T18:50:19.864736"
-  },
-  "foresight|2026-12-29t18_50_08_849881": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:50:08.849881"
-  },
-  "foresight|2026-12-29t18_48_49_198096": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T18:48:49.198096"
-  },
-  "foresight|2026-12-29t18_48_38_220111": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T18:48:38.220111"
-  },
-  "selfact|2026-12-29t18_48_29_385143": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Майже кінець робочого дня. Не забудь про тренування о 17:00.\",     \"why\": \"Сьогоднішній календар містить тренув",
-    "ts": "2026-12-29T18:48:29.385143"
-  },
-  "bills|2026-12-29t18_40_53_258958": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-29T18:40:53.258958"
   }
 }
