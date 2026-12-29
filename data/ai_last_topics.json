@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-29t12_59_17_046927": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що термін дії знижки 10% на проживання в Ждіарі спливає сьогодн",
+    "ts": "2026-12-29T12:59:17.046927"
+  },
+  "foresight|2026-12-29t12_50_32_969144": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:50:32.969144"
+  },
   "foresight|2026-12-29t12_50_22_046694": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T11:57:08.533182"
-  },
-  "foresight|2026-12-29t11_55_51_091783": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:55:51.091783"
-  },
-  "foresight|2026-12-29t11_55_40_122857": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:55:40.122857"
   }
 }
