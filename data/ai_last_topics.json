@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-29t13_38_01_114021": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з файлами для інвестиційного ebook. Варто переглянути.\",     \"mail_uid\": \"89189\" ",
+    "ts": "2026-12-29T13:38:01.114021"
+  },
+  "foresight|2026-12-29t13_30_05_273670": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:30:05.273670"
+  },
+  "foresight|2026-12-29t13_29_54_251575": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:29:54.251575"
+  },
+  "foresight|2026-12-29t13_28_42_923454": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:28:42.923454"
+  },
   "foresight|2026-12-29t13_28_31_574704": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-29T12:25:02.790640"
-  },
-  "foresight|2026-12-29t12_24_51_818659": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T12:24:51.818659"
-  },
-  "selfact|2026-12-29t12_24_42_403592": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівак надіслав інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також додав ",
-    "ts": "2026-12-29T12:24:42.403592"
-  },
-  "action_detect|2026-12-29t12_19_50_356159": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-29T12:19:50.356159"
-  },
-  "action_detect|2026-12-29t12_19_39_277338": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-29T12:19:39.277338"
   }
 }
