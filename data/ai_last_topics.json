@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-29t22_06_09_050868": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Завтра, 30 грудня, у тебе поїздка до Мароша в Прешів. Не забудь взяти з собою необхідні речі.\",     \"why\": \"Кал",
+    "ts": "2026-12-29T22:06:09.050868"
+  },
+  "foresight|2026-12-29t21_56_05_659237": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T21:56:05.659237"
+  },
   "foresight|2026-12-29t21_55_54_610703": {
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-29T20:55:33.769868"
-  },
-  "foresight|2026-12-29t20_55_22_739444": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T20:55:22.739444"
-  },
-  "foresight|2026-12-29t20_54_12_936610": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T20:54:12.936610"
   }
 }
