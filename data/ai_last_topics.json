@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-29t10_02_03_205683": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Якщо плануєш поїздку, варто вра",
+    "ts": "2026-12-29T10:02:03.205683"
+  },
+  "foresight|2026-12-29t09_46_01_806197": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:46:01.806197"
+  },
   "foresight|2026-12-29t09_45_50_763507": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T08:53:37.379954"
-  },
-  "foresight|2026-12-29t08_53_26_410366": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T08:53:26.410366"
-  },
-  "foresight|2026-12-29t08_52_11_657206": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T08:52:11.657206"
   }
 }
