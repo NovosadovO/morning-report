@@ -1,4 +1,39 @@
 {
+  "selfact|2026-12-29t21_29_40_971106": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо страховки\",     \"text\": \"Нагадую, що 4 листопада потрібно перевірити стан страховки на",
+    "ts": "2026-12-29T21:29:40.971106"
+  },
+  "foresight|2026-12-29t21_24_22_929618": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-29T21:24:22.929618"
+  },
+  "foresight|2026-12-29t21_24_11_889769": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T21:24:11.889769"
+  },
+  "hcoach|2026-12-29t21_23_58_325712": {
+    "topic": "hcoach",
+    "gist": "Твої показники за сьогодні, 29.12, відкривають одну цікаву тенденцію: попри зменшення стресу та покращення показника HRV, твоя енергія (Body Battery) падає. Це ",
+    "ts": "2026-12-29T21:23:58.325712"
+  },
+  "action_detect|2026-12-29t21_23_48_409719": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Знижка на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_sum",
+    "ts": "2026-12-29T21:23:48.409719"
+  },
+  "action_detect|2026-12-29t21_23_37_119235": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-29T21:23:37.119235"
+  },
+  "action_detect|2026-12-29t21_23_13_588437": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-29T21:23:13.588437"
+  },
   "action_detect|2026-12-29t21_23_02_822647": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Поїздка за покупками\", \"action_date\": \"2026-12-29\", \"action_time\": \"10:00\", \"action_summary\": \"Поїздка за покупками",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T20:21:08.003098"
-  },
-  "foresight|2026-12-29t20_11_26_085308": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T20:11:26.085308"
-  },
-  "foresight|2026-12-29t20_11_15_004000": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T20:11:15.004000"
-  },
-  "selfact|2026-12-29t20_11_05_728706": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
-    "ts": "2026-12-29T20:11:05.728706"
-  },
-  "market_insight|2026-12-29t20_06_56_723322": {
-    "topic": "market_insight",
-    "gist": "```json {   \"text\": \"<b>-6.17%</b> зниження ціни HYPE за 24 години є значним, але порівняно з <b>-1.23%</b> у BTC, це може вказувати на специфічні для монети фа",
-    "ts": "2026-12-29T20:06:56.723322"
-  },
-  "healthai|2026-12-29t20_06_32_862857": {
-    "topic": "healthai",
-    "gist": "🔥 HRV 48.0 мс — це добрий показник відновлення, вищий за середнє за останні 7 днів (45.0 мс), а енергія Body Battery на 41.0 свідчить про вичерпання ресурсів, о",
-    "ts": "2026-12-29T20:06:32.862857"
-  },
-  "gate_truthfix|2026-12-29t20_06_27_452307": {
-    "topic": "gate/truthfix",
-    "gist": "HRV 48.0 мс — показник відновлення, вищий за середній за 7 днів (45.0 мс). Вага 84.5 кг за 2026-12-29, що на 9.5 кг перевищує цільову вагу 75 кг. У календарі на",
-    "ts": "2026-12-29T20:06:27.452307"
-  },
-  "action_detect|2026-12-29t20_03_01_086633": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про інтервальне голодування 16:8,",
-    "ts": "2026-12-29T20:03:01.086633"
   }
 }
