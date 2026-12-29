@@ -1,4 +1,39 @@
 {
+  "selfact|2026-12-29t10_19_07_899446": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ж",
+    "ts": "2026-12-29T10:19:07.899446"
+  },
+  "deadlines|2026-12-29t10_14_00_992137": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-29T10:14:00.992137"
+  },
+  "foresight|2026-12-29t10_13_33_276128": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:13:33.276128"
+  },
+  "foresight|2026-12-29t10_13_22_246665": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T10:13:22.246665"
+  },
+  "foresight|2026-12-29t10_12_13_316538": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:12:13.316538"
+  },
+  "foresight|2026-12-29t10_12_02_326583": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T10:12:02.326583"
+  },
+  "foresight|2026-12-29t10_10_53_021695": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:10:53.021695"
+  },
   "foresight|2026-12-29t10_10_42_089714": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -263,40 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Поїздка за покупками до Biedronka\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"10:00\",   \"action",
     "ts": "2026-12-29T09:06:38.677011"
-  },
-  "action_detect|2026-12-29t09_06_27_541062": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-29T09:06:27.541062"
-  },
-  "action_detect|2026-12-29t09_06_16_624952": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-29T09:06:16.624952"
-  },
-  "action_detect|2026-12-29t09_06_05_750253": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\"",
-    "ts": "2026-12-29T09:06:05.750253"
-  },
-  "foresight|2026-12-29t09_05_56_248806": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T09:05:56.248806"
-  },
-  "action_detect|2026-12-29t09_05_54_538384": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-29T09:05:54.538384"
-  },
-  "briefing|2026-12-29t09_05_47_783014": {
-    "topic": "briefing",
-    "gist": "🧭 **Твоя готовність до бігу — зелена, але остання пробіжка була 25 грудня.** 🎯 *   Переглянь показник \"Оцінка дня\" від Garmin. Сьогодні він становить 52, що ниж",
-    "ts": "2026-12-29T09:05:47.783014"
-  },
-  "foresight|2026-12-29t09_05_45_318871": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T09:05:45.318871"
   }
 }
