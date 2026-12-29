@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-14T11:02:46.098380+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_shower"
-    },
-    {
       "ts": "2026-10-14T13:30:23.579954+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14629,6 +14623,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_spray"
+    },
+    {
+      "ts": "2026-12-29T22:07:49.635888+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
