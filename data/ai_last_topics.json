@@ -1,4 +1,49 @@
 {
+  "proactive_actions|2026-12-29t18_22_10_725415": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти Maroš Sivák про інвестиційний ebook\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеж",
+    "ts": "2026-12-29T18:22:10.725415"
+  },
+  "foresight|2026-12-29t18_18_21_521564": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T18:18:21.521564"
+  },
+  "foresight|2026-12-29t18_18_10_473778": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:18:10.473778"
+  },
+  "action_detect|2026-12-29t18_17_43_341851": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Помилка: The read operation timed out\"} ```",
+    "ts": "2026-12-29T18:17:43.341851"
+  },
+  "action_detect|2026-12-29t18_17_32_496960": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
+    "ts": "2026-12-29T18:17:32.496960"
+  },
+  "action_detect|2026-12-29t18_17_21_353973": {
+    "topic": "action_detect",
+    "gist": "{ \"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null }",
+    "ts": "2026-12-29T18:17:21.353973"
+  },
+  "foresight|2026-12-29t18_16_51_042629": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T18:16:51.042629"
+  },
+  "foresight|2026-12-29t18_16_40_052611": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T18:16:40.052611"
+  },
+  "selfact|2026-12-29t18_16_30_580533": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо знижки\",     \"text\": \"Увага! Сьогодні, 29.12.2026, закінчується термін дії знижки 10% ",
+    "ts": "2026-12-29T18:16:30.580533"
+  },
   "defi_digest|2026-12-29t18_15_50_365682": {
     "topic": "defi_digest",
     "gist": "За останні 24 години на ринку DeFi спостерігалася помітна волатильність: Nexus BTC показав значне зростання (+11.3%), тоді як Morpho Midnight зазнав падіння (-1",
@@ -253,50 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T16:36:19.077021"
-  },
-  "foresight|2026-12-29t16_35_10_262488": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T16:35:10.262488"
-  },
-  "foresight|2026-12-29t16_34_59_290328": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:34:59.290328"
-  },
-  "email_ai_item|2026-12-29t16_34_48_640124": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це ранковий дайджест ринків від Morning Report за 29 грудня 2026 року. Лист містить інформацію про індекси S&P 500, NASDAQ 100, Dow Jones та VI",
-    "ts": "2026-12-29T16:34:48.640124"
-  },
-  "action_detect|2026-12-29t16_33_47_778260": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Тренування за програмою Garmin Coach\",   \"action_date\": null,   \"action_time\": \"17:45\",   \"action_summ",
-    "ts": "2026-12-29T16:33:47.778260"
-  },
-  "foresight|2026-12-29t16_33_36_679055": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T16:33:36.679055"
-  },
-  "foresight|2026-12-29t16_33_25_692310": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:33:25.692310"
-  },
-  "msg_event_soon|2026-12-29t16_33_14_102555": {
-    "topic": "MSG_EVENT_SOON",
-    "gist": "⏰ **17:45** — Олег, через 15 хвилин розпочинається твоє тренування за програмою Garmin Coach. **Підготовка:** *   **Що взяти:** спортивний одяг, взуття, пляшку ",
-    "ts": "2026-12-29T16:33:14.102555"
-  },
-  "foresight|2026-12-29t16_32_11_167482": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T16:32:11.167482"
-  },
-  "foresight|2026-12-29t16_32_00_176806": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:32:00.176806"
   }
 }
