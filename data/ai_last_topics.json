@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t13_46_25_037870": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:46:25.037870"
+  },
+  "proactive_actions|2026-12-29t13_45_52_837917": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"calendar\",     \"title\": \"Поїздка до Мароша\",     \"date\": \"2026-12-30\",     \"time\": \"10:00\",     \"message\": \"Олеже, завтра о 10:00 у тебе запл",
+    "ts": "2026-12-29T13:45:52.837917"
+  },
+  "foresight|2026-12-29t13_45_18_658789": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T13:45:18.658789"
+  },
+  "foresight|2026-12-29t13_45_07_675318": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:45:07.675318"
+  },
+  "foresight|2026-12-29t13_43_50_161112": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:43:50.161112"
+  },
+  "foresight|2026-12-29t13_43_39_145157": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T13:43:39.145157"
+  },
+  "foresight|2026-12-29t13_42_31_477557": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:42:31.477557"
+  },
   "foresight|2026-12-29t13_42_20_579635": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T12:34:07.502355"
-  },
-  "foresight|2026-12-29t12_32_59_071213": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T12:32:59.071213"
-  },
-  "foresight|2026-12-29t12_32_48_030633": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:32:48.030633"
-  },
-  "lunch_ai|2026-12-29t12_32_18_307219": {
-    "topic": "LUNCH_AI",
-    "gist": "Марош Сівак надіслав інвестиційний ebook та мануал. Завтра, 30 грудня, о 10:00 закінчується термін дії знижки 10% на проживання в Ждіарі. Також на 10:00 заплано",
-    "ts": "2026-12-29T12:32:18.307219"
-  },
-  "gate_truthfix|2026-12-29t12_32_16_060570": {
-    "topic": "gate/truthfix",
-    "gist": "Марош Сівак надіслав інвестиційний ebook та мануал.  Завтра, 30 грудня, о 10:00 закінчується термін дії знижки 10% на проживання в Ждіарі. Також на 10:00 заплан",
-    "ts": "2026-12-29T12:32:16.060570"
-  },
-  "gate_truthfix|2026-12-29t12_32_01_598274": {
-    "topic": "gate/truthfix",
-    "gist": "Зустріч з Марошем у Прешові завершилася. Зафіксовано 11.4 години сну.",
-    "ts": "2026-12-29T12:32:01.598274"
-  },
-  "foresight|2026-12-29t12_31_39_502886": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T12:31:39.502886"
-  },
-  "foresight|2026-12-29t12_31_28_562241": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T12:31:28.562241"
   }
 }
