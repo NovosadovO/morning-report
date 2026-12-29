@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t06_59_08_578346": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T06:59:08.578346"
+  },
+  "foresight|2026-12-29t06_51_12_091935": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T06:51:12.091935"
+  },
+  "foresight|2026-12-29t06_51_01_119840": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T06:51:01.119840"
+  },
   "selfact|2026-12-29t06_50_50_917711": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Залишилось 3 години до поїздки за покупками в Biedronka, Новий Тарг. Початок о 09:00.\",     \"mail_uid\": \"uid=89189\"   }",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T05:38:35.234464"
-  },
-  "selfact|2026-12-29t05_38_25_562916": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10%",
-    "ts": "2026-12-29T05:38:25.562916"
-  },
-  "foresight|2026-12-29t05_32_55_928779": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T05:32:55.928779"
-  },
-  "foresight|2026-12-29t05_32_44_965596": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T05:32:44.965596"
   }
 }
