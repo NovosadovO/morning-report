@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-29t15_37_21_640988": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Завтра, 30.12, закінчується знижка 10% на проживання в Ждіарі. Варто подумати пр",
+    "ts": "2026-12-29T15:37:21.640988"
+  },
+  "healthai|2026-12-29t15_31_22_448339": {
+    "topic": "healthai",
+    "gist": "🪫↓ Body Battery: 57. Це значно менше, ніж було кілька годин тому (94). 📉 Body Battery: 57/100. Оцінка енергії, яка суттєво впала. 🪫 Body Battery: 57. Сьогоднішн",
+    "ts": "2026-12-29T15:31:22.448339"
+  },
+  "foresight|2026-12-29t15_29_36_699772": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T15:29:36.699772"
+  },
   "foresight|2026-12-29t15_29_25_716512": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T14:20:57.903662"
-  },
-  "foresight|2026-12-29t14_20_47_227141": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T14:20:47.227141"
-  },
-  "foresight|2026-12-29t14_19_39_368982": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T14:19:39.368982"
-  },
-  "foresight|2026-12-29t14_19_27_705608": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T14:19:27.705608"
   }
 }
