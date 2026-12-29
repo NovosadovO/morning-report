@@ -1,4 +1,19 @@
 {
+  "people|2026-12-29t12_29_53_983179": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
+    "ts": "2026-12-29T12:29:53.983179"
+  },
+  "foresight|2026-12-29t12_25_02_790640": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T12:25:02.790640"
+  },
+  "foresight|2026-12-29t12_24_51_818659": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T12:24:51.818659"
+  },
   "selfact|2026-12-29t12_24_42_403592": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівак надіслав інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також додав ",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T11:10:53.131547"
-  },
-  "foresight|2026-12-29t11_10_41_904491": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:10:41.904491"
-  },
-  "foresight|2026-12-29t11_09_33_411130": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T11:09:33.411130"
-  },
-  "foresight|2026-12-29t11_09_22_485874": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T11:09:22.485874"
   }
 }
