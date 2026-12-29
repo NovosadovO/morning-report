@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t21_48_35_671910": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T21:48:35.671910"
+  },
+  "foresight|2026-12-29t21_47_28_173034": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-29T21:47:28.173034"
+  },
+  "foresight|2026-12-29t21_47_17_107565": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T21:47:17.107565"
+  },
+  "foresight|2026-12-29t21_46_07_380993": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T21:46:07.380993"
+  },
+  "foresight|2026-12-29t21_45_56_278745": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T21:45:56.278745"
+  },
+  "foresight|2026-12-29t21_44_39_346006": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T21:44:39.346006"
+  },
+  "foresight|2026-12-29t21_44_28_312882": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T21:44:28.312882"
+  },
   "selfact|2026-12-29t21_44_19_445846": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Нагадую, що 4 листопада тобі потрібно перевірити стан страховк",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-29T20:51:34.001966"
-  },
-  "foresight|2026-12-29t20_51_22_900534": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T20:51:22.900534"
-  },
-  "foresight|2026-12-29t20_50_01_618496": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T20:50:01.618496"
-  },
-  "foresight|2026-12-29t20_49_50_579067": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T20:49:50.579067"
-  },
-  "selfact|2026-12-29t20_49_41_848224": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо знижки\",     \"text\": \"Нагадую, що завтра, 30 грудня, закінчується термін дії знижки 10% на про",
-    "ts": "2026-12-29T20:49:41.848224"
-  },
-  "bills|2026-12-29t20_41_36_174190": {
-    "topic": "bills",
-    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
-    "ts": "2026-12-29T20:41:36.174190"
-  },
-  "foresight|2026-12-29t20_40_02_908619": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T20:40:02.908619"
-  },
-  "foresight|2026-12-29t20_39_51_822930": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T20:39:51.822930"
   }
 }
