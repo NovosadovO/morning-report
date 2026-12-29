@@ -1,4 +1,34 @@
 {
+  "foresight|2026-12-29t09_25_40_757534": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T09:25:40.757534"
+  },
+  "foresight|2026-12-29t09_24_33_409833": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:24:33.409833"
+  },
+  "foresight|2026-12-29t09_24_22_464898": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T09:24:22.464898"
+  },
+  "foresight|2026-12-29t09_23_05_379161": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:23:05.379161"
+  },
+  "foresight|2026-12-29t09_22_54_375391": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T09:22:54.375391"
+  },
+  "foresight|2026-12-29t09_21_45_717918": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:21:45.717918"
+  },
   "foresight|2026-12-29t09_21_34_730863": {
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-29T08:37:31.770545"
-  },
-  "foresight|2026-12-29t08_36_24_198183": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T08:36:24.198183"
-  },
-  "foresight|2026-12-29t08_36_13_219438": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T08:36:13.219438"
-  },
-  "foresight|2026-12-29t08_34_56_732031": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T08:34:56.732031"
-  },
-  "foresight|2026-12-29t08_34_45_722135": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T08:34:45.722135"
-  },
-  "action_detect|2026-12-29t08_33_46_924134": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"shopping\",   \"action_title\": \"Покупки в Biedronka\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"10:00\",   \"action_summary\": \"Ви",
-    "ts": "2026-12-29T08:33:46.924134"
-  },
-  "msg_event_soon_truthfix|2026-12-29t08_33_34_283019": {
-    "topic": "MSG_EVENT_SOON/truthfix",
-    "gist": "⏰ **10:00** — час виїзду на покупки до Biedronka в Новому Тарзі. **Що взяти з собою:** *   Гаманець *   Телефон *   Багаторазову сумку **На чому сфокусуватися:*",
-    "ts": "2026-12-29T08:33:34.283019"
   }
 }
