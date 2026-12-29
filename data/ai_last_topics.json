@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-29t05_38_25_562916": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10%",
+    "ts": "2026-12-29T05:38:25.562916"
+  },
   "foresight|2026-12-29t05_32_55_928779": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-28T22:54:43.892847"
-  },
-  "foresight|2026-12-28t22_53_27_280365": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-28T22:53:27.280365"
   }
 }
