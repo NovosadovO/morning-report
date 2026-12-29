@@ -1,4 +1,19 @@
 {
+  "bills|2026-12-29t08_24_24_313036": {
+    "topic": "bills",
+    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
+    "ts": "2026-12-29T08:24:24.313036"
+  },
+  "foresight|2026-12-29t08_15_37_148322": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T08:15:37.148322"
+  },
+  "foresight|2026-12-29t08_15_26_159669": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T08:15:26.159669"
+  },
   "selfact|2026-12-29t08_15_16_908866": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прожив",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
     "ts": "2026-12-29T07:13:39.983567"
-  },
-  "foresight|2026-12-29t07_12_22_115134": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T07:12:22.115134"
-  },
-  "foresight|2026-12-29t07_12_11_038117": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T07:12:11.038117"
-  },
-  "deadlines|2026-12-29t07_11_53_728783": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-29T07:11:53.728783"
   }
 }
