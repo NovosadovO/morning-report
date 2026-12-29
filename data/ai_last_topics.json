@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-29t13_42_20_579635": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:42:20.579635"
+  },
+  "foresight|2026-12-29t13_41_13_252650": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T13:41:13.252650"
+  },
+  "foresight|2026-12-29t13_41_02_203157": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:41:02.203157"
+  },
+  "foresight|2026-12-29t13_39_55_455815": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T13:39:55.455815"
+  },
+  "foresight|2026-12-29t13_39_44_493564": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:39:44.493564"
+  },
+  "foresight|2026-12-29t13_38_21_918762": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T13:38:21.918762"
+  },
+  "foresight|2026-12-29t13_38_10_963826": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T13:38:10.963826"
+  },
   "selfact|2026-12-29t13_38_01_114021": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з файлами для інвестиційного ebook. Варто переглянути.\",     \"mail_uid\": \"89189\" ",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T12:31:28.562241"
-  },
-  "healthai|2026-12-29t12_30_55_438574": {
-    "topic": "healthai",
-    "gist": "Вага становить 84.5 кг, що на 9.5 кг більше за цільові 75 кг. HRV становить 48.0 мс, що вище за середнє за останні 7 днів (45.0 мс). Body Battery становить 94.0",
-    "ts": "2026-12-29T12:30:55.438574"
-  },
-  "gate_truthfix|2026-12-29t12_30_52_964727": {
-    "topic": "gate/truthfix",
-    "gist": "Вага становить 84.5 кг, що на 9.5 кг більше за цільові 75 кг. HRV становить 48.0 мс, що вище за середнє за останні 7 днів (45.0 мс). Body Battery становить 94.0",
-    "ts": "2026-12-29T12:30:52.964727"
-  },
-  "gate_truthfix|2026-12-29t12_30_38_986784": {
-    "topic": "gate/truthfix",
-    "gist": "HRV становить 48.0 мс, що вище за середній показник за останні 7 днів (45.0 мс). Ваша вага — 84.5 кг, що все ще на 9.5 кг вище за цільову.  Заплановано: * Серед",
-    "ts": "2026-12-29T12:30:38.986784"
-  },
-  "foresight|2026-12-29t12_30_15_091898": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T12:30:15.091898"
-  },
-  "foresight|2026-12-29t12_30_04_194099": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T12:30:04.194099"
-  },
-  "people|2026-12-29t12_29_53_983179": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
-    "ts": "2026-12-29T12:29:53.983179"
-  },
-  "foresight|2026-12-29t12_25_02_790640": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T12:25:02.790640"
   }
 }
