@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-29t04_48_25_652218": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Поїздка за покупками\",     \"text\": \"Поїздка за покупками до Biedronka в Новому Тарзі.\",     \"date\": \"2026-12-29",
+    "ts": "2026-12-29T04:48:25.652218"
+  },
   "proactive_actions|2026-12-29t04_41_19_044136": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, отримав ли",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
     "ts": "2026-12-28T21:08:16.300855"
-  },
-  "action_detect|2026-12-28t21_08_05_058104": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-28T21:08:05.058104"
   }
 }
