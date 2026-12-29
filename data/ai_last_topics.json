@@ -1,4 +1,14 @@
 {
+  "msg_crypto_move|2026-12-29t17_34_42_036059": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "💹 Ринок криптовалют сьогодні показав помітне зростання за окремими активами, зокрема Zcash (ZEC) злетів на 8.0%, Chaincoin (CC) — на 10.3%, а NEAR Protocol (NEA",
+    "ts": "2026-12-29T17:34:42.036059"
+  },
+  "foresight|2026-12-29t17_29_00_662346": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T17:29:00.662346"
+  },
   "foresight|2026-12-29t17_28_09_942346": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -288,15 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Надійшов лист від Maroš Sivák з файлами для інвестицій.  На тлі загальної волатильності ринок криптовалют демонструє змішану динаміку.  Завтра, 30.12, закінчуєт",
     "ts": "2026-12-29T16:04:48.062596"
-  },
-  "foresight|2026-12-29t15_54_22_710375": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T15:54:22.710375"
-  },
-  "foresight|2026-12-29t15_54_11_752846": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T15:54:11.752846"
   }
 }
