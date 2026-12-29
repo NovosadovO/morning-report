@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-14T04:30:37.312257+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії на Profesia.sk",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-14"
-      }
-    },
-    {
       "ts": "2026-10-14T05:41:04.087277+00:00",
       "category": "deadline_found",
       "question": "Зміни в підписці Google AI Plus",
@@ -14652,6 +14642,12 @@
         "kind": "reminder",
         "date": "2026-12-30"
       }
+    },
+    {
+      "ts": "2026-12-29T22:06:48.411758+00:00",
+      "category": "event_done",
+      "question": "📅 Поїздка за покупками — Biedronka, Новий Тарг\nПланувалась до 11:00 — виконано?",
+      "answer": "yes"
     }
   ]
 }
