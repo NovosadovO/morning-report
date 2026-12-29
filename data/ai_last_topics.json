@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-29t08_45_44_445240": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Олеже, сьогодні, 29 грудня, закінчується термін дії знижки 10% ",
+    "ts": "2026-12-29T08:45:44.445240"
+  },
+  "foresight|2026-12-29t08_40_24_270595": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T08:40:24.270595"
+  },
+  "foresight|2026-12-29t08_40_13_245945": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T08:40:13.245945"
+  },
+  "foresight|2026-12-29t08_39_02_287879": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T08:39:02.287879"
+  },
+  "foresight|2026-12-29t08_38_51_314802": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T08:38:51.314802"
+  },
   "foresight|2026-12-29t08_37_42_742422": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -273,30 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прож",
     "ts": "2026-12-29T07:41:33.266224"
-  },
-  "action_detect|2026-12-29t07_34_54_088598": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Аналіз ZEC та NEAR\", \"action_date\": \"2026-12-29\", \"action_time\": null, \"action_summary\": \"Приділити 15-20 хвилин сь",
-    "ts": "2026-12-29T07:34:54.088598"
-  },
-  "msg_crypto_move|2026-12-29t07_34_40_557402": {
-    "topic": "MSG_CRYPTO_MOVE",
-    "gist": "⚠️ ZEC показав вражаюче зростання на 5.4% за останні 24 години, а NEAR підтягнувся на 5.6%, що сигналізує про певну активність на ринку, хоча загальний рух і за",
-    "ts": "2026-12-29T07:34:40.557402"
-  },
-  "foresight|2026-12-29t07_34_05_065695": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T07:34:05.065695"
-  },
-  "foresight|2026-12-29t07_33_54_021507": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T07:33:54.021507"
-  },
-  "foresight|2026-12-29t07_29_38_110954": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T07:29:38.110954"
   }
 }
