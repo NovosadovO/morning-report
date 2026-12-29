@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t08_50_41_294406": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
+    "ts": "2026-12-29T08:50:41.294406"
+  },
+  "foresight|2026-12-29t08_46_09_775748": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-29T08:46:09.775748"
+  },
+  "foresight|2026-12-29t08_45_58_897922": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
+    "ts": "2026-12-29T08:45:58.897922"
+  },
   "selfact|2026-12-29t08_45_44_445240": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Олеже, сьогодні, 29 грудня, закінчується термін дії знижки 10% ",
@@ -283,20 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Maroš Sivák\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, Марош над",
     "ts": "2026-12-29T07:42:11.395462"
-  },
-  "foresight|2026-12-29t07_41_53_476964": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T07:41:53.476964"
-  },
-  "foresight|2026-12-29t07_41_42_547582": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T07:41:42.547582"
-  },
-  "selfact|2026-12-29t07_41_33_266224": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прож",
-    "ts": "2026-12-29T07:41:33.266224"
   }
 }
