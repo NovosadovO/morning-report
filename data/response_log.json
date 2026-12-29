@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-13T19:17:40.706963+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_sauna"
-    },
-    {
       "ts": "2026-10-13T19:17:43.961104+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14648,6 +14642,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-29T10:50:24.613293+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
     }
   ]
 }
