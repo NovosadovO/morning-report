@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-14T04:30:27.041131+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Купити піжаму і тапочки",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-14"
-      }
-    },
-    {
       "ts": "2026-10-14T04:30:32.297506+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14652,6 +14642,16 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_done_29799d4ca1"
+    },
+    {
+      "ts": "2026-12-29T13:46:03.523763+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную занотувати",
+      "answer": "Важлива інформація про завтрашній день",
+      "extra": {
+        "kind": "note",
+        "date": "2026-12-30"
+      }
     }
   ]
 }
