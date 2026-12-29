@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-29t10_26_06_231858": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T10:26:06.231858"
+  },
+  "foresight|2026-12-29t10_20_57_818344": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:20:57.818344"
+  },
+  "foresight|2026-12-29t10_20_46_888259": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T10:20:46.888259"
+  },
+  "foresight|2026-12-29t10_19_27_551842": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T10:19:27.551842"
+  },
+  "foresight|2026-12-29t10_19_16_589987": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
+    "ts": "2026-12-29T10:19:16.589987"
+  },
   "selfact|2026-12-29t10_19_07_899446": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на проживання в Ж",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-29T09:10:59.265297"
-  },
-  "foresight|2026-12-29t09_10_48_327712": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T09:10:48.327712"
-  },
-  "action_detect|2026-12-29t09_10_41_473517": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-29T09:10:41.473517"
-  },
-  "healthai|2026-12-29t09_07_13_827306": {
-    "topic": "healthai",
-    "gist": "🤔 HRV 48.0 мс — це показник відновлення, що перевищує середній за 7 днів (45.0 мс), хоча вага 83.4 кг (вимір від 25.12) все ще на 8.4 кг вище цілі. Сьогодні пок",
-    "ts": "2026-12-29T09:07:13.827306"
-  },
-  "action_detect|2026-12-29t09_06_49_670743": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"shopping\",   \"action_title\": \"Покупки в Biedronka\",   \"action_date\": null,   \"action_time\": \"10:00\",   \"action_summary\": \"Виїзд на п",
-    "ts": "2026-12-29T09:06:49.670743"
-  },
-  "action_detect|2026-12-29t09_06_38_677011": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Поїздка за покупками до Biedronka\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"10:00\",   \"action",
-    "ts": "2026-12-29T09:06:38.677011"
   }
 }
