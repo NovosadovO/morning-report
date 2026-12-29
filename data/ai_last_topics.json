@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-29t09_36_52_177829": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки закінчується сьогодні\",     \"text\": \"Сьогодні, 29 грудня, закінчується термін дії знижки 10% на прож",
+    "ts": "2026-12-29T09:36:52.177829"
+  },
+  "email_ai_item|2026-12-29t09_28_48_889839": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це інформаційний лист від Reserved, який пропонує пройти тест \\\"Який тип дівчини ви?\\\" та містить посилання на центр допомоги та контактну інфо",
+    "ts": "2026-12-29T09:28:48.889839"
+  },
+  "foresight|2026-12-29t09_25_51_762953": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T09:25:51.762953"
+  },
   "foresight|2026-12-29t09_25_40_757534": {
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-29T08:39:02.287879"
-  },
-  "foresight|2026-12-29t08_38_51_314802": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T08:38:51.314802"
-  },
-  "foresight|2026-12-29t08_37_42_742422": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T08:37:42.742422"
-  },
-  "foresight|2026-12-29t08_37_31_770545": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T08:37:31.770545"
   }
 }
