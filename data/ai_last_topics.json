@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-29t04_41_19_044136": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, отримав ли",
+    "ts": "2026-12-29T04:41:19.044136"
+  },
   "selfact|2026-12-29t04_33_07_859365": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Поїздка за покупками\",     \"text\": \"Олеже, сьогодні о 09:00 запланована поїздка до Biedronka в Новому Тарзі. Не забу",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-28T21:08:05.058104"
-  },
-  "action_detect|2026-12-28t21_07_54_218302": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Поїздка за покупками\", \"action_date\": \"2026-12-29\", \"action_time\": \"10:00\", \"action_summary\": \"Поїздка за п",
-    "ts": "2026-12-28T21:07:54.218302"
   }
 }
