@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-29t14_18_02_346005": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:18:02.346005"
+  },
+  "foresight|2026-12-29t14_12_08_146401": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:12:08.146401"
+  },
+  "foresight|2026-12-29t14_11_56_609412": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:11:56.609412"
+  },
   "selfact|2026-12-29t14_11_44_456360": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Майже кінець робочого дня. Не забудь про тренування о 17:00 за планом Garmin Coach.\",     \"why\": \"Поточний час ",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T13:01:35.770258"
-  },
-  "healthideas|2026-12-29t13_01_25_016759": {
-    "topic": "healthideas",
-    "gist": "HRV 48.0 мс — це показник відновлення, що вищий за середнє за 7 днів (45.0 мс). Поки що зафіксовано 6.8 години сну, але його якість знижується через нерівний ри",
-    "ts": "2026-12-29T13:01:25.016759"
-  },
-  "action_detect|2026-12-29t13_01_06_754896": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-29T13:01:06.754896"
-  },
-  "action_detect|2026-12-29t13_00_55_987289": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Пробіжка\",   \"action_date\": \"2026-12-29\",   \"action_time\": \"13:00\",   \"action_summary\": \"Зробити 20 хв",
-    "ts": "2026-12-29T13:00:55.987289"
   }
 }
