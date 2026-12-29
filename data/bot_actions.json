@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-24",
       "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
-      "ts": "2026-12-24T09:28:48"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-24",
-      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
       "ts": "2026-12-24T09:28:52"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-29T22:01:41"
+    },
+    {
+      "kind": "notify",
+      "what": "Нагадую, що завтра, 30 грудня, закінчується знижка 10% на пр",
+      "detail": "Календар на 7 днів: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
+      "module": "selfact",
+      "ts": "2026-12-29T22:06:18"
     }
   ]
 }
