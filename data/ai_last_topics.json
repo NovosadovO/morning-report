@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-29t12_24_42_403592": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівак надіслав інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також додав ",
+    "ts": "2026-12-29T12:24:42.403592"
+  },
+  "action_detect|2026-12-29t12_19_50_356159": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-29T12:19:50.356159"
+  },
+  "action_detect|2026-12-29t12_19_39_277338": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-29T12:19:39.277338"
+  },
   "action_detect|2026-12-29t12_19_28_250353": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T11:09:22.485874"
-  },
-  "healthai|2026-12-29t11_09_09_742296": {
-    "topic": "healthai",
-    "gist": "🔥 HRV 48.0 мс — це добрий показник відновлення, вищий за середнє за останні 7 днів (45.0 мс), але вага 84.5 кг за сьогодні все ще на 9.5 кг вище цілі 75 кг. Тво",
-    "ts": "2026-12-29T11:09:09.742296"
-  },
-  "foresight|2026-12-29t11_05_53_715346": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T11:05:53.715346"
-  },
-  "foresight|2026-12-29t11_05_42_721609": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T11:05:42.721609"
   }
 }
