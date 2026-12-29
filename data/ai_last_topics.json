@@ -1,4 +1,14 @@
 {
+  "proactive_ai|2026-12-29t07_22_23_420181": {
+    "topic": "proactive_ai",
+    "gist": "Ранок, Олеже! Як настрій сьогодні? Нагадую, що сьогодні вихідний, тож без поспіху.",
+    "ts": "2026-12-29T07:22:23.420181"
+  },
+  "foresight|2026-12-29t07_15_10_493971": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T07:15:10.493971"
+  },
   "foresight|2026-12-29t07_14_59_553590": {
     "topic": "foresight",
     "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-29T06:13:24.721598"
-  },
-  "foresight|2026-12-29t06_12_18_445555": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T06:12:18.445555"
-  },
-  "foresight|2026-12-29t06_12_07_497020": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T06:12:07.497020"
   }
 }
