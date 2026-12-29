@@ -1,4 +1,44 @@
 {
+  "foresight|2026-12-29t12_08_14_758972": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T12:08:14.758972"
+  },
+  "foresight|2026-12-29t12_08_03_699671": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:08:03.699671"
+  },
+  "healthai|2026-12-29t12_07_52_173738": {
+    "topic": "healthai",
+    "gist": "🔥 HRV 48.0 мс — це стійкий показник відновлення, вищий за середнє за останні 7 днів (45.0 мс), що разом з енергією (body battery) 94.0 свідчить про хороше відно",
+    "ts": "2026-12-29T12:07:52.173738"
+  },
+  "foresight|2026-12-29t12_05_48_029612": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T12:05:48.029612"
+  },
+  "foresight|2026-12-29t12_05_36_995283": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T12:05:36.995283"
+  },
+  "selfact|2026-12-29t12_05_27_222121": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 29 грудня, о 17:00 у тебе заплановане тренування за планом Garmin Coach.\",     \"why\": \"У ",
+    "ts": "2026-12-29T12:05:27.222121"
+  },
+  "action_detect|2026-12-29t12_04_32_738602": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2026-12-29T12:04:32.738602"
+  },
+  "action_detect|2026-12-29t12_04_21_485295": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-29T12:04:21.485295"
+  },
   "action_detect|2026-12-29t12_04_10_437277": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -258,45 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T10:57:37.136236"
-  },
-  "foresight|2026-12-29t10_56_28_316711": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T10:56:28.316711"
-  },
-  "foresight|2026-12-29t10_56_17_356748": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T10:56:17.356748"
-  },
-  "foresight|2026-12-29t10_55_09_459605": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T10:55:09.459605"
-  },
-  "foresight|2026-12-29t10_54_58_502149": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T10:54:58.502149"
-  },
-  "foresight|2026-12-29t10_53_42_193025": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T10:53:42.193025"
-  },
-  "foresight|2026-12-29t10_53_31_214571": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T10:53:31.214571"
-  },
-  "selfact|2026-12-29t10_53_21_046295": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про знижку\",     \"text\": \"Нагадую, що сьогодні, 29 грудня, закінчується термін дії знижки 1",
-    "ts": "2026-12-29T10:53:21.046295"
-  },
-  "calendar|2026-12-29t10_53_01_135387": {
-    "topic": "calendar",
-    "gist": "Сьогодні, 29 грудня, ти відзначив виконання звичок: \"Горіхи\" та \"Мед\". Також ти відреагував на сповіщення про HRV 48.0 мс, що вище за середнє за останні 7 днів ",
-    "ts": "2026-12-29T10:53:01.135387"
   }
 }
