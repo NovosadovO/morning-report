@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-29t20_49_41_848224": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо знижки\",     \"text\": \"Нагадую, що завтра, 30 грудня, закінчується термін дії знижки 10% на про",
+    "ts": "2026-12-29T20:49:41.848224"
+  },
+  "bills|2026-12-29t20_41_36_174190": {
+    "topic": "bills",
+    "gist": "[{\"uid\": \"85062\", \"vendor\": \"KOOPERATIVA\", \"amount\": \"\", \"currency\": \"\", \"invoice_no\": \"6641172176\", \"due\": \"\", \"already_paid\": false, \"auto_charge\": false, \"no",
+    "ts": "2026-12-29T20:41:36.174190"
+  },
+  "foresight|2026-12-29t20_40_02_908619": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:40:02.908619"
+  },
+  "foresight|2026-12-29t20_39_51_822930": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T20:39:51.822930"
+  },
+  "foresight|2026-12-29t20_38_43_921800": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T20:38:43.921800"
+  },
   "foresight|2026-12-29t20_38_32_884787": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
     "ts": "2026-12-29T19:04:01.335700"
-  },
-  "selfact|2026-12-29t19_03_51_989731": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівак надіслав інвестиційний ebook та інструкцію для іноземців українською та словацькою мовами. Також ві",
-    "ts": "2026-12-29T19:03:51.989731"
-  },
-  "foresight|2026-12-29t18_58_40_760437": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T18:58:40.760437"
-  },
-  "foresight|2026-12-29t18_58_29_734570": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T18:58:29.734570"
-  },
-  "foresight|2026-12-29t18_57_20_993140": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T18:57:20.993140"
-  },
-  "foresight|2026-12-29t18_57_10_098885": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T18:57:10.098885"
   }
 }
