@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-29t18_40_53_258958": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-29T18:40:53.258958"
+  },
+  "foresight|2026-12-29t18_35_11_008175": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-29T18:35:11.008175"
+  },
   "foresight|2026-12-29t18_35_00_077567": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -288,15 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-29\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є ",
     "ts": "2026-12-29T16:51:59.406082"
-  },
-  "foresight|2026-12-29t16_51_47_483854": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T16:51:47.483854"
-  },
-  "foresight|2026-12-29t16_51_36_491223": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T16:51:36.491223"
   }
 }
