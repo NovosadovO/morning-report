@@ -1,4 +1,24 @@
 {
+  "selfact|2026-12-29t15_03_24_064329": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Знижка на проживання в Ждіарі\",     \"text\": \"Увага! Сьогодні, 30 грудня, закінчується термін дії знижки 10% на",
+    "ts": "2026-12-29T15:03:24.064329"
+  },
+  "foresight|2026-12-29t14_58_36_620199": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:58:36.620199"
+  },
+  "foresight|2026-12-29t14_58_25_601626": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
+    "ts": "2026-12-29T14:58:25.601626"
+  },
+  "foresight|2026-12-29t14_57_17_814123": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T14:57:17.814123"
+  },
   "foresight|2026-12-29t14_57_06_799899": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T13:45:07.675318"
-  },
-  "foresight|2026-12-29t13_43_50_161112": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T13:43:50.161112"
-  },
-  "foresight|2026-12-29t13_43_39_145157": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T13:43:39.145157"
-  },
-  "foresight|2026-12-29t13_42_31_477557": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T13:42:31.477557"
-  },
-  "foresight|2026-12-29t13_42_20_579635": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T13:42:20.579635"
   }
 }
