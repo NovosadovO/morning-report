@@ -1,4 +1,19 @@
 {
+  "deadlines|2026-12-29t19_21_15_271077": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-29T19:21:15.271077"
+  },
+  "email_ai_item|2026-12-29t19_15_03_554582": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Lead Process Engineer\\\" в компанії SWEP та \\\"Senior Security Monitoring Analyst – Lead",
+    "ts": "2026-12-29T19:15:03.554582"
+  },
+  "foresight|2026-12-29t19_14_40_991944": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-29T19:14:40.991944"
+  },
   "foresight|2026-12-29t19_14_29_880915": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Майже кінець робочого дня. Не забудь про тренування о 17:00.\",     \"why\": \"Календар на 7 днів вказує на тренува",
     "ts": "2026-12-29T18:03:27.556042"
-  },
-  "action_detect|2026-12-29t18_00_23_895910": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це нагадування про вечерю для тих,",
-    "ts": "2026-12-29T18:00:23.895910"
-  },
-  "foresight|2026-12-29t17_41_17_330446": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-29T17:41:17.330446"
-  },
-  "foresight|2026-12-29t17_41_06_295670": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T17:41:06.295670"
   }
 }
