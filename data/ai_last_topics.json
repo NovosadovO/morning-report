@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-30t23_43_24_375738": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також в",
+    "ts": "2026-12-30T23:43:24.375738"
+  },
+  "foresight|2026-12-30t23_37_48_063399": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T23:37:48.063399"
+  },
   "action_detect|2026-12-30t23_36_52_451048": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
@@ -288,15 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист містить сповіщення про вакансії з LinkedIn. Надано дві вакансії: \\\"Zamestnanec predajne\\\" в компанії Action та \\\"Finančný účtovník (m/ž)\\\"",
     "ts": "2026-12-30T21:16:41.239087"
-  },
-  "foresight|2026-12-30t21_15_45_054798": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T21:15:45.054798"
-  },
-  "foresight|2026-12-30t21_14_31_319158": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T21:14:31.319158"
   }
 }
