@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-30t22_19_25_527709": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T22:19:25.527709"
+  },
+  "foresight|2026-12-30t22_13_43_027006": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T22:13:43.027006"
+  },
+  "foresight|2026-12-30t22_12_35_730997": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T22:12:35.730997"
+  },
+  "foresight|2026-12-30t22_11_17_811205": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T22:11:17.811205"
+  },
   "selfact|2026-12-30t22_11_08_351294": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до за",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T20:17:18.878465"
-  },
-  "selfact|2026-12-30t20_17_04_157891": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, закінчується термін дії знижки 10% на п",
-    "ts": "2026-12-30T20:17:04.157891"
-  },
-  "healthai|2026-12-30t20_11_59_464769": {
-    "topic": "healthai",
-    "gist": "✨ HRV 62.0 мс — це вагомий стрибок відновлення, значно вищий за середнє за 7 днів (47.0 мс), що добре корелює з твоєю енергією (body battery 49.0 — хоч і не най",
-    "ts": "2026-12-30T20:11:59.464769"
-  },
-  "proactive_actions|2026-12-30t20_11_41_739923": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Maroš Sivák про аналізи\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеж",
-    "ts": "2026-12-30T20:11:41.739923"
-  },
-  "action_detect|2026-12-30t20_03_09_914489": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-30T20:03:09.914489"
   }
 }
