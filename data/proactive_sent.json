@@ -1,7 +1,4 @@
 {
-  "2026-12-26": {
-    "evening_checkin": true
-  },
   "2026-12-27": {
     "morning_greet": true,
     "evening_checkin": true
@@ -14,5 +11,8 @@
     "morning_greet": true,
     "ai_observations": true,
     "evening_checkin": true
+  },
+  "2026-12-30": {
+    "morning_greet": true
   }
 }
