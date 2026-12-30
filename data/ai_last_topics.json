@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-30t11_29_29_214567": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T11:29:29.214567"
+  },
+  "foresight|2026-12-30t11_23_03_091621": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T11:23:03.091621"
+  },
+  "selfact|2026-12-30t11_22_53_373649": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація від Maroš Sivák\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та інструкцію ",
+    "ts": "2026-12-30T11:22:53.373649"
+  },
   "bills|2026-12-30t11_21_42_122796": {
     "topic": "bills",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T09:23:32.181731"
-  },
-  "selfact|2026-12-30t09_23_22_611889": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 30 грудня, до 17:00 діє знижка 10% на проживання в Ждіарі. Якщо плануєш поїздку, це останній шанс ско",
-    "ts": "2026-12-30T09:23:22.611889"
-  },
-  "action_detect|2026-12-30t09_21_50_888154": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Знижка на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_sum",
-    "ts": "2026-12-30T09:21:50.888154"
-  },
-  "action_detect|2026-12-30t09_21_39_939028": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить останні 10 листів, інформацію",
-    "ts": "2026-12-30T09:21:39.939028"
   }
 }
