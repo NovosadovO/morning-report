@@ -1,27 +1,5 @@
 {
   "items": {
-    "evdone:done_67r7o3asfe9ktvtmjiu1aalprc_2026-12-30": {
-      "text": "📅 <b>⚠️ Термін дії знижки 10% на проживання в Ждіарі</b>\nПланувалась до 11:00 — виконано?",
-      "kb": [
-        [
-          {
-            "text": "✅ Виконано",
-            "callback_data": "evdone_yes_done_67r7o3asfe9ktvtmjiu1aalprc_2026-12-30"
-          },
-          {
-            "text": "❌ Не виконано",
-            "callback_data": "evdone_no_done_67r7o3asfe9ktvtmjiu1aalprc_2026-12-30"
-          },
-          {
-            "text": "⏭ Перенести",
-            "callback_data": "evdone_skip_done_67r7o3asfe9ktvtmjiu1aalprc_2026-12-30"
-          }
-        ]
-      ],
-      "t0": 1798628605,
-      "last": 1798634031,
-      "n": 1
-    },
     "evdone:done_ddcm3lv1ptrqft81jeh9ukcabk_2026-12-30": {
       "text": "📅 <b>Поїздка до Мароша — Прешів</b>\nПланувалась до 11:00 — виконано?",
       "kb": [
@@ -45,5 +23,5 @@
       "n": 1
     }
   },
-  "last_any": 1798634636
+  "last_any": 1798644875
 }
