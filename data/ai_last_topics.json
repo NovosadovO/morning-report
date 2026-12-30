@@ -1,4 +1,19 @@
 {
+  "proactive_ai|2026-12-30t19_27_40_763596": {
+    "topic": "proactive_ai",
+    "gist": "Як минув твій вільний вечір, Олеже? Бачу, що сьогодні вдалося виконати всі заплановані звички – це чудово! Пам'ятай, що завтра вихідний, тому маєш можливість до",
+    "ts": "2026-12-30T19:27:40.763596"
+  },
+  "action_detect|2026-12-30t19_26_59_624474": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Дощ, 100% імовірність опадів, 15.1 мм\", \"action_date\": \"2026-12-31\", \"action_time\": null, \"action_summary\":",
+    "ts": "2026-12-30T19:26:59.624474"
+  },
+  "foresight|2026-12-30t19_23_44_952184": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T19:23:44.952184"
+  },
   "selfact|2026-12-30t19_23_35_149881": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це що",
@@ -283,20 +298,5 @@
     "topic": "healthai",
     "gist": "✨ HRV 62.0 мс — це вагомий стрибок відновлення, значно вищий за середнє за 7 днів (47.0 мс), що свідчить про його позитивну динаміку. Хоча вага 84.5 кг (за дани",
     "ts": "2026-12-30T17:06:50.942673"
-  },
-  "foresight|2026-12-30t17_04_43_658395": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:04:43.658395"
-  },
-  "foresight|2026-12-30t16_58_30_201325": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T16:58:30.201325"
-  },
-  "foresight|2026-12-30t16_57_22_288761": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T16:57:22.288761"
   }
 }
