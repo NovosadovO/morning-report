@@ -1,4 +1,29 @@
 {
+  "selfact|2026-12-30t21_23_40_235021": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що сьогодні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Цю інформацію ",
+    "ts": "2026-12-30T21:23:40.235021"
+  },
+  "foresight|2026-12-30t21_17_58_765940": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T21:17:58.765940"
+  },
+  "foresight|2026-12-30t21_16_52_061400": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T21:16:52.061400"
+  },
+  "email_ai_item|2026-12-30t21_16_41_239087": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист містить сповіщення про вакансії з LinkedIn. Надано дві вакансії: \\\"Zamestnanec predajne\\\" в компанії Action та \\\"Finančný účtovník (m/ž)\\\"",
+    "ts": "2026-12-30T21:16:41.239087"
+  },
+  "foresight|2026-12-30t21_15_45_054798": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T21:15:45.054798"
+  },
   "foresight|2026-12-30t21_14_31_319158": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T19:31:02.473545"
-  },
-  "foresight|2026-12-30t19_29_46_754005": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T19:29:46.754005"
-  },
-  "proactive_ai|2026-12-30t19_27_40_763596": {
-    "topic": "proactive_ai",
-    "gist": "Як минув твій вільний вечір, Олеже? Бачу, що сьогодні вдалося виконати всі заплановані звички – це чудово! Пам'ятай, що завтра вихідний, тому маєш можливість до",
-    "ts": "2026-12-30T19:27:40.763596"
-  },
-  "action_detect|2026-12-30t19_26_59_624474": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Дощ, 100% імовірність опадів, 15.1 мм\", \"action_date\": \"2026-12-31\", \"action_time\": null, \"action_summary\":",
-    "ts": "2026-12-30T19:26:59.624474"
-  },
-  "foresight|2026-12-30t19_23_44_952184": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T19:23:44.952184"
-  },
-  "selfact|2026-12-30t19_23_35_149881": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це що",
-    "ts": "2026-12-30T19:23:35.149881"
   }
 }
