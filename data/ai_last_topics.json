@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-30t20_17_04_157891": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, закінчується термін дії знижки 10% на п",
+    "ts": "2026-12-30T20:17:04.157891"
+  },
+  "healthai|2026-12-30t20_11_59_464769": {
+    "topic": "healthai",
+    "gist": "✨ HRV 62.0 мс — це вагомий стрибок відновлення, значно вищий за середнє за 7 днів (47.0 мс), що добре корелює з твоєю енергією (body battery 49.0 — хоч і не най",
+    "ts": "2026-12-30T20:11:59.464769"
+  },
   "proactive_actions|2026-12-30t20_11_41_739923": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Maroš Sivák про аналізи\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеж",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Цей текст містить інформацію про к",
     "ts": "2026-12-30T18:00:48.636613"
-  },
-  "foresight|2026-12-30t17_53_36_522464": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T17:53:36.522464"
-  },
-  "foresight|2026-12-30t17_52_23_262798": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:52:23.262798"
   }
 }
