@@ -1,4 +1,14 @@
 {
+  "action_detect|2026-12-30t15_38_53_992585": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-30T15:38:53.992585"
+  },
+  "action_detect|2026-12-30t15_35_02_134995": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз динаміки криптовалют ZEC та HYPE з рекомендаці",
+    "ts": "2026-12-30T15:35:02.134995"
+  },
   "msg_vip_email|2026-12-30t15_34_49_975056": {
     "topic": "MSG_VIP_EMAIL",
     "gist": "🏹 ZEC демонструє вражаюче зростання +16.6% за 24 години, випереджаючи ринок, тоді як HYPE впав на 2.6% — це чіткий сигнал до перегляду стратегії позиціонування ",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 30 грудня, ти планував поїздку до Мароша в Прешов. Час вирушати.\",     \"why\": \"Запланована подія 'Пої",
     "ts": "2026-12-30T13:20:39.425956"
-  },
-  "email_ai_item|2026-12-30t13_17_15_037070": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: Account Executive - Remote в Katapult та Head of Product в Ruby Labs, обидві в Словаччині. Надаються ",
-    "ts": "2026-12-30T13:17:15.037070"
-  },
-  "foresight|2026-12-30t13_12_14_019439": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T13:12:14.019439"
   }
 }
