@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t20_58_22_346695": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T20:58:22.346695"
+  },
+  "foresight|2026-12-30t20_52_47_311947": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T20:52:47.311947"
+  },
+  "foresight|2026-12-30t20_51_40_609255": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T20:51:40.609255"
+  },
+  "foresight|2026-12-30t20_50_32_877762": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T20:50:32.877762"
+  },
+  "foresight|2026-12-30t20_49_16_499876": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T20:49:16.499876"
+  },
   "selfact|2026-12-30t20_49_06_936855": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав листа від Maroš Sivák з темою \\\"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\\\" та контакт",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T18:41:18.892844"
-  },
-  "foresight|2026-12-30t18_40_10_475811": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T18:40:10.475811"
-  },
-  "proactive_actions|2026-12-30t18_39_40_217063": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-30\",     \"time\": \"19:00\",     \"message\": \"Оле",
-    "ts": "2026-12-30T18:39:40.217063"
-  },
-  "foresight|2026-12-30t18_38_57_692703": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T18:38:57.692703"
-  },
-  "foresight|2026-12-30t18_37_38_437295": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T18:37:38.437295"
-  },
-  "selfact|2026-12-30t18_37_28_874840": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з інвестиційним e-book та мануалом для іноземців українською та словацькою мовами",
-    "ts": "2026-12-30T18:37:28.874840"
   }
 }
