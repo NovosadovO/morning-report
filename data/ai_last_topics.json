@@ -1,4 +1,19 @@
 {
+  "foresight|2026-12-30t14_14_18_239531": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:14:18.239531"
+  },
+  "foresight|2026-12-30t14_08_51_249273": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:08:51.249273"
+  },
+  "selfact|2026-12-30t14_08_41_888357": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також в",
+    "ts": "2026-12-30T14:08:41.888357"
+  },
   "proactive_actions|2026-12-30t14_07_33_566765": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, від medica",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T12:02:38.556045"
-  },
-  "foresight|2026-12-30t12_01_30_667855": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T12:01:30.667855"
-  },
-  "action_detect|2026-12-30t12_00_41_456597": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз прогресу до цілі 75 кг, поточна вага 8",
-    "ts": "2026-12-30T12:00:41.456597"
-  },
-  "foresight|2026-12-30t12_00_21_412511": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T12:00:21.412511"
   }
 }
