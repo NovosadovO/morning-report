@@ -1,4 +1,59 @@
 {
+  "bills|2026-12-30t09_11_10_786358": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-30T09:11:10.786358"
+  },
+  "action_detect|2026-12-30t09_10_36_512103": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-30T09:10:36.512103"
+  },
+  "action_detect|2026-12-30t09_09_02_534573": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-30T09:09:02.534573"
+  },
+  "action_detect|2026-12-30t09_08_51_638250": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Планування дня\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_summary\": \"Заплану",
+    "ts": "2026-12-30T09:08:51.638250"
+  },
+  "action_detect|2026-12-30t09_08_40_495007": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-30T09:08:40.495007"
+  },
+  "action_detect|2026-12-30t09_08_29_657075": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\"",
+    "ts": "2026-12-30T09:08:29.657075"
+  },
+  "action_detect|2026-12-30t09_08_18_621112": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Закінчення знижки на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   ",
+    "ts": "2026-12-30T09:08:18.621112"
+  },
+  "briefing|2026-12-30t09_08_09_797332": {
+    "topic": "briefing",
+    "gist": "🧭 **Твоя готовність до бігу – зелена, але остання пробіжка була 25 грудня.** 🎯 * **Увага на вагу:** 84.5 кг — це на 9.5 кг більше за цільові 75 кг, а ти вже тиж",
+    "ts": "2026-12-30T09:08:09.797332"
+  },
+  "themes_ai|2026-12-30t09_07_59_601337": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Борги зростають: 7 рахунків прострочено, загалом на 475.10€, а щомісячні підписки висмоктують ще 69.82€. Фінансова незалежність вимагає різких дій, а ",
+    "ts": "2026-12-30T09:07:59.601337"
+  },
+  "astro_ai|2026-12-30t09_07_45_878912": {
+    "topic": "astro_ai",
+    "gist": "Сьогодні, 30 грудня 2026 року, космічна енергія спрямована на трансформацію внутрішніх ресурсів та формування нових прагнень. Транзитний Меркурій, перебуваючи у",
+    "ts": "2026-12-30T09:07:45.878912"
+  },
+  "foresight|2026-12-30t09_07_19_383158": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T09:07:19.383158"
+  },
   "selfact|2026-12-30t09_07_07_949590": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що сьогодні, 30 грудня, о 17:00 у тебе заплановане тренування за планом Garmin Coach.\",     \"why\": \"Кален",
@@ -243,60 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-30T07:06:47.478659"
-  },
-  "selfact|2026-12-30t07_06_37_677954": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні о 09:00 закінчується знижка 10% на проживан",
-    "ts": "2026-12-30T07:06:37.677954"
-  },
-  "hcoach|2026-12-30t07_01_58_571459": {
-    "topic": "hcoach",
-    "gist": "Що спонукало тебе відзначити моє попереднє сповіщення про HRV «✅ Зробив»? Останні показники показують, що твоя вага зафіксована 29.12 на рівні 84.5 кг, що на 9.",
-    "ts": "2026-12-30T07:01:58.571459"
-  },
-  "foresight|2026-12-30t06_59_37_568179": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T06:59:37.568179"
-  },
-  "foresight|2026-12-30t06_58_30_061514": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T06:58:30.061514"
-  },
-  "foresight|2026-12-30t06_57_23_492151": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T06:57:23.492151"
-  },
-  "bills|2026-12-30t06_56_19_526840": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-30T06:56:19.526840"
-  },
-  "foresight|2026-12-30t06_56_07_488198": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:56:07.488198"
-  },
-  "foresight|2026-12-30t06_54_58_307560": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:54:58.307560"
-  },
-  "foresight|2026-12-30t06_53_52_015932": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T06:53:52.015932"
-  },
-  "foresight|2026-12-30t06_52_45_739583": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T06:52:45.739583"
-  },
-  "foresight|2026-12-30t06_51_38_780828": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:51:38.780828"
   }
 }
