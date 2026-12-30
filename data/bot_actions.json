@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hcoach",
-      "what": "morning_plan",
-      "detail": "ранковий план здоров'я",
-      "module": "selfact",
-      "ts": "2026-12-25T07:00:53"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-30T23:16:40"
+    },
+    {
+      "kind": "notify",
+      "what": "Незабаром Новий рік! Бажаю чудового святкування та щасливого",
+      "detail": "Поточна дата 30.12.2026, наближається Новий рік.",
+      "module": "selfact",
+      "ts": "2026-12-30T23:28:06"
     }
   ]
 }
