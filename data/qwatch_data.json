@@ -3038,14 +3038,22 @@
   },
   "2026-12-30": {
     "hr_min": 42,
-    "hr_max": 62,
+    "hr_max": 75,
     "hr_avg": 45,
     "spo2": 97,
     "body_battery": 100,
-    "stress": 10,
+    "stress": 11,
     "date": "2026-12-30",
-    "device_sync_at": "2026-12-30 08:08",
+    "device_sync_at": "2026-12-30 09:13",
     "source": "qwatch_auto",
-    "saved_at": "2026-12-30 08:41"
+    "saved_at": "2026-12-30 09:17",
+    "steps": 81,
+    "sleep_total_min": 548,
+    "sleep_deep_min": 84,
+    "sleep_rem_min": 103,
+    "sleep_light_min": 361,
+    "sleep_awake_min": 8,
+    "hrv": 62,
+    "sleep_hours": 9.13
   }
 }
