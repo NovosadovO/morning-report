@@ -1,4 +1,14 @@
 {
+  "foresight|2026-12-30t08_21_41_264080": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T08:21:41.264080"
+  },
+  "foresight|2026-12-30t08_16_01_071235": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T08:16:01.071235"
+  },
   "selfact|2026-12-30t08_15_52_127956": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, о 09:00 закінчується знижка 10% на проживання в Ждіа",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-30T06:16:06.547504"
-  },
-  "selfact|2026-12-30t06_15_57_091526": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Олеже, сьогодні, 30 грудня, о 09:00 закінчується знижка 10% на проживанн",
-    "ts": "2026-12-30T06:15:57.091526"
-  },
-  "action_detect|2026-12-30t06_06_08_887358": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-30T06:06:08.887358"
   }
 }
