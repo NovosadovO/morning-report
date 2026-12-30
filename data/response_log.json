@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T12:00:21.335125+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Запланувати сауну",
-      "extra": {
-        "kind": "note",
-        "date": "2026-10-15"
-      }
-    },
-    {
       "ts": "2026-10-15T12:00:28.177340+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14610,6 +14600,17 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2026-12-30T10:11:34.613368+00:00",
+      "category": "calendar_button",
+      "question": "Поїздка до Мароша — Прешів",
+      "answer": "remembered",
+      "extra": {
+        "stage": "t30",
+        "when": "10:00–11:00",
+        "note": null
+      }
     }
   ]
 }
