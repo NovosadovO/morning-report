@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-30t08_26_20_546283": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T08:26:20.546283"
+  },
+  "foresight|2026-12-30t08_25_12_559905": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T08:25:12.559905"
+  },
+  "foresight|2026-12-30t08_24_04_320915": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T08:24:04.320915"
+  },
+  "foresight|2026-12-30t08_22_56_572645": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T08:22:56.572645"
+  },
   "foresight|2026-12-30t08_21_41_264080": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
@@ -278,25 +298,5 @@
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Термін дії знижки 10% на проживання в Ждіарі\",     \"date\": \"2026-12-30\",     \"time\": \"10:00\",     \"message\": \"Олеже,",
     "ts": "2026-12-30T06:28:42.532271"
-  },
-  "foresight|2026-12-30t06_24_23_137537": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T06:24:23.137537"
-  },
-  "action_detect|2026-12-30t06_17_53_465371": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-30T06:17:53.465371"
-  },
-  "foresight|2026-12-30t06_17_28_652887": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T06:17:28.652887"
-  },
-  "foresight|2026-12-30t06_16_06_547504": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T06:16:06.547504"
   }
 }
