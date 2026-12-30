@@ -270,7 +270,7 @@
     },
     "gate": {
       "checked": 1523,
-      "issues": 523,
+      "issues": 524,
       "fixed": 318,
       "cut": 89
     },
@@ -1012,6 +1012,7 @@
     "cut": 8
   },
   "2026-12-30": {
-    "checked": 1
+    "checked": 1,
+    "issues": 1
   }
 }
