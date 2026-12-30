@@ -1,4 +1,19 @@
 {
+  "gate_truthfix|2026-12-30t19_36_43_390731": {
+    "topic": "gate/truthfix",
+    "gist": "ZEC демонструє значне зростання, випереджаючи ринок. За добу показник склав +12.3%, а за тиждень — +35.3%. Це значно вище за показники BTC (+1.2% за добу, +3.6%",
+    "ts": "2026-12-30T19:36:43.390731"
+  },
+  "foresight|2026-12-30t19_33_29_978468": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T19:33:29.978468"
+  },
+  "foresight|2026-12-30t19_32_12_377487": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T19:32:12.377487"
+  },
   "deadlines|2026-12-30t19_31_52_984173": {
     "topic": "deadlines",
     "gist": "[]",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T17:27:19.522940"
-  },
-  "selfact|2026-12-30t17_27_10_604211": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.\",     \"why\": \"Наявна інфор",
-    "ts": "2026-12-30T17:27:10.604211"
-  },
-  "email_ai_item|2026-12-30t17_18_06_932228": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn про вакансію Landside Operations Specialist в A.P. Moller - Maersk у Празі, а також про вакансію Specialista aplikační podpor",
-    "ts": "2026-12-30T17:18:06.932228"
-  },
-  "foresight|2026-12-30t17_11_42_382976": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:11:42.382976"
   }
 }
