@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T13:30:44.464815+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Відповісти Erik Balla у TikTok",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-15"
-      }
-    },
-    {
       "ts": "2026-10-15T13:30:49.488253+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14607,6 +14597,12 @@
       "category": "automation",
       "question": "Кнопка автоматизації",
       "answer": "cw_ok_58ebed04ae"
+    },
+    {
+      "ts": "2026-12-30T10:13:05.704681+00:00",
+      "category": "confirm",
+      "question": "gate_cal_skip: Планування дня",
+      "answer": "yes"
     }
   ]
 }
