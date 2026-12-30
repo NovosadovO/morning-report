@@ -298,5 +298,10 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T15:28:53.062107"
+  },
+  "action_detect|2026-12-30t18_00_48_636613": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Цей текст містить інформацію про к",
+    "ts": "2026-12-30T18:00:48.636613"
   }
 }
