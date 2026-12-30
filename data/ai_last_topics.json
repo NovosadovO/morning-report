@@ -1,4 +1,9 @@
 {
+  "foresight|2026-12-31t00_56_46_445303": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-31T00:56:46.445303"
+  },
   "selfact|2026-12-31t00_45_49_013524": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Вітаміни та холодний душ\",     \"text\": \"Олеже, нагадую про ранкові вітаміни та холодний душ сьогодні о 08:00",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T21:59:44.495560"
-  },
-  "foresight|2026-12-30t21_53_44_851468": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T21:53:44.851468"
   }
 }
