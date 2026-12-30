@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-30t16_54_45_403063": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Потрібно звернути увагу на лист від Maroš Sivák щодо інвестиційного ebook. Це може бути корисною інформацією.\",",
+    "ts": "2026-12-30T16:54:45.403063"
+  },
   "foresight|2026-12-30t16_43_46_296731": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе повідомлення від Maroš Sivák\",     \"text\": \"Олеже, отримав від Maroš Sivák два листи з аналізами для O",
     "ts": "2026-12-30T14:47:39.048769"
-  },
-  "foresight|2026-12-30t14_42_07_737542": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T14:42:07.737542"
   }
 }
