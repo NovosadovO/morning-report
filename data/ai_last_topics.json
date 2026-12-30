@@ -1,4 +1,14 @@
 {
+  "gate_truthfix|2026-12-30t22_06_03_528086": {
+    "topic": "gate/truthfix",
+    "gist": "Надійшов лист від Maroš Sivák з інвестиційним ebook.",
+    "ts": "2026-12-30T22:06:03.528086"
+  },
+  "bills|2026-12-30t22_02_09_959779": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-30T22:02:09.959779"
+  },
   "foresight|2026-12-30t21_59_44_495560": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T19:56:43.525350"
-  },
-  "selfact|2026-12-30t19_56_34_772250": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 30.",
-    "ts": "2026-12-30T19:56:34.772250"
-  },
-  "foresight|2026-12-30t19_43_46_525544": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T19:43:46.525544"
   }
 }
