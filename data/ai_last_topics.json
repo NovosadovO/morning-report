@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-30t23_27_58_019090": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Незабаром Новий рік! Бажаю чудового святкування та щасливого 2027 року!\",     \"why\": \"Поточна дата 30.12.2026, ",
+    "ts": "2026-12-30T23:27:58.019090"
+  },
+  "foresight|2026-12-30t23_16_55_746003": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T23:16:55.746003"
+  },
   "email_ai_item|2026-12-30t23_15_49_259631": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn сповіщає про нову вакансію \\\"Cans Deco & BE Team Leader\\\" у компанії Crown Holdings, Inc. в Кечне. Одержувач отримав це повід",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T20:58:22.346695"
-  },
-  "foresight|2026-12-30t20_52_47_311947": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T20:52:47.311947"
-  },
-  "foresight|2026-12-30t20_51_40_609255": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T20:51:40.609255"
   }
 }
