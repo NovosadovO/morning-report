@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-30t19_56_34_772250": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 30.",
+    "ts": "2026-12-30T19:56:34.772250"
+  },
+  "foresight|2026-12-30t19_43_46_525544": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T19:43:46.525544"
+  },
+  "foresight|2026-12-30t19_42_37_028203": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T19:42:37.028203"
+  },
   "foresight|2026-12-30t19_41_27_362890": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T17:47:33.415497"
-  },
-  "foresight|2026-12-30t17_46_14_983205": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:46:14.983205"
-  },
-  "foresight|2026-12-30t17_44_56_306356": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T17:44:56.306356"
-  },
-  "selfact|2026-12-30t17_44_46_950239": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Зверни увагу, сьогодні, 30 грудня, закінчується знижка 10% на про",
-    "ts": "2026-12-30T17:44:46.950239"
   }
 }
