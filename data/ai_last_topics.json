@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t21_59_44_495560": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T21:59:44.495560"
+  },
+  "foresight|2026-12-30t21_53_44_851468": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T21:53:44.851468"
+  },
+  "selfact|2026-12-30t21_53_35_198883": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Можеш о",
+    "ts": "2026-12-30T21:53:35.198883"
+  },
+  "proactive_actions|2026-12-30t21_41_13_070120": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, ти ",
+    "ts": "2026-12-30T21:41:13.070120"
+  },
+  "foresight|2026-12-30t21_38_37_594079": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T21:38:37.594079"
+  },
   "selfact|2026-12-30t21_38_27_768397": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та словацькою мова",
@@ -273,45 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T19:43:46.525544"
-  },
-  "foresight|2026-12-30t19_42_37_028203": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T19:42:37.028203"
-  },
-  "foresight|2026-12-30t19_41_27_362890": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T19:41:27.362890"
-  },
-  "foresight|2026-12-30t19_40_17_609155": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T19:40:17.609155"
-  },
-  "foresight|2026-12-30t19_38_57_840760": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T19:38:57.840760"
-  },
-  "selfact|2026-12-30t19_38_47_956593": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
-    "ts": "2026-12-30T19:38:47.956593"
-  },
-  "selfact|2026-12-30t21_53_35_198883": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Можеш о",
-    "ts": "2026-12-30T21:53:35.198883"
-  },
-  "proactive_actions|2026-12-30t21_41_13_070120": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, ти ",
-    "ts": "2026-12-30T21:41:13.070120"
-  },
-  "foresight|2026-12-30t21_38_37_594079": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T21:38:37.594079"
   }
 }
