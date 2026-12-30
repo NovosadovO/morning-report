@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-30t11_21_42_122796": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-30T11:21:42.122796"
+  },
   "action_detect|2026-12-30t11_11_17_595237": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізуй цей текст (повідомлення/аналіз ві",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить останні 10 листів, інформацію",
     "ts": "2026-12-30T09:21:39.939028"
-  },
-  "action_detect|2026-12-30t09_21_22_414771": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T09:21:22.414771"
   }
 }
