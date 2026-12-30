@@ -1,4 +1,9 @@
 {
+  "foresight|2026-12-30t06_05_06_797592": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:05:06.797592"
+  },
   "selfact|2026-12-30t05_53_27_046971": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, о 09:00 закінчується знижка 10%",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
     "ts": "2026-12-29T21:34:03.152518"
-  },
-  "foresight|2026-12-29t21_32_54_934768": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T21:32:54.934768"
   }
 }
