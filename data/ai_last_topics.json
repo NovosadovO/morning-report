@@ -1,4 +1,14 @@
 {
+  "foresight|2026-12-30t13_59_09_116998": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T13:59:09.116998"
+  },
+  "foresight|2026-12-30t13_52_58_357677": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T13:52:58.357677"
+  },
   "selfact|2026-12-30t13_52_45_312540": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Поїздка до Мароша\",     \"text\": \"Сьогодні, 30 грудня, ти планував поїздку до Мароша в Прешов. Час вже близько, перевір",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T11:48:50.290893"
-  },
-  "foresight|2026-12-30t11_47_32_098692": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T11:47:32.098692"
-  },
-  "foresight|2026-12-30t11_46_23_686156": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T11:46:23.686156"
   }
 }
