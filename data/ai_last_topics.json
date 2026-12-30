@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-30t17_27_10_604211": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.\",     \"why\": \"Наявна інфор",
+    "ts": "2026-12-30T17:27:10.604211"
+  },
   "email_ai_item|2026-12-30t17_18_06_932228": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn про вакансію Landside Operations Specialist в A.P. Moller - Maersk у Празі, а також про вакансію Specialista aplikační podpor",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T15:03:15.076721"
-  },
-  "selfact|2026-12-30t15_03_05_213801": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з інвестиційним ebook та мануалом для іноземців українською та словацькою мовами.",
-    "ts": "2026-12-30T15:03:05.213801"
   }
 }
