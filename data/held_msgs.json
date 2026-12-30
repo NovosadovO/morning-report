@@ -98,6 +98,45 @@
       "kind": "MSG_FORESIGHT_MAIL",
       "text": "📥 СПЕРШУ ВАЖЛИВЕ\n\n📬 ВАЖЛИВІ ЛИСТИ\n• Maroš Sivák | INTERFIN  → Investičný ebook + manuál pre cudzincov - UA a SK jazyk\n• Minebea Benefity  → Minebea Benefity Prijatie objednávky\n• medicalgroup@medicalgroup.sk → Výsledky z krvi\n• Notifikácie KOOPERATIVA  → Avízo na zaplatenie poistného PZ 6641172176 – povinného zmluvného poistenia MV, EČV LE066BI\n• Notifikácie KOOPERATIVA  → Poďakovanie za úhradu poistného - povinného zmluvného poistenia, EČV LE066BI\n\n🧹 Реклама: 1 — можна пропустити.",
       "keyboard": null
+    },
+    {
+      "ts": "2026-12-30T03:15:55.428017",
+      "kind": "offer",
+      "text": "📩 Лист від <b>Сповіщення про вакансії LinkedIn</b>\n📋 Тема: «1,4 тис. EUR–1,6 тис. EUR/місяць: Junior Regional Shared Account Execu»\n\n<i>«Вітаємо, Oleh!\r\nNATEK наймає на посаду Junior Regional Shared Account Executive. Ви отримали це повідомлення, оскільки раніше створили сповіщення щодо «Менеджер облікових записів».            \r\nJunior Regional Shared Account Executive\r\nNATEK\r\nKosice, Slovakia\r\n\r\nЦя компанія активно наймає персонал...»</i>\n\nДавай я зроблю аналіз і дам тобі кілька варіантів відповіді — тисни кнопку нижче 👇",
+      "keyboard": {
+        "inline_keyboard": [
+          [
+            {
+              "text": "🤖✍️ Відповідь",
+              "callback_data": "email_reply_89548"
+            },
+            {
+              "text": "📖 Описати лист",
+              "callback_data": "email_describe_89548"
+            }
+          ],
+          [
+            {
+              "text": "⭐ Важливий",
+              "callback_data": "email_star_89548"
+            },
+            {
+              "text": "📅 В календар",
+              "callback_data": "email_cal_89548"
+            }
+          ],
+          [
+            {
+              "text": "📥 Залишити",
+              "callback_data": "email_keep_89548"
+            },
+            {
+              "text": "🗑 Видалити",
+              "callback_data": "email_delete_89548"
+            }
+          ]
+        ]
+      }
     }
   ]
 }
