@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t06_54_58_307560": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:54:58.307560"
+  },
+  "foresight|2026-12-30t06_53_52_015932": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T06:53:52.015932"
+  },
+  "foresight|2026-12-30t06_52_45_739583": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T06:52:45.739583"
+  },
+  "foresight|2026-12-30t06_51_38_780828": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:51:38.780828"
+  },
+  "foresight|2026-12-30t06_50_17_224947": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:50:17.224947"
+  },
   "selfact|2026-12-30t06_50_07_967554": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, о 09:00 закінчується знижка 10% на проживання в Ждіарі. Якщо плануєш поїздку, ",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T22:06:21.714463"
-  },
-  "selfact|2026-12-29t22_06_09_050868": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Завтра, 30 грудня, у тебе поїздка до Мароша в Прешів. Не забудь взяти з собою необхідні речі.\",     \"why\": \"Кал",
-    "ts": "2026-12-29T22:06:09.050868"
-  },
-  "foresight|2026-12-29t21_56_05_659237": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T21:56:05.659237"
-  },
-  "foresight|2026-12-29t21_55_54_610703": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"nowy targ\", \"country\": \"poland\"}",
-    "ts": "2026-12-29T21:55:54.610703"
-  },
-  "foresight|2026-12-29t21_50_06_722365": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-29T21:50:06.722365"
-  },
-  "foresight|2026-12-29t21_49_55_793117": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T21:49:55.793117"
   }
 }
