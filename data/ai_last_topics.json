@@ -1,4 +1,29 @@
 {
+  "gate_truthfix|2026-12-30t18_06_32_400429": {
+    "topic": "gate/truthfix",
+    "gist": "ZEC сьогодні показав значне зростання на +11.4% за добу, що значно випереджає інші показники.  За даними Garmin, твій пульс спокою становить 45, що нижче за нор",
+    "ts": "2026-12-30T18:06:32.400429"
+  },
+  "foresight|2026-12-30t18_04_15_799526": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T18:04:15.799526"
+  },
+  "selfact|2026-12-30t18_04_06_009657": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу на знижку 10% на проживання в Ждіарі. Термін дії — сьогодні.\",     \"why\": \"Термін дії знижки 10% н",
+    "ts": "2026-12-30T18:04:06.009657"
+  },
+  "action_detect|2026-12-30t18_00_59_695109": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про вечерю для тих, хто практикує інтерва",
+    "ts": "2026-12-30T18:00:59.695109"
+  },
+  "action_detect|2026-12-30t18_00_48_636613": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Цей текст містить інформацію про к",
+    "ts": "2026-12-30T18:00:48.636613"
+  },
   "foresight|2026-12-30t17_53_36_522464": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -273,35 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
     "ts": "2026-12-30T15:43:35.606638"
-  },
-  "proactive_actions|2026-12-30t15_39_17_167864": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Відповісти на лист від Maroš Sivák про інвестиційний ebook\",     \"date\": \"2026-12-30\",     \"time\": \"18:00\", ",
-    "ts": "2026-12-30T15:39:17.167864"
-  },
-  "action_detect|2026-12-30t15_38_53_992585": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-30T15:38:53.992585"
-  },
-  "action_detect|2026-12-30t15_35_02_134995": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз динаміки криптовалют ZEC та HYPE з рекомендаці",
-    "ts": "2026-12-30T15:35:02.134995"
-  },
-  "msg_vip_email|2026-12-30t15_34_49_975056": {
-    "topic": "MSG_VIP_EMAIL",
-    "gist": "🏹 ZEC демонструє вражаюче зростання +16.6% за 24 години, випереджаючи ринок, тоді як HYPE впав на 2.6% — це чіткий сигнал до перегляду стратегії позиціонування ",
-    "ts": "2026-12-30T15:34:49.975056"
-  },
-  "foresight|2026-12-30t15_28_53_062107": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T15:28:53.062107"
-  },
-  "action_detect|2026-12-30t18_00_48_636613": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Цей текст містить інформацію про к",
-    "ts": "2026-12-30T18:00:48.636613"
   }
 }
