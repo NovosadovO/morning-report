@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-30t09_54_47_056442": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про знижку\",     \"text\": \"Сьогодні, 30 грудня, закінчується знижка 10% на проживання в Ждіа",
+    "ts": "2026-12-30T09:54:47.056442"
+  },
   "foresight|2026-12-30t09_49_04_931306": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-30T08:26:20.546283"
-  },
-  "foresight|2026-12-30t08_25_12_559905": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T08:25:12.559905"
   }
 }
