@@ -1,4 +1,24 @@
 {
+  "bills|2026-12-30t04_56_39_912037": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-30T04:56:39.912037"
+  },
+  "selfact|2026-12-30t04_35_09_636294": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Марош Сівак надіслав вам інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також додав свої",
+    "ts": "2026-12-30T04:35:09.636294"
+  },
+  "action_detect|2026-12-30t04_34_56_292326": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Знижка на проживання\", \"action_date\": \"2026-12-30\", \"action_time\": \"17:00\", \"action_summary\": \"До 17:00 діє",
+    "ts": "2026-12-30T04:34:56.292326"
+  },
+  "msg_crypto_move|2026-12-30t04_34_45_880239": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "Ринок криптовалют демонструє вибіркову динаміку. Zcash показав зростання, тоді як інші активи, як-от HYPE, просіли.  Твоя вага становить 84.5 кг, що на 9.5 кг п",
+    "ts": "2026-12-30T04:34:45.880239"
+  },
   "gate_truthfix|2026-12-30t04_34_40_987050": {
     "topic": "gate/truthfix",
     "gist": "Ринок криптовалют демонструє вибіркову динаміку. Zcash показав зростання, тоді як інші активи, як-от HYPE, просіли.  Твоя вага становить 84.5 кг, що на 9.5 кг п",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-29T21:23:37.119235"
-  },
-  "action_detect|2026-12-29t21_23_13_588437": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-29T21:23:13.588437"
-  },
-  "action_detect|2026-12-29t21_23_02_822647": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Поїздка за покупками\", \"action_date\": \"2026-12-29\", \"action_time\": \"10:00\", \"action_summary\": \"Поїздка за покупками",
-    "ts": "2026-12-29T21:23:02.822647"
-  },
-  "action_detect|2026-12-29t21_22_51_793962": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це звіт про показники сну, Body Battery, вагу, готовн",
-    "ts": "2026-12-29T21:22:51.793962"
-  },
-  "briefing|2026-12-29t21_22_40_541227": {
-    "topic": "briefing",
-    "gist": "Твої показники сну за сьогодні, 6 год 48 хв, є задовільними, але Body Battery на 41/100. При цьому, згідно з даними Garmin, твоя вага становить 84.5 кг, що на 9",
-    "ts": "2026-12-29T21:22:40.541227"
   }
 }
