@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-24",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-24T18:59:18"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "Календар на 7 днів вказує на заплановану поїздку до Мароша — Прешів на 09:00 сьогодні, 30.12.2026. Поточний час 13:52, тому поїздка мала б відбутися або вже відбулася. Потрібно переконатися, що все гаразд.",
       "module": "selfact",
       "ts": "2026-12-30T13:52:56"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-30",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-30T14:14:05"
     }
   ]
 }
