@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t17_04_43_658395": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T17:04:43.658395"
+  },
+  "foresight|2026-12-30t16_58_30_201325": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T16:58:30.201325"
+  },
+  "foresight|2026-12-30t16_57_22_288761": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T16:57:22.288761"
+  },
+  "foresight|2026-12-30t16_56_12_541751": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T16:56:12.541751"
+  },
+  "foresight|2026-12-30t16_54_54_885289": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T16:54:54.885289"
+  },
   "selfact|2026-12-30t16_54_45_403063": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Потрібно звернути увагу на лист від Maroš Sivák щодо інвестиційного ebook. Це може бути корисною інформацією.\",",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T14:52:42.784836"
-  },
-  "foresight|2026-12-30t14_51_34_415894": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T14:51:34.415894"
-  },
-  "foresight|2026-12-30t14_50_27_434717": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T14:50:27.434717"
-  },
-  "foresight|2026-12-30t14_49_20_038542": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:49:20.038542"
-  },
-  "foresight|2026-12-30t14_47_48_457775": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:47:48.457775"
-  },
-  "selfact|2026-12-30t14_47_39_048769": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе повідомлення від Maroš Sivák\",     \"text\": \"Олеже, отримав від Maroš Sivák два листи з аналізами для O",
-    "ts": "2026-12-30T14:47:39.048769"
   }
 }
