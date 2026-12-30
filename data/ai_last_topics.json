@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-30t12_50_16_646055": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш зустріч з Марошем у Прешові сьогодні. Не забудь про це.\",     \"why\": \"Сьогоднішній календар містить запис ",
+    "ts": "2026-12-30T12:50:16.646055"
+  },
+  "foresight|2026-12-30t12_44_44_748930": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:44:44.748930"
+  },
+  "foresight|2026-12-30t12_43_35_745673": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:43:35.745673"
+  },
   "foresight|2026-12-30t12_42_25_909449": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T10:56:26.078691"
-  },
-  "foresight|2026-12-30t10_55_12_450972": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T10:55:12.450972"
-  },
-  "foresight|2026-12-30t10_49_08_297109": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T10:49:08.297109"
-  },
-  "foresight|2026-12-30t10_48_00_003049": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T10:48:00.003049"
   }
 }
