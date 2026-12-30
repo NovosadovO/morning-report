@@ -1,4 +1,14 @@
 {
+  "foresight|2026-12-30t18_20_44_467977": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T18:20:44.467977"
+  },
+  "selfact|2026-12-30t18_20_34_766391": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано результати аналізу крові від medicalgroup@medicalgroup.sk. Варто ознайомитись.\",     \"mail_uid\": \"8617",
+    "ts": "2026-12-30T18:20:34.766391"
+  },
   "defi_digest|2026-12-30t18_16_43_800107": {
     "topic": "defi_digest",
     "gist": "За останні 24 години на ринку DeFi спостерігалися значні коливання: Morpho Midnight показав вражаюче зростання на 51.5%, тоді як Kinetiq kHYPE, навпаки, впав на",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T15:55:31.154531"
-  },
-  "foresight|2026-12-30t15_54_23_256134": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T15:54:23.256134"
-  },
-  "email_ai_item|2026-12-30t15_53_19_338753": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn запрошує до обговорення в професійній групі \\\"Information Technology (IT) Professionals\\\". Група охоплює широкий спектр тем, ",
-    "ts": "2026-12-30T15:53:19.338753"
   }
 }
