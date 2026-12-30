@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-30t09_01_00_751564": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-30T09:01:00.751564"
+  },
+  "foresight|2026-12-30t08_56_41_586336": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T08:56:41.586336"
+  },
+  "foresight|2026-12-30t08_55_33_807150": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T08:55:33.807150"
+  },
   "foresight|2026-12-30t08_54_14_729074": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, о 09:00 закінчується знижка 10% на проживання в Ждіарі. Якщо плануєш поїздку, ",
     "ts": "2026-12-30T06:50:07.967554"
-  },
-  "foresight|2026-12-30t06_44_30_515474": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T06:44:30.515474"
-  },
-  "foresight|2026-12-30t06_43_24_240567": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:43:24.240567"
-  },
-  "foresight|2026-12-30t06_42_09_375844": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:42:09.375844"
   }
 }
