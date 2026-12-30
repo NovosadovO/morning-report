@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t12_59_34_189799": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T12:59:34.189799"
+  },
+  "foresight|2026-12-30t12_54_03_245249": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T12:54:03.245249"
+  },
+  "foresight|2026-12-30t12_52_55_444582": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:52:55.444582"
+  },
+  "foresight|2026-12-30t12_51_46_289981": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:51:46.289981"
+  },
+  "foresight|2026-12-30t12_50_25_724831": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:50:25.724831"
+  },
   "selfact|2026-12-30t12_50_16_646055": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш зустріч з Марошем у Прешові сьогодні. Не забудь про це.\",     \"why\": \"Сьогоднішній календар містить запис ",
@@ -273,30 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Надійшов лист з результатами аналізів крові від med. Вага 84.5 кг, зафіксована 29 грудня, перевищує цільові 75 кг на 9.5 кг.",
     "ts": "2026-12-30T11:06:00.164074"
-  },
-  "foresight|2026-12-30t11_03_54_838611": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T11:03:54.838611"
-  },
-  "foresight|2026-12-30t11_02_37_550499": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T11:02:37.550499"
-  },
-  "selfact|2026-12-30t11_02_27_485930": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу на лист від Maroš Sivák щодо інвестиційного ebook. Він може бути корисним.\",     \"mail_uid\": \"8918",
-    "ts": "2026-12-30T11:02:27.485930"
-  },
-  "proactive_actions|2026-12-30t11_02_07_366269": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити лист від Minebea Benefity\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, у те",
-    "ts": "2026-12-30T11:02:07.366269"
-  },
-  "foresight|2026-12-30t10_56_26_078691": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T10:56:26.078691"
   }
 }
