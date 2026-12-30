@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T06:00:20.341178+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Переглянути нові вакансії на Profesia.sk",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-15"
-      }
-    },
-    {
       "ts": "2026-10-15T10:30:21.047053+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14618,6 +14608,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2026-12-30T10:09:58.763678+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
