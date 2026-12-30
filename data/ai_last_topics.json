@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-30t11_58_40_218186": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
+    "ts": "2026-12-30T11:58:40.218186"
+  },
   "foresight|2026-12-30t11_49_58_702843": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T09:47:48.764732"
-  },
-  "foresight|2026-12-30t09_46_41_633124": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T09:46:41.633124"
   }
 }
