@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t18_43_37_740412": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T18:43:37.740412"
+  },
+  "foresight|2026-12-30t18_42_28_620868": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T18:42:28.620868"
+  },
+  "foresight|2026-12-30t18_41_18_892844": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T18:41:18.892844"
+  },
+  "foresight|2026-12-30t18_40_10_475811": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T18:40:10.475811"
+  },
+  "proactive_actions|2026-12-30t18_39_40_217063": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-30\",     \"time\": \"19:00\",     \"message\": \"Оле",
+    "ts": "2026-12-30T18:39:40.217063"
+  },
   "foresight|2026-12-30t18_38_57_692703": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -273,30 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T16:18:11.990635"
-  },
-  "selfact|2026-12-30t16_18_02_606562": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, до кінця дня діє знижка 10% на проживання в ",
-    "ts": "2026-12-30T16:18:02.606562"
-  },
-  "foresight|2026-12-30t16_12_25_678431": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T16:12:25.678431"
-  },
-  "foresight|2026-12-30t16_11_18_868853": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T16:11:18.868853"
-  },
-  "foresight|2026-12-30t16_10_04_270563": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T16:10:04.270563"
-  },
-  "market_insight|2026-12-30t16_09_53_670355": {
-    "topic": "market_insight",
-    "gist": "```json {   \"text\": \"<b>+11.52%</b> за 24 години, тоді як BTC показав <b>+1.45%</b>. Це свідчить про те, що рух NEAR є переважно монетним, а не загальноринковим",
-    "ts": "2026-12-30T16:09:53.670355"
   }
 }
