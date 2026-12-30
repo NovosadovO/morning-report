@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2026-12-30t21_31_50_094191": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від NVIDIA Accounts підтверджує створення облікового запису NVIDIA для електронної пошти novosadovoleg@gmail.com. Для завершення процесу н",
+    "ts": "2026-12-30T21:31:50.094191"
+  },
+  "foresight|2026-12-30t21_23_50_151375": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T21:23:50.151375"
+  },
   "selfact|2026-12-30t21_23_40_235021": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що сьогодні, 30 грудня, закінчується термін дії знижки 10% на проживання в Ждіарі. Цю інформацію ",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T19:32:12.377487"
-  },
-  "deadlines|2026-12-30t19_31_52_984173": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-30T19:31:52.984173"
-  },
-  "foresight|2026-12-30t19_31_02_473545": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T19:31:02.473545"
   }
 }
