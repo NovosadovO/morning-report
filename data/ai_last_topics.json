@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-30t14_57_21_831000": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:57:21.831000"
+  },
+  "foresight|2026-12-30t14_56_15_214034": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:56:15.214034"
+  },
+  "foresight|2026-12-30t14_55_08_353154": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:55:08.353154"
+  },
+  "foresight|2026-12-30t14_53_50_958469": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:53:50.958469"
+  },
   "foresight|2026-12-30t14_52_42_784836": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T12:43:35.745673"
-  },
-  "foresight|2026-12-30t12_42_25_909449": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T12:42:25.909449"
-  },
-  "foresight|2026-12-30t12_41_17_942860": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T12:41:17.942860"
-  },
-  "foresight|2026-12-30t12_40_03_240694": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T12:40:03.240694"
-  },
-  "proactive_actions|2026-12-30t12_37_48_666409": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Maroš Sivák про аналізи\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеж",
-    "ts": "2026-12-30T12:37:48.666409"
   }
 }
