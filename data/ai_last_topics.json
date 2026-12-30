@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t17_48_45_398696": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T17:48:45.398696"
+  },
+  "foresight|2026-12-30t17_47_33_415497": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T17:47:33.415497"
+  },
+  "foresight|2026-12-30t17_46_14_983205": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T17:46:14.983205"
+  },
+  "foresight|2026-12-30t17_44_56_306356": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T17:44:56.306356"
+  },
+  "selfact|2026-12-30t17_44_46_950239": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Зверни увагу, сьогодні, 30 грудня, закінчується знижка 10% на про",
+    "ts": "2026-12-30T17:44:46.950239"
+  },
   "bills|2026-12-30t17_44_07_468795": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -273,30 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Твоє тіло сигналізує про потребу у відновленні.  Останній вимір ваги (84.5 кг) було зроблено 29.12. Середнє за 7 днів становить 83.9 кг, а за 14 днів – 84.4 кг,",
     "ts": "2026-12-30T15:17:45.865792"
-  },
-  "action_detect|2026-12-30t15_08_30_833288": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Марош Сівáк надіслав тобі інвестиційний ebook. Твоє т",
-    "ts": "2026-12-30T15:08:30.833288"
-  },
-  "action_detect|2026-12-30t15_08_19_766565": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T15:08:19.766565"
-  },
-  "action_detect|2026-12-30t15_08_08_860164": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-30T15:08:08.860164"
-  },
-  "action_detect|2026-12-30t15_07_57_960141": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary",
-    "ts": "2026-12-30T15:07:57.960141"
-  },
-  "action_detect|2026-12-30t15_07_46_832064": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-30T15:07:46.832064"
   }
 }
