@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-30t09_31_07_778448": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про пробіжки та ",
+    "ts": "2026-12-30T09:31:07.778448"
+  },
+  "foresight|2026-12-30t09_28_12_746869": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T09:28:12.746869"
+  },
+  "foresight|2026-12-30t09_27_05_797177": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T09:27:05.797177"
+  },
   "foresight|2026-12-30t09_25_57_753153": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
@@ -283,20 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Знижка на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_sum",
     "ts": "2026-12-30T08:00:56.971034"
-  },
-  "foresight|2026-12-30t07_58_34_817490": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:58:34.817490"
-  },
-  "selfact|2026-12-30t07_58_25_451962": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні о 09:00. Якщо плануєш поїздку, варто діяти.\"",
-    "ts": "2026-12-30T07:58:25.451962"
-  },
-  "foresight|2026-12-30t07_52_23_240957": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T07:52:23.240957"
   }
 }
