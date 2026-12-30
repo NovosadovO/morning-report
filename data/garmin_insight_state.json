@@ -1,15 +1,15 @@
 {
   "recent": [
-    "hr_avg",
     "steps",
     "stress",
     "body_battery",
     "spo2",
-    "steps"
+    "steps",
+    "hrv"
   ],
   "last": {
-    "field": "steps",
-    "day": "2026-12-29",
-    "z": -1.43
+    "field": "hrv",
+    "day": "2026-12-30",
+    "z": 1.64
   }
 }
