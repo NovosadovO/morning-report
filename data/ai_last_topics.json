@@ -1,4 +1,49 @@
 {
+  "gate_truthfix|2026-12-30t15_17_45_865792": {
+    "topic": "gate/truthfix",
+    "gist": "Твоє тіло сигналізує про потребу у відновленні.  Останній вимір ваги (84.5 кг) було зроблено 29.12. Середнє за 7 днів становить 83.9 кг, а за 14 днів – 84.4 кг,",
+    "ts": "2026-12-30T15:17:45.865792"
+  },
+  "action_detect|2026-12-30t15_08_30_833288": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Марош Сівáк надіслав тобі інвестиційний ebook. Твоє т",
+    "ts": "2026-12-30T15:08:30.833288"
+  },
+  "action_detect|2026-12-30t15_08_19_766565": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-30T15:08:19.766565"
+  },
+  "action_detect|2026-12-30t15_08_08_860164": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-30T15:08:08.860164"
+  },
+  "action_detect|2026-12-30t15_07_57_960141": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summary",
+    "ts": "2026-12-30T15:07:57.960141"
+  },
+  "action_detect|2026-12-30t15_07_46_832064": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-30T15:07:46.832064"
+  },
+  "briefing|2026-12-30t15_07_38_597707": {
+    "topic": "briefing",
+    "gist": "Твоє тіло сигналізує про потребу у відновленні, адже пульс спокою сьогодні о 12:30 становив 45 уд/хв, а середній стрес за той самий час — 16. Попри це, сьогодні",
+    "ts": "2026-12-30T15:07:38.597707"
+  },
+  "gate_truthfix|2026-12-30t15_07_32_577979": {
+    "topic": "gate/truthfix",
+    "gist": "Твоя вага за вчора – 84.5 кг, це на 9.5 кг більше за цільові 75 кг.  *   **Готовність до бігу: зелена.** Остання пробіжка була 25 грудня. *   **Garmin: годинник",
+    "ts": "2026-12-30T15:07:32.577979"
+  },
+  "themes_ai|2026-12-30t15_07_25_752694": {
+    "topic": "themes_ai",
+    "gist": "Марош Сівáк надіслав тобі інвестиційний ebook. Твоє тіло сигналізує про потребу у відновленні.",
+    "ts": "2026-12-30T15:07:25.752694"
+  },
   "gate_truthfix|2026-12-30t15_07_20_528173": {
     "topic": "gate/truthfix",
     "gist": "Марош Сівáк надіслав тобі інвестиційний ebook. Твоє тіло сигналізує про потребу у відновленні.",
@@ -253,50 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T13:08:09.934367"
-  },
-  "healthai|2026-12-30t13_08_00_471709": {
-    "topic": "healthai",
-    "gist": "🔥 HRV 62.0 мс — це значний стрибок до відновлення, вищий за середнє за 7 днів (47.0 мс), що добре корелює з твоїм вихідним днем. Хоча вага 84.5 кг (дані від 29.",
-    "ts": "2026-12-30T13:08:00.471709"
-  },
-  "foresight|2026-12-30t13_05_35_488888": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T13:05:35.488888"
-  },
-  "selfact|2026-12-30t13_05_25_525367": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав вам інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Збережіть його к",
-    "ts": "2026-12-30T13:05:25.525367"
-  },
-  "action_detect|2026-12-30t13_00_31_398338": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"Пробіжка\", \"action_date\": \"2026-12-30\", \"action_time\": \"14:00\", \"action_summary\": \"Зробити 20 хв пробіжку п",
-    "ts": "2026-12-30T13:00:31.398338"
-  },
-  "action_detect|2026-12-30t13_00_20_632617": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить рекомендації щодо хар",
-    "ts": "2026-12-30T13:00:20.632617"
-  },
-  "foresight|2026-12-30t12_59_34_189799": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T12:59:34.189799"
-  },
-  "foresight|2026-12-30t12_54_03_245249": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T12:54:03.245249"
-  },
-  "foresight|2026-12-30t12_52_55_444582": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T12:52:55.444582"
-  },
-  "foresight|2026-12-30t12_51_46_289981": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T12:51:46.289981"
   }
 }
