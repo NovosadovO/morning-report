@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t22_39_58_560325": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T22:39:58.560325"
+  },
+  "foresight|2026-12-30t22_38_51_021653": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T22:38:51.021653"
+  },
+  "foresight|2026-12-30t22_37_42_291475": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Maros\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T22:37:42.291475"
+  },
+  "foresight|2026-12-30t22_36_26_586084": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T22:36:26.586084"
+  },
+  "deadlines|2026-12-30t22_36_15_576491": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-30T22:36:15.576491"
+  },
   "foresight|2026-12-30t22_35_00_692532": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -273,30 +298,5 @@
     "topic": "healthai",
     "gist": "Вага 84.5 кг, зафіксована 29 грудня, все ще на 9.5 кг вища за цільові 75 кг. За останній тиждень показник енергії (body battery) був у середньому 28.9, що нижче",
     "ts": "2026-12-30T20:42:51.440357"
-  },
-  "gate_truthfix|2026-12-30t20_42_49_101029": {
-    "topic": "gate/truthfix",
-    "gist": "Вага 84.5 кг, зафіксована 29 грудня, все ще на 9.5 кг вища за цільові 75 кг. За останній тиждень показник енергії (body battery) був у середньому 28.9, що нижче",
-    "ts": "2026-12-30T20:42:49.101029"
-  },
-  "gate_truthfix|2026-12-30t20_42_34_060438": {
-    "topic": "gate/truthfix",
-    "gist": "HRV 62.0 мс — це значний стрибок відновлення, вищий за середнє за 7 днів (47.0 мс). Body Battery на рівні 49, що нижче за показник 77.  Вечір 30 грудня добігає ",
-    "ts": "2026-12-30T20:42:34.060438"
-  },
-  "people|2026-12-30t20_40_39_387372": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
-    "ts": "2026-12-30T20:40:39.387372"
-  },
-  "foresight|2026-12-30t20_40_25_458159": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T20:40:25.458159"
-  },
-  "foresight|2026-12-30t20_38_57_536672": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T20:38:57.536672"
   }
 }
