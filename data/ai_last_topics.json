@@ -1,4 +1,14 @@
 {
+  "healthai|2026-12-30t08_11_14_711061": {
+    "topic": "healthai",
+    "gist": "🔥 Твоя вага 84.5 кг, зафіксована 29 грудня, все ще на 9.5 кг вище за цільові 75 кг, а тренд ваги падає. Сон триває 6.8 год (за 29.12), а середня за 7 днів – 9.1",
+    "ts": "2026-12-30T08:11:14.711061"
+  },
+  "foresight|2026-12-30t08_04_39_054513": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T08:04:39.054513"
+  },
   "market_insight|2026-12-30t08_04_26_854982": {
     "topic": "market_insight",
     "gist": "```json { \"text\": \"CANTON досягнув нового максимуму за вікно, +7.74% за 24 год, що значно вище за рух BTC (-0.77%). Це свідчить про потенційний монетний рух, а ",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
     "ts": "2026-12-30T06:05:57.760026"
-  },
-  "action_detect|2026-12-30t06_05_46_763838": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T06:05:46.763838"
-  },
-  "foresight|2026-12-30t06_05_06_797592": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:05:06.797592"
   }
 }
