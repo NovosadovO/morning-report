@@ -1,4 +1,44 @@
 {
+  "foresight|2026-12-30t10_55_12_450972": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T10:55:12.450972"
+  },
+  "foresight|2026-12-30t10_49_08_297109": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T10:49:08.297109"
+  },
+  "foresight|2026-12-30t10_48_00_003049": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T10:48:00.003049"
+  },
+  "calendar|2026-12-30t10_47_24_212155": {
+    "topic": "calendar",
+    "gist": "Надійшов лист з результатами аналізів крові від med. HRV 62.0 мс — це вагомий стрибок до відновлення, значно вищий за середнє за 7 днів (47.0 мс).  Вага 84.5 кг",
+    "ts": "2026-12-30T10:47:24.212155"
+  },
+  "gate_truthfix|2026-12-30t10_47_21_972219": {
+    "topic": "gate/truthfix",
+    "gist": "Надійшов лист з результатами аналізів крові від med. HRV 62.0 мс — це вагомий стрибок до відновлення, значно вищий за середнє за 7 днів (47.0 мс).  Вага 84.5 кг",
+    "ts": "2026-12-30T10:47:21.972219"
+  },
+  "gate_truthfix|2026-12-30t10_47_08_117720": {
+    "topic": "gate/truthfix",
+    "gist": "Вага 84.5 кг, зафіксована 29 грудня, перевищує цільові 75 кг на 9.5 кг. HRV 62.0 мс — це значно вище за середнє за 7 днів (47.0 мс), що свідчить про відновлення",
+    "ts": "2026-12-30T10:47:08.117720"
+  },
+  "foresight|2026-12-30t10_46_45_207428": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T10:46:45.207428"
+  },
+  "calendar|2026-12-30t10_46_36_461808": {
+    "topic": "calendar",
+    "gist": "Привіт! Ти сьогодні вже впорався з медом та горіхами 🍯🥜. Як пройшло це невеличке ранкове завдання? Чи вдалося тобі синхронізувати цей час з твоїм інтервальним г",
+    "ts": "2026-12-30T10:46:36.461808"
+  },
   "selfact|2026-12-30t10_46_24_682397": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є невиконане завдання: відповісти на лист від Maroš Sivák. Нагадую, що 20 листопада о 09:00 тобі потрібн",
@@ -258,45 +298,5 @@
     "topic": "healthideas",
     "gist": "HRV 62.0 мс – це вимір, який значно вищий за середнє за 7 днів (47.0 мс) і вказує на хороше відновлення. Його супроводжує повна енергія (body battery 100.0) та ",
     "ts": "2026-12-30T09:18:18.736163"
-  },
-  "email_ai_item|2026-12-30t09_17_19_078650": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це інформаційний лист від Reserved про триваючий розпродаж зі знижками до 50%. Лист містить посилання на категорії товарів для жінок, чоловіків",
-    "ts": "2026-12-30T09:17:19.078650"
-  },
-  "email_ai_item|2026-12-30t09_17_08_193611": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист містить сповіщення про дві вакансії: \\\"Junior Customer Success Manager (US market), Kosice\\\" в компанії NATEK та \\\"Business Development Ma",
-    "ts": "2026-12-30T09:17:08.193611"
-  },
-  "bills|2026-12-30t09_11_10_786358": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-30T09:11:10.786358"
-  },
-  "action_detect|2026-12-30t09_10_36_512103": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T09:10:36.512103"
-  },
-  "action_detect|2026-12-30t09_09_02_534573": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-30T09:09:02.534573"
-  },
-  "action_detect|2026-12-30t09_08_51_638250": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Планування дня\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_summary\": \"Заплану",
-    "ts": "2026-12-30T09:08:51.638250"
-  },
-  "action_detect|2026-12-30t09_08_40_495007": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-30T09:08:40.495007"
-  },
-  "action_detect|2026-12-30t09_08_29_657075": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\"",
-    "ts": "2026-12-30T09:08:29.657075"
   }
 }
