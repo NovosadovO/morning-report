@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-30t20_11_41_739923": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист від Maroš Sivák про аналізи\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеж",
+    "ts": "2026-12-30T20:11:41.739923"
+  },
   "action_detect|2026-12-30t20_03_09_914489": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T17:52:23.262798"
-  },
-  "foresight|2026-12-30t17_51_06_310009": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:51:06.310009"
   }
 }
