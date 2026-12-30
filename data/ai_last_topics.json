@@ -1,4 +1,39 @@
 {
+  "action_detect|2026-12-30t23_36_52_451048": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-30T23:36:52.451048"
+  },
+  "foresight|2026-12-30t23_36_41_391823": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T23:36:41.391823"
+  },
+  "msg_vip_email|2026-12-30t23_36_33_208910": {
+    "topic": "MSG_VIP_EMAIL",
+    "gist": "ZEC демонструє значне зростання на 12.2% за добу, виходячи в ТОП-10 ринку. Це відбувається на тлі стабільного зростання Bitcoin (+3.1%) та Ethereum (+3.1%). Сер",
+    "ts": "2026-12-30T23:36:33.208910"
+  },
+  "gate_truthfix|2026-12-30t23_36_31_036344": {
+    "topic": "gate/truthfix",
+    "gist": "ZEC демонструє значне зростання на 12.2% за добу, виходячи в ТОП-10 ринку. Це відбувається на тлі стабільного зростання Bitcoin (+3.1%) та Ethereum (+3.1%).  Се",
+    "ts": "2026-12-30T23:36:31.036344"
+  },
+  "gate_truthfix|2026-12-30t23_36_14_428119": {
+    "topic": "gate/truthfix",
+    "gist": "📈 **ZEC знову виділяється, демонструючи +11.1% за добу.** Це значне зростання, яке випереджає динаміку BTC (+3.1%) та ETH (+3.1%) за той самий період.  Загальни",
+    "ts": "2026-12-30T23:36:14.428119"
+  },
+  "foresight|2026-12-30t23_35_18_534004": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T23:35:18.534004"
+  },
+  "foresight|2026-12-30t23_34_00_109846": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T23:34:00.109846"
+  },
   "foresight|2026-12-30t23_32_50_151863": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T21:14:31.319158"
-  },
-  "foresight|2026-12-30t21_07_57_277888": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T21:07:57.277888"
-  },
-  "selfact|2026-12-30t21_07_47_658835": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав інвестиційний ebook та мануал для іноземців від Maroš Sivák. Це може бути цікаво для Олега, враховую",
-    "ts": "2026-12-30T21:07:47.658835"
-  },
-  "action_detect|2026-12-30t21_06_42_416739": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-30T21:06:42.416739"
-  },
-  "action_detect|2026-12-30t21_06_31_329721": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T21:06:31.329721"
-  },
-  "action_detect|2026-12-30t21_06_20_461197": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T21:06:20.461197"
-  },
-  "action_detect|2026-12-30t21_06_09_462969": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-30T21:06:09.462969"
-  },
-  "briefing|2026-12-30t21_05_59_356399": {
-    "topic": "briefing",
-    "gist": "Вага Олега станом на 29 грудня становить 84.5 кг. Це на 9.5 кг більше за цільовий показник у 75 кг.",
-    "ts": "2026-12-30T21:05:59.356399"
   }
 }
