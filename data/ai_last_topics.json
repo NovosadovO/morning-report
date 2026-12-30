@@ -1,4 +1,19 @@
 {
+  "email_ai_item|2026-12-30t17_18_06_932228": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn про вакансію Landside Operations Specialist в A.P. Moller - Maersk у Празі, а також про вакансію Specialista aplikační podpor",
+    "ts": "2026-12-30T17:18:06.932228"
+  },
+  "foresight|2026-12-30t17_11_42_382976": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T17:11:42.382976"
+  },
+  "selfact|2026-12-30t17_11_32_703945": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав вам інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Він тако",
+    "ts": "2026-12-30T17:11:32.703945"
+  },
   "proactive_actions|2026-12-30t17_09_47_866189": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"18:00\",     \"message\": \"Олеже, лист ",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з інвестиційним ebook та мануалом для іноземців українською та словацькою мовами.",
     "ts": "2026-12-30T15:03:05.213801"
-  },
-  "foresight|2026-12-30t14_57_21_831000": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:57:21.831000"
-  },
-  "foresight|2026-12-30t14_56_15_214034": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:56:15.214034"
-  },
-  "foresight|2026-12-30t14_55_08_353154": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:55:08.353154"
   }
 }
