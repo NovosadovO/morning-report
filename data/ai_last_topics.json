@@ -1,4 +1,24 @@
 {
+  "foresight|2026-12-30t06_42_09_375844": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:42:09.375844"
+  },
+  "foresight|2026-12-30t06_36_54_349499": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:36:54.349499"
+  },
+  "foresight|2026-12-30t06_35_45_190914": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T06:35:45.190914"
+  },
+  "foresight|2026-12-30t06_34_29_964622": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T06:34:29.964622"
+  },
   "selfact|2026-12-30t06_34_20_535657": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, закінчується знижка 10% на проживання в ",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-29T21:47:28.173034"
-  },
-  "foresight|2026-12-29t21_47_17_107565": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T21:47:17.107565"
-  },
-  "foresight|2026-12-29t21_46_07_380993": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T21:46:07.380993"
-  },
-  "foresight|2026-12-29t21_45_56_278745": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
-    "ts": "2026-12-29T21:45:56.278745"
-  },
-  "foresight|2026-12-29t21_44_39_346006": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-29T21:44:39.346006"
   }
 }
