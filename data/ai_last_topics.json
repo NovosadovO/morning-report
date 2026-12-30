@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-30t13_36_04_316166": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-30T13:36:04.316166"
+  },
+  "deadlines|2026-12-30t13_30_52_432384": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-30T13:30:52.432384"
+  },
   "foresight|2026-12-30t13_26_56_570777": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зафіксовано термін дії знижки 10% на проживання в Ждіарі. Ця знижка діє сьогодні, 30 грудня.\",     \"why\": \"Терм",
     "ts": "2026-12-30T11:38:58.868394"
-  },
-  "action_detect|2026-12-30t11_36_59_566356": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано ринок криптовалют, зокрема Zcash (ZEC)",
-    "ts": "2026-12-30T11:36:59.566356"
-  },
-  "msg_vip_email_truthfix|2026-12-30t11_36_49_167469": {
-    "topic": "MSG_VIP_EMAIL/truthfix",
-    "gist": "🤝 **Сьогоднішній ранок на Minebea Mitsumi вже позаду, але на порядку денному — незмінна ме** Ринкова волатильність вимагає уваги, особливо на тлі вашої цілі фін",
-    "ts": "2026-12-30T11:36:49.167469"
   }
 }
