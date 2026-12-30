@@ -1,4 +1,24 @@
 {
+  "proactive_actions|2026-12-30t14_07_33_566765": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, від medica",
+    "ts": "2026-12-30T14:07:33.566765"
+  },
+  "foresight|2026-12-30t14_02_50_969902": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T14:02:50.969902"
+  },
+  "foresight|2026-12-30t14_01_38_056835": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T14:01:38.056835"
+  },
+  "foresight|2026-12-30t14_00_29_105601": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T14:00:29.105601"
+  },
   "foresight|2026-12-30t13_59_09_116998": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T12:00:21.412511"
-  },
-  "foresight|2026-12-30t11_58_49_959759": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T11:58:49.959759"
-  },
-  "selfact|2026-12-30t11_58_40_218186": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
-    "ts": "2026-12-30T11:58:40.218186"
-  },
-  "foresight|2026-12-30t11_49_58_702843": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T11:49:58.702843"
-  },
-  "foresight|2026-12-30t11_48_50_290893": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T11:48:50.290893"
   }
 }
