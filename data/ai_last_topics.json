@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-30t09_07_07_949590": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, що сьогодні, 30 грудня, о 17:00 у тебе заплановане тренування за планом Garmin Coach.\",     \"why\": \"Кален",
+    "ts": "2026-12-30T09:07:07.949590"
+  },
+  "action_detect|2026-12-30t09_01_12_020483": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це навчальний матеріал про ліквідність активі",
+    "ts": "2026-12-30T09:01:12.020483"
+  },
   "action_detect|2026-12-30t09_01_00_751564": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-30T06:51:38.780828"
-  },
-  "foresight|2026-12-30t06_50_17_224947": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T06:50:17.224947"
-  },
-  "selfact|2026-12-30t06_50_07_967554": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, о 09:00 закінчується знижка 10% на проживання в Ждіарі. Якщо плануєш поїздку, ",
-    "ts": "2026-12-30T06:50:07.967554"
   }
 }
