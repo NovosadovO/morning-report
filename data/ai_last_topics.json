@@ -1,4 +1,19 @@
 {
+  "email_ai_item|2026-12-30t23_15_49_259631": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn сповіщає про нову вакансію \\\"Cans Deco & BE Team Leader\\\" у компанії Crown Holdings, Inc. в Кечне. Одержувач отримав це повід",
+    "ts": "2026-12-30T23:15:49.259631"
+  },
+  "proactive_actions|2026-12-30t23_11_58_038117": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, лис",
+    "ts": "2026-12-30T23:11:58.038117"
+  },
+  "foresight|2026-12-30t23_09_49_993860": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T23:09:49.993860"
+  },
   "selfact|2026-12-30t23_09_40_513399": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація від Maroš Sivák\",     \"text\": \"Maroš Sivák надіслав інвестиційний ebook та мануал для інозе",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T20:51:40.609255"
-  },
-  "foresight|2026-12-30t20_50_32_877762": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T20:50:32.877762"
-  },
-  "foresight|2026-12-30t20_49_16_499876": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T20:49:16.499876"
-  },
-  "selfact|2026-12-30t20_49_06_936855": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав листа від Maroš Sivák з темою \\\"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\\\" та контакт",
-    "ts": "2026-12-30T20:49:06.936855"
   }
 }
