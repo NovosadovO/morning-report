@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T10:30:21.047053+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Розглянути пропозиції від Reserved",
-      "extra": {
-        "kind": "note",
-        "date": "2026-10-15"
-      }
-    },
-    {
       "ts": "2026-10-15T12:00:21.335125+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14614,6 +14604,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2026-12-30T10:10:04.883263+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
