@@ -1,4 +1,24 @@
 {
+  "people|2026-12-30t12_31_32_242385": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
+    "ts": "2026-12-30T12:31:32.242385"
+  },
+  "foresight|2026-12-30t12_25_00_891135": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T12:25:00.891135"
+  },
+  "foresight|2026-12-30t12_23_52_754120": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T12:23:52.754120"
+  },
+  "foresight|2026-12-30t12_22_37_657914": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T12:22:37.657914"
+  },
   "foresight|2026-12-30t12_21_26_862299": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"maros\", \"country\": \"slovakia\"} ```",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T10:21:50.647638"
-  },
-  "foresight|2026-12-30t10_20_43_640894": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T10:20:43.640894"
-  },
-  "foresight|2026-12-30t10_19_36_031849": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T10:19:36.031849"
-  },
-  "foresight|2026-12-30t10_18_19_998485": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T10:18:19.998485"
-  },
-  "healthideas|2026-12-30t10_18_09_848933": {
-    "topic": "healthideas",
-    "gist": "HRV 62.0 мс — це вагомий стрибок до відновлення, значно вищий за середнє за 7 днів (47.0 мс), що корелює з повною енергією (body battery 100.0) та тривалим сном",
-    "ts": "2026-12-30T10:18:09.848933"
   }
 }
