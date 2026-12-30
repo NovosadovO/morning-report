@@ -1,4 +1,29 @@
 {
+  "foresight|2026-12-30t05_01_32_792164": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T05:01:32.792164"
+  },
+  "foresight|2026-12-30t05_00_25_689683": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T05:00:25.689683"
+  },
+  "foresight|2026-12-30t04_59_07_114172": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
+    "ts": "2026-12-30T04:59:07.114172"
+  },
+  "foresight|2026-12-30t04_57_51_990263": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T04:57:51.990263"
+  },
+  "selfact|2026-12-30t04_57_42_638009": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Завтра, 30 грудня, у тебе поїздка до Мароша в Прешів. Не забудь взяти з собою необхідні документи та речі.\",   ",
+    "ts": "2026-12-30T04:57:42.638009"
+  },
   "bills|2026-12-30t04_56_39_912037": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
@@ -273,30 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація щодо страховки\",     \"text\": \"Нагадую, що 4 листопада потрібно перевірити стан страховки на",
     "ts": "2026-12-29T21:29:40.971106"
-  },
-  "foresight|2026-12-29t21_24_22_929618": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T21:24:22.929618"
-  },
-  "foresight|2026-12-29t21_24_11_889769": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Nowy Targ\", \"country\": \"Poland\"}",
-    "ts": "2026-12-29T21:24:11.889769"
-  },
-  "hcoach|2026-12-29t21_23_58_325712": {
-    "topic": "hcoach",
-    "gist": "Твої показники за сьогодні, 29.12, відкривають одну цікаву тенденцію: попри зменшення стресу та покращення показника HRV, твоя енергія (Body Battery) падає. Це ",
-    "ts": "2026-12-29T21:23:58.325712"
-  },
-  "action_detect|2026-12-29t21_23_48_409719": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Знижка на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_sum",
-    "ts": "2026-12-29T21:23:48.409719"
-  },
-  "action_detect|2026-12-29t21_23_37_119235": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-29T21:23:37.119235"
   }
 }
