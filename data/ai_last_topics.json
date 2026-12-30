@@ -1,4 +1,39 @@
 {
+  "foresight|2026-12-30t09_25_57_753153": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T09:25:57.753153"
+  },
+  "foresight|2026-12-30t09_24_50_976110": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T09:24:50.976110"
+  },
+  "foresight|2026-12-30t09_23_32_181731": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T09:23:32.181731"
+  },
+  "selfact|2026-12-30t09_23_22_611889": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 30 грудня, до 17:00 діє знижка 10% на проживання в Ждіарі. Якщо плануєш поїздку, це останній шанс ско",
+    "ts": "2026-12-30T09:23:22.611889"
+  },
+  "action_detect|2026-12-30t09_21_50_888154": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Знижка на проживання в Ждіарі\",   \"action_date\": \"2026-12-30\",   \"action_time\": \"10:00\",   \"action_sum",
+    "ts": "2026-12-30T09:21:50.888154"
+  },
+  "action_detect|2026-12-30t09_21_39_939028": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить останні 10 листів, інформацію",
+    "ts": "2026-12-30T09:21:39.939028"
+  },
+  "action_detect|2026-12-30t09_21_22_414771": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-30T09:21:22.414771"
+  },
   "action_detect|2026-12-30t09_21_11_412062": {
     "topic": "action_detect",
     "gist": "{ \"action_type\": \"calendar\", \"action_title\": \"Термін дії знижки 10% на проживання в Ждіарі\", \"action_date\": \"2026-12-30\", \"action_time\": \"10:00\", \"action_summar",
@@ -263,40 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-30T07:52:23.240957"
-  },
-  "foresight|2026-12-30t07_51_15_205965": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:51:15.205965"
-  },
-  "foresight|2026-12-30t07_50_06_220725": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:50:06.220725"
-  },
-  "calendar|2026-12-30t07_49_29_737742": {
-    "topic": "calendar",
-    "gist": "Привіт! Як справи з поїздкою до Мароша — Прешів? Це чудова можливість для нагадування про твою ціль фінансової незалежності, адже ти можеш перевірити, як знижка",
-    "ts": "2026-12-30T07:49:29.737742"
-  },
-  "foresight|2026-12-30t07_48_48_812955": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:48:48.812955"
-  },
-  "foresight|2026-12-30t07_47_39_200511": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:47:39.200511"
-  },
-  "foresight|2026-12-30t07_46_30_676191": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:46:30.676191"
-  },
-  "foresight|2026-12-30t07_45_22_977888": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T07:45:22.977888"
   }
 }
