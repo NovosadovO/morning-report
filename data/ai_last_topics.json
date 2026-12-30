@@ -1,4 +1,54 @@
 {
+  "selfact|2026-12-30t16_02_14_478907": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Термін дії знижки\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, до кінця дня діє знижка 10% на проживання в ",
+    "ts": "2026-12-30T16:02:14.478907"
+  },
+  "foresight|2026-12-30t15_56_40_332963": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T15:56:40.332963"
+  },
+  "foresight|2026-12-30t15_55_31_154531": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T15:55:31.154531"
+  },
+  "foresight|2026-12-30t15_54_23_256134": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T15:54:23.256134"
+  },
+  "email_ai_item|2026-12-30t15_53_19_338753": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn запрошує до обговорення в професійній групі \\\"Information Technology (IT) Professionals\\\". Група охоплює широкий спектр тем, ",
+    "ts": "2026-12-30T15:53:19.338753"
+  },
+  "foresight|2026-12-30t15_53_07_822025": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T15:53:07.822025"
+  },
+  "email_ai_item|2026-12-30t15_52_57_199587": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це ранковий дайджест ринків від Morning Report за 30 грудня 2026 року. Лист містить інформацію про індекси S&P 500, NASDAQ 100, Dow Jones та VI",
+    "ts": "2026-12-30T15:52:57.199587"
+  },
+  "foresight|2026-12-30t15_51_51_641029": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T15:51:51.641029"
+  },
+  "foresight|2026-12-30t15_50_44_622004": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T15:50:44.622004"
+  },
+  "foresight|2026-12-30t15_49_37_773212": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T15:49:37.773212"
+  },
   "foresight|2026-12-30t15_48_28_036933": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -248,75 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T14:08:51.249273"
-  },
-  "selfact|2026-12-30t14_08_41_888357": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також в",
-    "ts": "2026-12-30T14:08:41.888357"
-  },
-  "proactive_actions|2026-12-30t14_07_33_566765": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"\",     \"message\": \"Олеже, від medica",
-    "ts": "2026-12-30T14:07:33.566765"
-  },
-  "foresight|2026-12-30t14_02_50_969902": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T14:02:50.969902"
-  },
-  "foresight|2026-12-30t14_01_38_056835": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T14:01:38.056835"
-  },
-  "foresight|2026-12-30t14_00_29_105601": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:00:29.105601"
-  },
-  "foresight|2026-12-30t13_59_09_116998": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T13:59:09.116998"
-  },
-  "foresight|2026-12-30t13_52_58_357677": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T13:52:58.357677"
-  },
-  "selfact|2026-12-30t13_52_45_312540": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Поїздка до Мароша\",     \"text\": \"Сьогодні, 30 грудня, ти планував поїздку до Мароша в Прешов. Час вже близько, перевір",
-    "ts": "2026-12-30T13:52:45.312540"
-  },
-  "foresight|2026-12-30t13_37_09_525022": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T13:37:09.525022"
-  },
-  "selfact|2026-12-30t13_36_59_620661": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також він до",
-    "ts": "2026-12-30T13:36:59.620661"
-  },
-  "email_ai_item|2026-12-30t15_52_57_199587": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Це ранковий дайджест ринків від Morning Report за 30 грудня 2026 року. Лист містить інформацію про індекси S&P 500, NASDAQ 100, Dow Jones та VI",
-    "ts": "2026-12-30T15:52:57.199587"
-  },
-  "foresight|2026-12-30t15_51_51_641029": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T15:51:51.641029"
-  },
-  "foresight|2026-12-30t15_50_44_622004": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T15:50:44.622004"
-  },
-  "foresight|2026-12-30t15_49_37_773212": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T15:49:37.773212"
   }
 }
