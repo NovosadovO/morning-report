@@ -1,4 +1,34 @@
 {
+  "action_detect|2026-12-30t12_05_11_878216": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-30T12:05:11.878216"
+  },
+  "foresight|2026-12-30t12_02_38_556045": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:02:38.556045"
+  },
+  "foresight|2026-12-30t12_01_30_667855": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T12:01:30.667855"
+  },
+  "action_detect|2026-12-30t12_00_41_456597": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз прогресу до цілі 75 кг, поточна вага 8",
+    "ts": "2026-12-30T12:00:41.456597"
+  },
+  "foresight|2026-12-30t12_00_21_412511": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T12:00:21.412511"
+  },
+  "foresight|2026-12-30t11_58_49_959759": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T11:58:49.959759"
+  },
   "selfact|2026-12-30t11_58_40_218186": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
@@ -268,35 +298,5 @@
     "topic": "garmin_insight",
     "gist": "```json {   \"text\": \"HRV 62.0 мс — це значне покращення, на <b>17.29 мс</b> вище вашої норми за 14 днів (44.71 ±10.55). Це свідчить про відмінне відновлення, що",
     "ts": "2026-12-30T10:04:36.202153"
-  },
-  "foresight|2026-12-30t09_57_24_310792": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T09:57:24.310792"
-  },
-  "foresight|2026-12-30t09_56_15_967977": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T09:56:15.967977"
-  },
-  "foresight|2026-12-30t09_54_59_157360": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T09:54:59.157360"
-  },
-  "selfact|2026-12-30t09_54_47_056442": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про знижку\",     \"text\": \"Сьогодні, 30 грудня, закінчується знижка 10% на проживання в Ждіа",
-    "ts": "2026-12-30T09:54:47.056442"
-  },
-  "foresight|2026-12-30t09_49_04_931306": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T09:49:04.931306"
-  },
-  "foresight|2026-12-30t09_47_48_764732": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T09:47:48.764732"
   }
 }
