@@ -1,4 +1,19 @@
 {
+  "action_detect|2026-12-30t20_03_09_914489": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-30T20:03:09.914489"
+  },
+  "bills|2026-12-30t19_56_54_715915": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-30T19:56:54.715915"
+  },
+  "foresight|2026-12-30t19_56_43_525350": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T19:56:43.525350"
+  },
   "selfact|2026-12-30t19_56_34_772250": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Зверни увагу, термін дії знижки 10% на проживання в Ждіарі закінчується сьогодні.\",     \"why\": \"КАЛЕНДАР НА 7 ДНІВ: 30.",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T17:51:06.310009"
-  },
-  "foresight|2026-12-30t17_49_55_442077": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:49:55.442077"
-  },
-  "foresight|2026-12-30t17_48_45_398696": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:48:45.398696"
-  },
-  "foresight|2026-12-30t17_47_33_415497": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:47:33.415497"
   }
 }
