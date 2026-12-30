@@ -1,4 +1,34 @@
 {
+  "foresight|2026-12-30t19_41_27_362890": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T19:41:27.362890"
+  },
+  "foresight|2026-12-30t19_40_17_609155": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T19:40:17.609155"
+  },
+  "foresight|2026-12-30t19_38_57_840760": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T19:38:57.840760"
+  },
+  "selfact|2026-12-30t19_38_47_956593": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. Можливо, це ст",
+    "ts": "2026-12-30T19:38:47.956593"
+  },
+  "action_detect|2026-12-30t19_37_10_078998": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют та особистих показників здор",
+    "ts": "2026-12-30T19:37:10.078998"
+  },
+  "msg_vip_email|2026-12-30t19_36_57_720950": {
+    "topic": "MSG_VIP_EMAIL",
+    "gist": "📈 **ZEC знову виділяється, демонструючи +11.1% за добу, але загальний ринок залишається неоднозначним.** Спостерігається цікава динаміка на крипторинку. Bitcoin",
+    "ts": "2026-12-30T19:36:57.720950"
+  },
   "gate_truthfix|2026-12-30t19_36_43_390731": {
     "topic": "gate/truthfix",
     "gist": "ZEC демонструє значне зростання, випереджаючи ринок. За добу показник склав +12.3%, а за тиждень — +35.3%. Це значно вище за показники BTC (+1.2% за добу, +3.6%",
@@ -268,35 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про знижку\",     \"text\": \"Зверни увагу, сьогодні, 30 грудня, закінчується знижка 10% на про",
     "ts": "2026-12-30T17:44:46.950239"
-  },
-  "bills|2026-12-30t17_44_07_468795": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-30T17:44:07.468795"
-  },
-  "action_detect|2026-12-30t17_35_00_015073": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Аналіз динаміки криптовалют ZEC та",
-    "ts": "2026-12-30T17:35:00.015073"
-  },
-  "msg_vip_email|2026-12-30t17_34_44_399243": {
-    "topic": "MSG_VIP_EMAIL",
-    "gist": "🤝 **ZEC сьогодні справді здивував, підскочивши на +11.4% за добу, що набагато випереджає ринок, тоді як HYPE втратив -4.0%.** Ці коливання на крипторинку — чудо",
-    "ts": "2026-12-30T17:34:44.399243"
-  },
-  "foresight|2026-12-30t17_29_47_856704": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T17:29:47.856704"
-  },
-  "foresight|2026-12-30t17_28_37_195796": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:28:37.195796"
-  },
-  "foresight|2026-12-30t17_27_19_522940": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T17:27:19.522940"
   }
 }
