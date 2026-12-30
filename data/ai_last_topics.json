@@ -1,4 +1,19 @@
 {
+  "mailcal_extract|2026-12-30t20_24_04_648060": {
+    "topic": "mailcal_extract",
+    "gist": "[]",
+    "ts": "2026-12-30T20:24:04.648060"
+  },
+  "email_ai_item|2026-12-30t20_19_20_337996": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від QRCodeChimp з подякою за співпрацю у 2026 році та запрошенням ознайомитись з досягненнями та планами на 2027 рік. Лист адресований Оле",
+    "ts": "2026-12-30T20:19:20.337996"
+  },
+  "foresight|2026-12-30t20_17_18_878465": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T20:17:18.878465"
+  },
   "selfact|2026-12-30t20_17_04_157891": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нагадування про знижку\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, закінчується термін дії знижки 10% на п",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T18:04:15.799526"
-  },
-  "selfact|2026-12-30t18_04_06_009657": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу на знижку 10% на проживання в Ждіарі. Термін дії — сьогодні.\",     \"why\": \"Термін дії знижки 10% н",
-    "ts": "2026-12-30T18:04:06.009657"
-  },
-  "action_detect|2026-12-30t18_00_59_695109": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Нагадування про вечерю для тих, хто практикує інтерва",
-    "ts": "2026-12-30T18:00:59.695109"
-  },
-  "action_detect|2026-12-30t18_00_48_636613": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Цей текст містить інформацію про к",
-    "ts": "2026-12-30T18:00:48.636613"
   }
 }
