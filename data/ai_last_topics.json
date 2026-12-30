@@ -1,4 +1,14 @@
 {
+  "proactive_actions|2026-12-30t17_09_47_866189": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити результати аналізів\",     \"date\": \"2026-12-30\",     \"time\": \"18:00\",     \"message\": \"Олеже, лист ",
+    "ts": "2026-12-30T17:09:47.866189"
+  },
+  "healthai|2026-12-30t17_06_50_942673": {
+    "topic": "healthai",
+    "gist": "✨ HRV 62.0 мс — це вагомий стрибок відновлення, значно вищий за середнє за 7 днів (47.0 мс), що свідчить про його позитивну динаміку. Хоча вага 84.5 кг (за дани",
+    "ts": "2026-12-30T17:06:50.942673"
+  },
   "foresight|2026-12-30t17_04_43_658395": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T14:55:08.353154"
-  },
-  "foresight|2026-12-30t14_53_50_958469": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:53:50.958469"
-  },
-  "foresight|2026-12-30t14_52_42_784836": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:52:42.784836"
   }
 }
