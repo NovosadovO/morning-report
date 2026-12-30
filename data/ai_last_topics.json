@@ -1,4 +1,9 @@
 {
+  "foresight|2026-12-30t18_27_40_443249": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Maros\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T18:27:40.443249"
+  },
   "foresight|2026-12-30t18_20_44_467977": {
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T15:56:40.332963"
-  },
-  "foresight|2026-12-30t15_55_31_154531": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T15:55:31.154531"
   }
 }
