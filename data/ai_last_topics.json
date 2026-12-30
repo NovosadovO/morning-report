@@ -1,4 +1,19 @@
 {
+  "selfact|2026-12-30t06_50_07_967554": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Нагадую, що сьогодні, 30 грудня, о 09:00 закінчується знижка 10% на проживання в Ждіарі. Якщо плануєш поїздку, ",
+    "ts": "2026-12-30T06:50:07.967554"
+  },
+  "foresight|2026-12-30t06_44_30_515474": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
+    "ts": "2026-12-30T06:44:30.515474"
+  },
+  "foresight|2026-12-30t06_43_24_240567": {
+    "topic": "foresight",
+    "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
+    "ts": "2026-12-30T06:43:24.240567"
+  },
   "foresight|2026-12-30t06_42_09_375844": {
     "topic": "foresight",
     "gist": "```json {\"city\": \"Presov\", \"country\": \"Slovakia\"} ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Nowy Targ\", \"country\": \"Poland\"} ```",
     "ts": "2026-12-29T21:49:55.793117"
-  },
-  "foresight|2026-12-29t21_48_46_711861": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T21:48:46.711861"
-  },
-  "foresight|2026-12-29t21_48_35_671910": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"nowy targ\", \"country\": \"poland\"} ```",
-    "ts": "2026-12-29T21:48:35.671910"
-  },
-  "foresight|2026-12-29t21_47_28_173034": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-29T21:47:28.173034"
   }
 }
