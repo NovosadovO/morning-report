@@ -1,4 +1,14 @@
 {
+  "foresight|2026-12-30t16_43_46_296731": {
+    "topic": "foresight",
+    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
+    "ts": "2026-12-30T16:43:46.296731"
+  },
+  "action_detect|2026-12-30t16_39_41_467542": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Пробіжка за планом Garmin Coach\", \"action_date\": \"2026-12-30\", \"action_time\": \"18:00\", \"action_summary\": \"Виконати ",
+    "ts": "2026-12-30T16:39:41.467542"
+  },
   "msg_event_soon|2026-12-30t16_39_17_564877": {
     "topic": "MSG_EVENT_SOON",
     "gist": "⏰ **18:00** — час для твоєї пробіжки за планом Garmin Coach. **Що взяти:** *   **Спортивний одяг та взуття:** Звісно, це базово, але переконайся, що все зручне ",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
     "ts": "2026-12-30T14:42:07.737542"
-  },
-  "foresight|2026-12-30t14_41_01_182127": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T14:41:01.182127"
-  },
-  "hcoach|2026-12-30t14_40_50_809562": {
-    "topic": "hcoach",
-    "gist": "Марош Сівáк надіслав тобі інвестиційний ebook.  Нагадування: Перевірити результати аналізів 2026-12-31.",
-    "ts": "2026-12-30T14:40:50.809562"
   }
 }
