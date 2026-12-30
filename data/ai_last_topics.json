@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-30t15_43_35_606638": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-30T15:43:35.606638"
+  },
+  "proactive_actions|2026-12-30t15_39_17_167864": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Відповісти на лист від Maroš Sivák про інвестиційний ebook\",     \"date\": \"2026-12-30\",     \"time\": \"18:00\", ",
+    "ts": "2026-12-30T15:39:17.167864"
+  },
   "action_detect|2026-12-30t15_38_53_992585": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T13:26:56.570777"
-  },
-  "foresight|2026-12-30t13_20_48_131070": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T13:20:48.131070"
-  },
-  "selfact|2026-12-30t13_20_39_425956": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 30 грудня, ти планував поїздку до Мароша в Прешов. Час вирушати.\",     \"why\": \"Запланована подія 'Пої",
-    "ts": "2026-12-30T13:20:39.425956"
   }
 }
