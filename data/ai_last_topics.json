@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-31t20_24_45_719165": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-31T20:24:45.719165"
+  },
+  "selfact|2026-12-31t20_20_50_465417": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важлива інформація про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до зак",
+    "ts": "2026-12-31T20:20:50.465417"
+  },
   "proactive_actions|2026-12-31t20_17_02_560348": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, від",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Оплатити прострочені рахунки\",   \"action_date\": \"null\",   \"action_time\": \"null\",   \"action_summary\": \"",
     "ts": "2026-12-31T15:22:03.042747"
-  },
-  "action_detect|2026-12-31t15_21_52_080109": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
-    "ts": "2026-12-31T15:21:52.080109"
-  },
-  "action_detect|2026-12-31t15_21_40_987692": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз даних про здоров'я, біговий трекер та астролог",
-    "ts": "2026-12-31T15:21:40.987692"
   }
 }
