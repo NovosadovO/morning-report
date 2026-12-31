@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t04_20_06_204179": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Добрий ранок, Олеже! Сьогодні 31 грудня, останній день року. Не забудь про легкий біг о 10:30.\",     \"why\": \"Сь",
+    "ts": "2026-12-31T04:20:06.204179"
+  },
   "bills|2026-12-31t04_09_38_393778": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T22:49:33.092670"
-  },
-  "foresight|2026-12-30t22_48_26_343849": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T22:48:26.343849"
   }
 }
