@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t02_29_52_460412": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Варто було б переглянути їх.\",     \"mail_uid\": \"",
+    "ts": "2026-12-31T02:29:52.460412"
+  },
   "proactive_actions|2026-12-31t02_14_59_637301": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-31\",     \"time\": \"09:00\",     \"message\": \"Олеже",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T22:31:37.729745"
-  },
-  "foresight|2026-12-30t22_30_21_284632": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T22:30:21.284632"
   }
 }
