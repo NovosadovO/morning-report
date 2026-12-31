@@ -1,4 +1,27 @@
 {
-  "items": {},
+  "items": {
+    "evdone:done_lpjn3fr1feemhc9rpoipoj6984_2026-12-31": {
+      "text": "📅 <b>Легкий біг</b>\nПланувалась до 12:10 — виконано?",
+      "kb": [
+        [
+          {
+            "text": "✅ Виконано",
+            "callback_data": "evdone_yes_done_lpjn3fr1feemhc9rpoipoj6984_2026-12-31"
+          },
+          {
+            "text": "❌ Не виконано",
+            "callback_data": "evdone_no_done_lpjn3fr1feemhc9rpoipoj6984_2026-12-31"
+          },
+          {
+            "text": "⏭ Перенести",
+            "callback_data": "evdone_skip_done_lpjn3fr1feemhc9rpoipoj6984_2026-12-31"
+          }
+        ]
+      ],
+      "t0": 1798719229,
+      "last": 1798719229,
+      "n": 0
+    }
+  },
   "last_any": 1798700452
 }
