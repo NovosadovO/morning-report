@@ -1,4 +1,24 @@
 {
+  "bills|2026-12-31t12_12_06_817735": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
+    "ts": "2026-12-31T12:12:06.817735"
+  },
+  "selfact|2026-12-31t12_07_41_273089": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"",
+    "ts": "2026-12-31T12:07:41.273089"
+  },
+  "action_detect|2026-12-31t12_04_48_141033": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-31T12:04:48.141033"
+  },
+  "action_detect|2026-12-31t12_04_37_340491": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-31T12:04:37.340491"
+  },
   "action_detect|2026-12-31t12_04_26_407652": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег має запланований легкий біг сьогодні о 10:30.\",     \"mail_uid\": null   },   {     \"type\": \"notify\",     \"tex",
     "ts": "2026-12-31T07:24:33.299272"
-  },
-  "healthai|2026-12-31t07_11_02_875570": {
-    "topic": "healthai",
-    "gist": "HRV 62.0 мс — це показник відновлення, значно вищий за середнє за 7 днів (45.3 мс). Твоя вага становить 83.8 кг, що на 8.8 кг більше за ціль 75 кг.",
-    "ts": "2026-12-31T07:11:02.875570"
-  },
-  "gate_truthfix|2026-12-31t07_11_00_515402": {
-    "topic": "gate/truthfix",
-    "gist": "HRV 62.0 мс — це показник відновлення, значно вищий за середнє за 7 днів (45.3 мс). Твоя вага становить 83.8 кг, що на 8.8 кг більше за ціль 75 кг.",
-    "ts": "2026-12-31T07:11:00.515402"
-  },
-  "selfact|2026-12-31t07_08_29_039371": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, не забудь про легкий біг сьогодні о 10:30.\",     \"date\": \"2026-12-31\",     ",
-    "ts": "2026-12-31T07:08:29.039371"
-  },
-  "proactive_ai|2026-12-31t07_03_23_861719": {
-    "topic": "proactive_ai",
-    "gist": "Привіт, Олеже! Як справи ранком? Бачу, що сьогодні у тебе вихідний, тож є час для себе. Є щось цікаве в планах на сьогодні, чи будеш відпочивати?",
-    "ts": "2026-12-31T07:03:23.861719"
   }
 }
