@@ -1,4 +1,19 @@
 {
+  "email_ai_item|2026-12-31t19_57_01_685741": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про вакансії, зокрема Junior Process Analyst (f/m/d) в Deutsche Börse Group та Operations Executive в Ayve",
+    "ts": "2026-12-31T19:57:01.685741"
+  },
+  "selfact|2026-12-31t19_49_04_319484": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та словацько",
+    "ts": "2026-12-31T19:49:04.319484"
+  },
+  "deadlines|2026-12-31t19_34_39_936980": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-31T19:34:39.936980"
+  },
   "selfact|2026-12-31t19_33_42_250991": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! З Новим роком! Бажаю чудового святкування та щасливого 2027 року!\",     \"mail_uid\": \"86685\"   },",
@@ -283,30 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, сьогодні 31 грудня. Нагадую про легкий біг о 10:30. Це вже відбулося, але варто пам'ятати про цей пункт ",
     "ts": "2026-12-31T15:15:30.612479"
-  },
-  "action_detect|2026-12-31t15_04_29_887096": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-31T15:04:29.887096"
-  },
-  "action_detect|2026-12-31t15_04_18_719011": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-31T15:04:18.719011"
-  },
-  "action_detect|2026-12-31t15_04_07_882317": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз даних про здоров'я, біг та астрологічні транзи",
-    "ts": "2026-12-31T15:04:07.882317"
-  },
-  "selfact|2026-12-31t19_49_04_319484": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та словацько",
-    "ts": "2026-12-31T19:49:04.319484"
-  },
-  "deadlines|2026-12-31t19_34_39_936980": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-31T19:34:39.936980"
   }
 }
