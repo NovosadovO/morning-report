@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t06_20_19_347805": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 31 грудня, о 10:30 у тебе запланований легкий біг. Не забудь!\",     \"mail_uid\": null   },   {     \"ty",
+    "ts": "2026-12-31T06:20:19.347805"
+  },
   "bills|2026-12-31t06_11_52_101038": {
     "topic": "bills",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T23:53:43.610701"
-  },
-  "foresight|2026-12-30t23_43_34_219137": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T23:43:34.219137"
   }
 }
