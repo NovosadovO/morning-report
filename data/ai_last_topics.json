@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t01_02_03_148180": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 31 грудня, о 09:00 закінчується термін дії знижки 10% на проживання в Ждіарі. Варто звернути увагу, я",
+    "ts": "2026-12-31T01:02:03.148180"
+  },
   "foresight|2026-12-31t00_56_46_445303": {
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
@@ -293,10 +298,5 @@
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
     "ts": "2026-12-30T22:02:09.959779"
-  },
-  "foresight|2026-12-30t21_59_44_495560": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T21:59:44.495560"
   }
 }
