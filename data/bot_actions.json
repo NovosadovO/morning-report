@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-25",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
-      "module": "qwsync",
-      "ts": "2026-12-25T18:32:19"
-    },
-    {
       "kind": "garmin_periodic",
       "what": "Garmin: що нового + AI",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "Поточна дата 31.12.2026, час 13:29. Це останній день року, і це свято.",
       "module": "selfact",
       "ts": "2026-12-31T13:29:13"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-31",
+      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-31T13:42:59"
     }
   ]
 }
