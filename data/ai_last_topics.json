@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t04_53_34_018546": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Легкий біг\",     \"text\": \"Час для легкого бігу.\",     \"date\": \"2026-12-31\",     \"time\": \"10:30\",     \"why\": \"За",
+    "ts": "2026-12-31T04:53:34.018546"
+  },
   "people|2026-12-31t04_41_58_857677": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T23:30:35.393261"
-  },
-  "foresight|2026-12-30t23_29_26_862932": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T23:29:26.862932"
   }
 }
