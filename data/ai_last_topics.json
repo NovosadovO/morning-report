@@ -1,4 +1,19 @@
 {
+  "email_ai_item|2026-12-31t03_15_51_000030": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Junior Customer Success Manager (US market), Kosice\\\" в компанії NATEK та \\\"Zamestnane",
+    "ts": "2026-12-31T03:15:51.000030"
+  },
+  "action_detect|2026-12-31t03_05_06_706016": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2026-12-31T03:05:06.706016"
+  },
+  "action_detect|2026-12-31t03_04_55_775731": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-31T03:04:55.775731"
+  },
   "action_detect|2026-12-31t03_04_44_744433": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -283,20 +298,5 @@
     "topic": "foresight",
     "gist": "```json {\"city\": \"Maros\", \"country\": \"Slovakia\"} ```",
     "ts": "2026-12-30T22:37:42.291475"
-  },
-  "foresight|2026-12-30t22_36_26_586084": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T22:36:26.586084"
-  },
-  "deadlines|2026-12-30t22_36_15_576491": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2026-12-30T22:36:15.576491"
-  },
-  "foresight|2026-12-30t22_35_00_692532": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T22:35:00.692532"
   }
 }
