@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T15:28:51.640769+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dm_ok_0a56cd6be6"
-    },
-    {
       "ts": "2026-10-15T15:29:25.567302+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
@@ -14592,6 +14586,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "sleep_8"
+    },
+    {
+      "ts": "2026-12-31T05:14:45.078168+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист про результати аналізів",
+      "extra": {
+        "kind": "reply",
+        "date": "2026-12-31"
+      }
     }
   ]
 }
