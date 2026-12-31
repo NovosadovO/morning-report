@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-31t14_22_39_902511": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Це щоденний дайджест новин про криптовалюти, зібраний штучним інтелектом. Лист містить новини про ліцензування крипто-компаній у Латвії, закрит",
+    "ts": "2026-12-31T14:22:39.902511"
+  },
   "proactive_actions|2026-12-31t14_17_12_164907": {
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про результати аналізів\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, у",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інфо",
     "ts": "2026-12-31T09:05:52.216657"
-  },
-  "action_detect|2026-12-31t09_05_35_154028": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-31T09:05:35.154028"
   }
 }
