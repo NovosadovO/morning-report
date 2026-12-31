@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T22:19:07.328154+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_no_spray"
-    },
-    {
       "ts": "2026-10-15T22:19:15.127094+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14601,6 +14595,12 @@
       "category": "event_done",
       "question": "⏰ Ти пропустив відмітити: (останнє нагадування)\n\n📅 Легкий біг\nПланувалась до 12:10 — виконано?",
       "answer": "skip"
+    },
+    {
+      "ts": "2026-12-31T20:50:25.466583+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_invest"
     }
   ]
 }
