@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-31t01_50_39_915627": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk. Варто перевірити, чи є якісь відхилення.",
+    "ts": "2026-12-31T01:50:39.915627"
+  },
+  "selfact|2026-12-31t01_35_11_656757": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Доброго ранку, Олеже! Сьогодні 31 грудня, останній день року. Пам'ятай про легкий біг о 10:30.\",     \"mail_uid\"",
+    "ts": "2026-12-31T01:35:11.656757"
+  },
   "deadlines|2026-12-31t01_34_57_772476": {
     "topic": "deadlines",
     "gist": "[]",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T22:13:43.027006"
-  },
-  "foresight|2026-12-30t22_12_35_730997": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T22:12:35.730997"
-  },
-  "foresight|2026-12-30t22_11_17_811205": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T22:11:17.811205"
   }
 }
