@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: sleep_good",
-      "detail": "Сон за ніч за Garmin — 7.8 год",
-      "module": "healthai",
-      "ts": "2026-12-26T09:06:23"
-    },
-    {
       "kind": "hourly",
       "what": "щогодинний чек-ін здоров'я",
       "detail": "",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2027-01-01T00:18:42"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2027-01-01",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2027-01-01T00:39:38"
     }
   ]
 }
