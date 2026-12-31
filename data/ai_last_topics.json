@@ -1,4 +1,9 @@
 {
+  "bills|2026-12-31t04_09_38_393778": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-31T04:09:38.393778"
+  },
   "selfact|2026-12-31t04_04_01_860638": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"reminder\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, нагадую, що сьогодні о 10:30 у тебе запланований легкий біг.\",     \"date\": \"2026-12",
@@ -293,10 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T22:48:26.343849"
-  },
-  "foresight|2026-12-30t22_47_19_327661": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"presov\", \"country\": \"slovakia\"} ```",
-    "ts": "2026-12-30T22:47:19.327661"
   }
 }
