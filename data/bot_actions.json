@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Мітинг із Марошом",
-      "detail": "У календарі є подія '10:00 Мітинг із Марошом — Прешів' на 26.12. Поточний час 08:57, тому це актуальне нагадування.",
-      "module": "selfact",
-      "ts": "2026-12-26T08:57:58"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-26",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-31T23:48:32"
+    },
+    {
+      "kind": "notify",
+      "what": "Нагадую, що завтра, 1 січня, тобі потрібно буде привітати Ма",
+      "detail": "У Олега є заплановане нагадування на 21.09, але це стосується 1 січня. Необхідно уточнити, чи це помилка в даних, чи це стосується іншої події. Однак, враховуючи, що це вже кінець дня 31.12, найкраще просто нагадати про майбутню подію, яка є в запланованих нагадуваннях.",
+      "module": "selfact",
+      "ts": "2026-12-31T23:54:17"
     }
   ]
 }
