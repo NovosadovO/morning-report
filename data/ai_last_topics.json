@@ -1,4 +1,14 @@
 {
+  "bills|2026-12-31t16_24_37_832955": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2026-12-31T16:24:37.832955"
+  },
+  "selfact|2026-12-31t16_09_54_446818": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення про страховку\",     \"text\": \"Олеже, перевір стан страховки на авто. Залишилось 4 дні до кін",
+    "ts": "2026-12-31T16:09:54.446818"
+  },
   "market_insight|2026-12-31t16_06_18_828164": {
     "topic": "market_insight",
     "gist": "```json {   \"text\": \"Ціна ONDO досягла нового мінімуму вікна, що є частиною загального падіння на <b>-5.39%</b> за 24 години та <b>-14.83%</b> за 7 днів. Це зна",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-31T12:04:37.340491"
-  },
-  "action_detect|2026-12-31t12_04_26_407652": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-31T12:04:26.407652"
-  },
-  "selfact|2026-12-31t11_52_13_193731": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"",
-    "ts": "2026-12-31T11:52:13.193731"
   }
 }
