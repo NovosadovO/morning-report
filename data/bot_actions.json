@@ -3,13 +3,6 @@
     {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-25",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-25T11:31:38"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-25T12:01:04"
@@ -2799,6 +2792,13 @@
       "detail": "Надійшло сповіщення про сплату страхового полісу PZ. Рекомендується перевірити деталі.",
       "module": "selfact",
       "ts": "2026-12-31T07:08:39"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-31",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, weight_kg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-31T07:09:57"
     }
   ]
 }
