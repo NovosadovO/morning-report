@@ -1,4 +1,34 @@
 {
+  "people|2026-12-31t04_41_58_857677": {
+    "topic": "people",
+    "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
+    "ts": "2026-12-31T04:41:58.857677"
+  },
+  "action_detect|2026-12-31t04_38_16_779254": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-31T04:38:16.779254"
+  },
+  "msg_crypto_move|2026-12-31t04_38_06_769337": {
+    "topic": "MSG_CRYPTO_MOVE",
+    "gist": "R показали значне зростання за останню добу. HRV 62.0 мс, показник відновлення, значно вищий за середнє за 7 днів (45.3 мс). UID 85062 від KOOPERATIVA в EUR. Ці",
+    "ts": "2026-12-31T04:38:06.769337"
+  },
+  "gate_truthfix|2026-12-31t04_38_04_561200": {
+    "topic": "gate/truthfix",
+    "gist": "R показали значне зростання за останню добу. HRV 62.0 мс, показник відновлення, значно вищий за середнє за 7 днів (45.3 мс). UID 85062 від KOOPERATIVA в EUR. Ці",
+    "ts": "2026-12-31T04:38:04.561200"
+  },
+  "gate_truthfix|2026-12-31t04_37_50_612086": {
+    "topic": "gate/truthfix",
+    "gist": "Крипторинки демонструють вибіркову динаміку. Zcash (ZEC) показав значне зростання на +16.2% за останні 24 години, випереджаючи загальний ринок.  Зміна на крипто",
+    "ts": "2026-12-31T04:37:50.612086"
+  },
+  "selfact|2026-12-31t04_35_18_987118": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, нагадую про легкий біг сьогодні о 10:30.\",     \"date\": \"2026-12-31\",     \"t",
+    "ts": "2026-12-31T04:35:18.987118"
+  },
   "deadlines|2026-12-31t04_34_19_649908": {
     "topic": "deadlines",
     "gist": "[]",
@@ -268,35 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
     "ts": "2026-12-30T23:29:26.862932"
-  },
-  "foresight|2026-12-30t23_28_09_181632": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T23:28:09.181632"
-  },
-  "selfact|2026-12-30t23_27_58_019090": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Незабаром Новий рік! Бажаю чудового святкування та щасливого 2027 року!\",     \"why\": \"Поточна дата 30.12.2026, ",
-    "ts": "2026-12-30T23:27:58.019090"
-  },
-  "foresight|2026-12-30t23_16_55_746003": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T23:16:55.746003"
-  },
-  "email_ai_item|2026-12-30t23_15_49_259631": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn сповіщає про нову вакансію \\\"Cans Deco & BE Team Leader\\\" у компанії Crown Holdings, Inc. в Кечне. Одержувач отримав це повід",
-    "ts": "2026-12-30T23:15:49.259631"
-  },
-  "proactive_actions|2026-12-30t23_11_58_038117": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, лис",
-    "ts": "2026-12-30T23:11:58.038117"
-  },
-  "foresight|2026-12-30t23_09_49_993860": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T23:09:49.993860"
   }
 }
