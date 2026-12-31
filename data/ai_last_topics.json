@@ -1,4 +1,9 @@
 {
+  "deadlines|2026-12-31t22_34_48_509400": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-31T22:34:48.509400"
+  },
   "selfact|2026-12-31t22_30_40_176487": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інвестиційний ebook від Maroš Sivák\",     \"text\": \"Отримано лист від Maroš Sivák з інвестиційним ebook та інст",
@@ -293,10 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "ZEC показав зростання на +7.0% за добу, що випереджає показники інших криптовалют.  Транзити на сьогодні, 31 грудня 2026 року, для Олега Новосадова, засновані в",
     "ts": "2026-12-31T18:05:21.223518"
-  },
-  "action_detect|2026-12-31t18_01_06_666687": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-31T18:01:06.666687"
   }
 }
