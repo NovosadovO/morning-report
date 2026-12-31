@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t20_51_26_595364": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та словацько",
+    "ts": "2026-12-31T20:51:26.595364"
+  },
   "people|2026-12-31t20_42_02_939834": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Інвестиційний ebook\"",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, є н",
     "ts": "2026-12-31T15:46:55.039261"
-  },
-  "action_detect|2026-12-31t15_39_40_705368": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-31T15:39:40.705368"
   }
 }
