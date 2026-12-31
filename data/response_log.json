@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T15:30:02.537520+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_a93ec1bc7f"
-    },
-    {
       "ts": "2026-10-15T20:41:47.853931+00:00",
       "category": "deadline_found",
       "question": "Річне оцінювання працівників",
@@ -14604,6 +14598,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2026-12-31T15:20:47.279262+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
     }
   ]
 }
