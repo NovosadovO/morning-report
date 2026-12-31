@@ -3,13 +3,6 @@
     {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-25",
-      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-25T10:31:08"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-25T11:01:27"
@@ -2799,6 +2792,13 @@
       "detail": "ЩО БОТ УЖЕ ЗРОБИВ ЗА 48 ГОД (не повторюй): сповіщення: Незабаром Новий рік! Бажаю чудового святкування та щасливого",
       "module": "selfact",
       "ts": "2026-12-31T05:47:13"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-31",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, weight_kg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-31T06:08:42"
     }
   ]
 }
