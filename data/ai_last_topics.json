@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-31t13_00_49_096110": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-31T13:00:49.096110"
+  },
   "selfact|2026-12-31t12_54_56_342447": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"У тебе є лист від Maroš Sivák щодо інвестиційного ebook для українців та словаків. Також є лист від medicalgrou",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, час для запланованого легкого бігу.\",     \"date\": \"2026-12-31\",     \"time\":",
     "ts": "2026-12-31T08:49:51.068350"
-  },
-  "selfact|2026-12-31t08_35_46_077584": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Легкий біг\",     \"text\": \"Час для легкого бігу.\",     \"date\": \"2026-12-31\",     \"time\": \"10:30\",     \"why\": \"За",
-    "ts": "2026-12-31T08:35:46.077584"
   }
 }
