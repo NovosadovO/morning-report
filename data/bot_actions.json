@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hcoach",
-      "what": "full_report",
-      "detail": "повна аналітика здоров'я",
-      "module": "selfact",
-      "ts": "2026-12-25T20:05:52"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-31T15:16:48"
+    },
+    {
+      "kind": "notify",
+      "what": "Олег, сьогодні 31 грудня. Не забудь про легкий біг о 10:30.",
+      "detail": "У календарі на 7 днів вказано '10:30 Легкий біг' на сьогодні, 31.12. Поточний час 15:28, тому нагадування актуальне.",
+      "module": "selfact",
+      "ts": "2026-12-31T15:29:03"
     }
   ]
 }
