@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T22:19:34.520055+00:00",
-      "category": "habit_sleep",
-      "question": "Звичка/сон",
-      "answer": "habit_yes_water"
-    },
-    {
       "ts": "2026-10-15T22:20:22.848968+00:00",
       "category": "mood",
       "question": "Оцінка настрою",
@@ -14601,6 +14595,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_spray"
+    },
+    {
+      "ts": "2026-12-31T21:32:30.342644+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_water"
     }
   ]
 }
