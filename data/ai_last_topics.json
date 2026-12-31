@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2026-12-31t12_47_53_348129": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, від medicalgroup@",
+    "ts": "2026-12-31T12:47:53.348129"
+  },
   "people|2026-12-31t12_42_14_466462": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"Інвестиційний ebook\"",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові. Варто переглянути їх.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"no",
     "ts": "2026-12-31T08:21:06.732644"
-  },
-  "proactive_actions|2026-12-31t08_16_06_422617": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"calendar\",     \"title\": \"Легкий біг\",     \"date\": \"2026-12-31\",     \"time\": \"11:30\",     \"message\": \"Олеже, сьогодні о 11:30 у тебе з",
-    "ts": "2026-12-31T08:16:06.422617"
   }
 }
