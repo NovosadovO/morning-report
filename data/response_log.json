@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T15:29:44.192908+00:00",
-      "category": "confirm",
-      "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
-      "answer": "yes"
-    },
-    {
       "ts": "2026-10-15T15:30:00.804693+00:00",
       "category": "proactive_action",
       "question": "Кнопка пропозиції",
@@ -14604,6 +14598,12 @@
         "kind": "reminder",
         "date": "2026-12-31"
       }
+    },
+    {
+      "ts": "2026-12-31T11:16:02.159176+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
