@@ -5,13 +5,6 @@
       "what": "Записав дані здоров'я за 2026-12-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
-      "ts": "2026-12-25T20:32:11"
-    },
-    {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-25",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
-      "module": "qwsync",
       "ts": "2026-12-25T21:02:26"
     },
     {
@@ -2799,6 +2792,13 @@
       "detail": "У календарі на 7 днів вказано '10:30 Легкий біг' на сьогодні, 31.12. Поточний час 15:28, тому нагадування актуальне.",
       "module": "selfact",
       "ts": "2026-12-31T15:29:03"
+    },
+    {
+      "kind": "notify",
+      "what": "Олег, сьогодні 31 грудня. Вже пізно, але ти пропустив легкий",
+      "detail": "У календарі на 7 днів вказано '10:30 Легкий біг' на сьогодні, 31.12. Поточний час 15:28, тому біг вже минув. Потрібно повідомити про пропуск.",
+      "module": "selfact",
+      "ts": "2026-12-31T15:29:10"
     }
   ]
 }
