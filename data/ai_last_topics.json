@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t06_53_02_292168": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 31 грудня, у тебе запланований легкий біг о 10:30. Чудовий спосіб розпочати день!\",     \"why\": \"Сього",
+    "ts": "2026-12-31T06:53:02.292168"
+  },
   "proactive_actions|2026-12-31t06_44_15_857206": {
     "topic": "proactive_actions",
     "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, отримав лис",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це аналіз даних про здоров'я, біг та астрологічні тра",
     "ts": "2026-12-31T00:05:43.421753"
-  },
-  "action_detect|2026-12-31t00_05_32_278893": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-31T00:05:32.278893"
   }
 }
