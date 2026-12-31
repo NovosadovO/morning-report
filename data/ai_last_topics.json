@@ -1,4 +1,14 @@
 {
+  "deadlines|2026-12-31t16_34_37_791715": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2026-12-31T16:34:37.791715"
+  },
+  "selfact|2026-12-31t16_24_58_112164": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Зверни увагу на лист від Maroš Sivák щодо інвестиційного ebook. Також є лист з результатами аналізів крові.\",  ",
+    "ts": "2026-12-31T16:24:58.112164"
+  },
   "bills|2026-12-31t16_24_37_832955": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk.\",     \"mail_uid\": \"86174\"   },   {     \"",
     "ts": "2026-12-31T12:07:41.273089"
-  },
-  "action_detect|2026-12-31t12_04_48_141033": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2026-12-31T12:04:48.141033"
-  },
-  "action_detect|2026-12-31t12_04_37_340491": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-31T12:04:37.340491"
   }
 }
