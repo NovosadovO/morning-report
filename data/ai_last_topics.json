@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t22_30_40_176487": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інвестиційний ebook від Maroš Sivák\",     \"text\": \"Отримано лист від Maroš Sivák з інвестиційним ebook та інст",
+    "ts": "2026-12-31T22:30:40.176487"
+  },
   "bills|2026-12-31t22_24_48_125693": {
     "topic": "bills",
     "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2026-12-31T18:01:06.666687"
-  },
-  "action_detect|2026-12-31t18_00_54_934404": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кількість кр",
-    "ts": "2026-12-31T18:00:54.934404"
   }
 }
