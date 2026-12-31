@@ -1,4 +1,9 @@
 {
+  "email_ai_item|2026-12-31t01_15_10_484231": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Junior Customer Success Manager (US market), Kosice\\\" від NATEK та \\\"International Key",
+    "ts": "2026-12-31T01:15:10.484231"
+  },
   "selfact|2026-12-31t01_02_03_148180": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Сьогодні, 31 грудня, о 09:00 закінчується термін дії знижки 10% на проживання в Ждіарі. Варто звернути увагу, я",
@@ -293,10 +298,5 @@
     "topic": "gate/truthfix",
     "gist": "Надійшов лист від Maroš Sivák з інвестиційним ebook.",
     "ts": "2026-12-30T22:06:03.528086"
-  },
-  "bills|2026-12-30t22_02_09_959779": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2026-12-30T22:02:09.959779"
   }
 }
