@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T15:30:02.537296+00:00",
-      "category": "proactive_action",
-      "question": "Кнопка пропозиції",
-      "answer": "pa_skip_f6099e752c"
-    },
-    {
       "ts": "2026-10-15T15:30:02.537520+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14601,6 +14595,12 @@
     },
     {
       "ts": "2026-12-31T15:20:38.409885+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2026-12-31T15:20:45.017078+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
