@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T15:29:34.196593+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_y_25b3962fce"
-    },
-    {
       "ts": "2026-10-15T15:29:44.192908+00:00",
       "category": "confirm",
       "question": "gate_pa_skip: ⏰ Пропоную поставити нагадування",
@@ -14596,6 +14590,16 @@
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
       "answer": "Переглянути лист про страхування",
+      "extra": {
+        "kind": "reminder",
+        "date": "2026-12-31"
+      }
+    },
+    {
+      "ts": "2026-12-31T06:44:32.422780+00:00",
+      "category": "proactive_offer",
+      "question": "Пропоную поставити нагадування",
+      "answer": "Ознайомитись з інформацією про бенефіти",
       "extra": {
         "kind": "reminder",
         "date": "2026-12-31"
