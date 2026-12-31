@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T00:00:18.313493+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Оплатити страховку KOOPERATIVA",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-17"
-      }
-    },
-    {
       "ts": "2026-10-16T00:00:23.583521+00:00",
       "category": "proactive_offer",
       "question": "Пропоную занотувати",
@@ -14598,6 +14588,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_run"
+    },
+    {
+      "ts": "2026-12-31T21:32:34.636747+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_tea"
     }
   ]
 }
