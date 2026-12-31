@@ -1,4 +1,14 @@
 {
+  "selfact|2026-12-31t03_32_17_169689": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"event\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, сьогодні о 10:30 у тебе заплановано легкий біг.\",     \"date\": \"2026-12-31\",     \"time\"",
+    "ts": "2026-12-31T03:32:17.169689"
+  },
+  "selfact|2026-12-31t03_16_55_748592": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Сьогодні 31 грудня, попереду Новий рік. Нагадую, що о 10:30 у тебе запланований легкий біг. Скоро свято,",
+    "ts": "2026-12-31T03:16:55.748592"
+  },
   "email_ai_item|2026-12-31t03_15_51_000030": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: \\\"Junior Customer Success Manager (US market), Kosice\\\" в компанії NATEK та \\\"Zamestnane",
@@ -288,15 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T22:39:58.560325"
-  },
-  "foresight|2026-12-30t22_38_51_021653": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"maros\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T22:38:51.021653"
-  },
-  "foresight|2026-12-30t22_37_42_291475": {
-    "topic": "foresight",
-    "gist": "```json {\"city\": \"Maros\", \"country\": \"Slovakia\"} ```",
-    "ts": "2026-12-30T22:37:42.291475"
   }
 }
