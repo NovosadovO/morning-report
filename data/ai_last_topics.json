@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-31t21_00_47_402975": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2026-12-31T21:00:47.402975"
+  },
   "selfact|2026-12-31t20_51_26_595364": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та словацько",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олег, прийшов лист від Maroš Sivák з інвестиційним ebook та мануалом для іноземців.\",     \"mail_uid\": \"uid=89189\"   }, ",
     "ts": "2026-12-31T15:50:49.119011"
-  },
-  "proactive_actions|2026-12-31t15_46_55_039261": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, є н",
-    "ts": "2026-12-31T15:46:55.039261"
   }
 }
