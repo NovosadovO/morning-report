@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-15T20:41:47.853931+00:00",
-      "category": "deadline_found",
-      "question": "Річне оцінювання працівників",
-      "answer": "2026-10-31",
-      "extra": {
-        "kind": "submit"
-      }
-    },
-    {
       "ts": "2026-10-15T22:19:07.328154+00:00",
       "category": "habit_sleep",
       "question": "Звичка/сон",
@@ -14604,6 +14595,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2026-12-31T18:12:43.533305+00:00",
+      "category": "event_done",
+      "question": "⏰ Ти пропустив відмітити: (останнє нагадування)\n\n📅 Легкий біг\nПланувалась до 12:10 — виконано?",
+      "answer": "skip"
     }
   ]
 }
