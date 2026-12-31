@@ -1,4 +1,24 @@
 {
+  "bills|2026-12-31t06_11_52_101038": {
+    "topic": "bills",
+    "gist": "[]",
+    "ts": "2026-12-31T06:11:52.101038"
+  },
+  "selfact|2026-12-31t06_05_08_234899": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"event\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, сьогодні заплановано легкий біг.\",     \"date\": \"2026-12-31\",     \"time\": \"10:3",
+    "ts": "2026-12-31T06:05:08.234899"
+  },
+  "action_detect|2026-12-31t06_04_47_779240": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-31T06:04:47.779240"
+  },
+  "action_detect|2026-12-31t06_04_36_849131": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2026-12-31T06:04:36.849131"
+  },
   "action_detect|2026-12-31t06_04_25_768634": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -278,25 +298,5 @@
     "topic": "foresight",
     "gist": "{\"city\": \"Presov\", \"country\": \"Slovakia\"}",
     "ts": "2026-12-30T23:43:34.219137"
-  },
-  "selfact|2026-12-30t23_43_24_375738": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Марош Сівáк надіслав тобі інвестиційний ebook та мануал для іноземців українською та словацькою мовами. Також в",
-    "ts": "2026-12-30T23:43:24.375738"
-  },
-  "foresight|2026-12-30t23_37_48_063399": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"presov\", \"country\": \"slovakia\"}",
-    "ts": "2026-12-30T23:37:48.063399"
-  },
-  "action_detect|2026-12-30t23_36_52_451048": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2026-12-30T23:36:52.451048"
-  },
-  "foresight|2026-12-30t23_36_41_391823": {
-    "topic": "foresight",
-    "gist": "{\"city\": \"Maros\", \"country\": \"Slovakia\"}",
-    "ts": "2026-12-30T23:36:41.391823"
   }
 }
