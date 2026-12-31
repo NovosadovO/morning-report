@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hourly",
-      "what": "щогодинний чек-ін здоров'я",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-25T19:05:17"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-25",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2026-12-31T14:16:00"
+    },
+    {
+      "kind": "notify",
+      "what": "Олеже, сьогодні 31 грудня. Не забудь про легкий біг о 10:30,",
+      "detail": "КАЛЕНДАР НА 7 ДНІВ: 31.12: 08:00 🚿 Холодний душ ✅; 10:30 Легкий біг",
+      "module": "selfact",
+      "ts": "2026-12-31T14:42:32"
     }
   ]
 }
