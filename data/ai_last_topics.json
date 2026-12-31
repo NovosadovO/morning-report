@@ -1,4 +1,9 @@
 {
+  "selfact|2026-12-31t23_02_19_008782": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Наближається Новий рік! Бажаю тобі чудового свята, Олеже!\",     \"why\": \"Поточний час 23:02 31.12.2026, що свідч",
+    "ts": "2026-12-31T23:02:19.008782"
+  },
   "selfact|2026-12-31t22_46_35_895875": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"note\",     \"text\": \"Олег ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це астрологічний аналіз, який описує вплив планет на ",
     "ts": "2026-12-31T18:06:17.268392"
-  },
-  "action_detect|2026-12-31t18_06_06_362731": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
-    "ts": "2026-12-31T18:06:06.362731"
   }
 }
