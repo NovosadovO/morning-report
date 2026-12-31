@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "hourly",
-      "what": "щогодинний чек-ін здоров'я",
-      "detail": "",
-      "module": "healthai",
-      "ts": "2026-12-25T09:05:51"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-25",
       "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Сьогодні 31.12.2026 01:17, а в даних є сповіщення 'Незабаром Новий рік! Бажаю чудового святкування та щасливого'",
       "module": "selfact",
       "ts": "2026-12-31T01:17:58"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2026-12-31",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, weight_kg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2026-12-31T03:36:35"
     }
   ]
 }
