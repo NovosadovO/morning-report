@@ -1,4 +1,9 @@
 {
+  "action_detect|2026-12-31t09_00_25_099167": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це навчальний матеріал про фундаментальний та технічн",
+    "ts": "2026-12-31T09:00:25.099167"
+  },
   "selfact|2026-12-31t08_49_51_068350": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"reminder\",     \"title\": \"Легкий біг\",     \"text\": \"Олеже, час для запланованого легкого бігу.\",     \"date\": \"2026-12-31\",     \"time\":",
@@ -293,10 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Переглянути результати аналізів крові\",     \"date\": \"2026-12-31\",     \"time\": \"09:00\",     \"message\": \"Олеже",
     "ts": "2026-12-31T02:14:59.637301"
-  },
-  "bills|2026-12-31t02_09_55_523985": {
-    "topic": "bills",
-    "gist": "[]",
-    "ts": "2026-12-31T02:09:55.523985"
   }
 }
