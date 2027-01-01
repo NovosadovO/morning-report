@@ -5966,15 +5966,17 @@
     "_final": true
   },
   "2027-01-01": {
+    "water_ml": 500,
     "water_goal_ml": 3000,
-    "kcal_total": 973,
+    "water_act_ml": 0,
+    "kcal_total": 983,
     "kcal_active": 7,
-    "kcal_bmr": 966,
+    "kcal_bmr": 976,
     "dist_km": 0.41,
     "steps_goal": 7810,
     "min_high_active": 1,
     "min_active": 3,
-    "min_sedentary": 209,
+    "min_sedentary": 216,
     "min_sleeping": 430,
     "int_mod": 0,
     "int_vig": 0,
@@ -5986,10 +5988,10 @@
     "hr_max": 99,
     "hr_rest": 51,
     "hr_rest_7d": 48,
-    "stress_avg": 30,
+    "stress_avg": 29,
     "stress_max": 88,
-    "stress_rest_min": 313,
-    "stress_low_min": 204,
+    "stress_rest_min": 318,
+    "stress_low_min": 206,
     "stress_med_min": 63,
     "stress_high_min": 14,
     "stress_q": "UNKNOWN",
@@ -6156,6 +6158,6 @@
     "bb_change_sleep": 40,
     "run_impact": 0,
     "run_tolerance": 22047,
-    "_at": "2027-01-01T09:44:48"
+    "_at": "2027-01-01T10:14:50"
   }
 }
