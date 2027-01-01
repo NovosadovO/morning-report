@@ -1,4 +1,19 @@
 {
+  "selfact|2027-01-01t18_42_14_786070": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали результати аналізів крові від medicalgroup@medicalgroup.sk. Варто ознайомитися з ними.\",     \"mail_uid\": \"8",
+    "ts": "2027-01-01T18:42:14.786070"
+  },
+  "action_detect|2027-01-01t18_33_41_730758": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
+    "ts": "2027-01-01T18:33:41.730758"
+  },
+  "action_detect|2027-01-01t18_33_30_575638": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-01T18:33:30.575638"
+  },
   "action_detect|2027-01-01t18_33_19_603821": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Нові листи від Maroš Sivák\",     \"text\": \"Олеже, отримав кілька листів від Maroš Sivák. Один з них стосується ",
     "ts": "2027-01-01T14:46:00.390545"
-  },
-  "bills|2027-01-01t14_37_07_074535": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2027-01-01T14:37:07.074535"
-  },
-  "market_insight|2027-01-01t14_33_17_735685": {
-    "topic": "market_insight",
-    "gist": "```json { \"text\": \"<b>HYPE</b> досяг нового максимуму за 30 днів, демонструючи зростання на <b>+2.49%</b> за 24 години, тоді як BTC впав на <b>-2.73%</b>. Це вк",
-    "ts": "2027-01-01T14:33:17.735685"
-  },
-  "selfact|2027-01-01t14_29_19_745171": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та с",
-    "ts": "2027-01-01T14:29:19.745171"
   }
 }
