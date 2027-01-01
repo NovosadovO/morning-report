@@ -1,4 +1,24 @@
 {
+  "gate_truthfix|2027-01-01t21_10_47_682793": {
+    "topic": "gate/truthfix",
+    "gist": "Твоя вага 84.4 кг, що на 9.4 кг більше за ціль 75 кг. Кроки: 11 322 станом на 18:57, що означає успішне подолання денної норми в 10 000.  З 7 прострочених рахун",
+    "ts": "2027-01-01T21:10:47.682793"
+  },
+  "action_detect|2027-01-01t21_05_42_668641": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Погашення прострочених рахунків\",   \"action_date\": \"2027-01-02\",   \"action_time\": null,   \"action_summ",
+    "ts": "2027-01-01T21:05:42.668641"
+  },
+  "action_detect|2027-01-01t21_05_31_585703": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-01T21:05:31.585703"
+  },
+  "action_detect|2027-01-01t21_05_20_550534": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-01T21:05:20.550534"
+  },
   "action_detect|2027-01-01t21_05_09_652110": {
     "topic": "action_detect",
     "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Холодний душ\", \"action_date\": \"2027-01-01\", \"action_time\": \"09:00\", \"action_summary\": \"Прийняти холодний душ 1 січн",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Зустріч 'Доваленка під монітором'\",   \"action_date\": \"2027-01-02\",   \"action_time\": \"09:00\",   \"action",
     "ts": "2027-01-01T18:04:27.525505"
-  },
-  "action_detect|2027-01-01t18_04_16_464220": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інфо",
-    "ts": "2027-01-01T18:04:16.464220"
-  },
-  "action_detect|2027-01-01t18_04_05_395658": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-01T18:04:05.395658"
-  },
-  "astrofull|2027-01-01t18_03_31_659556": {
-    "topic": "astrofull",
-    "gist": "```json {   \"items\": [     {       \"n\": 1,       \"meaning\": \"Транзитний Сатурн у 9-му домі активує сфери навчання, далеких поїздок та розширення світогляду. Він",
-    "ts": "2027-01-01T18:03:31.659556"
-  },
-  "action_detect|2027-01-01t18_00_55_717169": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це нагадування про вечерю для тих,",
-    "ts": "2027-01-01T18:00:55.717169"
   }
 }
