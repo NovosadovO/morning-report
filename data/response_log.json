@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T03:00:54.932174+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Перевірити статус замовлення Temu",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-17"
-      }
-    },
-    {
       "ts": "2026-10-16T03:00:59.525297+00:00",
       "category": "proactive_offer",
       "question": "Лист чекає на відповідь",
@@ -14564,6 +14554,16 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_cardio_np"
+    },
+    {
+      "ts": "2027-01-01T21:47:33.332506+00:00",
+      "category": "proactive_offer",
+      "question": "Лист чекає на відповідь",
+      "answer": "Відповісти на лист про підтвердження навчання",
+      "extra": {
+        "kind": "reply",
+        "date": "2027-01-01"
+      }
     }
   ]
 }
