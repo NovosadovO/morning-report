@@ -1,4 +1,24 @@
 {
+  "selfact|2027-01-01t03_12_55_677284": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Вітаю з Новим роком! Бачу, що сьогодні 1 січня, а ти ще не відзначав ранковий біг. Можливо, хотів",
+    "ts": "2027-01-01T03:12:55.677284"
+  },
+  "action_detect|2027-01-01t03_04_32_965834": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та інформації про ",
+    "ts": "2027-01-01T03:04:32.965834"
+  },
+  "action_detect|2027-01-01t03_04_14_785916": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2027-01-01T03:04:14.785916"
+  },
+  "action_detect|2027-01-01t03_04_03_821346": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2027-01-01T03:04:03.821346"
+  },
   "selfact|2027-01-01t02_57_25_735036": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Вітаю з наступаючим Новим роком! Нагадую, що завтра, 1 січня, тобі потрібно буде привітати Мар'яна з днем народження.\",",
@@ -278,30 +298,5 @@
     "topic": "proactive_actions",
     "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2026-12-31\",     \"time\": \"\",     \"message\": \"Олеже, з",
     "ts": "2026-12-31T21:47:02.790678"
-  },
-  "selfact|2026-12-31t21_39_37_996368": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! З наступаючим Новим роком! Бачу, що сьогодні ти виконав ранкові процедури: холодний душ, мед та ",
-    "ts": "2026-12-31T21:39:37.996368"
-  },
-  "action_detect|2026-12-31t21_33_28_789158": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2026-12-31T21:33:28.789158"
-  },
-  "selfact|2026-12-31t21_25_58_200127": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Вітаю з наступаючим Новим роком! Нагадую, що завтра, 1 січня, у тебе ранкова зміна на заводі з 06:00 до 18:00.\",     \"w",
-    "ts": "2026-12-31T21:25:58.200127"
-  },
-  "email_ai_item|2026-12-31t21_17_22_775985": {
-    "topic": "email_ai_item",
-    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: Head of Consumer Financial Operations в Blockchain.com (Валетта, Мальта) та Head of Oper",
-    "ts": "2026-12-31T21:17:22.775985"
-  },
-  "action_detect|2027-01-01t03_04_03_821346": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T03:04:03.821346"
   }
 }
