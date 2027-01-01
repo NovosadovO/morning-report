@@ -1,4 +1,9 @@
 {
+  "proactive_actions|2027-01-01t14_17_42_831513": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, є новий л",
+    "ts": "2027-01-01T14:17:42.831513"
+  },
   "selfact|2027-01-01t14_12_18_221502": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег має лист від Minebea Benefity щодо замовлення на 500 балів Ticket Restaurant на карті Edenred.\",     \"mail_u",
@@ -293,10 +298,5 @@
     "topic": "proactive_ai",
     "gist": "Олеже, 6 днів без бігу — це вже забагато для твого тіла. Виходь на 20 хвилин, поки не пізно, зроби кілька кіл стадіоном або по парку.",
     "ts": "2027-01-01T09:17:28.488339"
-  },
-  "action_detect|2027-01-01t09_10_35_598753": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Надано інформацію про стан криптовалют та особисті но",
-    "ts": "2027-01-01T09:10:35.598753"
   }
 }
