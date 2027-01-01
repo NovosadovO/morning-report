@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T10:53:48+00:00",
+  "checked_at": "2027-01-01T11:52:30+00:00",
   "state": "ok",
   "last_error": "",
   "fixed_at": "2027-01-01T09:01:49+00:00",
@@ -11,14 +11,14 @@
     "max_conn": 40
   },
   "proc": {
-    "recv_n": 166,
-    "done_n": 166,
+    "recv_n": 0,
+    "done_n": 0,
     "err_n": 0,
     "last_err": "",
     "inflight": {},
-    "uptime_s": 513209,
-    "recv_ts_ago_s": 32835,
-    "done_ts_ago_s": 32830,
+    "uptime_s": 2417,
+    "recv_ts_ago_s": null,
+    "done_ts_ago_s": null,
     "threads": 59
   },
   "events": [
