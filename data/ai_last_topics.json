@@ -1,4 +1,14 @@
 {
+  "email_ai_item|2027-01-01t19_57_11_951508": {
+    "topic": "email_ai_item",
+    "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: Operations Manager в Amazon та Director, Esports Content Services, EMEA в Riot Games. Од",
+    "ts": "2027-01-01T19:57:11.951508"
+  },
+  "deadlines|2027-01-01t19_55_35_959591": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2027-01-01T19:55:35.959591"
+  },
   "selfact|2027-01-01t19_52_20_641459": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Новий лист від Maroš Sivák\",     \"text\": \"Надійшов лист від Maroš Sivák з темою 'Investičný ebook + manuál pre",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш нові результати аналізів крові від medicalgroup@medicalgroup.sk. Варто переглянути.\",     \"mail_uid\": \"861",
     "ts": "2027-01-01T16:02:57.511265"
-  },
-  "selfact|2027-01-01t15_47_29_226374": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові від medicalgroup@medicalgroup.sk (uid=86174).\",     \"mail_uid\": \"86174\"   },   {  ",
-    "ts": "2027-01-01T15:47:29.226374"
-  },
-  "proactive_actions|2027-01-01t15_47_18_286779": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути інвестиційний ebook\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, у тебе є новий ли",
-    "ts": "2027-01-01T15:47:18.286779"
   }
 }
