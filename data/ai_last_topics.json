@@ -1,4 +1,9 @@
 {
+  "healthai|2027-01-01t22_06_16_449119": {
+    "topic": "healthai",
+    "gist": "👟 Твій поточний показник кроків — 11937.0, що значно вище за середні показники за останні 7 днів (6419.0) та 14 днів (10355.6). Це добра новина, але варто зверн",
+    "ts": "2027-01-01T22:06:16.449119"
+  },
   "selfact|2027-01-01t22_01_26_034166": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про навчання\",     \"text\": \"Олеже, отримав сертифікат про завершення навчання в секторі Капітальног",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непрочитані ли",
     "ts": "2027-01-01T18:33:41.730758"
-  },
-  "action_detect|2027-01-01t18_33_30_575638": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-01T18:33:30.575638"
   }
 }
