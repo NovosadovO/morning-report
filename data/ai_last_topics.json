@@ -1,4 +1,29 @@
 {
+  "action_detect|2027-01-01t21_05_09_652110": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Холодний душ\", \"action_date\": \"2027-01-01\", \"action_time\": \"09:00\", \"action_summary\": \"Прийняти холодний душ 1 січн",
+    "ts": "2027-01-01T21:05:09.652110"
+  },
+  "action_detect|2027-01-01t21_04_58_536967": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-01T21:04:58.536967"
+  },
+  "briefing|2027-01-01t21_04_49_617325": {
+    "topic": "briefing",
+    "gist": "🧭 ГОЛОВНЕ Ти повернувся додому минулої ночі, проте твоя вага зафіксувалася на 84.4 кг, що на 9.4 кг більше за цільовий показник. Garmin не синхронізував дані пр",
+    "ts": "2027-01-01T21:04:49.617325"
+  },
+  "themes_ai|2027-01-01t21_04_39_383309": {
+    "topic": "themes_ai",
+    "gist": "💰 ФІНАНСИ Маю 7 прострочених рахунків на загальну суму 475.10€. Це вимагає негайного перегляду фінансових потоків для запобігання наростанню боргів. Завтра, 2 с",
+    "ts": "2027-01-01T21:04:39.383309"
+  },
+  "gate_truthfix|2027-01-01t21_04_34_802584": {
+    "topic": "gate/truthfix",
+    "gist": "Є 7 прострочених рахунків на загальну суму 475.10€, що потребує негайної уваги.  Ваша вага становить 84.4 кг, що на 9.4 кг перевищує цільовий показник у 75 кг. ",
+    "ts": "2027-01-01T21:04:34.802584"
+  },
   "action_detect|2027-01-01t21_01_03_999968": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це щоденник з питаннями про енергію, зроблені",
@@ -273,30 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це нагадування про вечерю для тих,",
     "ts": "2027-01-01T18:00:55.717169"
-  },
-  "action_detect|2027-01-01t18_00_10_355311": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кількість кр",
-    "ts": "2027-01-01T18:00:10.355311"
-  },
-  "selfact|2027-01-01t17_54_39_545665": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Ви отримали лист від Maroš Sivák з інвестиційним ebook та інструкцією для",
-    "ts": "2027-01-01T17:54:39.545665"
-  },
-  "selfact|2027-01-01t17_39_31_949581": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Maros Sivak надіслав листа з інвестиційним ebook та інструкцією для іноземців. Також він додав контактну інформ",
-    "ts": "2027-01-01T17:39:31.949581"
-  },
-  "selfact|2027-01-01t17_22_59_682237": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав лист від Maroš Sivák щодо інвестиційного ebook та мануалу для іноземців. Також є лист від нього з аналіз",
-    "ts": "2027-01-01T17:22:59.682237"
-  },
-  "proactive_actions|2027-01-01t17_17_35_771697": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reminder\",     \"title\": \"Переглянути лист від Minebea Benefity\",     \"date\": \"2027-01-02\",     \"time\": \"\",     \"message\": \"Олеже, лист від Mi",
-    "ts": "2027-01-01T17:17:35.771697"
   }
 }
