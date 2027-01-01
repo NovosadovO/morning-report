@@ -9899,5 +9899,28 @@
       "kind": "note"
     },
     "ts": "2027-01-01T22:47:54.144783+00:00"
+  },
+  "d188a90ae6": {
+    "key": "note|олег здійснив покупку в minebea benefity на 50000 балів ti",
+    "q": "📝 Хочу записати нотатку:\n\n« Олег здійснив покупку в Minebea Benefity на 500.00 балів (Ti »\n\nОлег здійснив покупку в Minebea Benefity на 500.00 балів (Ticket Restaurant на карті Edenred).\n\nПоставити?",
+    "kind": "write",
+    "opts": [
+      [
+        "save",
+        "💾 Так, запиши"
+      ],
+      [
+        "no",
+        "🚫 Не треба"
+      ]
+    ],
+    "meta": {
+      "summary": "Олег здійснив покупку в Minebea Benefity на 500.00 балів (Ti",
+      "desc": "Олег здійснив покупку в Minebea Benefity на 500.00 балів (Ticket Restaurant на карті Edenred).",
+      "minutes": 30,
+      "calendar": true,
+      "kind": "note"
+    },
+    "ts": "2027-01-02T00:25:38.650090+00:00"
   }
 }
