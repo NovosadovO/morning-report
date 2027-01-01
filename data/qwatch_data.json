@@ -3098,5 +3098,17 @@
     "sleep_hours": 6.88,
     "weight_kg": 84.4,
     "vo2max": 44.2
+  },
+  "2027-01-02": {
+    "hr_min": 63,
+    "hr_max": 75,
+    "hr_avg": 51,
+    "spo2": 96,
+    "body_battery": 11,
+    "stress": 47,
+    "date": "2027-01-02",
+    "device_sync_at": "2027-01-02 00:24",
+    "source": "qwatch_auto",
+    "saved_at": "2027-01-02 00:38"
   }
 }
