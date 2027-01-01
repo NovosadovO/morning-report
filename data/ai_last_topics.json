@@ -1,4 +1,9 @@
 {
+  "action_detect|2027-01-01t18_33_19_603821": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-01T18:33:19.603821"
+  },
   "selfact|2027-01-01t18_26_28_230815": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати аналізів крові. Варто ознайомитись.\",    ",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з інвестиційним ebook та інструкцією для іноземців українською та с",
     "ts": "2027-01-01T14:29:19.745171"
-  },
-  "proactive_actions|2027-01-01t14_17_42_831513": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про інвестиційний ebook\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, є новий л",
-    "ts": "2027-01-01T14:17:42.831513"
   }
 }
