@@ -1,4 +1,24 @@
 {
+  "action_detect|2027-01-01t18_04_16_464220": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інфо",
+    "ts": "2027-01-01T18:04:16.464220"
+  },
+  "action_detect|2027-01-01t18_04_05_395658": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-01T18:04:05.395658"
+  },
+  "astrofull|2027-01-01t18_03_31_659556": {
+    "topic": "astrofull",
+    "gist": "```json {   \"items\": [     {       \"n\": 1,       \"meaning\": \"Транзитний Сатурн у 9-му домі активує сфери навчання, далеких поїздок та розширення світогляду. Він",
+    "ts": "2027-01-01T18:03:31.659556"
+  },
+  "action_detect|2027-01-01t18_00_55_717169": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це нагадування про вечерю для тих,",
+    "ts": "2027-01-01T18:00:55.717169"
+  },
   "action_detect|2027-01-01t18_00_10_355311": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кількість кр",
@@ -278,25 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Вітаю з Новим роком! Сьогодні 1 січня 2027 року. У тебе заплановано холодний душ та вітаміни.\",  ",
     "ts": "2027-01-01T13:01:35.909028"
-  },
-  "action_detect|2027-01-01t13_00_49_473550": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T13:00:49.473550"
-  },
-  "action_detect|2027-01-01t13_00_38_560484": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"20 хв бігу\",   \"action_date\": \"2027-01-01\",   \"action_time\": \"13:00\",   \"action_summary\": \"Зробити 20-",
-    "ts": "2027-01-01T13:00:38.560484"
-  },
-  "proactive_actions|2027-01-01t12_46_47_629087": {
-    "topic": "proactive_actions",
-    "gist": "```json [   {     \"kind\": \"reminder\",     \"title\": \"Перевірити пошту від Minebea Benefity\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, лис",
-    "ts": "2027-01-01T12:46:47.629087"
-  },
-  "selfact|2027-01-01t12_45_29_804310": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! З Новим роком! Сьогодні 1 січня 2027 року. Вітаю з Новим роком!\",     \"mail_uid\": \"89189\"   },   ",
-    "ts": "2027-01-01T12:45:29.804310"
   }
 }
