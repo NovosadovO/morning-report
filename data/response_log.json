@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T02:28:51.152128+00:00",
-      "category": "bill_found",
-      "question": "Railway",
-      "answer": "10.01 USD",
-      "extra": {
-        "due": ""
-      }
-    },
-    {
       "ts": "2026-10-16T02:31:34.199820+00:00",
       "category": "confirm",
       "question": "gate_bill_paid: 💸 НОВИЙ РАХУНОК У ПОШТІ",
@@ -14574,6 +14565,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2027-01-01T20:06:07.044905+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_honey"
     }
   ]
 }
