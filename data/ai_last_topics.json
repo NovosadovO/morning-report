@@ -1,4 +1,9 @@
 {
+  "selfact|2027-01-01t13_53_42_004074": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш новий лист від Maroš Sivák щодо інвестиційного ebook та посібника для іноземців. Також є лист від Maroš Si",
+    "ts": "2027-01-01T13:53:42.004074"
+  },
   "deadlines|2027-01-01t13_48_40_691765": {
     "topic": "deadlines",
     "gist": "[]",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Сплатити прострочені рахунки\",   \"action_date\": \"2027-01-01\",   \"action_time\": null,   \"action_summary",
     "ts": "2027-01-01T09:05:42.732500"
-  },
-  "action_detect|2027-01-01t09_05_31_420400": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T09:05:31.420400"
   }
 }
