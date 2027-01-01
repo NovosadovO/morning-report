@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Нагадую, що знижка 10% на проживання в Ждіарі закінчується з",
-      "detail": "КАЛЕНДАР НА 7 ДНІВ: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
-      "module": "selfact",
-      "ts": "2026-12-26T15:26:47"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-26",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "HRV 54.0 мс (тижнева норма 46.5 мс), сон 9.3 год, body battery 68.0",
       "module": "healthai",
       "ts": "2027-01-01T09:24:59"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2027-01-01",
+      "detail": "автосинк з годинника: steps, hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2027-01-01T09:41:47"
     }
   ]
 }
