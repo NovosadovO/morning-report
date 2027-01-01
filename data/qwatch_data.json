@@ -3078,16 +3078,16 @@
     "sleep_hours": 9.27
   },
   "2027-01-01": {
-    "steps": 31,
-    "hr_min": 63,
-    "hr_max": 73,
-    "hr_avg": 52,
-    "spo2": 95,
-    "body_battery": 37,
-    "stress": 32,
+    "steps": 207,
+    "hr_min": 61,
+    "hr_max": 99,
+    "hr_avg": 51,
+    "spo2": 96,
+    "body_battery": 28,
+    "stress": 57,
     "date": "2027-01-01",
-    "device_sync_at": "2027-01-01 00:10",
+    "device_sync_at": "2027-01-01 01:48",
     "source": "qwatch_auto",
-    "saved_at": "2027-01-01 00:39"
+    "saved_at": "2027-01-01 03:40"
   }
 }
