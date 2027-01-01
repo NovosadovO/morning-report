@@ -134,6 +134,17 @@ def remember(domain, raw):
     _save()
 
 
+def _topics_block(domain):
+    """Книга тем здоров'я (htopic): що вже було сьогодні і що ще не покрито."""
+    if domain != "health":
+        return ""
+    try:
+        import htopic
+        return htopic.directive_block()
+    except Exception:
+        return ""
+
+
 def directive(domain):
     """Додаток до промпта. '' для чужих доменів."""
     if domain not in ANGLES:
@@ -162,9 +173,9 @@ def directive(domain):
         "несподіваний зв'язок), і почни з нього. Без води й загальних порад.\n"
         f"• Ракурс цього разу (якщо в даних для нього є підстава; ні — обери інший, де є): {angles[i]}.\n"
         f"• {who} Кожне число/дата — з даних. Чого немає — не вигадуй і не згадуй; "
-        "краще коротко й чесно сказати «даних для цього немає».\n"
+        "про відсутні дані не пиши («запис відсутній», «даних немає») — бери те, що є.\n"
         "• Формат відповіді (JSON чи текст), задані поля й HTML-розмітку не змінюй."
-        + prev_block
+        + prev_block + _topics_block(domain)
     )
 
 

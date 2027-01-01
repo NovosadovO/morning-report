@@ -4626,6 +4626,36 @@ def _get_astro_ai_analysis(astro_text: str, gemini_key: str, shift_hint: str = "
     """AI аналіз НАТАЛЬНОЇ КАРТИ + ТРАНЗИТНИХ АСПЕКТІВ на дану годину."""
     print(f"[astro_ai] START: astro_text={bool(astro_text)}, gemini_key={'***' if gemini_key else 'NONE'}, shift_hint={shift_hint[:30] if shift_hint else 'NONE'}", flush=True)
     
+    if astro_text:
+        # Повний розбір (запит Олега 31.12): усі аспекти дня/місяця/року, натал+транзити, доми.
+        try:
+            import astrofull as _af
+            _af_txt = _af.daily_html()
+            if _af_txt:
+                _raw = ""
+                try:
+                    import astro as _astro_af
+                    _raw = _astro_af.get_natal_transits_short(max_aspects=12) or ""
+                except Exception:
+                    _raw = ""
+                try:
+                    import narrative as _nv_af
+                    _nv_af.remember("astro", _af_txt[:1500])
+                except Exception:
+                    pass
+                try:
+                    if _raw:
+                        import astro_view as _av_af
+                        _av_af.capture(_raw)
+                        import astro_delta as _ad_af
+                        _ad_af.mark(_raw)
+                except Exception as _e_af:
+                    print(f"[astro_ai] astrofull delta skipped: {_e_af}", flush=True)
+                print(f"[astro_ai] astrofull OK — {len(_af_txt)} chars", flush=True)
+                return _af_txt
+        except Exception as _e_afull:
+            print(f"[astro_ai] astrofull failed, legacy: {_e_afull}", flush=True)
+
     if not astro_text or not gemini_key:
         print(f"[astro_ai] SKIP: missing astro_text or gemini_key", flush=True)
         return ""

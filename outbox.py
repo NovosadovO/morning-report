@@ -299,6 +299,16 @@ def _topic_reason(text, rows):
     return ""
 
 
+def _health_topic_reason(text, d):
+    """Та сама тема здоров'я (сон/HRV/вага…) з іншого джерела за добу — зайве (htopic.py)."""
+    try:
+        import htopic
+        return htopic.gate_reason(text, d.setdefault("ht", {}))
+    except Exception as e:
+        _log("htopic gate skipped: " + str(e))
+        return ""
+
+
 def _answered_reason(text, qs):
     q = _question_line(text)
     if not q:
@@ -333,6 +343,11 @@ def _record(text):
     d["sent"].append({"ts": _now().isoformat(timespec="seconds"), "open": _clean(text)[:70],
                       "op": op, "fp": fp, "nums": nums, "w": ws,
                       "topic": _topic(text)[0]})
+    try:
+        import htopic
+        htopic.record(text, d.setdefault("ht", {}))
+    except Exception as e:
+        _log("htopic record skipped: " + str(e))
     q = _question_line(text)
     if q:
         d["qs"].append({"ts": _now().isoformat(timespec="seconds"), "q": q[:200],
@@ -362,6 +377,8 @@ def check_request(url, data, json_body=None):
                 why = "службова преамбула моделі («Нижче надано оновлену відповідь…»)"
         except Exception:
             pass
+        if not why and re.match(r'^\s*(```|\{\s*"[a-z_]+"\s*:)', _clean(text)):
+            why = "сирий JSON/код замість тексту (збій розбору відповіді AI)"
         if not why and fg_why:
             why = "застарілі/недостовірні дані: " + fg_why
             try:
@@ -373,7 +390,7 @@ def check_request(url, data, json_body=None):
         # це суть, а не дубль. Ліміти (2 повтори, 90/180 хв) стоять у самих модулях.
         if not why and not _is_urgent(text) and "Ти пропустив відмітити" not in _clean(text):
             why = (_answered_reason(text, d["qs"]) or _topic_reason(text, d["sent"])
-                   or _dup_reason(text, d["sent"]))
+                   or _health_topic_reason(text, d) or _dup_reason(text, d["sent"]))
         if why:
             _bump("dropped")
             d["drops"].append({"ts": _now().isoformat(timespec="seconds"),

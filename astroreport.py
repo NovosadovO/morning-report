@@ -1184,6 +1184,10 @@ def run(force=False):
 
 def handle(data):
     """asr_<p>[_<off>] | asr_deep_<p>_<off> | asr_map_<YYYYMMDD> -> {'ok','text'}."""
+    if data == "asr_full":
+        import astrofull
+        ok = astrofull.send_full("full")
+        return {"ok": bool(ok), "text": "Розбір надіслано" if ok else "Не вдалось надіслати розбір"}
     m = re.match(r"^asr_(day|week|month|year)(?:_(-?\d+))?$", data or "")
     if m:
         ok = send_report(m.group(1), off=int(m.group(2) or 0))

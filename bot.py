@@ -2534,6 +2534,7 @@ HELP_TEXT = """
 /листи — останні email
 /астро — астрологічний прогноз
 /звіт_астро — астро-звіти кнопками (День / 7 днів / Місяць / Рік)
+/астро_все — повний астро-розбір: усі аспекти дня + головні місяця й року, з домами (натал + транзити)
 /астро_аспекти [завтра|дд.мм] — УСІ аспекти дня списком: познач кнопками, які з них трактує AI (під твою натальну карту)
 /астро_день, /астро_тиждень, /астро_місяць, /астро_рік — головні аспекти періоду, трактування, рекомендації, графік (+ кнопки: ◀▶, Глибокий розбір, Карта на дату). Місячний звіт сам приходить 1–3 числа, річний — 1–3 січня
 /dd — DeFi дайджест 24h (зміни TVL, DEX, yields, stables)
@@ -4388,6 +4389,19 @@ def handle_command(chat_id, text):
         import threading as _th_hr
         _th_hr.Thread(target=_run_hrep, daemon=True, name="healthreport").start()
 
+    elif text.lower().strip() in ["/астро_все", "/астро_повний", "/сотіс", "/сотис"]:
+        # Повний астро-розбір: усі аспекти дня + головні місяця й року, натал+транзити, доми (astrofull.py)
+        def _run_afull():
+            try:
+                import astrofull as _af
+                send(chat_id, "⏳ Рахую натал + транзити (день, місяць, рік)…")
+                if not _af.send_full("full"):
+                    send(chat_id, "⚠️ Не вдалось скласти повний астро-розбір (див. логи astrofull).")
+            except Exception as _e_af:
+                send(chat_id, f"⚠️ Помилка астро-розбору: {str(_e_af)[:300]}")
+        import threading as _th_af
+        _th_af.Thread(target=_run_afull, daemon=True, name="astrofull").start()
+
     elif text.lower().strip().split(" ")[0] in ["/астро_аспекти", "/аспекти"]:
         # Усі аспекти дня + вибір кнопками, які з них трактує AI (astroaspects.py)
         _t_asp = text.lower().strip().partition(" ")[2]
@@ -4421,7 +4435,8 @@ def handle_command(chat_id, text):
                             {"text": "📅 День", "callback_data": "asr_day"},
                             {"text": "🗒 7 днів", "callback_data": "asr_week"},
                             {"text": "🗓 Місяць", "callback_data": "asr_month"},
-                            {"text": "📆 Рік", "callback_data": "asr_year"}]]}})
+                            {"text": "📆 Рік", "callback_data": "asr_year"}],
+                            [{"text": "🧭 Повний (день+місяць+рік)", "callback_data": "asr_full"}]]}})
                     return
                 per = {"/астро_день": "day", "/астро_тиждень": "week", "/астро_тиж": "week",
                        "/астро_місяць": "month", "/астро_міс": "month", "/астро_рік": "year"}[_t_ar]
