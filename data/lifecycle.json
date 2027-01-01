@@ -164,5 +164,16 @@
     "keyword": "TonerDepot",
     "source": "email:84029",
     "ts": "2026-11-23T23:17:45.901542+00:00"
+  },
+  "claude pro": {
+    "entity": "Claude Pro",
+    "kind": "subscription",
+    "state": "paid",
+    "valid_from": "2027-01-01",
+    "valid_to": "2027-02-01",
+    "next_due": "2027-02-02",
+    "keyword": "Claude Pro",
+    "source": "email:90000",
+    "ts": "2027-01-01T23:36:54.383925+00:00"
   }
 }
