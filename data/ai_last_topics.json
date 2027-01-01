@@ -1,4 +1,14 @@
 {
+  "gate_truthfix|2027-01-01t19_20_11_159719": {
+    "topic": "gate/truthfix",
+    "gist": "Твоя вага становить 84.4 кг, що на 9.4 кг перевищує цільовий показник у 75 кг. За даними HRV, поточний показник становить 41.0 мс, що нижче за тижневий. Сьогодн",
+    "ts": "2027-01-01T19:20:11.159719"
+  },
+  "selfact|2027-01-01t19_18_03_869326": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові з medicalgroup@medicalgroup.sk. Варто перевірити, чи вони вже були оброблені або ч",
+    "ts": "2027-01-01T19:18:03.869326"
+  },
   "astrofull|2027-01-01t19_15_39_440698": {
     "topic": "astrofull",
     "gist": "```json {   \"items\": [     {       \"n\": 1,       \"meaning\": \"Транзитний Сатурн у 9-му домі активує сфери навчання, далеких поїздок та розширення світогляду. Він",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2027-01-01T15:04:25.288817"
-  },
-  "action_detect|2027-01-01t15_04_14_197208": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T15:04:14.197208"
-  },
-  "action_detect|2027-01-01t15_04_03_221377": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-01T15:04:03.221377"
   }
 }
