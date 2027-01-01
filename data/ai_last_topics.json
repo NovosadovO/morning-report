@@ -1,4 +1,9 @@
 {
+  "bills|2027-01-01t04_27_26_587214": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2027-01-01T04:27:26.587214"
+  },
   "selfact|2027-01-01t04_15_16_035574": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Надійшло сповіщення від KOOPERATIVA щодо обов'язкового зaстр",
@@ -293,10 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2026-12-31T22:34:48.509400"
-  },
-  "selfact|2026-12-31t22_30_40_176487": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Інвестиційний ebook від Maroš Sivák\",     \"text\": \"Отримано лист від Maroš Sivák з інвестиційним ebook та інст",
-    "ts": "2026-12-31T22:30:40.176487"
   }
 }
