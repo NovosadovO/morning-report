@@ -1,4 +1,34 @@
 {
+  "selfact|2027-01-01t18_10_30_421812": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ти отримав лист від Maroš Sivák з темою \\\"Investičný ebook + manuál pre cudzincov - UA a SK jazyk\\\". Можливо, це корисн",
+    "ts": "2027-01-01T18:10:30.421812"
+  },
+  "healthai|2027-01-01t18_06_27_530277": {
+    "topic": "healthai",
+    "gist": "🤔 Сьогодні пульс спокою 51.0 уд/хв, хоча середній за тиждень 48.0, а за 14 днів – 47.7. При цьому HRV падає (41.0 мс), а стрес зростає. Це може впливати на відн",
+    "ts": "2027-01-01T18:06:27.530277"
+  },
+  "action_detect|2027-01-01t18_05_00_340203": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2027-01-01T18:05:00.340203"
+  },
+  "action_detect|2027-01-01t18_04_49_357266": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2027-01-01T18:04:49.357266"
+  },
+  "action_detect|2027-01-01t18_04_38_439923": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2027-01-01T18:04:38.439923"
+  },
+  "action_detect|2027-01-01t18_04_27_525505": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Зустріч 'Доваленка під монітором'\",   \"action_date\": \"2027-01-02\",   \"action_time\": \"09:00\",   \"action",
+    "ts": "2027-01-01T18:04:27.525505"
+  },
   "action_detect|2027-01-01t18_04_16_464220": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та збереженої інфо",
@@ -268,35 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Маєш новий лист від Maroš Sivák щодо інвестиційного ebook та посібника для іноземців. Також є лист від Maroš Si",
     "ts": "2027-01-01T13:53:42.004074"
-  },
-  "deadlines|2027-01-01t13_48_40_691765": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2027-01-01T13:48:40.691765"
-  },
-  "selfact|2027-01-01t13_38_04_905637": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. ",
-    "ts": "2027-01-01T13:38:04.905637"
-  },
-  "selfact|2027-01-01t13_16_38_970264": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Вітаю з Новим роком! Сьогодні 1 січня 2027 року. Бажаю чудового дня та продуктивного тижня!\",   ",
-    "ts": "2027-01-01T13:16:38.970264"
-  },
-  "healthai|2027-01-01t13_05_32_301735": {
-    "topic": "healthai",
-    "gist": "⚡️ Твоя енергія (Body Battery) сьогодні показує 71.0, що значно вище за середнє за останні 7 днів (30.6). Як ти відчуваєш цей приплив сил, враховуючи, що стрес ",
-    "ts": "2027-01-01T13:05:32.301735"
-  },
-  "healthideas|2027-01-01t13_04_06_055000": {
-    "topic": "healthideas",
-    "gist": "Твоя вага становить 84.4 кг, що на 9.4 кг перевищує цільовий показник у 75 кг, хоча тренд ваги демонструє зниження (-0.6 кг). Середній показник сну за останні 7",
-    "ts": "2027-01-01T13:04:06.055000"
-  },
-  "selfact|2027-01-01t13_01_35_909028": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Вітаю з Новим роком! Сьогодні 1 січня 2027 року. У тебе заплановано холодний душ та вітаміни.\",  ",
-    "ts": "2027-01-01T13:01:35.909028"
   }
 }
