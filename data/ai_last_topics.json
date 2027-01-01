@@ -1,4 +1,14 @@
 {
+  "selfact|2027-01-01t22_01_26_034166": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про навчання\",     \"text\": \"Олеже, отримав сертифікат про завершення навчання в секторі Капітальног",
+    "ts": "2027-01-01T22:01:26.034166"
+  },
+  "proactive_actions|2027-01-01t21_47_24_350101": {
+    "topic": "proactive_actions",
+    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про підтвердження навчання\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, є непр",
+    "ts": "2027-01-01T21:47:24.350101"
+  },
   "selfact|2027-01-01t21_44_50_846706": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Сертифікат про навчання\",     \"text\": \"Олеже, отримав сертифікат про завершення навчання в сфері ринку капіталу від Сл",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2027-01-01T18:33:30.575638"
-  },
-  "action_detect|2027-01-01t18_33_19_603821": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-01T18:33:19.603821"
-  },
-  "selfact|2027-01-01t18_26_28_230815": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати аналізів крові. Варто ознайомитись.\",    ",
-    "ts": "2027-01-01T18:26:28.230815"
   }
 }
