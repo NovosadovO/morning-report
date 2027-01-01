@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T02:33:25.611434+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_n_29f713a931"
-    },
-    {
       "ts": "2026-10-16T02:43:29.097763+00:00",
       "category": "deadline_found",
       "question": "Річне оцінювання співробітників",
@@ -14571,6 +14565,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_invest"
+    },
+    {
+      "ts": "2027-01-01T20:51:00.130950+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_water"
     }
   ]
 }
