@@ -1,4 +1,9 @@
 {
+  "selfact|2027-01-01t08_06_04_337024": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Надійшов лист з результатами аналізу крові. Варто переглянути.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"notify\",",
+    "ts": "2027-01-01T08:06:04.337024"
+  },
   "action_detect|2027-01-01t08_00_53_412756": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! З Новим роком! Сьогодні 1 січня, але здається, щось важливе з минулого року, пов'язане з Maroš Sivák, пот",
     "ts": "2027-01-01T01:52:31.317621"
-  },
-  "action_detect|2027-01-01t01_46_48_429419": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"calendar\", \"action_title\": \"лікар, спортзал\", \"action_date\": null, \"action_time\": null, \"action_summary\": \"Запланувати візит до лікаря ",
-    "ts": "2027-01-01T01:46:48.429419"
   }
 }
