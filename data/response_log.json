@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T02:31:34.689568+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cfm_n_6fe701c4d7"
-    },
-    {
       "ts": "2026-10-16T02:33:25.270401+00:00",
       "category": "confirm",
       "question": "gate_bill_skip: 💸 НОВИЙ РАХУНОК У ПОШТІ",
@@ -14571,6 +14565,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_nuts"
+    },
+    {
+      "ts": "2027-01-01T20:49:36.125403+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_invest"
     }
   ]
 }
