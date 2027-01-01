@@ -1,4 +1,9 @@
 {
+  "deadlines|2027-01-01t13_48_40_691765": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2027-01-01T13:48:40.691765"
+  },
   "selfact|2027-01-01t13_38_04_905637": {
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав електронний лист від Maroš Sivák з темою 'Investičný ebook + manuál pre cudzincov - UA a SK jazyk'. ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2027-01-01T09:05:31.420400"
-  },
-  "healthai|2027-01-01t09_05_21_052323": {
-    "topic": "healthai",
-    "gist": "🏋️‍♂️ Вага 84.2 кг — це дані за 31 грудня, що на 9.2 кг більше за ціль 75 кг, хоча тренд показника падає (-0.9). 😴 Водночас, ваш сон становить 9.3 год, що є най",
-    "ts": "2027-01-01T09:05:21.052323"
   }
 }
