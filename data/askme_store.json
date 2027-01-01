@@ -9704,5 +9704,28 @@
       "tag": "healthai"
     },
     "ts": "2027-01-01T13:05:37.105364+00:00"
+  },
+  "5bfa34d426": {
+    "key": "note|дані про покупки в minebea benefity",
+    "q": "📝 Хочу записати нотатку:\n\n« Дані про покупки в Minebea Benefity »\n\nВи зробили замовлення на 500.00 балів у Minebea Benefity 10 грудня 2026 року. Це замовлення включало Ticket Restaurant на карті Edenred.\n\nПоставити?",
+    "kind": "write",
+    "opts": [
+      [
+        "save",
+        "💾 Так, запиши"
+      ],
+      [
+        "no",
+        "🚫 Не треба"
+      ]
+    ],
+    "meta": {
+      "summary": "Дані про покупки в Minebea Benefity",
+      "desc": "Ви зробили замовлення на 500.00 балів у Minebea Benefity 10 грудня 2026 року. Це замовлення включало Ticket Restaurant на карті Edenred.",
+      "minutes": 30,
+      "calendar": true,
+      "kind": "note"
+    },
+    "ts": "2027-01-01T17:54:45.933525+00:00"
   }
 }
