@@ -1,4 +1,14 @@
 {
+  "bills|2027-01-01t16_37_07_609321": {
+    "topic": "bills",
+    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
+    "ts": "2027-01-01T16:37:07.609321"
+  },
+  "selfact|2027-01-01t16_33_26_477236": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі результати аналізів\",     \"text\": \"Олеже, отримав результати аналізів з medicalgroup@medicalgroup.sk. ",
+    "ts": "2027-01-01T16:33:26.477236"
+  },
   "email_ai_item|2027-01-01t16_33_02_431884": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це ранковий дайджест ринків від Morning Report за 1 січня 2027 року. Лист містить інформацію про індекси S&P 500, NASDAQ 100, Dow Jones та VIX,",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та інформації про ",
     "ts": "2027-01-01T12:04:17.453936"
-  },
-  "action_detect|2027-01-01t12_04_06_371197": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
-    "ts": "2027-01-01T12:04:06.371197"
-  },
-  "action_detect|2027-01-01t12_03_55_383205": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T12:03:55.383205"
   }
 }
