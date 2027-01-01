@@ -1,4 +1,19 @@
 {
+  "healthai|2027-01-01t12_09_56_219148": {
+    "topic": "healthai",
+    "gist": "🔥 Твоя вага 84.4 кг, і до цілі 75 кг ще +9.4 кг, хоча тренд ваги падає (-0.6). 😴 Сон зафіксовано як 6.9 год — це поки що неповні дані, тому робимо висновок на о",
+    "ts": "2027-01-01T12:09:56.219148"
+  },
+  "action_detect|2027-01-01t12_04_17_453936": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та інформації про ",
+    "ts": "2027-01-01T12:04:17.453936"
+  },
+  "action_detect|2027-01-01t12_04_06_371197": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null}",
+    "ts": "2027-01-01T12:04:06.371197"
+  },
   "action_detect|2027-01-01t12_03_55_383205": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Важливі листи від Maroš Sivák\",     \"text\": \"Олеже, ти отримав два листи від Maroš Sivák. Один містить інвести",
     "ts": "2027-01-01T08:22:21.854837"
-  },
-  "proactive_actions|2027-01-01t08_17_09_480550": {
-    "topic": "proactive_actions",
-    "gist": "[   {     \"kind\": \"reply\",     \"title\": \"Відповісти на листа про інвестиційний ebook\",     \"date\": \"2027-01-01\",     \"time\": \"\",     \"message\": \"Олеже, є новий ",
-    "ts": "2027-01-01T08:17:09.480550"
-  },
-  "healthai|2027-01-01t08_10_56_528623": {
-    "topic": "healthai",
-    "gist": "Вага 84.2 кг — це дані за 31 грудня. Тренд показника падає (-0.9), але до цілі 75 кг ще +9.2 кг.",
-    "ts": "2027-01-01T08:10:56.528623"
-  },
-  "gate_truthfix|2027-01-01t08_10_54_378471": {
-    "topic": "gate/truthfix",
-    "gist": "Вага 84.2 кг — це дані за 31 грудня. Тренд показника падає (-0.9), але до цілі 75 кг ще +9.2 кг.",
-    "ts": "2027-01-01T08:10:54.378471"
   }
 }
