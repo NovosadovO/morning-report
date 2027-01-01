@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T00:00:23.583521+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную занотувати",
-      "answer": "Відстежити замовлення Temu",
-      "extra": {
-        "kind": "note",
-        "date": "2026-10-17"
-      }
-    },
-    {
       "ts": "2026-10-16T00:00:28.491516+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14594,6 +14584,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_tea"
+    },
+    {
+      "ts": "2027-01-01T11:03:24.760964+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_shower"
     }
   ]
 }
