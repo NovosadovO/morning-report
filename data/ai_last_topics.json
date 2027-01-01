@@ -1,4 +1,9 @@
 {
+  "selfact|2027-01-01t13_16_38_970264": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олеже! Вітаю з Новим роком! Сьогодні 1 січня 2027 року. Бажаю чудового дня та продуктивного тижня!\",   ",
+    "ts": "2027-01-01T13:16:38.970264"
+  },
   "healthai|2027-01-01t13_05_32_301735": {
     "topic": "healthai",
     "gist": "⚡️ Твоя енергія (Body Battery) сьогодні показує 71.0, що значно вище за середнє за останні 7 днів (30.6). Як ти відчуваєш цей приплив сил, враховуючи, що стрес ",
@@ -293,10 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
     "ts": "2027-01-01T09:05:20.456143"
-  },
-  "action_detect|2027-01-01t09_05_09_524667": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Запланувати біг\",   \"action_date\": \"2027-01-01\",   \"action_time\": \"17:00\",   \"action_summary\": \"Заплан",
-    "ts": "2027-01-01T09:05:09.524667"
   }
 }
