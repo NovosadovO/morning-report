@@ -298,5 +298,10 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn містить сповіщення про дві вакансії: Head of Consumer Financial Operations в Blockchain.com (Валетта, Мальта) та Head of Oper",
     "ts": "2026-12-31T21:17:22.775985"
+  },
+  "action_detect|2027-01-01t03_04_03_821346": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2027-01-01T03:04:03.821346"
   }
 }
