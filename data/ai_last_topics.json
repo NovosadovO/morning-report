@@ -1,4 +1,9 @@
 {
+  "selfact|2027-01-01t04_54_08_449003": {
+    "topic": "selfact",
+    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Початок нового року\",     \"text\": \"Вітаю з Новим роком, Олеже! Сьогодні 1 січня 2027 року. Як пройшли святкування?\",  ",
+    "ts": "2027-01-01T04:54:08.449003"
+  },
   "people|2027-01-01t04_41_42_263742": {
     "topic": "people",
     "gist": "```json [   {     \"email\": \"maros.sivak@interfinunity.com\",     \"name\": \"Maroš Sivák\",     \"relation\": \"інвестиції\",     \"topics\": [       \"інвестиційний ebook\"",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав результати аналізів крові.\",     \"mail_uid\": \"86174\"   },   {     \"type\": \"note\",     \"text\": \"Олег ",
     "ts": "2026-12-31T22:46:35.895875"
-  },
-  "action_detect|2026-12-31t22_38_47_178284": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз ринку криптовалют з акцентом на зростання ZEC,",
-    "ts": "2026-12-31T22:38:47.178284"
   }
 }
