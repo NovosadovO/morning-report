@@ -2,13 +2,6 @@
   "actions": [
     {
       "kind": "notify",
-      "what": "Знижка 10% на проживання в Ждіарі закінчується 30 грудня. Вс",
-      "detail": "Знижка 10% на проживання в Ждіарі закінчується 30 грудня. Встигни скористатися!",
-      "module": "selfact",
-      "ts": "2026-12-27T04:29:04"
-    },
-    {
-      "kind": "notify",
       "what": "Знижка 10% на проживання в Ждіарі закінчується 30 грудня.",
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
       "module": "selfact",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress, vo2max",
       "module": "qwsync",
       "ts": "2027-01-01T19:19:21"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: steps_done",
+      "detail": "Сьогодні 11322 кроків при цілі 8000",
+      "module": "healthai",
+      "ts": "2027-01-01T19:20:23"
     }
   ]
 }
