@@ -979,22 +979,22 @@
     "pinged_at": ""
   },
   "notifikacie@ekooperativa.sk": {
-    "name": "Notifikácie KOOPERATIVA",
+    "name": "KOOPERATIVA",
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Нагадування про страховку",
+      "Повідомлення про страхування",
       "Обов'язкове страхування"
     ],
     "my_promises": [],
     "their_promises": [],
     "open_question": "",
-    "next_step": "Перевірити деталі страхового полісу від KOOPERATIVA.",
-    "ping_in_days": -1,
+    "next_step": "Перевірити інформацію про оплату страхового полісу.",
+    "ping_in_days": 0,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "pinged_at": ""
   },
   "garmin@registration.garmin.com": {
