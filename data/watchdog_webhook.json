@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T23:07:58+00:00",
+  "checked_at": "2027-01-02T00:03:20+00:00",
   "state": "ok",
   "last_error": "",
   "fixed_at": "2027-01-01T16:30:38+00:00",
@@ -11,8 +11,8 @@
     "max_conn": 40
   },
   "proc": {
-    "recv_n": 31,
-    "done_n": 31,
+    "recv_n": 34,
+    "done_n": 34,
     "err_n": 0,
     "last_err": "",
     "slow": [
@@ -21,12 +21,18 @@
         "kind": "message",
         "age_s": 35,
         "stack": "  File \"/mise/installs/python/3.11.18/lib/python3.11/threading.py\", line 1002, in _bootstrap\n    self._bootstrap_inner()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/threading.py\", line 1045, in _bootstrap_inner\n    self.run()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/threading.py\", line 982, in run\n    self._target(*self._args, **self._kwargs)\n  File \"/app/health_webhook.py\", line 178, in _work\n    _bot.process_update(update)\n  File \"/app/bot.py\", line 7549, in process_update\n    handle_command(chat_id, text)\n  File \"/app/bot.py\", line 4865, in handle_command\n    answer = ask_ai(text, include_calendar=True)\n  File \"/app/context.py\", line 1022, in ask_ai\n    text, err = _gemini_generate(api_key, contents, max_tokens=900, temperature=0.8)\n  File \"/app/context.py\", line 938, in _gemini_generate\n    resp = _gem_post(url, payload, timeout=40, tag=\"context_ask_ai\", max_retries=3)\n  File \"/app/monitor.py\", line 1932, in _gem_post\n    with urllib.request.urlopen(req, timeout=timeout) as r:\n  File \"/app/outbox.py\", line 466, in _patched\n    return _orig_urlopen[0](url, data, *a, **k)\n  File \"/app/aigate.py\", line 223, in _gated_urlopen\n    resp = _orig_urlopen(req, *args, **kwargs)\n  File \"/mise/installs/python/3.11.18/lib/python3.11/urllib/request.py\", line 216, in urlopen\n    return opener.open(url, data, timeout)\n  File \"/mise/installs/python/3.11.18/lib/python3.11/urllib/request.py\", line 519, in open\n    response = self._open(req, data)\n  File \"/mise/installs/python/3.11.18/lib/python3.11/urllib/request.py\", line 536, in _open\n    result = self._call_chain(self.handle_open, protocol, protocol +\n  File \"/mise/installs/python/3.11.18/lib/python3.11/urllib/request.py\", line 496, in _call_chain\n    result = func(*args)\n  File \"/mise/installs/python/3.11.18/lib/python3.11/urllib/request.py\", line 1404, in https_open\n    return self.do_open(http.client.HTTPSConnection, req,\n  File \"/mise/installs/python/3.11.18/lib/python3.11/urllib/request.py\", line 1365, in do_open\n    r = h.getresponse()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/http/client.py\", line 1443, in getresponse\n    response.begin()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/http/client.py\", line 337, in begin\n    version, status, reason = self._read_status()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/http/client.py\", line 298, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n  File \"/mise/installs/python/3.11.18/lib/python3.11/socket.py\", line 718, in readinto\n    return self._sock.recv_into(b)\n  File \"/mise/installs/python/3.11.18/lib/python3.11/ssl.py\", line 1339, in recv_into\n    return self.read(nbytes, buffer)\n  File \"/mise/installs/python/3.11.18/lib/python3.11/ssl.py\", line 1191, in read\n    return self._sslobj.read(len, buffer)\n"
+      },
+      {
+        "uid": "819038889",
+        "kind": "message",
+        "age_s": 27,
+        "stack": "  File \"/mise/installs/python/3.11.18/lib/python3.11/threading.py\", line 1002, in _bootstrap\n    self._bootstrap_inner()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/threading.py\", line 1045, in _bootstrap_inner\n    self.run()\n  File \"/mise/installs/python/3.11.18/lib/python3.11/threading.py\", line 982, in run\n    self._target(*self._args, **self._kwargs)\n  File \"/app/health_webhook.py\", line 178, in _work\n    _bot.process_update(update)\n  File \"/app/bot.py\", line 7549, in process_update\n    handle_command(chat_id, text)\n  File \"/app/bot.py\", line 4865, in handle_command\n    answer = ask_ai(text, include_calendar=True)\n  File \"/app/context.py\", line 1022, in ask_ai\n    text, err = _gemini_generate(api_key, contents, max_tokens=900, temperature=0.8)\n  File \"/app/context.py\", line 938, in _gemini_generate\n    resp = _gem_post(url, payload, timeout=40, tag=\"context_ask_ai\", max_retries=3)\n  File \"/app/monitor.py\", line 1932, in _gem_post\n    with urllib.request.urlopen(req, timeout=timeout) as r:\n  File \"/app/outbox.py\", line 466, in _patched\n    return _orig_urlopen[0](url, data, *a, **k)\n  File \"/app/aigate.py\", line 226, in _gated_urlopen\n    new = process(req.data, raw)\n  File \"/app/aigate.py\", line 201, in process\n    new = check_text(prompt, t, \"gate\")\n  File \"/app/aigate.py\", line 169, in check_text\n    out = truth.verify(prompt, out, tag) or out\n  File \"/app/truth.py\", line 555, in verify\n    fixed = recheck(prompt, answer, issues, tag)\n  File \"/app/truth.py\", line 400, in recheck\n    resp = _m._gem_post(url, body, timeout=60, tag=tag + \"/truthfix\",\n  File \"/app/monitor.py\", line 1922, in _gem_post\n    _t.sleep(_GEM_MIN_GAP - _since)\n"
       }
     ],
     "inflight": {},
-    "uptime_s": 42945,
-    "recv_ts_ago_s": 2599,
-    "done_ts_ago_s": 2584,
+    "uptime_s": 46266,
+    "recv_ts_ago_s": 2267,
+    "done_ts_ago_s": 2222,
     "threads": 59
   },
   "events": [
