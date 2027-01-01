@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "notify",
-      "what": "Олег, нагадую про твоє планове тренування завтра, 27.12, о 1",
-      "detail": "Календар: 27.12: 17:00 🏃 Планове тренування (Garmin Coach).",
-      "module": "selfact",
-      "ts": "2026-12-26T11:01:37"
-    },
-    {
       "kind": "note",
       "what": "Записав дані здоров'я за 2026-12-26",
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
@@ -2799,6 +2792,13 @@
       "detail": "Початок нового року, 01.01.2027.",
       "module": "selfact",
       "ts": "2027-01-01T04:54:16"
+    },
+    {
+      "kind": "notify",
+      "what": "Завтрашній день",
+      "detail": "Заплановане нагадування про стрижку 2026-10-20T14:00:00, яке ще не відбулося і є актуальним.",
+      "module": "selfact",
+      "ts": "2027-01-01T04:54:21"
     }
   ]
 }
