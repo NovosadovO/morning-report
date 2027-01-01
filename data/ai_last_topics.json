@@ -1,4 +1,9 @@
 {
+  "gate_truthfix|2027-01-01t11_15_40_325725": {
+    "topic": "gate/truthfix",
+    "gist": "Вага становить 84.4 кг, що на 9.4 кг більше за ціль 75 кг. Останнє тренування з бігу було 25.12, дистанція — 10.02 км. Цього тижня пробіжок не було. HRV за ніч ",
+    "ts": "2027-01-01T11:15:40.325725"
+  },
   "action_detect|2027-01-01t11_11_31_818410": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Цей текст містить інформацію про п",
@@ -293,10 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2027-01-01T07:37:00.086863"
-  },
-  "selfact|2027-01-01t07_29_32_107152": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Ви отримали лист від Maroš Sivák з темою 'Investičný ebook + manuál pre c",
-    "ts": "2027-01-01T07:29:32.107152"
   }
 }
