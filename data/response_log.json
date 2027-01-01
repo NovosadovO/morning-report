@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T01:30:24.308001+00:00",
-      "category": "proactive_offer",
-      "question": "Лист чекає на відповідь",
-      "answer": "Відповісти на лист про річне оцінювання",
-      "extra": {
-        "kind": "reply",
-        "date": "2026-10-16"
-      }
-    },
-    {
       "ts": "2026-10-16T02:28:51.152128+00:00",
       "category": "bill_found",
       "question": "Railway",
@@ -14578,6 +14568,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2027-01-01T20:05:59.507296+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
