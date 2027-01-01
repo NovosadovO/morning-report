@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T01:30:14.281285+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Оплатити квартиру",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-16"
-      }
-    },
-    {
       "ts": "2026-10-16T01:30:19.507914+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14586,6 +14576,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_vitamins"
+    },
+    {
+      "ts": "2027-01-01T17:21:33.602673+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
