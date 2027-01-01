@@ -1,4 +1,29 @@
 {
+  "gate_truthfix|2027-01-01t09_04_23_183484": {
+    "topic": "gate/truthfix",
+    "gist": "Сьогодні, 1 січня 2027 року, космос пропонує балансувати між творчою імпульсивністю та практичними завданнями.  ZEC сьогодні показав значне зростання на +11.4% ",
+    "ts": "2027-01-01T09:04:23.183484"
+  },
+  "action_detect|2027-01-01t09_01_09_878675": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це інформаційний урок про індекс страху та жадібності",
+    "ts": "2027-01-01T09:01:09.878675"
+  },
+  "gate_truthfix|2027-01-01t09_01_03_222481": {
+    "topic": "gate/truthfix",
+    "gist": "1. Індекс страху та жадібності — це індикатор, який показує емоційний стан ринку за шкалою від 0 до 100. Значення 20 свідчить про страх, коли ринок може панікув",
+    "ts": "2027-01-01T09:01:03.222481"
+  },
+  "action_detect|2027-01-01t09_00_41_310166": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Проаналізовано інформацію про сніданок, ціль ",
+    "ts": "2027-01-01T09:00:41.310166"
+  },
+  "action_detect|2027-01-01t09_00_28_175169": {
+    "topic": "action_detect",
+    "gist": "{\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це підсумок місяця грудня 2026 року, що включає дані ",
+    "ts": "2027-01-01T09:00:28.175169"
+  },
   "action_detect|2027-01-01t09_00_20_694764": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це місячний звіт про біг за грудень 2026 року",
@@ -273,30 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! Вітаю з Новим роком! Бачу, що сьогодні 1 січня, а ти ще не відзначав ранковий біг. Можливо, хотів",
     "ts": "2027-01-01T03:12:55.677284"
-  },
-  "action_detect|2027-01-01t03_04_32_965834": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та інформації про ",
-    "ts": "2027-01-01T03:04:32.965834"
-  },
-  "action_detect|2027-01-01t03_04_14_785916": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T03:04:14.785916"
-  },
-  "action_detect|2027-01-01t03_04_03_821346": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-01T03:04:03.821346"
-  },
-  "selfact|2027-01-01t02_57_25_735036": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Вітаю з наступаючим Новим роком! Нагадую, що завтра, 1 січня, тобі потрібно буде привітати Мар'яна з днем народження.\",",
-    "ts": "2027-01-01T02:57:25.735036"
-  },
-  "healthai|2027-01-01t02_51_55_044068": {
-    "topic": "healthai",
-    "gist": "Сон за тиждень у середньому 8.6 год — стабільно добре, це відмінний результат. Щоб закріпити це, спробуй зберігати режим сну, навіть у вихідні.",
-    "ts": "2027-01-01T02:51:55.044068"
   }
 }
