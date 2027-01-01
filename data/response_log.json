@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T03:00:50.367559+00:00",
-      "category": "proactive_offer",
-      "question": "Пропоную поставити нагадування",
-      "answer": "Оплатити страховий поліс KOOPERATIVA",
-      "extra": {
-        "kind": "reminder",
-        "date": "2026-10-17"
-      }
-    },
-    {
       "ts": "2026-10-16T03:00:54.932174+00:00",
       "category": "proactive_offer",
       "question": "Пропоную поставити нагадування",
@@ -14568,6 +14558,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_no_spray"
+    },
+    {
+      "ts": "2027-01-01T20:51:35.225912+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_cardio_np"
     }
   ]
 }
