@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T02:43:58.132490+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "dl_skip_5b5623f237"
-    },
-    {
       "ts": "2026-10-16T02:43:58.132831+00:00",
       "category": "automation",
       "question": "Кнопка автоматизації",
@@ -14568,6 +14562,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_water"
+    },
+    {
+      "ts": "2027-01-01T20:51:27.121678+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_no_sauna"
     }
   ]
 }
