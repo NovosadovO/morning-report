@@ -1,4 +1,9 @@
 {
+  "action_detect|2027-01-01t18_00_10_355311": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Цей текст містить інформацію про кількість кр",
+    "ts": "2027-01-01T18:00:10.355311"
+  },
   "selfact|2027-01-01t17_54_39_545665": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Ви отримали лист від Maroš Sivák з інвестиційним ebook та інструкцією для",
@@ -293,10 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Привіт, Олег! З Новим роком! Сьогодні 1 січня 2027 року. Вітаю з Новим роком!\",     \"mail_uid\": \"89189\"   },   ",
     "ts": "2027-01-01T12:45:29.804310"
-  },
-  "bills|2027-01-01t12_34_05_272980": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"EUR\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"alre",
-    "ts": "2027-01-01T12:34:05.272980"
   }
 }
