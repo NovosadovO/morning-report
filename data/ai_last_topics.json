@@ -1,4 +1,9 @@
 {
+  "deadlines|2027-01-01t07_37_00_086863": {
+    "topic": "deadlines",
+    "gist": "[]",
+    "ts": "2027-01-01T07:37:00.086863"
+  },
   "selfact|2027-01-01t07_29_32_107152": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від Maroš Sivák\",     \"text\": \"Ви отримали лист від Maroš Sivák з темою 'Investičný ebook + manuál pre c",
@@ -293,10 +298,5 @@
     "topic": "deadlines",
     "gist": "[]",
     "ts": "2027-01-01T01:35:34.054182"
-  },
-  "selfact|2027-01-01t01_34_54_216874": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від KOOPERATIVA\",     \"text\": \"Ви отримали сповіщення від KOOPERATIVA щодо обов'язкового страхуванн",
-    "ts": "2027-01-01T01:34:54.216874"
   }
 }
