@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "idea",
-      "what": "ідея здоров'я: energy_low_now",
-      "detail": "Body battery 16.0 зі 100",
-      "module": "healthai",
-      "ts": "2026-12-26T19:53:49"
-    },
-    {
       "kind": "hcoach",
       "what": "full_report",
       "detail": "повна аналітика здоров'я",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, weight_kg, hrv, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2027-01-01T14:47:18"
+    },
+    {
+      "kind": "idea",
+      "what": "ідея здоров'я: steps_pace",
+      "detail": "Зараз 595 кроків при цілі 8000",
+      "module": "healthai",
+      "ts": "2027-01-01T15:03:03"
     }
   ]
 }
