@@ -1,4 +1,24 @@
 {
+  "astrofull|2027-01-02t09_04_06_383154": {
+    "topic": "astrofull",
+    "gist": "```json {   \"items\": [     {       \"n\": 1,       \"meaning\": \"Транзитний Сатурн, що проходить через 9-й та 10-й доми, наближається до натального MC у 10-му домі,",
+    "ts": "2027-01-02T09:04:06.383154"
+  },
+  "astrofull|2027-01-02t09_03_29_015666": {
+    "topic": "astrofull",
+    "gist": "```json {   \"items\": [     {       \"n\": 1,       \"meaning\": \"Транзитний Сатурн у 9-му домі активує сфери навчання, далеких поїздок та світогляду. Він зачіпає на",
+    "ts": "2027-01-02T09:03:29.015666"
+  },
+  "action_detect|2027-01-02t09_00_46_752442": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
+    "ts": "2027-01-02T09:00:46.752442"
+  },
+  "action_detect|2027-01-02t09_00_35_455990": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-02T09:00:35.455990"
+  },
   "selfact|2027-01-02t08_59_56_998354": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливий лист від SBA\",     \"text\": \"Отримано сертифікат про завершення навчання з ринку капіталу від Словацької банкі",
@@ -278,25 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
     "ts": "2027-01-02T03:03:28.864760"
-  },
-  "action_detect|2027-01-02t03_03_17_900127": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-02T03:03:17.900127"
-  },
-  "selfact|2027-01-02t02_48_33_365065": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Отримано сертифікат про закінчення навчання в секторі Капітального ринку від Словацької банківської асоціації. ",
-    "ts": "2027-01-02T02:48:33.365065"
-  },
-  "bills|2027-01-02t02_46_36_180067": {
-    "topic": "bills",
-    "gist": "```json [   {     \"uid\": \"85062\",     \"vendor\": \"KOOPERATIVA\",     \"amount\": \"\",     \"currency\": \"\",     \"invoice_no\": \"6641172176\",     \"due\": \"\",     \"already",
-    "ts": "2027-01-02T02:46:36.180067"
-  },
-  "action_detect|2027-01-02t02_36_12_069865": {
-    "topic": "action_detect",
-    "gist": "{\"action_type\": \"calendar\", \"action_title\": \"Погашення прострочених рахунків\", \"action_date\": \"2027-01-02\", \"action_time\": null, \"action_summary\": \"Виділити час",
-    "ts": "2027-01-02T02:36:12.069865"
   }
 }
