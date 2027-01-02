@@ -1,4 +1,14 @@
 {
+  "selfact|2027-01-02t13_39_01_592316": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Прийшов сертифікат про закінчення навчання в секторі Капітального ринку від Словенської банківської асоціації. ",
+    "ts": "2027-01-02T13:39:01.592316"
+  },
+  "selfact|2027-01-02t13_18_23_975610": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про освіту\",     \"text\": \"Олеже, отримано сертифікат про завершення навчання в галузі ринку капітал",
+    "ts": "2027-01-02T13:18:23.975610"
+  },
   "email_ai_item|2027-01-02t13_15_43_813825": {
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Це сповіщення про вакансії з LinkedIn. Надаються дві вакансії: \\\"Client Engagement Support / Migration Manager\\\" в компанії Capco в Кошице та \\",
@@ -288,15 +298,5 @@
     "topic": "astrofull",
     "gist": "```json {   \"items\": [     {       \"n\": 1,       \"meaning\": \"Транзитний Сатурн у 9-му домі активує сфери навчання, далеких поїздок та світогляду. Він зачіпає на",
     "ts": "2027-01-02T09:03:29.015666"
-  },
-  "action_detect|2027-01-02t09_00_46_752442": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
-    "ts": "2027-01-02T09:00:46.752442"
-  },
-  "action_detect|2027-01-02t09_00_35_455990": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-02T09:00:35.455990"
   }
 }
