@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T17:44:25.163188+00:00",
-      "category": "chat",
-      "question": "постав нагадування на сьогодні о 17:44 годинник заряджено на 95%",
-      "answer": "✅ <b>Додано в Google Calendar</b>\n📌 годинник заряджено на 95%\n🗓 16.10.2026 (п'ятниця) о 17:44"
-    },
-    {
       "ts": "2026-10-16T19:01:44.808724+00:00",
       "category": "calendar_button",
       "question": "годинник заряджено на 95%",
@@ -14555,6 +14549,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_shower"
+    },
+    {
+      "ts": "2027-01-02T12:01:33.309640+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_vitamins"
     }
   ]
 }
