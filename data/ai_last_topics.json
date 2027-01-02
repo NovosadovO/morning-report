@@ -1,4 +1,24 @@
 {
+  "selfact|2027-01-02t03_25_30_826369": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олеже, отримав сертифікат про проходження навчання в секторі \\\"Капітального ринку\\\" від Slovenská banková asoci",
+    "ts": "2027-01-02T03:25:30.826369"
+  },
+  "selfact|2027-01-02t03_06_44_314790": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Вітаю з новим сертифікатом про навчання з капітального ринку від Словацької банківської асоціації! Рекомендую п",
+    "ts": "2027-01-02T03:06:44.314790"
+  },
+  "action_detect|2027-01-02t03_03_39_998343": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": \"Це аналіз повідомлень електронної ",
+    "ts": "2027-01-02T03:03:39.998343"
+  },
+  "action_detect|2027-01-02t03_03_28_864760": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-02T03:03:28.864760"
+  },
   "action_detect|2027-01-02t03_03_17_900127": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
@@ -278,25 +298,5 @@
     "topic": "email_ai_item",
     "gist": "{\"description\": \"Лист від LinkedIn сповіщає про вакансії від Amazon у Празі: Import Logistics Specialist та Sr Customs Specialist. Повідомлення надсилається, ос",
     "ts": "2027-01-01T23:16:06.599669"
-  },
-  "people|2027-01-01t23_15_56_319381": {
-    "topic": "people",
-    "gist": "```json [   {     \"email\": \"podpora@sbaeduca.sk\",     \"name\": \"Slovenská banková asociácia\",     \"relation\": \"сервіс\",     \"topics\": [       \"Сертифікат про нав",
-    "ts": "2027-01-01T23:15:56.319381"
-  },
-  "healthai|2027-01-01t23_06_44_413750": {
-    "topic": "healthai",
-    "gist": "💪 Стабілізація пульсу спокою: твої середні показники пульсу зростають (+0.6 за тиждень) до 51 уд/хв, що вище, ніж було раніше (48 уд/хв). Це може свідчити про п",
-    "ts": "2027-01-01T23:06:44.413750"
-  },
-  "gate_truthfix|2027-01-01t23_06_40_160633": {
-    "topic": "gate/truthfix",
-    "gist": "Останні дані від Garmin: кроки 11937.0. Ваша вага становить 84.4 кг, до цілі 75 кг залишається +9.4 кг. При цьому спостерігається спад показника енергії (Body B",
-    "ts": "2027-01-01T23:06:40.160633"
-  },
-  "selfact|2027-01-01t23_03_32_721046": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Олег, отримав сертифікат про навчання в сфері Капітального ринку від Словацької банківської асоціації. Перевір,",
-    "ts": "2027-01-01T23:03:32.721046"
   }
 }
