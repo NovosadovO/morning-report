@@ -1,4 +1,14 @@
 {
+  "selfact|2027-01-02t09_36_38_852560": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"note\",     \"text\": \"Олег отримав сертифікат про завершення навчання в сфері ринку капіталу від Словацької банківської асоціації.\",   ",
+    "ts": "2027-01-02T09:36:38.852560"
+  },
+  "selfact|2027-01-02t09_20_38_285833": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про освіту\",     \"text\": \"Ви отримали сертифікат про закінчення навчання в сфері ринку капіталу від",
+    "ts": "2027-01-02T09:20:38.285833"
+  },
   "email_ai_item|2027-01-02t09_16_39_272968": {
     "topic": "email_ai_item",
     "gist": "{ \"description\": \"Лист містить сповіщення про вакансії від LinkedIn. Надаються посилання на дві вакансії: \\\"Sales Manager for Children’s Online Courses (Remote)",
@@ -288,15 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Вітаю з новим роком! Маю для тебе сертифікат про завершення навчання в сфері ринку капіталу від Slovenská banko",
     "ts": "2027-01-02T06:08:46.408586"
-  },
-  "action_detect|2027-01-02t06_04_14_722063": {
-    "topic": "action_detect",
-    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та інформації про ",
-    "ts": "2027-01-02T06:04:14.722063"
-  },
-  "action_detect|2027-01-02t06_04_03_592569": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-02T06:04:03.592569"
   }
 }
