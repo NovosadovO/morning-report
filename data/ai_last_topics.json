@@ -1,4 +1,19 @@
 {
+  "gate_truthfix|2027-01-02t12_08_34_029745": {
+    "topic": "gate/truthfix",
+    "gist": "✨ Сьогодні, 2 січня, твої показники сну виглядають такими: 9 годин 55 хвилин загального часу.  📈 SpO2 на рівні 96.0% (середнє за 7 днів 96.6%) — бачимо невелике",
+    "ts": "2027-01-02T12:08:34.029745"
+  },
+  "action_detect|2027-01-02t12_04_56_001227": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Це повідомлення містить інформацію про непроч",
+    "ts": "2027-01-02T12:04:56.001227"
+  },
+  "action_detect|2027-01-02t12_04_44_903393": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-02T12:04:44.903393"
+  },
   "action_detect|2027-01-02t12_04_33_933319": {
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": null} ```",
@@ -283,20 +298,5 @@
     "topic": "selfact",
     "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про освіту\",     \"text\": \"Вітаю! Отримав сертифікат про проходження навчання в галузі ринку капітал",
     "ts": "2027-01-02T07:57:48.561540"
-  },
-  "deadlines|2027-01-02t07_56_16_373736": {
-    "topic": "deadlines",
-    "gist": "[]",
-    "ts": "2027-01-02T07:56:16.373736"
-  },
-  "selfact|2027-01-02t07_42_33_852965": {
-    "topic": "selfact",
-    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про освіту\",     \"text\": \"Ви отримали сертифікат про завершення навчання у сфері ринку капіталу від",
-    "ts": "2027-01-02T07:42:33.852965"
-  },
-  "selfact|2027-01-02t07_28_15_450554": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"title\": \"Важливе сповіщення від SBA\",     \"text\": \"Ви отримали сертифікат про закінчення навчання в секторі ринку капіталу від ",
-    "ts": "2027-01-02T07:28:15.450554"
   }
 }
