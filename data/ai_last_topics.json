@@ -1,4 +1,14 @@
 {
+  "selfact|2027-01-02t05_37_27_371777": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"title\": \"Сертифікат про навчання\",     \"text\": \"Олеже, отримав сертифікат про завершення навчання в сфері ринку капітал",
+    "ts": "2027-01-02T05:37:27.371777"
+  },
+  "proactive_actions|2027-01-02t05_20_07_429601": {
+    "topic": "proactive_actions",
+    "gist": "```json [   {     \"kind\": \"reply\",     \"title\": \"Відповісти на лист про підтвердження навчання\",     \"date\": \"2027-01-02\",     \"time\": \"\",     \"message\": \"Олеже",
+    "ts": "2027-01-02T05:20:07.429601"
+  },
   "selfact|2027-01-02t05_19_08_524964": {
     "topic": "selfact",
     "gist": "[   {     \"type\": \"notify\",     \"text\": \"Вітаю з Новим роком! Бачу, що ти отримав сертифікат про закінчення навчання з ринку капіталу. Вітаю з цим досягненням!\"",
@@ -288,15 +298,5 @@
     "topic": "action_detect",
     "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз пошти та нагадування про попередні под",
     "ts": "2027-01-02T00:04:00.584032"
-  },
-  "action_detect|2027-01-02t00_03_49_574983": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
-    "ts": "2027-01-02T00:03:49.574983"
-  },
-  "action_detect|2027-01-02t00_03_38_675105": {
-    "topic": "action_detect",
-    "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Погашення прострочених рахунків\",   \"action_date\": \"2027-01-02\",   \"action_time\": null,   \"action_summ",
-    "ts": "2027-01-02T00:03:38.675105"
   }
 }
