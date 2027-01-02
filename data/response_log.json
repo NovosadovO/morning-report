@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-10-16T19:01:45.745916+00:00",
-      "category": "automation",
-      "question": "Кнопка автоматизації",
-      "answer": "cw_done_817a9f4112"
-    },
-    {
       "ts": "2026-10-16T19:02:00.933434+00:00",
       "category": "event_done",
       "question": "📅 годинник заряджено на 95%\nПланувалась до 19:44 — виконано?",
@@ -14550,6 +14544,12 @@
       "category": "habit_sleep",
       "question": "Звичка/сон",
       "answer": "habit_yes_honey"
+    },
+    {
+      "ts": "2027-01-02T12:03:04.858760+00:00",
+      "category": "habit_sleep",
+      "question": "Звичка/сон",
+      "answer": "habit_yes_nuts"
     }
   ]
 }
