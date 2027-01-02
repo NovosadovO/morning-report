@@ -1,13 +1,6 @@
 {
   "actions": [
     {
-      "kind": "note",
-      "what": "Записав дані здоров'я за 2026-12-27",
-      "detail": "автосинк з годинника: steps, sleep_total_min, sleep_deep_min, sleep_rem_min, sleep_light_min, sleep_awake_min, hr_min, hr_max, hr_avg, hrv, spo2, body_battery, stress",
-      "module": "qwsync",
-      "ts": "2026-12-27T12:25:18"
-    },
-    {
       "kind": "notify",
       "what": "Акція на проживання в Ждіарі",
       "detail": "КАЛЕНДАР НА 7 ДНІВ: 30.12: 09:00 ⚠️ Термін дії знижки 10% на проживання в Ждіарі",
@@ -2799,6 +2792,13 @@
       "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
       "module": "qwsync",
       "ts": "2027-01-02T07:19:45"
+    },
+    {
+      "kind": "note",
+      "what": "Записав дані здоров'я за 2027-01-02",
+      "detail": "автосинк з годинника: hr_min, hr_max, hr_avg, spo2, body_battery, stress",
+      "module": "qwsync",
+      "ts": "2027-01-02T07:49:28"
     }
   ]
 }
