@@ -1,4 +1,19 @@
 {
+  "selfact|2027-01-02t06_08_46_408586": {
+    "topic": "selfact",
+    "gist": "```json [   {     \"type\": \"notify\",     \"text\": \"Вітаю з новим роком! Маю для тебе сертифікат про завершення навчання в сфері ринку капіталу від Slovenská banko",
+    "ts": "2027-01-02T06:08:46.408586"
+  },
+  "action_detect|2027-01-02t06_04_14_722063": {
+    "topic": "action_detect",
+    "gist": "```json {\"action_type\": \"none\", \"action_title\": null, \"action_date\": null, \"action_time\": null, \"action_summary\": \"Аналіз непрочитаних листів та інформації про ",
+    "ts": "2027-01-02T06:04:14.722063"
+  },
+  "action_detect|2027-01-02t06_04_03_592569": {
+    "topic": "action_detect",
+    "gist": "```json {   \"action_type\": \"none\",   \"action_title\": null,   \"action_date\": null,   \"action_time\": null,   \"action_summary\": null } ```",
+    "ts": "2027-01-02T06:04:03.592569"
+  },
   "action_detect|2027-01-02t06_03_52_698252": {
     "topic": "action_detect",
     "gist": "```json {   \"action_type\": \"calendar\",   \"action_title\": \"Погашення прострочених рахунків\",   \"action_date\": \"2027-01-02\",   \"action_time\": null,   \"action_summ",
@@ -283,20 +298,5 @@
     "topic": "foresight/truthfix",
     "gist": "📬 від podpora@sbaeduca.sk: отримано сертифікат про успішне завершення навчання в секторі капітального ринку. 📬 від Maroš Sivák | INTERFIN: надійшов інвестиційни",
     "ts": "2027-01-02T00:39:46.397718"
-  },
-  "foresight|2027-01-02t00_39_38_490786": {
-    "topic": "foresight",
-    "gist": "📬 від podpora@sbaeduca.sk → Сертифікат про завершення навчання в секторі капітального ринку. Це підтвердження професійного розвитку, варто зберегти. 📬 від Maroš",
-    "ts": "2027-01-02T00:39:38.490786"
-  },
-  "gate_truthfix|2027-01-02t00_39_34_110699": {
-    "topic": "gate/truthfix",
-    "gist": "📬 від Maroš Sivák | INTERFIN → E-book про інвестиції та інструкція для іноземців українськ. 📬 від Maroš Sivák → Інвестиційний ebook та інструкція для іноземців ",
-    "ts": "2027-01-02T00:39:34.110699"
-  },
-  "selfact|2027-01-02t00_25_32_885420": {
-    "topic": "selfact",
-    "gist": "[   {     \"type\": \"notify\",     \"text\": \"Ви отримали сертифікат про успішне завершення навчання в галузі ринку капіталу від Словацької банківської асоціації. Пе",
-    "ts": "2027-01-02T00:25:32.885420"
   }
 }
