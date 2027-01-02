@@ -1046,14 +1046,16 @@
       "Кров"
     ],
     "my_promises": [],
-    "their_promises": [],
+    "their_promises": [
+      "Надіслати результати аналізу крові"
+    ],
     "open_question": "",
-    "next_step": "Переглянути результати аналізів крові.",
-    "ping_in_days": 0,
+    "next_step": "Переглянути результати аналізу крові.",
+    "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "pinged_at": ""
   },
   "minebea@edenredbenefity.sk": {
