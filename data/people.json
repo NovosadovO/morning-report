@@ -983,18 +983,20 @@
     "relation": "сервіс",
     "vip": false,
     "topics": [
-      "Повідомлення про страхування",
-      "Обов'язкове страхування"
+      "Оплата страховки",
+      "Автоцивілка"
     ],
     "my_promises": [],
-    "their_promises": [],
+    "their_promises": [
+      "Надіслати повідомлення про оплату страхового полісу"
+    ],
     "open_question": "",
-    "next_step": "Перевірити інформацію про оплату страхового полісу.",
-    "ping_in_days": 0,
+    "next_step": "Перевірити повідомлення від KOOPERATIVA щодо оплати страхового полісу.",
+    "ping_in_days": -1,
     "last_in": "",
     "last_subject": "",
     "last_out": "",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "pinged_at": ""
   },
   "garmin@registration.garmin.com": {
